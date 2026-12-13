@@ -1,0 +1,26 @@
+# FCC · ALEAP 2020 · Técnico Legislativo – Redes e Telecomunicações (1–20 e 46–50 comuns: ver aleap20-bd)
+21|alg|Conversão decimal → binário/hex|753 = 512 + 128 + 64 + 32 + 16 + 1 = 1011110001₂. Agrupando de 4 em 4: 0010 1111 0001 = 2F1₁₆ (C).
+22|redes|NAT/DHCP — exclusões|É possível excluir faixas do pool para equipamentos com IP fixo, como impressoras e switches (D). Erros: há três faixas privadas (RFC 1918), e o NAT/PAT entrega as respostas pela tabela de tradução.
+23|redes|Wi-Fi — WEP/WPA/WPA2|O WEP é inseguro (IV curto, RC4), e sua chave é quebrada em minutos (B). O WPA2 com AES-CCMP é o mais seguro dos três.
+24|redes|Ethernet — subcamadas de enlace|O IEEE 802 divide o enlace em LLC (802.2) e MAC (A).
+25|redes|Roteamento entre VLANs|A comunicação entre VLANs exige roteamento, feito por roteador ou switch de camada 3 (C).
+26|redes|Modelo OSI|O roteador atua na camada 3 (rede) e o switch L2 na camada 2 (enlace) (B).
+27|redes|DiffServ — DSCP|Dos 8 bits do campo DS, os 6 mais à esquerda são o DSCP (QoS) e os 2 restantes, o ECN (E).
+28|redes|SNMP e MIB|Os objetos gerenciados ficam na MIB (hierárquica, com OIDs) e são acessados pelo SNMP (E).
+29|redes|IP SAN|Os protocolos de SAN sobre IP são o FCIP (Fibre Channel tunelado em IP) e o iSCSI (B). O FCoE roda sobre Ethernet, sem IP.
+30|redes|Fibra OM5|A OM5 (wideband multimode) é otimizada para SWDM, com vários comprimentos de onda (D). Cat 6 e cat 7 são cabos de cobre, e OM7 não existe.
+31|redes|IntServ — RSVP|O IntServ reserva recursos fluxo a fluxo por sinalização RSVP (C).
+32|so|Sistemas de arquivos — journaling|O ext3 é o ext2 com journaling e é compatível com ele. O ReiserFS também tem journaling, mas não é compatível com o ext2 (D).
+33|so|Escalonamento — FCFS|O FCFS (FIFO) não preemptivo é o algoritmo mais simples (B). Erros: o round-robin é simples; a preempção retira a tarefa; o turnaround é o tempo total, não só a espera.
+34|so|LVM — lvcreate|lvcreate -L 2G -n nome grupo cria o volume lógico de 2 GB no grupo informado: o comando está correto (D).
+35|so|AD DS — certificados SSL|O AD DS detecta um novo certificado no repositório e atualiza o SSL sem reiniciar (A). A operação renewServerCertificate é manual, e o repositório do serviço NTDS tem prioridade sobre o da máquina local.
+36|redes|LDAP|O LDAP organiza o diretório em árvore (DIT) sobre TCP/IP. Ele trafega em claro, mas pode ser protegido com TLS (LDAPS/StartTLS) (E).
+37|so|RAID 0 — striping|Faixas em round-robin, E/S paralela e nenhuma redundância descrevem o RAID 0 (C).
+38|redes|NAS × SAN|NAS: armazenamento em arquivo ligado à LAN. SAN: rede dedicada de storage, em blocos, via FC ou iSCSI (B).
+39|redes|DHCP — lease|O DHCP concede o endereço por tempo limitado (lease), e o host deve renová-lo antes de expirar (A).
+40|seg|Ransomware|O sequestro de dados por criptografia com pedido de resgate é ransomware, e a proteção é a defesa antirransomware (D).
+41|seg|DMZ|A rede segregada para visitantes e serviços expostos (DNS, FTP) é uma DMZ, separada da rede interna (A).
+42|seg|Token OTP|O chaveiro que gera números para confirmar a operação é um token OTP, usado em site com TLS e certificado (E).
+43|so|PAM — pam_pwquality/cracklib|retry = tentativas, minlen = tamanho mínimo e difok = caracteres que devem diferir da senha anterior. Pelo gabarito: retry=3 minlen=8 difok=2 (B).
+44|gov|COBIT 5 × ITIL — estratégia|Avaliar terceirizar para atender à alta direção remete ao princípio “Atender às necessidades das partes interessadas” (COBIT 5) e à Estratégia de Serviço (ITIL v3) (C).
+45|gov|PMBOK — riscos|A probabilidade de um evento afetar o projeto é risco, o que leva ao Gerenciamento dos Riscos (C).

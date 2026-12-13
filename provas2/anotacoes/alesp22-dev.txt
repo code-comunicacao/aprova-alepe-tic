@@ -1,0 +1,26 @@
+# VUNESP · ALESP 2022 · Analista Legislativo – Análise de Desenvolvimento (gerais comuns: ver alesp22-infra)
+36|dev|TypeScript — never|never representa um valor que nunca ocorre, como o de uma função que sempre lança exceção ou nunca termina (B).
+37|dev|JavaScript — Date|new Date() com getHours(), getMinutes() e getSeconds() (D).
+38|dev|jQuery — .attr()|Como getter, .attr() retorna o valor do primeiro elemento do conjunto (A).
+39|alg|Garbage collection|O coletor de lixo reduz memory leaks, ao liberar objetos não referenciados (E).
+40|so|Threads|Threads do mesmo processo compartilham o espaço de endereçamento (E).
+41|arq|Antipadrões de arquitetura|Os antipadrões de arquitetura tratam da estrutura do sistema e dos componentes (A).
+42|arq|REST — interface uniforme|A interface uniforme inclui HATEOAS (links para descobrir recursos) (C). REST é stateless e não exige JSON nem proíbe cache.
+43|dev|XML bem formado|Falta um elemento raiz único (D). Acentos são permitidos em UTF-8.
+44|arq|Publish-subscribe|O publicador não conhece os assinantes, e o broker desacopla as partes (B).
+45|SKIP|As alternativas são figuras da notação UML.
+46|agil|Histórias de usuário — XP|As user stories nasceram no Extreme Programming (D).
+47|bpm|BPMN — círculo e losango|Círculo = evento; losango = gateway (E).
+48|engsw|Fatores de McCall|Revisão do produto: manutenibilidade, flexibilidade e testabilidade (D). Operação: correção, confiabilidade, eficiência, integridade e usabilidade. Transição: portabilidade, reusabilidade e interoperabilidade.
+49|engsw|Teste de regressão|A regressão reexecuta um subconjunto de testes já feitos (C).
+50|alg|Listas duplamente encadeadas|A lista dupla e a circular dupla usam 2 ponteiros por célula (anterior e próximo) (A).
+51|alg|Teste de mesa|x + y = 17. Com z = 19 > 17, z = 16; 16 ≤ 17, z = 21; 21 > 17, z = 18. Por fim, z = 36 (B).
+52|bd|Oracle — arquivos de controle|Os control files guardam metadados da estrutura física (nomes e locais de datafiles e redo logs, SCN) (A).
+53|bd|Autojunção|SELECT E2.Nome FROM Eletro E1, Eletro E2 WHERE E1.ID = 20 AND E2.Qtdade < E1.Qtdade (B).
+54|bd|DDL — PRIMARY KEY|A restrição de tabela é PRIMARY KEY (ID) (E).
+55|bd|ACID — atomicidade|Tudo ou nada: todas as operações da transação ocorrem, ou nenhuma (D).
+56|redes|Latência|A latência é o tempo para a mensagem atravessar a rede de ponta a ponta (E).
+57|devops|Elasticidade rápida|Provisiona e libera recursos conforme a demanda (C).
+58|seg|Firewall de host|Pode bloquear conexões de saída de malware (exfiltração) (E).
+59|seg|DDoS e botnets|Usa máquinas infectadas por bots, sem o conhecimento dos donos (B).
+60|seg|SQL injection|Com uPass = " OR "" = ", a condição vira Pass = "" OR "" = "", sempre verdadeira, e retorna usuários (D).

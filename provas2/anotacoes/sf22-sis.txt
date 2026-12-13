@@ -1,0 +1,59 @@
+# FGV · Senado Federal 2022 · Analista Legislativo – Informática Legislativa: Análise de Sistemas
+1|port|Tipologia textual|O texto detalha como os alpinistas tocam a rocha: é descritivo (descrição de ações) (E).
+2|port|Gênero — requerimento|Os motivos alegados (pegar o pai idoso, estacionamento distante) são pessoais e subjetivos, não fundamentos legais (C).
+4|port|Foco narrativo|O narrador-jornalista retoma fatos ocorridos entre o último relato e o atual, ou seja, entre os momentos da ação (A).
+5|port|Argumento × contra-argumento|“Não é o documento básico de uma nação” rebate a ideia de que a carta mereceria ser afixada (B).
+6|port|Estruturação do período|Em (C), as intercalações sucessivas (“embora... ou ainda que... diria mesmo, precisamente se...”) tornam o período truncado e mal estruturado.
+7|port|Objetividade|A segunda versão de (D) apaga a marca do enunciador (“nossa empresa”) com a voz passiva, e fica mais impessoal e objetiva.
+8|port|Processos explicativos|“Como o chuchu” acrescenta precisão por exemplificação (C). Em (A) é sinonímia, em (B) metáfora, em (E) sinonímia, não etimologia.
+9|port|Função fática|“Viva a ignorância!” é uma exclamação sem destinatário, sem busca de contato (C). As demais usam vocativo, pergunta ao interlocutor ou avaliação dirigida a ele.
+10|port|Naturalismo|(D) (O Cortiço) mostra a visão biológica e zoomórfica típica do naturalismo (“como larvas no esterco”).
+12|rlm|Jogo justo — probabilidade|Há 10 resultados consecutivos em 36 e 26 não consecutivos. Para ser justo: 5 × 26 = x × 10, logo x = 13 (B).
+13|rlm|Probabilidade — recorrência|P(chegar à casa n) = ½·P(n−1) + ½·P(n−2). P(7) = 43/64, e P(7 → 9) = 43/64 × ½ = 43/128 (D).
+14|rlm|Porcentagem — votos válidos|X fica com 42 + 4 = 46%. Os válidos são 100 − 20 − 0,8 = 79,2%, e 46/79,2 ≈ 58% (C).
+15|rlm|Negação|“Quem tudo quer tudo perde” é negado por “Quem tudo quer nem tudo perde” (A).
+16|rlm|Áreas|Tipo 1 = 0,5 cm² e tipo 2 = 4,5 cm². 72 × 0,5 + 10 × 4,5 = 81 cm², a área do quadrado (E).
+17|rlm|Inclusão-exclusão|Entre 1000 e 2000 há 333 múltiplos de 3, 143 de 7 e 48 de 21: 333 + 143 − 48 = 428 (D).
+18|SKIP|Língua inglesa (o texto em inglês não foi extraído).
+19|SKIP|Língua inglesa (o texto em inglês não foi extraído).
+20|SKIP|Língua inglesa (o texto em inglês não foi extraído).
+21|SKIP|Língua inglesa (o texto em inglês não foi extraído).
+22|SKIP|Língua inglesa (o texto em inglês não foi extraído).
+23|SKIP|Língua inglesa (depende da tirinha).
+24|SKIP|Língua inglesa (depende da tirinha).
+26|const|Ação popular — legitimidade|A ação popular exige cidadania (título de eleitor). Alistando-se, Ana passa a ter legitimidade (B).
+27|const|Intervenção estadual em município|Para prover a execução de lei, o Estado intervém após o TJ dar provimento a representação (art. 35, IV) (A).
+28|const|Servidor eleito vereador|Com compatibilidade de horários, acumula cargo e vereança, recebendo ambas as remunerações (art. 38, III) (C).
+29|const|Aprovação de autoridades pelo Senado|A aprovação prévia é do Senado (art. 52, III), e a lei pode ampliar o rol (“outros cargos que a lei determinar”) (D).
+30|const|Acreditação de diplomatas|O Presidente acredita os representantes diplomáticos estrangeiros (art. 84, VII), competência indelegável (C).
+31|const|Proposta orçamentária do Judiciário|A proposta vai ao Executivo, que a ajusta se exceder os limites da LDO (art. 99, §4º) (E).
+32|adm|Responsabilidade civil — culpa concorrente|A responsabilidade é objetiva (art. 37, §6º), mas a culpa concorrente da vítima reduz a indenização (C).
+33|const|Controle externo|É exercido pelo Congresso Nacional, com o auxílio do TCU (art. 70-71) (B).
+34|adm|Atributos — multa de trânsito|A multa é exigível (coerção indireta), mas não autoexecutória: a cobrança forçada exige execução judicial (A).
+35|adm|Improbidade — Lei 14.230/2021|A perda da função atinge, em regra, o vínculo em que ocorreu o ato, podendo excepcionalmente estender-se aos demais (art. 12, §1º) (E).
+36|adm|Tutela × hierarquia|A União exerce controle finalístico (supervisão ministerial) sobre a autarquia, sem hierarquia (B).
+37|adm|Lei 8.112 — conversão da suspensão|Havendo conveniência para o serviço, a suspensão pode ser convertida em multa de 50% por dia, com o servidor em serviço (art. 130, §2º) (D).
+38|lgpd|LAI — restrições|Informações sobre violação de direitos humanos por agentes públicos não podem ser objeto de restrição de acesso (art. 21) (B).
+39|adm|Lei 14.133 — inexigibilidade|Um serviço técnico especializado intelectual com notória especialização permite a inexigibilidade (art. 74, III) (E).
+40|adm|Lei 9.784 — reclamação por súmula vinculante|Acolhida a reclamação, a autoridade e o órgão recursal devem adequar as decisões futuras, sob pena de responsabilização (art. 64-B) (E).
+41|gov|PMBOK — valor de negócio|Exemplos tangíveis e intangíveis: ativos (construção), participação de mercado, marcas. O gabarito é (D) (II e III), que tratam marca como intangível.
+42|gov|Liderança × gerenciamento|Pelo gabarito, as afirmações sobre habilidades de liderança são V, F, V, F, F (B).
+44|gov|ITIL v3 — entradas da CSI|Os relatórios de erros conhecidos vêm da Operação (4), o plano estratégico da Estratégia (2), e as demais do Desenho (1) e da Transição (3) (E).
+45|gov|Gerenciamento de problemas — objetivos|Prevenir problemas e incidentes, eliminar os recorrentes e minimizar o impacto dos que não podem ser evitados (A).
+48|devops|Balanceamento — resposta ponderada|A resposta ponderada usa o tempo de resposta de cada servidor para calcular o peso (E).
+49|agil|TDD|Primeiro o teste, depois a funcionalidade, por fim a refatoração (A).
+50|engsw|UML — diagramas estruturais|Pacote, componente, implantação e classe são diagramas de estrutura (B). Sequência, atividades, estado e casos de uso são comportamentais.
+51|redes|Proxy reverso|Um IP público e vários servidores internos, sem acesso direto: o proxy reverso roteia pelos cabeçalhos HTTP (Host) (D).
+52|devops|PaaS|O provedor gerencia a infraestrutura e o SO, com acesso via navegador e colaboração em todo o ciclo do app: PaaS (E).
+53|seg|CASB, PAM e SSO com MFA|O CASB dá visibilidade e controle sobre o uso da nuvem. Complementam o controle de acesso privilegiado e SSO com 2FA contra vazamento de identidades (B).
+57|bd|Oracle — views e GRANT|Para Caue conceder SELECT na view a terceiros, o dono das três tabelas precisa lhe dar SELECT WITH GRANT OPTION. Já Kadu não precisa de grant option (E).
+58|bd|Álgebra relacional — união|A união das projeções de nome elimina duplicatas (D).
+60|devops|Gitflow|As branches de suporte são feature, release e hotfix (A).
+63|devops|Kubernetes — node affinity|O node affinity restringe os pods a um pool de nós específico (B).
+64|agil|Ciclo TDD|Escrever o teste → código funcional → refatorar (D).
+65|seg|SAML 2.0 — declarações de autenticação|A authentication statement informa o método e o momento da autenticação (B). O que o sujeito pode fazer é a authorization decision statement.
+66|seg|CIS Controls v8 — 3.1|A salvaguarda 3.1 (processo de gestão de dados) tem ativo Dados, função Identificar e vale para IG1, IG2 e IG3 (D).
+67|lgpd|Marco Civil — neutralidade|Degradar aplicações de voz e vídeo concorrentes viola a neutralidade da rede (art. 9º) (B).
+68|lgpd|LGPD — qualidade dos dados|Usar dados de uma homônima viola o princípio da qualidade dos dados (exatidão) (art. 6º, V) (E).
+69|const|Direito ao esquecimento — conceito|Conforme a tese do STF (Tema 786), é o poder de obstar, pelo decurso do tempo, a divulgação de fatos verídicos e licitamente obtidos (A). O STF declarou essa ideia incompatível com a CF.
+70|const|Direito de resposta|A retificação espontânea não impede o exercício do direito de resposta (Lei 13.188/2015, art. 2º, §3º) (D).

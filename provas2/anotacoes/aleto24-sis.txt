@@ -1,0 +1,68 @@
+# FGV · ALETO 2024 · Analista Legislativo – Analista de Sistemas
+1|port|Estratégias do realismo|O narrador cria verossimilhança caracterizando os dois viajantes (manta de pele, boné de feltro, “figura insignificante”) e destacando sua banalidade (B).
+2|port|Classes gramaticais — “mais”|Em (A), “mais um círculo” tem “mais” como pronome indefinido/determinante do substantivo. Nas demais, “mais” é advérbio (de intensidade ou de tempo, “não... mais”).
+3|port|Conjunção “ou” — alternância × adição|Em (A), só um dos dois será eleito, e o verbo fica no singular: valor alternativo. Nas demais, “ou” soma os termos, com verbo no plural.
+4|port|Interpretação — afirmativa incorreta|O texto não se apoia em argumento de autoridade, é uma opinião pessoal e irônica. Por isso (E) é a incorreta.
+5|port|Paralelismo|Para a banca, o último segmento (“sem ter nada a dizer”) rompe o paralelismo dos anteriores (“sem ter sede/fome”), então (C) é a incorreta.
+6|port|Sentido concreto × abstrato|“O tempo gasto na viagem foi de duas horas” é tempo cronológico e mensurável, não uma noção abstrata (E).
+7|port|Crase|Não há crase antes de verbo: “acostumado a madrugar e a ter-se casado” (A).
+9|SKIP|Depende de adjetivo sublinhado no caderno.
+10|port|Impropriedade lexical — “cerca de”|“Cerca de” indica aproximação e não combina com um número preciso e não arredondado, como 18 (C).
+11|port|Prefixo protético|Em “amostrar” = mostrar, o a- não acrescenta sentido (prótese) (A). Em abraçar, atenuar, aguardar e aparar, o a- forma o verbo.
+12|port|Tese × conclusão|A tese é que a felicidade depende da habilidade nas atividades que valorizamos. “A infelicidade é sinal de incompetência” é a conclusão derivada dela, por isso (E) é inadequada.
+13|rlm|Problemas com tempo|Com 115 min = 7n + 2(n − 1), tem-se n = 13 blocos temáticos e 12 blocos de propaganda. 12 × 18 s = 216 s = 3 min 36 s (B).
+14|rlm|Porcentagem|Em 12 min, a produção normal é de 220 latas, e a perda é 30% disso = 66. 1100 − 66 = 1034 (D).
+15|rlm|Orientação espacial|Depois do deslocamento, a parede da direita fica a 0,4 m e a da esquerda a 1,9 m, então o lado mede 2,3 m. A distância às costas passa a 2,1 m, logo a parede da frente fica a 0,2 m (A).
+16|rlm|Fatoração|75 = 3 × 5 × 5 (o único modo com faces de 1 a 6). A soma é 13 (B).
+17|rlm|Calendário|De 1º/8 a 1º/11 são 31 + 30 + 31 = 92 dias, e 92 = 13 × 7 + 1. Domingo + 1 = segunda (C).
+18|rlm|Lógica — contrapositiva|(Todos gostam → algum ganha) equivale a (nenhum ganha → nem todos gostam), ou seja, algum não gosta (E).
+19|rlm|Problemas de contagem|Seja g o número de azuis grossas = pretas grossas. As azuis finas valem 2g, então 3g = 18 e g = 6. Grossas: 6 + 6 + V/2 = 20, logo V = 16 = P. O total é 18 + 16 + 16 = 50 (D).
+20|SKIP|As frações das alternativas se perderam na extração.
+21|rlm|Divisão inversamente proporcional|Proporcional a 1/5 e 1/9, ou seja, a 9 e 5: são 270 e 150. A mais nova recebe 120 a mais (A).
+22|rlm|Negação do condicional|~(p → q) ≡ p ∧ ~q: y ≠ 0 e (x ≤ 2 ou x > 5) (D).
+23|legest|Atualidades — cota de gênero|A Lei 9.504/97 obriga o mínimo de 30% e o máximo de 70% de candidaturas de cada sexo (D). O FEFC reserva no mínimo 30% (não 50%) às candidaturas femininas.
+24|legest|Atualidades — aborto legal|O Código Penal (art. 128) permite o aborto necessário (risco à vida da gestante) e o decorrente de estupro, e o STF acrescentou a anencefalia (ADPF 54) (E).
+25|legest|Atualidades — interiorização da dengue|A urbanização sem saneamento (ilhas de calor) e o desmatamento do Cerrado explicam a interiorização (II e III) (D). I generaliza demais (“em todo território”).
+27|legest|Atualidades — IA nas eleições|A Resolução TSE 23.732/2024 proíbe deepfakes na propaganda eleitoral (A).
+28|legest|Atualidades — economia 2023|Na Zona do Euro, a energia cara pesou sobre famílias e indústria, num quadro de estagnação (C). Os EUA subiram os juros; a China teve crise imobiliária.
+29|legest|Atualidades — supercomputadores|V, V, F (A). O desempenho vem do paralelismo de milhares de núcleos (medido em FLOPS), não da soma das frequências em GHz.
+30|legest|Atualidades — Petrobras|A Petrobras é sociedade de economia mista controlada pela União (Tesouro e BNDES), e os dividendos vão a acionistas privados e ao governo (C). O monopólio acabou em 1997.
+31|legest|Atualidades — trabalho escravo|I e II estão corretas, segundo a banca (B). Pela definição moderna, a restrição da liberdade de ir e vir não é requisito único, então III foi considerada errada.
+32|legest|Sustentabilidade — biomassa|Lenha, carvão vegetal e bagaço de cana são biomassa (E).
+33|legest|Tocantins — floresta ombrófila densa|Floresta pluvial, árvores altas, epífitas e chuvas bem distribuídas no noroeste: é a floresta ombrófila densa (D).
+34|legest|Tocantins — dinâmica demográfica|A base diminuiu e o topo cresceu, o que é envelhecimento: aumento da idade mediana (D).
+35|legest|Tocantins — BR-153|A exceção é (C): a rodovia esvaziou as cidades ribeirinhas, cuja economia dependia da navegação.
+36|legest|Tocantins — Memorial Coluna Prestes|I e III estão corretas (C). Niemeyer é modernista, não barroco.
+37|legest|Tocantins — Praça dos Girassóis|Segundo a banca, o pavimento da praça tem o mapa do Tocantins, a rosa dos ventos, o brasão e a Praça Krahô (D).
+38|legest|Tocantins — matriz energética|F, F, V (C): o estado tem condições favoráveis às oleaginosas e alto potencial solar (Pró-Solar).
+39|legest|Tocantins — unidades de conservação|Segundo a banca, (E) está correta. Cantão e Jalapão são estaduais (Naturatins), e as Árvores Fossilizadas são monumento estadual.
+40|legest|Comunidades quilombolas|Segundo a banca, o acesso às políticas depende da certidão da Fundação Palmares (A). A certificação se baseia na autodefinição, sem visita para aferir “autenticidade”.
+41|engsw|UML — diagrama de componentes|A busca e o requisito de desempenho foram atribuídos a partes físicas (componentes) do sistema (D), segundo a banca.
+42|SKIP|As estruturas da associação estão em figuras.
+43|SKIP|Depende do diagrama.
+44|engsw|Padrões criacionais|Segundo o gabarito, a criação de objetos de várias classes pela especialização da classe principal é Abstract Factory (A). Atenção: a definição clássica de subclasses decidindo a instanciação é Factory Method.
+45|arq|Arquitetura em três camadas|Três camadas (apresentação, negócio, dados) isolam o banco legado e deixam a camada de negócio pronta para as regras futuras (A).
+46|engsw|Engenharia de requisitos|I e III estão corretas (B). A elicitação é ativa e interage com os stakeholders.
+47|engsw|Requisitos — comunicação|É preciso revisar os requisitos com frequência junto aos stakeholders e ouvir o feedback dos usuários (E).
+48|agil|Qualidade no ciclo de vida|Só III está correta (B). Os requisitos têm grande impacto na qualidade, e testar só no fim não basta.
+49|agil|Metodologias|Lean = desperdícios, FDD = features, Modelo V = testes espelhados, XP = pares, TDD e CI, Scrum = sprints: 4-5-3-2-1 (A).
+50|engsw|Processo Unificado|Todas estão corretas (E). O PU é iterativo e incremental; a AOO é uma técnica, não uma metodologia; os artefatos são refinados entre as fases.
+51|agil|Manifesto ágil|I e II estão corretas (B). A rigidez contraria o ágil (responder a mudanças).
+52|arq|SOA — governança e segurança|II e III estão corretas (A). O PIX padroniza a comunicação (SPI/DICT), não estimula protocolos próprios.
+53|gov|PMBOK — alinhamento estratégico|Os projetos atendem a objetivos estratégicos e devem alinhar-se à organização (E).
+55|aces|Prototipação — UX|Começa-se com baixa fidelidade, testa-se com usuários e aumenta-se a fidelidade iterativamente (D).
+56|aces|WCAG — formulários|Rótulos associados aos campos (label) e mensagens de erro específicas (WCAG 3.3.1 e 3.3.3) (E).
+57|aces|Requisitos de usabilidade|Envolvem-se usuários finais e stakeholders desde o início (D).
+58|aces|Análise de tarefas — limitação|O efeito do observador (Hawthorne) pode alterar o comportamento do usuário observado (D).
+59|engsw|Requisitos não funcionais|Revisam-se os RNFs negligenciados (usabilidade, desempenho em redes variáveis) para identificar lacunas (E).
+60|agil|CMMI 2.0|Todas estão corretas (B): os 5 níveis vão de inicial a em otimização, e o CMMI mitiga atrasos por falta de padronização.
+61|engsw|APF — funções de dados e de transação|Funções de dados (ALI, AIE) e de transação (EE, SE, CE) se complementam no tamanho funcional (C).
+62|engsw|APF — NESMA|Segundo a banca, a NESMA não diferencia desenvolvimento de manutenção (B). Deflatores são usados em contratos (SISP), não para “aumentar a precisão” em desenvolvimento.
+63|bpm|BPMN — raias|Raias (swimlanes) separam papéis e participantes responsáveis pelas atividades (C).
+64|devops|DevOps|O DevOps integra desenvolvimento e operações (cultura, automação, CI/CD) (D).
+65|bpm|Melhoria de processos — ética|Avaliam-se as consequências e buscam-se realocação ou requalificação (C).
+66|legest|Constituição do TO — lei complementar|Segundo a CE-TO, as regras de cálculo de proventos e pensões são matéria de lei complementar (D).
+67|leg|Regimento ALETO — espécies normativas|A resolução regula matéria privativa da Assembleia, com eficácia de lei ordinária (B). A lei delegada é elaborada pelo Governador; o decreto legislativo também trata de competência exclusiva.
+68|adm|Estatuto TO — revelação de segredo|Revelar segredo obtido em razão do cargo é causa de demissão (E).
+69|legest|PCCR ALETO — progressão|A Lei 4.208/2023 exige, entre outros requisitos, no máximo três faltas injustificadas por exercício (A).
+70|legest|Estrutura ALETO — controle interno|Compete ao Controlador Interno examinar a observância das normas de licitações (C).

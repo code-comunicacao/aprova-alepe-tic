@@ -1,0 +1,26 @@
+# FCC · ALEAP 2020 · Técnico Legislativo – Segurança da Informação (1–20 e 46–50 comuns: ver aleap20-bd)
+21|so|CISC × RISC|No RISC as instruções são simples, de tamanho fixo e de execução uniforme, em geral um ciclo com pipeline (D). Conjunto maior (CISC) não significa programas mais rápidos, e binários não são portáveis entre arquiteturas.
+22|alg|Conversão hexadecimal → decimal|CAFE = 12×4096 + 10×256 + 15×16 + 14 = 49152 + 2560 + 240 + 14 = 51966 (C).
+23|so|Pipeline de instruções|Busca, decodificação, busca de operandos, execução e escrita do resultado em estágios sobrepostos: é o pipeline (A).
+24|so|Threads|Com threads, a E/S de uma pode sobrepor-se à computação de outra, o que dá ganho mesmo com uma só CPU (C). Threads compartilham o espaço de endereçamento e são mais baratas de criar que processos.
+25|so|Starvation|Para a banca, processos que nunca progridem configuram inanição (starvation) (E). Atenção: o deadlock é o bloqueio mútuo por recursos, e “em execução sem progresso” lembra livelock.
+26|so|Memória virtual — paginação|A memória virtual usa paginação para oferecer mais memória que a física (B). Ela exige suporte de hardware (MMU) e isola os processos.
+27|redes|Cobre × fibra óptica|A fibra tem mais banda, menor atenuação e menor peso, é imune a EMI e tem interfaces mais caras: todos os julgamentos estão corretos (E).
+28|redes|Switch|Encaminhar o quadro só à porta de destino a partir de uma tabela de endereços MAC é o comportamento do switch (D). O hub repete para todas as portas; o roteador usa IP.
+29|seg|VPN|A VPN usa a Internet com tunelamento criptografado (IPsec, TLS) para garantir confidencialidade, autenticação e integridade a custo baixo (B).
+30|so|Windows Server — funções do AD|AD FS fornece SSO web e federação (E). As outras descrições estão trocadas: RMS = direitos, LDS = dados de aplicação, DS = diretório, CS = certificados.
+31|so|Windows 10 — Gerenciador de Tarefas|Gerenciador de Tarefas → aba Processos → Finalizar tarefa (C).
+32|so|RAID 0|Striping sem espelhamento nem paridade: é rápido, e a falha de um disco perde os dados (B).
+33|so|RAID 3, 10 e 1|I: paridade em um disco dedicado (RAID 3). II: espelhamento combinado com striping, com discos pares (RAID 10). III: espelhamento puro (RAID 1). Resposta (A).
+34|seg|UTM|O UTM (Unified Threat Management) concentra firewall, IPS, antivírus e filtro de conteúdo em um único equipamento (D).
+35|seg|SIEM|O SIEM coleta e correlaciona logs e eventos de segurança, gerando alertas centralizados, com ou sem agente (E).
+36|seg|Assinatura — autenticidade|Para provar a autoria, A cifra (assina) com a sua chave privada, e qualquer um verifica com a pública de A (B).
+37|seg|Hash SHA-256|A saída tem 64 dígitos hex, ou seja, 256 bits, um resumo de tamanho fixo típico do SHA-256 (A). MD5 = 128 bits, SHA-1 = 160 bits, SHA-512 = 512 bits.
+38|lgpd|Marco Civil — registros de acesso|O provedor de aplicação guarda os registros por 6 meses (art. 15) e só os fornece mediante ordem judicial (D).
+39|seg|ISO 27002 — controles de entrada física|Visitantes em áreas seguras devem ser supervisionados ou acompanhados e ter a entrada registrada (A).
+40|seg|Recuperação de desastres|Replicar dados e servidores não basta: o DR exige que os usuários consigam acessar e operar o ambiente alternativo (E).
+41|seg|Single sign-on|Uma única autenticação, integrada ao LDAP, para várias aplicações é SSO (B), que ainda exige perfis de autorização por usuário ou grupo.
+42|seg|Malware — Satanbug|Satanbug é um vírus polimórfico com várias camadas de criptografia, difícil de remover, que não danifica arquivos intencionalmente (A). É uma questão de “curiosidade”, pouco recorrente.
+43|seg|Criptografia — chave|A chave é a informação secreta que parametriza o algoritmo, e seu tamanho é medido em bits (D).
+44|seg|ISO 27001 — A.18.1 conformidade legal|A.18.1 cobre a identificação da legislação (I), a propriedade intelectual (II) e a regulamentação da criptografia (IV). III é segurança de transações de aplicações (A.14) (C).
+45|seg|ISO 27005 — tratamento do risco|As quatro opções são modificar, reter, evitar e compartilhar o risco (A).

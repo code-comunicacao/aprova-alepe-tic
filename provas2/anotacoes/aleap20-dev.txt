@@ -1,0 +1,26 @@
+# FCC · ALEAP 2020 · Analista Legislativo – Desenvolvedor de Sistemas (1–20 e 46–50 comuns: ver aleap20-bd)
+21|so|Hierarquia de memória|A cache é a memória mais rápida (e mais cara por bit) da hierarquia (C). A memória secundária (HD/SSD) é não volátil e tem o menor custo por bit.
+22|alg|Programação estruturada|Sequência, seleção (condição) e repetição são as três estruturas de controle da programação estruturada (A). Herança e polimorfismo são próprios da OO, e a programação estruturada evita o GOTO.
+23|redes|IPv6 — representação|O endereço IPv6 tem 128 bits em oito grupos de 16 bits, escritos em hexadecimal e separados por dois-pontos (B).
+24|so|Linux — permissões|rwxr-xr-x (755): o dono lê, escreve e executa; grupo e outros apenas leem e executam (B).
+25|so|Memória virtual|A memória virtual permite ao processo usar um espaço de endereçamento maior que a RAM, com paginação em disco (C).
+26|seg|ISO 27001 — segurança em redes|O controle A.13.1.3 prevê a segregação de grupos de serviços, usuários e sistemas em redes (B). Os requisitos de terceiros devem constar dos acordos de serviço (A está errada).
+27|seg|ISO 27002 — coleta de evidências|Os procedimentos de tratamento de evidências devem considerar os papéis e responsabilidades das pessoas envolvidas (D), além da cadeia de custódia.
+28|bd|Normalização — 1FN|A chave primária composta só garante que a relação está na 1FN (A). Pode haver dependência parcial, o que violaria a 2FN.
+29|bi|MDM — Master Data Management|O MDM consolida os dados de múltiplas fontes em uma visão única, o “golden record” (B). A alternativa (E) descreve qualidade de dados, e (C) descreve streaming.
+30|engsw|Requisitos funcionais × não funcionais|O que o sistema faz é funcional (1, 3 e 5, este último uma funcionalidade do fluxo). A conformidade legal (2) e a segurança (4) são não funcionais (C).
+31|engsw|RUP — fases|I = Elaboração (arquitetura e riscos), II = Concepção (escopo e plano), III = Transição (implantação e beta), IV = Construção (codificação) (D).
+32|engsw|Pontos de função — contagem não ajustada|Função de dados: ALI 3×7 + 2×10 = 41 e AIE 4×5 + 3×10 = 50, total 91. Função de transação: EE 9 + 4 + 12 = 25, SE 5×4 = 20 e CE 5×4 = 20, total 65 (C).
+33|bd|SQL — linguagem declarativa|SQL é declarativa (diz o quê, não o como) e é executada pelo SGBD para consultar e manipular dados (C). Não é OO nem um software de auditoria.
+34|bpm|BPMN — gateway inclusivo|Losango com círculo, semântica “e/ou” e, na convergência, espera os fluxos ativos: é o gateway inclusivo (OR) (A). O exclusivo usa X, e o paralelo usa +.
+35|SKIP|Depende do diagrama de fluxo de dados do caderno.
+36|engsw|Padrões GoF|Iterator (comportamental) percorre uma coleção sem expor sua representação (D). Decorator é estrutural; Command encapsula a solicitação; Prototype copia instâncias; Mediator centraliza a comunicação.
+37|gov|ITIL — Central de Serviços|Quem monitora as regras e o desempenho da central de serviços é o gerente da Central de Serviços (E).
+38|gov|COBIT 5 — MEA03|Avaliar a conformidade com requisitos externos (legais) é o MEA03, do domínio Monitorar, Avaliar e Analisar (B).
+39|gov|TOGAF ADM — fase C|Modelar funcionalidades (casos de uso) dos sistemas pertence à fase C, Arquitetura de Sistemas de Informação (dados e aplicações) (D).
+40|gov|Gerenciamento de cronograma — nivelamento|O nivelamento de recursos ajusta datas à disponibilidade de recursos e pode alterar o caminho crítico (A). A estabilização (suavização) não altera o caminho crítico.
+41|dev|CSS — float|float:left coloca os blocos lado a lado (B). Hoje se usaria flexbox ou display:inline-block. As demais propriedades não existem.
+42|dev|PHP PDO — execute|O PDOStatement executa a consulta preparada com execute(array) (A). O enunciado fala em INSERT, mas a consulta é um SELECT; exec() pertence ao objeto PDO e não aceita parâmetros.
+43|dev|jQuery — seletores|Os seletores seguem o CSS: “#” para id e “.” para classe, ou seja, $("#bloco") e $(".centro") (D).
+44|devops|WildFly — estrutura de diretórios|Os scripts de inicialização (standalone.sh, domain.sh) e seus .conf ficam em bin (E). As configurações XML ficam em standalone/configuration.
+45|aces|CSS externo — @import|Uma folha externa também pode ser importada com <style> @import url("aleap.css"); </style> (C).

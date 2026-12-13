@@ -1,0 +1,751 @@
+{
+ "meta": {
+  "orgao": "ALEAP",
+  "ano": 2020,
+  "banca": "FCC",
+  "cargo": "Analista Legislativo – TI: Desenvolvimento de Sistemas",
+  "ti": true,
+  "nalts": 5
+ },
+ "textos": {
+  "T1": "Conhecimentos Gerais\nConhecimentos Específicos\n000000−PG01\n0000000000000000\nTIPO−001\n00001 0001 0001\n\n2 ALEAP-Conhec.Gerais2\nCONHECIMENTOS GERAIS\nPortuguês\nAtenção: Para responder às questões de números 1 a 5, baseie-se no texto abaixo.\nDistribuição justa\nA justiça de um resultado distributivo das riquezas depende das dotações iniciais dos participantes e da lisura do processo do\nqual ele decorre. Do ponto de vista coletivo, a questão crucial é: a desigualdade observada reflete essencialmente os talentos,\nesforços e valores diferenciados dos indivíduos, ou, ao contrário, ela resulta de um jogo viciado na origem e no processo, de uma\nprofunda falta de equidade nas condições iniciais de vida, da privação de direitos elementares ou da discriminação racial, sexual, de\ngênero ou religiosa?\nA condição da família em que uma criança tiver a sorte ou o infortúnio de nascer, um risco comum, a todos, passa a exercer\num papel mais decisivo na definição de seu futuro do que qualquer outra coisa ou escolha que possa fazer no ciclo da vida. A falta de\num mínimo de equidade nas condições iniciais e na capacitação para a vida tolhe a margem de escolha, vicia o jogo distributivo e\nenvenena os valores da convivência. A igualdade de oportunidades está na origem da emancipação das pessoas. Crianças e jovens\nprecisam ter a oportunidade de desenvolver seus talentos de modo a ampliar seu leque de escolhas possíveis na vida prática e eleger\nseus projetos, apostas e sonhos de realização.\n(Adaptado de: GIANETTI, Eduardo. Trópicos utópicos. São Paulo: Companhia das Letras, 2016, p. 106)",
+  "T2": "Atenção: Para responder às questões de números 6 a 10, baseie-se no texto abaixo.\nO século XX, Era dos Extremos\nO século XX deixou um legado inegável de questões e impasses. Para o grande historiador Eric Hobsbawm, neste livro Era\ndos Extremos − o breve século XX − 1914-1991, esse século foi breve e extremado: sua história e suas possibilidades edificaram-se\nsobre catástrofes, incertezas e crises, decompondo o que fora construído no longo século XIX.\nHobsbawm divide a história do século XX em três “eras”. A primeira, “da catástrofe”, é marcada pelas duas grandes guerras,\npelas ondas de revolução global em que o sistema político e econômico da URSS surgia como alternativa histórica para o capitalismo\ne pela virulência da crise econômica de 1929. Também nesse período os fascismos e o descrédito das democracias liberais surgem\ncomo proposta mundial.\nA segunda “era” são os anos dourados das décadas de 1950 e 1960 que, em sua paz congelada, viram a viabilização e a\nestabilização do capitalismo, responsável pela promoção de uma extraordinária expansão econômica e profundas transformações\nsociais.\nPor fim, entre 1970 e 1991, dá-se o “desmoronamento” final, em que caem por terra os sistemas institucionais que previnem e\nlimitam o barbarismo contemporâneo, dando lugar à brutalização da política e à irresponsabilidade teórica da ortodoxia econômica,\nabrindo as portas para um futuro incerto.\n(Adaptado da “orelha”, sem indicação autoral, do livro de Eric Hobsbawm acima referido, editado em São Paulo pela Companhia das Letras,\nem 1995)"
+ },
+ "questoes": [
+  {
+   "num": 1,
+   "enunciado": "No contexto do primeiro parágrafo, as expressões dotações iniciais de participantes e lisura do processo constituem",
+   "enun_raw": "No contexto do primeiro parágrafo, as expressões dotações iniciais de participantes e lisura do processo constituem",
+   "alts": [
+    "as metas mais justas a serem alcançadas por um conveniente processo distributivo das limitadas riquezas disponíveis.",
+    "os fatores diretamente condicionantes da possibilidade de haver justiça no processo distributivo das riquezas.",
+    "as razões de ser de todo processo de distribuição de riquezas que premie o talento inato dos mais competentes.",
+    "um objetivo idealista cuja aparência de justiça se apaga quando competidores aproveitam mal oportunidades iguais.",
+    "as causas ocultas da distribuição de riquezas que acaba por não fazer justiça às habilidades próprias dos indivíduos."
+   ],
+   "texto": "T1",
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 2,
+   "enunciado": "Em síntese, depreende-se da leitura do segundo parágrafo que",
+   "enun_raw": "Em síntese, depreende-se da leitura do segundo parágrafo que",
+   "alts": [
+    "a condição familiar de origem não tem peso determinante no desenvolvimento das qualidades pessoais de uma criança.",
+    "as aspirações e os sonhos das crianças e dos jovens só se formularão quando tiverem alcançado alguma possibilidade de realização.",
+    "a dotação injusta de talentos individuais faz com que não haja equidade ao final do processo de distribuição das riquezas.",
+    "a capacitação natural para a vida leva a tornar vicioso o jogo distributivo das riquezas disponíveis em cada ocasião.",
+    "as escolhas nas quais se faz justiça aos talentos das crianças e dos jovens tornam-se possíveis com a equidade das condições iniciais."
+   ],
+   "texto": "T1",
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 3,
+   "enunciado": "Considerando-se o contexto, traduz-se adequadamente o sentido de um segmento do texto em:",
+   "enun_raw": "Considerando-se o contexto, traduz-se adequadamente o sentido de um segmento do texto em:",
+   "alts": [
+    "dotações iniciais dos participantes (1o parágrafo) = licitações originais dos concorrentes.",
+    "jogo viciado na origem e no processo (1o parágrafo) = processo fraudulento do acaso.",
+    "falta de um mínimo de equidade (2o parágrafo) = carência de discriminação equivalente.",
+    "envenena os valores da convivência (2o parágrafo) = corrompe a qualidade do convívio.",
+    "de modo a ampliar seu leque (2o parágrafo) = por conta da aberta indisponibilidade."
+   ],
+   "texto": "T1",
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 4,
+   "enunciado": "Está clara e correta a redação deste livre comentário sobre o texto:",
+   "enun_raw": "Está clara e correta a redação deste livre comentário sobre o texto:",
+   "alts": [
+    "Por mais que se esforcem, tem gente que não consegue obter sucesso em face dos vícios e da falta de oportunidade que o determinam.",
+    "O autor do texto está convicto sobre o papel que desempenha no futuro de cada indivíduo as condições de seu nascimento.",
+    "Argumenta-se no texto que a equidade de oportunidades é um fator determinante para uma justa distribuição das riquezas.",
+    "A menos que houvessem mais oportunidades para que cada indivíduo desenvolva seu talento, não ocorrerá justiça no processo.",
+    "Aos sonhos e aspirações das crianças e dos jovens devem corresponder sua realização, para que não se frustrem seu desenvolvimento."
+   ],
+   "texto": "T1",
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 5,
+   "enunciado": "No emprego das formas verbais, são regulares a flexão e a concordância na frase:",
+   "enun_raw": "No emprego das formas verbais, são regulares a flexão e a concordância na frase:",
+   "alts": [
+    "Se não se contiverem os vícios do processo de distribuição das riquezas, ele seguirá sendo envenenado pelas mesmas injustiças.",
+    "Caso não se retenhem seus pecados de origem, a distribuição de riquezas não alcançará os objetivos da justiça que se desejam fazer.",
+    "Como eles não requiseram maior igualdade de oportunidades, viram-se prejudicados pelo processo a que se deram um referendo.",
+    "Se ninguém se dispuser a mudar esse processo, ou vir pelo menos a reavaliá-lo, não se fará justiça quanto às riquezas a se distribuir.",
+    "À medida que se recomporem as condições iniciais do processo, será maior a possibilidade de se atenderem a cada um de seus ideais. 000000−PG02 Caderno de Prova ’B18’, Tipo 001 ALEAP-Conhec.Gerais2 3"
+   ],
+   "texto": "T1",
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 6,
+   "enunciado": "Ao constituir uma visão geral do século XX, que considera breve e extremado, o historiador Eric Hobsbawm",
+   "enun_raw": "Ao constituir uma visão geral do século XX, que considera breve e extremado, o historiador Eric Hobsbawm",
+   "alts": [
+    "salienta a importância que tiveram as metas o século XIX para a consecução dos objetivos alcançados no século seguinte.",
+    "leva em conta, como critério fundamental para essa divisão a emancipação política desfrutada pelas classes trabalhadoras de diferentes países.",
+    "faz reconhecer uma desconstrução geral e radical das expectativas e dos ideais gerados no decorrer do longo século XIX.",
+    "aponta como único saldo positivo a oportuna emergência do moderno liberalismo econômico, já ao final da década de 1920.",
+    "salienta a importância que alcançaram as décadas de 1950 e 1960, nas quais se efetivou o descrédito das democracias liberais."
+   ],
+   "texto": "T2",
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 7,
+   "enunciado": "Estabelecem entre si uma relação de causa e efeito, nessa ordem, os seguintes segmentos:",
+   "enun_raw": "Estabelecem entre si uma relação de causa e efeito, nessa ordem, os seguintes segmentos:",
+   "alts": [
+    "deixou um legado inegável / decompondo o que fora construído (1o parágrafo).",
+    "alternativa histórica para o capitalismo / virulência da crise econômica (2o parágrafo).",
+    "ondas de revolução global / a história do século XX em três “eras” (2o parágrafo).",
+    "a segunda era são os anos dourados / paz congelada (3o parágrafo).",
+    "caem por terra os sistemas institucionais / barbárie da política (4o parágrafo)."
+   ],
+   "texto": "T2",
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 8,
+   "enunciado": "Entre 1970 e 1991 dá-se o desmoronamento final em que caem por terra os sistemas institucionais que previnem e limitam o barbarismo contemporâneo. A frase acima permanecerá coerente, coesa e correta caso se substitua o segmento",
+   "enun_raw": "Entre 1970 e 1991 dá-se o desmoronamento final em que caem por terra os sistemas institucionais que previnem e limitam o\nbarbarismo contemporâneo.\nA frase acima permanecerá coerente, coesa e correta caso se substitua o segmento",
+   "alts": [
+    "dá-se o desmoronamento por propiscia-se a ruína.",
+    "em que caem por terra por em cujo se solapam.",
+    "desmoronamento final em que caem por desvirtuamento fatal aonde submergem.",
+    "sistemas institucionais que previnem por instituições estruturadas que premunem.",
+    "limitam o barbarismo contemporâneo por fazem fronteira com a atual barbárie."
+   ],
+   "texto": "T2",
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 9,
+   "enunciado": "Há forma verbal na voz passiva e adequada articulação entre os tempos e os modos verbais na frase:",
+   "enun_raw": "Há forma verbal na voz passiva e adequada articulação entre os tempos e os modos verbais na frase:",
+   "alts": [
+    "Foi-nos legado do século XX um conjunto de desmoronamentos sociais que não fizeram jus às expectativas que criara o século XIX.",
+    "Ficamos desconcertados quando nos deparássemos com as promessas que o longo século XIX deixava abertas para o século seguinte.",
+    "Era de se esperar que ao menos algumas das expectativas criadas pelo século XIX venham a concretizar-se no século passado.",
+    "Fossem menos otimistas as expectativas criadas pelo século XIX, possivelmente hoje não estejamos a lamentar todo o seu desmoronamento.",
+    "Ainda que os homens do século XX viessem a cumprir algumas das metas projetadas no século XIX, não impedirão o advento da barbárie. 000000−PG03 4 ALEAP-Conhec.Gerais2"
+   ],
+   "texto": "T2",
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 10,
+   "enunciado": "É inegável que o século XX deixou-nos um legado de impasses, a gravidade desses impasses se faz sentir até hoje, uma vez que não solucionamos esses impasses nem mesmo amenizamos as consequências desses impasses. Evitam-se as viciosas repetições da frase acima substituindo-se os elementos sublinhados, na ordem dada, por:",
+   "enun_raw": "É inegável que o século XX deixou-nos um legado de impasses, a gravidade desses impasses se faz sentir até hoje, uma vez\nque não solucionamos esses impasses nem mesmo amenizamos as consequências desses impasses.\nEvitam-se as viciosas repetições da frase acima substituindo-se os elementos sublinhados, na ordem dada, por:",
+   "alts": [
+    "em cuja gravidade − lhes solucionamos − suas consequências",
+    "cuja gravidade − os solucionamos − suas consequências",
+    "da qual gravidade − solucionamo-los − as consequências dos mesmos",
+    "onde a gravidade − lhes solucionamos − as próprias consequências",
+    "a gravidade de cujos − os solucionamos − as consequências em si mesmas"
+   ],
+   "texto": "T2",
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 11,
+   "enunciado": "Um reservatório de água estava completamente cheio quando passou a perder água a um ritmo constante. Após 30 dias, o volume de água no reservatório correspondia a 2/3 da capacidade máxima. Contando a partir do momento em que o reservatório estava cheio, o tempo necessário para que o volume de água atinja a marca de 10% da capacidade máxima do reservatório é",
+   "enun_raw": "Um reservatório de água estava completamente cheio quando passou a perder água a um ritmo constante. Após 30 dias, o\nvolume de água no reservatório correspondia a 2/3 da capacidade máxima. Contando a partir do momento em que o reservatório\nestava cheio, o tempo necessário para que o volume de água atinja a marca de 10% da capacidade máxima do reservatório é",
+   "alts": [
+    "81 dias.",
+    "60 dias.",
+    "270 dias.",
+    "45 dias.",
+    "171 dias."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 12,
+   "enunciado": "Em um circo, todo trapezista é também malabarista. Sabendo que, nesse circo, se um artista é contorcionista e não é equilibrista, então ele não é malabarista, é correto concluir que se um artista é trapezista, então ele",
+   "enun_raw": "Em um circo, todo trapezista é também malabarista. Sabendo que, nesse circo, se um artista é contorcionista e não é equi-\nlibrista, então ele não é malabarista, é correto concluir que se um artista é trapezista, então ele",
+   "alts": [
+    "não é contorcionista nem equilibrista.",
+    "não é malabarista.",
+    "é equilibrista ou não é contorcionista.",
+    "é equilibrista ou contorcionista.",
+    "é malabarista e não é equilibrista."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 13,
+   "enunciado": "Em um determinado estado, 30% dos domicílios estão na zona rural e os demais, em zonas urbanas. Sabe-se que apenas 80% dos municípios nesse estado têm agências bancárias. Sabendo que exatamente metade dos municípios na zona rural têm agências bancárias, a porcentagem de municípios nas zonas urbanas sem agências bancárias em relação ao total de municípios nesse estado é",
+   "enun_raw": "Em um determinado estado, 30% dos domicílios estão na zona rural e os demais, em zonas urbanas. Sabe-se que apenas 80%\ndos municípios nesse estado têm agências bancárias. Sabendo que exatamente metade dos municípios na zona rural têm\nagências bancárias, a porcentagem de municípios nas zonas urbanas sem agências bancárias em relação ao total de municípios\nnesse estado é",
+   "alts": [
+    "2,5%",
+    "0,5%",
+    "1%",
+    "0,1%",
+    "5%"
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 14,
+   "enunciado": "Há 51 pessoas em uma fila. Algumas pessoas dessa fila serão sorteadas. O menor número de pessoas que devem ser sorteadas para garantir que dentre elas haja pelo menos duas que são vizinhas na fila é",
+   "enun_raw": "Há 51 pessoas em uma fila. Algumas pessoas dessa fila serão sorteadas. O menor número de pessoas que devem ser\nsorteadas para garantir que dentre elas haja pelo menos duas que são vizinhas na fila é",
+   "alts": [
+    "25",
+    "27",
+    "24",
+    "26",
+    "28 Geografia e História do Amapá"
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 15,
+   "enunciado": "Município mais extenso do estado também se destaca como o terceiro mais populoso e o terceiro maior Produto Interno Bruto (PIB) do Amapá. Trata-se de",
+   "enun_raw": "Município mais extenso do estado também se destaca como o terceiro mais populoso e o terceiro maior Produto Interno Bruto\n(PIB) do Amapá. Trata-se de",
+   "alts": [
+    "Calçoene.",
+    "Mazagão.",
+    "Santana.",
+    "Laranjal do Jari.",
+    "Vitória do Jari. 000000−PG04 Caderno de Prova ’B18’, Tipo 001 ALEAP-Conhec.Gerais2 5"
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 16,
+   "enunciado": "O conjunto de características físicas da porção oeste do Amapá é:",
+   "enun_raw": "O conjunto de características físicas da porção oeste do Amapá é:",
+   "alts": [
+    "predomínio de terrenos recentes que dão origem a tabuleiros de baixas altitudes cortados por rios com meandros e grande volume de água.",
+    "formação geológica antiga de escudos cristalinos em planaltos erodidos que abrigam inúmeras nascentes de rios; é área menos chuvosa do estado.",
+    "existência de importantes jazidas minerais em terrenos recentes, com baixa altitude; área florestal que se beneficia de precipitações anuais acima de 2.800 mm.",
+    "predomínio de terras baixas inundáveis nas cheias periódicas; floresta ombrófila com grande biodiversidade que garante clima super úmido.",
+    "superfície ondulada cortada por rios com forte ação erosiva; a presença de terrenos antigos torna os solos pobres com fraca aptidão para a agricultura."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 17,
+   "enunciado": "Considere o gráfico abaixo. Amapá: Evolução da área plantada de X e Y (2013-2018) (Disponível em: https://cidades.ibge.gov.br/brasil/ap/pesquisa/14/10193) Os produtos agrícolas X e Y são, respectivamente,",
+   "enun_raw": "Considere o gráfico abaixo.\nAmapá: Evolução da área plantada de X e Y (2013-2018)\n(Disponível em: https://cidades.ibge.gov.br/brasil/ap/pesquisa/14/10193)\nOs produtos agrícolas X e Y são, respectivamente,",
+   "alts": [
+    "arroz e mandioca.",
+    "milho e arroz.",
+    "soja e arroz.",
+    "cana-de-açúcar e milho.",
+    "mandioca e soja."
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 18,
+   "enunciado": "As relações entre Amapá e Guiana Francesa foram permeadas por tensões que, no século XX, ocorreram quando",
+   "enun_raw": "As relações entre Amapá e Guiana Francesa foram permeadas por tensões que, no século XX, ocorreram quando",
+   "alts": [
+    "a França foi ocupada pelos nazistas e os Estados Unidos construíram uma Base aérea no Amapá, durante a II Guerra Mundial.",
+    "o Brasil ocupou a Guiana Francesa, sob as ordens do Barão do Rio Branco, no contexto da anexação do Acre.",
+    "a ponte sobre o rio Oiapoque foi construída pelo governo brasileiro, sem o consentimento da Guiana Francesa.",
+    "a Guiana Francesa foi proibida pelo governo brasileiro de praticar a pesca e a navegação no rio Oiapoque.",
+    "o Amapá tornou-se um estado brasileiro, justamente em um momento em que a França negociava a sua anexação à Guiana."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 19,
+   "enunciado": "Conforme a Constituição Federal de 1967, durante o período do regime militar, o governo do território do Amapá deveria ser constituído por",
+   "enun_raw": "Conforme a Constituição Federal de 1967, durante o período do regime militar, o governo do território do Amapá deveria ser\nconstituído por",
+   "alts": [
+    "uma junta militar nomeada pela alta cúpula das Forças Armadas.",
+    "um representante eleito, no Pará, por meio de eleições indiretas.",
+    "um governador nomeado pelo Presidente da República, depois de aprovado pelo Senado.",
+    "um interventor federal indicado pelo Ministério do Interior.",
+    "um general escolhido pela Assembleia estadual e referendado pelo Congresso nacional."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 20,
+   "enunciado": "Antes da criação do Território Federal do Amapá, houve tentativas de criação de uma província separada do Grão Pará, com sede administrativa em Macapá, tal como a proposta de",
+   "enun_raw": "Antes da criação do Território Federal do Amapá, houve tentativas de criação de uma província separada do Grão Pará, com\nsede administrativa em Macapá, tal como a proposta de",
+   "alts": [
+    "associação do Amapá à Guiana Francesa e ao Suriname, numa confederação governada pelos brasileiros a partir da capital amapaense e em regime republicano.",
+    "fusão do Amapá com Roraima e o norte do Pará, de modo a criar um estado compatível, em área, aos tamanhos com que ficariam o Pará e o Amazonas.",
+    "fundação de uma província desvinculada da Região Norte, idealizada pelo Barão do Rio Branco, cuja administração se daria tal como a estabelecida no Acre.",
+    "criação da Província de Oiapókya, pelo deputado Cândido Mendes, porém rejeitada pela Assembleia Geral do Império do Brasil.",
+    "vinculação do Amapá ao Maranhão, considerando as rotas comerciais marítimas existentes e as afinidades políticas entre as elites das duas localidades, na época do Império. 000000−PG05 6 ALEAP-An.Leg.-ATI-Des.Sistemas-B18"
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 21,
+   "enunciado": "Ao escolher um novo computador para a sua empresa, um Desenvolvedor de Sistemas analisou os modelos disponíveis no mercado, do ponto de vista das memórias e sistemas de armazenamento disponíveis. Na especificação do computador escolhido, constatou a presença de três diferentes tipos de memória ou unidades de armazenamento, organizadas em diferentes níveis, cada tipo com velocidade de acesso e capacidade de armazenamento distintas. Esses tipos são: a memória cache, a memória principal e a memória secundária. Sobre essas memórias, tem-se que",
+   "enun_raw": "Ao escolher um novo computador para a sua empresa, um Desenvolvedor de Sistemas analisou os modelos disponíveis no\nmercado, do ponto de vista das memórias e sistemas de armazenamento disponíveis. Na especificação do computador\nescolhido, constatou a presença de três diferentes tipos de memória ou unidades de armazenamento, organizadas em diferentes\nníveis, cada tipo com velocidade de acesso e capacidade de armazenamento distintas. Esses tipos são: a memória cache, a\nmemória principal e a memória secundária. Sobre essas memórias, tem-se que",
+   "alts": [
+    "a memória cache é baseada na tecnologia SSD (Solid-State Drive).",
+    "a memória secundária é do tipo volátil.",
+    "dentre a memória cache, a memória principal e a memória secundária, a que apresenta o menor tempo de acesso é a memória cache.",
+    "dentre os tipos memória cache, memória principal e memória secundária, a memória secundária é a que apresenta o maior custo por bit de armazenamento.",
+    "os discos (HDs) são exemplos de memória primária."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 22,
+   "enunciado": "Um Desenvolvedor de Sistemas precisa decidir qual tipo de linguagem de programação deve escolher para o desenvolvimento de um projeto e, para tanto, avaliou linguagens estruturadas e linguagens orientadas a objetos. Nessa avaliação, ele constatou que",
+   "enun_raw": "Um Desenvolvedor de Sistemas precisa decidir qual tipo de linguagem de programação deve escolher para o desenvolvimento\nde um projeto e, para tanto, avaliou linguagens estruturadas e linguagens orientadas a objetos. Nessa avaliação, ele constatou\nque",
+   "alts": [
+    "as estruturas básicas de controle previstas nas linguagens estruturadas são: sequência, condição e repetição.",
+    "herança e polimorfismo são conceitos encontrados nesses dois tipos de linguagens.",
+    "com linguagens estruturadas, não se podem utilizar técnicas de subprogramação (ou modularização), para melhorar a clareza dos programas mais complexos, por meio da sua subdivisão em partes menores.",
+    "uma desvantagem de uma linguagem estruturada em relação a uma linguagem orientada a objetos é que a primeira promove o uso intensivo do comando de desvio condicional (GOTO), ao contrário da segunda.",
+    "uma linguagem estruturada permite diretamente a representação dos elementos do mundo real e suas interações, que se refletem no projeto na forma de classes e métodos."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 23,
+   "enunciado": "Com o advento do IPv6, os Desenvolvedores de Sistemas terão que se acostumar com a nova representação dos endereços. Por exemplo, um endereço IPv6",
+   "enun_raw": "Com o advento do IPv6, os Desenvolvedores de Sistemas terão que se acostumar com a nova representação dos endereços.\nPor exemplo, um endereço IPv6",
+   "alts": [
+    "apresenta a mesma representação do IPv4, porém com 16 grupos de 8 bits, em vez dos 4 grupos de 8 bits do IPv4.",
+    "possui oito grupos de 16 bits.",
+    "utiliza apenas caracteres minúsculos, não sendo aceitos os maiúsculos.",
+    "utiliza mais dígitos do que o IPv4, porém, ambas as representações separam os grupos de bits com um ponto (“.”).",
+    "utiliza o sistema octal para representar os dígitos."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 24,
+   "enunciado": "O modo de proteção de arquivos no Linux indicado pelo binário 111101101 (ou rwxr–xr–x) significa que",
+   "enun_raw": "O modo de proteção de arquivos no Linux indicado pelo binário 111101101 (ou rwxr–xr–x) significa que",
+   "alts": [
+    "o proprietário pode ler e escrever, apenas; o grupo pode ler, apenas.",
+    "o proprietário pode ler, escrever e executar; os demais podem ler e executar, apenas.",
+    "somente usuários, que não o proprietário, têm acesso.",
+    "o proprietário e o grupo podem ler, escrever e executar.",
+    "ninguém tem nenhum tipo de acesso."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 25,
+   "enunciado": "Quando um processo do sistema operacional tem mais espaço de endereçamento do que o computador tem de memória principal e o processo deseja utilizá-lo inteiramente, isso",
+   "enun_raw": "Quando um processo do sistema operacional tem mais espaço de endereçamento do que o computador tem de memória\nprincipal e o processo deseja utilizá-lo inteiramente, isso",
+   "alts": [
+    "incorrerá em erro no espaço de endereçamento, travando a máquina.",
+    "incorrerá em erro no espaço de endereçamento, todavia, o ciclo de processamento se completará solicitando intervenção externa.",
+    "pode ser resolvido pelo uso de memória virtual.",
+    "evidencia erro de planejamento, obrigando o administrador a adquirir mais recursos de memória.",
+    "não tem como ocorrer, pois todos os processos que são alocados em um computador já são estabelecidos dentro dos recursos computacionais existentes."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 26,
+   "enunciado": "Segundo a ABNT NBR ISO/IEC 27001:2013, no que diz respeito ao gerenciamento da segurança em redes de computadores,",
+   "enun_raw": "Segundo a ABNT NBR ISO/IEC 27001:2013, no que diz respeito ao gerenciamento da segurança em redes de computadores,",
+   "alts": [
+    "requisitos de gerenciamento de serviços de redes providos por terceirizados não devem ser incluídos em acordos de serviço de redes.",
+    "grupos de serviços de informação, usuários e sistemas de informação devem ser segregados em redes.",
+    "devem ser implementadas regras definindo critérios para instalação de softwares de redes pelos usuários.",
+    "as atividades dos administradores e operadores da rede devem ser registradas e analisadas semanalmente.",
+    "eventos de segurança de redes devem ser relatados por meio dos canais de gestão, por escrito, o mais rápido possível. 000000−PG06 Caderno de Prova ’B18’, Tipo 001 ALEAP-An.Leg.-ATI-Des.Sistemas-B18 7"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 27,
+   "enunciado": "No que diz respeito à gestão de incidentes de segurança da informação, é recomendável que a organização defina como identificar, coletar, adquirir e preservar evidências, além de que procedimentos internos sejam desenvolvidos e seguidos para os propósitos de ação legal ou disciplinar, quando necessário. Segundo a norma ABNT NBR ISO/IEC 27002:2013, é recomendável que os procedimentos para registro, guarda e divulgação de evidência de incidentes levem em conta",
+   "enun_raw": "No que diz respeito à gestão de incidentes de segurança da informação, é recomendável que a organização defina como\nidentificar, coletar, adquirir e preservar evidências, além de que procedimentos internos sejam desenvolvidos e seguidos para os\npropósitos de ação legal ou disciplinar, quando necessário. Segundo a norma ABNT NBR ISO/IEC 27002:2013, é recomendável\nque os procedimentos para registro, guarda e divulgação de evidência de incidentes levem em conta",
+   "alts": [
+    "a ficha criminal dos colaboradores da organização.",
+    "a classificação da ação disciplinar ou legal pelos incidentes ocorridos na organização.",
+    "o número de incidentes ocorridos em cada mês.",
+    "papéis e responsabilidades das pessoas envolvidas.",
+    "os custos envolvidos e o impacto em cada setor da organização."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 28,
+   "enunciado": "Durante o projeto de uma base de dados relacional, após o processo de normalização ter iniciado, se uma relação apresentar chave primária composta, é correto garantir que esta relação está na",
+   "enun_raw": "Durante o projeto de uma base de dados relacional, após o processo de normalização ter iniciado, se uma relação apresentar\nchave primária composta, é correto garantir que esta relação está na",
+   "alts": [
+    "1a Forma Normal.",
+    "2a Forma Normal.",
+    "3a Forma Normal.",
+    "Forma Normal de Boyce-Codd.",
+    "4a Forma Normal."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 29,
+   "enunciado": "Para construir um Data Warehouse, algumas etapas e processos são necessários. Uma etapa é conhecida como ETL, que compreende as etapas de Extração, Transformação e Armazenagem de dados em Sistemas Específicos ou Armazéns de Dados. Essas etapas são constituídas de várias outras funções, processos e técnicas de data integration. Uma dessas funções chama-se Master Data Management − MDM e é responsável por",
+   "enun_raw": "Para construir um Data Warehouse, algumas etapas e processos são necessários. Uma etapa é conhecida como ETL, que\ncompreende as etapas de Extração, Transformação e Armazenagem de dados em Sistemas Específicos ou Armazéns de\nDados. Essas etapas são constituídas de várias outras funções, processos e técnicas de data integration. Uma dessas funções\nchama-se Master Data Management − MDM e é responsável por",
+   "alts": [
+    "misturar os dados para criar um panorama virtual.",
+    "unir os dados para criar uma visão única deles, através de múltiplas fontes. Ela inclui tanto o ETL quanto capacidades de data integration, para misturar as informações e criar o “melhor registro”.",
+    "monitorar e processar fluxos de dados e ajudar a tomar decisões mais rapidamente.",
+    "fornecer tanto agendamento em lote quanto capacidades em tempo real.",
+    "criar um ambiente de testes onde os dados possam ser integrados, limpos e padronizados (por exemplo: SP e São Paulo, Masculino e M, Senhora e Sra. etc) além de verificar e remover dados duplicados."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 30,
+   "enunciado": "Considere a lista abaixo, elaborada durante um levantamento de requisitos na Assembleia Legislativa do Amapá, para um sistema hipotético de avaliações internas: 1. Registrar avaliação de colaborador por parlamentar: O sistema deve permitir ao parlamentar, em uma única tela, a avaliação de todos os seus colaboradores. 2. Considerar Aspectos Legais: O sistema deve seguir orientações elencadas na Resolução 099/XXXX do Conselho Legislativo do Estado. 3. Registrar autoavaliação de parlamentar: O sistema deve permitir ao parlamentar sua autoavaliação em relação às disposições legais sob as quais atuou no período. 4. Atentar à Segurança: O sistema deve fornecer mecanismos de segurança e autenticação alinhados com os adotados pelo processo XPTO. 5. Impedir acesso direto ao processo XPTO: O sistema deverá mostrar ao usuário que existem formulários de avaliação a serem respondidos e dará a opção de respondê-los depois. Adotando RFU para requisitos funcionais e RNF para não-funcionais, a classificação correta e respectiva da lista 1 a 5 acima é:",
+   "enun_raw": "Considere a lista abaixo, elaborada durante um levantamento de requisitos na Assembleia Legislativa do Amapá, para um\nsistema hipotético de avaliações internas:\n1. Registrar avaliação de colaborador por parlamentar: O sistema deve permitir ao parlamentar, em uma\núnica tela, a avaliação de todos os seus colaboradores.\n2. Considerar Aspectos Legais: O sistema deve seguir orientações elencadas na Resolução 099/XXXX do Conselho\nLegislativo do Estado.\n3. Registrar autoavaliação de parlamentar: O sistema deve permitir ao parlamentar sua autoavaliação em relação\nàs disposições legais sob as quais atuou no período.\n4. Atentar à Segurança: O sistema deve fornecer mecanismos de segurança e autenticação alinhados com os adotados\npelo processo XPTO.\n5. Impedir acesso direto ao processo XPTO: O sistema deverá mostrar ao usuário que existem formulários de\navaliação a serem respondidos e dará a opção de respondê-los depois.\nAdotando RFU para requisitos funcionais e RNF para não-funcionais, a classificação correta e respectiva da lista 1 a 5 acima é:",
+   "alts": [
+    "RFU, RFU, RFU, RNF e RNF.",
+    "RFU, RNF, RFU, RNF e RNF.",
+    "RFU, RNF, RFU, RNF e RFU.",
+    "RNF, RNF, RFU, RNF e RFU.",
+    "RNF, RFU, RFU, RNF e RNF. 000000−PG07 8 ALEAP-An.Leg.-ATI-Des.Sistemas-B18"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 31,
+   "enunciado": "Considere os seguintes objetivos das Fases do Rational Unified Process - RUP: I. Analisar de forma mais detalhada o domínio do problema, revisando os riscos que o projeto pode sofrer. A arquitetura do projeto inicia-se com sua forma básica elaborada. Indagações como \"O plano do projeto é confiável?\", \"Os custos são admissíveis?\" são esclarecidas nesta fase. II. Abranger as tarefas de comunicação com o cliente e o planejamento. É feito um plano de projeto avaliando os possíveis riscos, as estimativas de custo e prazos, estabelecendo as prioridades, o levantamento dos requisitos do sistema e a análise preliminar. Nesta fase, deve haver concordância dos stakeholders quanto ao escopo do projeto. III. Disponibilizar o sistema de forma que seja compreendido pelo usuário final. As atividades desta fase incluem o treinamento dos usuários finais e a realização de testes da versão beta do sistema visando garantir a sua qualidade. IV. Desenvolver ou adquirir componentes de software. O principal objetivo desta fase é codificação do software, com foco nos componentes e outros recursos do sistema. Os objetivos I a IV estão correlacionados, correta e respectivamente, às fases de",
+   "enun_raw": "Considere os seguintes objetivos das Fases do Rational Unified Process - RUP:\nI. Analisar de forma mais detalhada o domínio do problema, revisando os riscos que o projeto pode sofrer. A arquitetura do\nprojeto inicia-se com sua forma básica elaborada. Indagações como \"O plano do projeto é confiável?\", \"Os custos são\nadmissíveis?\" são esclarecidas nesta fase.\nII. Abranger as tarefas de comunicação com o cliente e o planejamento. É feito um plano de projeto avaliando os possíveis\nriscos, as estimativas de custo e prazos, estabelecendo as prioridades, o levantamento dos requisitos do sistema e a\nanálise preliminar. Nesta fase, deve haver concordância dos stakeholders quanto ao escopo do projeto.\nIII. Disponibilizar o sistema de forma que seja compreendido pelo usuário final. As atividades desta fase incluem o\ntreinamento dos usuários finais e a realização de testes da versão beta do sistema visando garantir a sua qualidade.\nIV. Desenvolver ou adquirir componentes de software. O principal objetivo desta fase é codificação do software, com foco nos\ncomponentes e outros recursos do sistema.\nOs objetivos I a IV estão correlacionados, correta e respectivamente, às fases de",
+   "alts": [
+    "Concepção, Elaboração, Construção e Transição.",
+    "Elaboração, Concepção, Construção e Transição.",
+    "Transição, Elaboração, Concepção e Construção.",
+    "Elaboração, Concepção, Transição e Construção.",
+    "Concepção, Construção, Elaboração e Transição."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 32,
+   "enunciado": "Para um cálculo hipotético de Ponto por Função − PF, considere as quantidades e correspondentes funções: − 3 EE baixa complexidade − 1 EE média complexidade − 2 EE alta complexidade − 3 ALI baixa complexidade − 2 ALI média complexidade − 4 AIE baixa complexidade − 3 AIE alta complexidade − 5 SE baixa complexidade − 5 CE média complexidade E os seguintes valores padrão: − 3, para EE baixa − 4, para EE média − 6, para EE alta − 7, para ALI baixa − 10, para ALI média − 5, para AIE baixa − 10, para AIE alta − 4, para SE baixa − 4, para CE média Sem considerar o fator de ajuste, o total de pontos Função de Dados e o total de pontos Função de Transação são, respectivamente,",
+   "enun_raw": "Para um cálculo hipotético de Ponto por Função − PF, considere as quantidades e correspondentes funções:\n− 3 EE baixa complexidade\n− 1 EE média complexidade\n− 2 EE alta complexidade\n− 3 ALI baixa complexidade\n− 2 ALI média complexidade\n− 4 AIE baixa complexidade\n− 3 AIE alta complexidade\n− 5 SE baixa complexidade\n− 5 CE média complexidade\nE os seguintes valores padrão:\n− 3, para EE baixa\n− 4, para EE média\n− 6, para EE alta\n− 7, para ALI baixa\n− 10, para ALI média\n− 5, para AIE baixa\n− 10, para AIE alta\n− 4, para SE baixa\n− 4, para CE média\nSem considerar o fator de ajuste, o total de pontos Função de Dados e o total de pontos Função de Transação são, res-\npectivamente,",
+   "alts": [
+    "12 e 65.",
+    "91 e 16.",
+    "91 e 65.",
+    "12 e 91.",
+    "16 e 65. 000000−PG08 Caderno de Prova ’B18’, Tipo 001 ALEAP-An.Leg.-ATI-Des.Sistemas-B18 9"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 33,
+   "enunciado": "Um auditor está checando práticas de aplicação de desconto comercial para clientes, executando consultas em SQL (Structured Query Language) nos bancos de dados digitais de uma empresa, para validar se os cálculos e regras de autorização estabelecidas pelo negócio estão sendo cumpridos. É correto afirmar que o uso de SQL em auditoria corresponde à aplicação de",
+   "enun_raw": "Um auditor está checando práticas de aplicação de desconto comercial para clientes, executando consultas em SQL (Structured\nQuery Language) nos bancos de dados digitais de uma empresa, para validar se os cálculos e regras de autorização esta-\nbelecidas pelo negócio estão sendo cumpridos. É correto afirmar que o uso de SQL em auditoria corresponde à aplicação de",
+   "alts": [
+    "uma linguagem de programação orientada a objetos que funciona integrada ao sistema gerenciador de bancos de dados e permite simular operações.",
+    "um software de auditoria especializado que permite, entre outras coisas, a simulação das funções do software auditado e seu banco de dados.",
+    "uma linguagem de programação declarativa que funciona integrada ao sistema gerenciador de bancos de dados e permite consultar dados, entre outras operações.",
+    "um sistema de segurança computacional que permite coletar dados, analisá-los e realizar medidas protetivas contra práticas incorretas de operação.",
+    "um software de aplicação de usuário final, operado com a finalidade de realizar registros de atividades transacionais do dia a dia da empresa."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 34,
+   "enunciado": "Analise: Na notação BPMN, é um gateway que representa uma condição de fluxo, em que pode haver uma combinação dos caminhos criados a partir dele, de acordo com uma informação a ser verificada. É representado visualmente como um losango com um marcador de círculo dentro dele. Quando o processo em execução atingir este gateway, o processo deverá avaliar a condição relacionada, e uma ou mais saídas poderão dar seguimento. Semanticamente, ele funciona como um “e/ou”, já que o caminho a ser seguido pode ser um e/ou outro, de acordo com as informações e a lógica do negócio. Quando utilizado para realizar a convergência de fluxos, ele garantirá que todos os fluxos que estiverem em execução sejam concluídos, chegando até ele antes de dar continuidade à sequência de atividades. A descrição tratada no texto refere-se a gateway",
+   "enun_raw": "Analise:\nNa notação BPMN, é um gateway que representa uma condição de fluxo, em que pode haver uma combinação dos caminhos\ncriados a partir dele, de acordo com uma informação a ser verificada. É representado visualmente como um losango com um\nmarcador de círculo dentro dele.\nQuando o processo em execução atingir este gateway, o processo deverá avaliar a condição relacionada, e uma ou mais saídas\npoderão dar seguimento.\nSemanticamente, ele funciona como um “e/ou”, já que o caminho a ser seguido pode ser um e/ou outro, de acordo com as\ninformações e a lógica do negócio.\nQuando utilizado para realizar a convergência de fluxos, ele garantirá que todos os fluxos que estiverem em execução sejam\nconcluídos, chegando até ele antes de dar continuidade à sequência de atividades.\nA descrição tratada no texto refere-se a gateway",
+   "alts": [
+    "inclusivo.",
+    "incondicional.",
+    "exclusivo.",
+    "múltiplo.",
+    "paralelo."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 35,
+   "enunciado": "Considere o seguinte Diagrama de Fluxo de Dados: Os elementos de 1 a 4 representam, correta e respectivamente,",
+   "enun_raw": "Considere o seguinte Diagrama de Fluxo de Dados:\nOs elementos de 1 a 4 representam, correta e respectivamente,",
+   "alts": [
+    "Processo, Relacionamento, Função e Entidade Fraca.",
+    "Entidade Externa, Fluxo de Dados, Processo e Depósito de Dados.",
+    "Entidade, Dependência, Dicionário de Dados e Depósito de Dados.",
+    "Objeto, Fluxo de Dados, Classe e Subclasse.",
+    "Classe, Objeto, Extensão e Estereótipo. 000000−PG09 10 ALEAP-An.Leg.-ATI-Des.Sistemas-B18"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 36,
+   "enunciado": "Sobre a lista de design patterns no padrão GoF, é correto afirmar:",
+   "enun_raw": "Sobre a lista de design patterns no padrão GoF, é correto afirmar:",
+   "alts": [
+    "Decorator é um padrão comportamental que categoriza um objeto para fornecer novos comportamentos.",
+    "Visitor é um padrão comportamental que encapsula uma solicitação como um objeto.",
+    "Abstract Factory é um padrão estrutural que permite criar novas instâncias simplesmente copiando instâncias existentes.",
+    "Iterator é um padrão comportamental que fornece uma maneira de acessar sequencialmente uma coleção de objetos sem expor a sua implementação.",
+    "State é um padrão criacional que centraliza operações complexas de comunicação e controle entre objetos relacionados."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 37,
+   "enunciado": "Com a finalidade de controlar o cumprimento de regras de trabalho e monitorar os resultados das atividades desempenhadas por uma central de suporte técnico ao usuário de informática, uma empresa que segue a proposta da ITIL V3 edição 2011 deve alocar, ao menos, um profissional no papel de",
+   "enun_raw": "Com a finalidade de controlar o cumprimento de regras de trabalho e monitorar os resultados das atividades desempenhadas\npor uma central de suporte técnico ao usuário de informática, uma empresa que segue a proposta da ITIL V3 edição 2011 deve\nalocar, ao menos, um profissional no papel de",
+   "alts": [
+    "operador.",
+    "analista de suporte.",
+    "analista de operações de TI.",
+    "gerente técnico.",
+    "gerente da Central de Serviços."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 38,
+   "enunciado": "Um gestor de TI está avaliando os resultados de entregas de partes finalizadas do software para gestão de contratos de TI, confrontando as entregas com critérios de aceitação predefinidos pela direção da empresa, que objetivam a compatibilização legal das operações de TI, mediante o uso do novo sistema. Essa atividade se enquadra no processo da Governança definido no COBIT 5 como",
+   "enun_raw": "Um gestor de TI está avaliando os resultados de entregas de partes finalizadas do software para gestão de contratos de TI,\nconfrontando as entregas com critérios de aceitação predefinidos pela direção da empresa, que objetivam a compatibilização\nlegal das operações de TI, mediante o uso do novo sistema. Essa atividade se enquadra no processo da Governança definido\nno COBIT 5 como",
+   "alts": [
+    "Gerenciar o Conhecimento, pertencente ao Domínio de Construir, Adquirir e Implementar.",
+    "Monitorar, Avaliar e Analisar Conformidade com Requisitos Externos, pertencente ao Domínio Monitorar e Avaliar.",
+    "Gerenciar Controles de Processos, pertencente ao Domínio Entregar, Servir e Suportar.",
+    "Gerenciar a Continuidade, pertencente ao Domínio Entregar, Servir e Suportar.",
+    "Gerenciar o Portfólio, pertencente ao Domínio de Alinhar, Planejar e Organizar."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 39,
+   "enunciado": "Arquitetos de solução estão diagramando Casos de Uso no padrão UML para explicar quais as funcionalidades que um novo sistema de informação terá para atender necessidades de um processo de negócio. Essa atividade de documentação de funcionalidades do software corresponde à fase de arquitetura do modelo TOGAF-ADM:",
+   "enun_raw": "Arquitetos de solução estão diagramando Casos de Uso no padrão UML para explicar quais as funcionalidades que um novo\nsistema de informação terá para atender necessidades de um processo de negócio. Essa atividade de documentação de\nfuncionalidades do software corresponde à fase de arquitetura do modelo TOGAF-ADM:",
+   "alts": [
+    "Visão de arquitetura.",
+    "Planejamento de migração.",
+    "Arquitetura de tecnologia.",
+    "Arquitetura de sistemas de informação.",
+    "Oportunidades e soluções."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 40,
+   "enunciado": "Em uma empresa de desenvolvimento de software, o arquiteto de solução é único e compartilhado entre todos os projetos que ela faz. Com isso, considerando que todos os projetos necessitam do arquiteto para auxiliar na validação dos modelos de dados e de software projetados, as atividades desse arquiteto devem ser planejadas conforme a disponibilidade desse recurso, sem exceder a carga horária da jornada de trabalho, podendo alterar o caminho crítico inicialmente traçado. Essa técnica é conhecida como",
+   "enun_raw": "Em uma empresa de desenvolvimento de software, o arquiteto de solução é único e compartilhado entre todos os projetos que\nela faz. Com isso, considerando que todos os projetos necessitam do arquiteto para auxiliar na validação dos modelos de dados\ne de software projetados, as atividades desse arquiteto devem ser planejadas conforme a disponibilidade desse recurso, sem\nexceder a carga horária da jornada de trabalho, podendo alterar o caminho crítico inicialmente traçado. Essa técnica é conhecida\ncomo",
+   "alts": [
+    "nivelamento de recursos.",
+    "estabilização de recursos.",
+    "sobrecarga de recursos.",
+    "espera.",
+    "antecipação."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 41,
+   "enunciado": "Em um contêiner criado pela tag div há vários contêineres menores. Para que estes contêineres internos sejam posicionados um ao lado do outro horizontalmente, pode ser utilizada, em todos eles, a instrução CSS:",
+   "enun_raw": "Em um contêiner criado pela tag div há vários contêineres menores. Para que estes contêineres internos sejam posicionados\num ao lado do outro horizontalmente, pode ser utilizada, em todos eles, a instrução CSS:",
+   "alts": [
+    "align:inline",
+    "float:left",
+    "display:left",
+    "position:inline",
+    "aling:inline-block 000000−PG10 Caderno de Prova ’B18’, Tipo 001 ALEAP-An.Leg.-ATI-Des.Sistemas-B18 11"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 42,
+   "enunciado": "Considere a função abaixo, existente em uma classe PHP de acesso a dados: public function localizar($Usuario) { try { $c = new PDO(\"mysql:host=localhost;dbname=dados\", \"root\", \"\"); $c->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION); $st = $c->prepare(\"SELECT * FROM Colaborador WHERE user=? AND password=?\");   I ; /*restante do código aqui */ } catch (PDOException $ex) { return null; } } Considerando que $Usuario é um objeto da classe Usuario, que possui os atributos User e Password e os respectivos métodos getter e setter, para executar a instrução SQL INSERT, a lacuna I acima deve ser preenchida corretamente com:",
+   "enun_raw": "Considere a função abaixo, existente em uma classe PHP de acesso a dados:\npublic function localizar($Usuario) {\ntry {\n$c = new PDO(\"mysql:host=localhost;dbname=dados\", \"root\", \"\");\n$c->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);\n$st = $c->prepare(\"SELECT * FROM Colaborador WHERE user=? AND password=?\");\n\n\nI ;\n/*restante do código aqui */\n} catch (PDOException $ex) {\nreturn null;\n}\n}\nConsiderando que $Usuario é um objeto da classe Usuario, que possui os atributos User e Password e os respectivos\nmétodos getter e setter, para executar a instrução SQL INSERT, a lacuna I acima deve ser preenchida corretamente com:",
+   "alts": [
+    "$st->execute([$Usuario->User, $Usuario->Password])",
+    "$st->exec([$Usuario.getUser(),$Usuario.getPassword()])",
+    "$c->execute([$st -> getUser($Usuario), $st -> getPassword($Usuario))",
+    "$st->exec([$Usuario->getUser(),$Usuario ->getPassword()])",
+    "$c->$st->execute([$Usuario(User), $Usuario(Password)])"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 43,
+   "enunciado": "Em um fragmento de código jQuery, para representar um elemento HTML cujo valor de id é bloco e um elemento cujo valor de classe é centro, utilizam-se, respectivamente:",
+   "enun_raw": "Em um fragmento de código jQuery, para representar um elemento HTML cujo valor de id é bloco e um elemento cujo valor de\nclasse é centro, utilizam-se, respectivamente:",
+   "alts": [
+    "$(\".bloco\") e $(\"#centro\")",
+    "iQuery(\"#bloco\") e jQuery(\".centro\")",
+    "#(\"bloco\") e $(\"centro\")",
+    "$(\"#bloco\") e $(\".centro\")",
+    "$Id(\"bloco\") e $class(\"centro\")"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 44,
+   "enunciado": "Em um computador com o servidor de aplicações WildFly versão 10, para um Analista encontrar os arquivos standalone.conf e domain.conf, que definem as configurações utilizadas para iniciar o servidor nos modos standalone ou domínio, respectivamente, ele deve procurar no diretório",
+   "enun_raw": "Em um computador com o servidor de aplicações WildFly versão 10, para um Analista encontrar os arquivos\nstandalone.conf e domain.conf, que definem as configurações utilizadas para iniciar o servidor nos modos standalone ou\ndomínio, respectivamente, ele deve procurar no diretório",
+   "alts": [
+    "lib.",
+    "config.",
+    "properties.",
+    "modules.",
+    "bin."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 45,
+   "enunciado": "Segundo os padrões de acessibilidade na web definidos para sites do Governo Eletrônico, códigos CSS devem estar sempre em arquivos externos a serem chamados pelas páginas do sítio/portal. Por exemplo, a instrução <link rel=\"stylesheet\" type=\"text/css\" href=\"aleap.css\"/> pode ser também escrita na forma:",
+   "enun_raw": "Segundo os padrões de acessibilidade na web definidos para sites do Governo Eletrônico, códigos CSS devem estar sempre em\narquivos externos a serem chamados pelas páginas do sítio/portal. Por exemplo, a instrução <link rel=\"stylesheet\"\ntype=\"text/css\" href=\"aleap.css\"/> pode ser também escrita na forma:",
+   "alts": [
+    "<style rel=\"link\" type=\"text/css\"> @include url(\"aleap.css\"); </style>",
+    "<link lang=\"css\" type=\"stylesheet\" href=\"aleap.css\"/>",
+    "<style rel=\"stylesheet\" type=\"text/css\"> @import url(\"aleap.css\"); </style>",
+    "<link rel=\"external\" type=\"text/css\" src=\"aleap.css\"/>",
+    "<style rel=\"stylesheet\" type=\"text/css\" url(\"aleap.css\")/> 000000−PG11 12 ALEAP-An.Leg.-ATI-Des.Sistemas-B18"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 46,
+   "enunciado": "De acordo com a Constituição do Estado do Amapá, o Tribunal de Contas",
+   "enun_raw": "De acordo com a Constituição do Estado do Amapá, o\nTribunal de Contas",
+   "alts": [
+    "assinalará prazo, quando constatada ilegalidade, para que o órgão adote as providências necessárias ao exato cumprimento da lei, não podendo, porém, sustar a execução do ato impugnado, caso não atendido, devendo comunicar o descumprimento ao Ministério Público para as medidas cabíveis.",
+    "é competente para negar a aplicação de lei ou ato normativo considerado inconstitucional que tenha reflexo no erário federal, estadual ou municipal, incumbindo-lhe, no prazo de sessenta dias, justificar a ilegalidade, devendo, ainda, propor à Assembleia Legislativa a arguição de inconstitucionalidade.",
+    "é integrado por sete Conselheiros, nomeados dentre os brasileiros que tenham notórios conhecimentos jurídicos, contábeis, econômicos e financeiros, tem sede no Estado, não tem autonomia financeira, mas tem quadro próprio de pessoal e jurisdição em todo o território estadual.",
+    "é integrado por sete Conselheiros escolhidos pelo Governador do Estado, com aprovação do Tribunal de Justiça, que terão as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Desembargadores do Tribunal de Justiça do Estado.",
+    "é competente para editar acórdãos, atos, resoluções e pareceres prévios, no âmbito de suas atribuições e competências, para o completo desempenho do controle externo, os quais deverão ser cumpridos pelas administrações estadual e municipais, sob pena de responsabilidade, bem como para o seu regular funcionamento. _________________________________________________________"
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 47,
+   "enunciado": "Quanto à discricionariedade ou vinculação dos atos administrativos, é correto afirmar:",
+   "enun_raw": "Quanto à discricionariedade ou vinculação dos atos admi-\nnistrativos, é correto afirmar:",
+   "alts": [
+    "Quanto ao ato vinculado, o administrador público goza de certo poder para praticá-lo ou não, havendo possibilidade de opção para sua atuação no caso concreto; com relação ao ato discricionário, o administrador público pode praticá-lo ainda que não previsto em lei.",
+    "Pode o regramento jurídico em vigor dar ao administrador público a possibilidade de opção para sua atuação no caso concreto sob sua análise, observados, porém, certos limites que esse mesmo regramento fornece, caso em que se diz que o ato administrativo é discricionário, não sendo totalmente livre.",
+    "Atos vinculados são aqueles que a administração pratica com certa margem de liberdade de decisão, admitindo a lei a adoção de diversos comportamentos possíveis, a critério do administrador; atos discricionários são aqueles que a administração pratica sem qualquer margem de liberdade de decisão.",
+    "Na defesa do interesse público, que se sobrepõe ao interesse particular, o sistema jurídico nacional sempre confere ao administrador público total liberdade de atuação na prática de atos administrativos, sem o que a Administração Pública jamais poderia alcançar o bem comum.",
+    "Quando à atuação do administrador público na prática de ato administrativo é imposto algum limite, qualquer que seja, diz-se que o ato é vinculado; quando sua atuação não se sujeita senão, apenas, a limites de ordem constitucional ou quando lhe é permitida a prática de ato não previsto em lei, diz-se que o ato é discricionário."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 48,
+   "enunciado": "Considerando os princípios que regem a Administração Pública, de acordo com o princípio da: I. Indisponibilidade do interesse público, os interesses públicos não se encontram à livre disposição do Administrador público. II. Supremacia do interesse público, a Administração Pública está sempre acima dos direitos e garantias individuais. III. Segurança jurídica, deve ser prestada a assistência jurídica integral e gratuita aos que comprovem insuficiência de recursos. IV. Continuidade do serviço público, o serviço público, atendendo a necessidades essenciais da coletividade, como regra, não deve parar. Está correto o que se afirma APENAS em",
+   "enun_raw": "Considerando os princípios que regem a Administração\nPública, de acordo com o princípio da:\nI. Indisponibilidade do interesse público, os interesses\npúblicos não se encontram à livre disposição do\nAdministrador público.\nII. Supremacia do interesse público, a Administração\nPública está sempre acima dos direitos e garantias\nindividuais.\nIII. Segurança jurídica, deve ser prestada a assistência\njurídica integral e gratuita aos que comprovem\ninsuficiência de recursos.\nIV. Continuidade do serviço público, o serviço público,\natendendo a necessidades essenciais da coleti-\nvidade, como regra, não deve parar.\nEstá correto o que se afirma APENAS em",
+   "alts": [
+    "II e III.",
+    "I e II.",
+    "III e IV.",
+    "I e IV.",
+    "II e IV. _________________________________________________________"
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 49,
+   "enunciado": "Se o Poder Judiciário, no exercício do controle judicial, considerar ilegal determinado ato discricionário praticado pelo Poder Executivo,",
+   "enun_raw": "Se o Poder Judiciário, no exercício do controle judicial,\nconsiderar ilegal determinado ato discricionário praticado\npelo Poder Executivo,",
+   "alts": [
+    "poderá anulá-lo, inclusive se o considerar apenas inconveniente ou inoportuno, aferindo seu mérito, desde que mediante provocação de interessado ou legitimado, não podendo nenhuma lesão a direito ser excluída do Poder Judiciário.",
+    "poderá revogá-lo, pois o Poder Judiciário realiza o controle, no exercício da sua atividade jurisdicional, sobre os atos administrativos editados, no exercício de função administrativa, pelo Poder Executivo.",
+    "não poderá revogá-lo, sendo possível, entretanto, que o Poder Judiciário revogue ato administrativo discricionário válido por ele mesmo praticado, em sua função atípica administrativa, atuando como administração.",
+    "não poderá anulá-lo, pois não se admite análise do ato administrativo pelo Poder Judiciário praticado legitimamente pela Administração, pois os poderes são independentes e harmônicos entre si, não podendo haver interferência de um no outro.",
+    "poderá revogá-lo, sendo também possível a revogação de ato administrativo discricionário ilegal pelo Poder Judiciário quando praticado por ele mesmo, em sua função atípica administrativa, atuando como administração. _________________________________________________________"
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 50,
+   "enunciado": "O ato administrativo, à luz da teoria dos motivos determinantes,",
+   "enun_raw": "O ato administrativo, à luz da teoria dos motivos deter-\nminantes,",
+   "alts": [
+    "será nulo, se comprovada a não ocorrência da situação exposta, pelo administrador público, na motivação que o fundamentou.",
+    "não se vincula à motivação se esta, conquanto exposta pelo administrador público que o pratica, não era obrigatória.",
+    "vincula-se à motivação exposta na sua fundamentação apenas quando se tratar de ato discricionário.",
+    "tem sua eficácia vinculada à motivação exposta na sua fundamentação apenas quando se tratar de ato vinculado.",
+    "não exige, quando vinculado, motivação por parte da autoridade que o pratica, visto que os motivos que o determinam já constam da norma legal. 000000−PG12 Caderno de Prova ’B18’, Tipo 001"
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+# VUNESP · ALESP 2022 · Analista Legislativo – Webdesigner (gerais comuns: ver alesp22-infra)
+36|dev|HTML5 — video e source|O navegador usa a primeira fonte de formato suportado (B).
+37|dev|CSS externo|<link rel="stylesheet" type="text/css" href="estilo.css" /> (D).
+38|dev|TypeScript — inferência de tipo|O tipo inferido para aluno não tem “nota”, e o compilador acusa erro (A).
+39|dev|JavaScript — confirm()|confirm() exibe uma caixa de diálogo com OK e Cancelar (D). alert() e prompt() também são diálogos.
+40|devops|git blame|git blame mostra, linha a linha, o autor e o commit (E).
+41|devops|Git — branch remota|git pull; git checkout -b fix-issue-35 origin/fix-issue-35; depois add, commit e push (C).
+42|aces|Saltar blocos — skip links|O WCAG 2.4.1 pede um mecanismo para pular blocos repetidos, dando acesso direto ao conteúdo (B).
+43|aces|Persona|A persona é um personagem fictício detalhado, que representa um tipo de usuário (A).
+44|devops|Imagem Docker|A imagem é o pacote imutável com a aplicação e suas dependências (C). Um contêiner é uma instância em execução.
+45|arq|Princípio do Reuso Comum (CRP)|O CRP orienta agrupar num componente as classes que tendem a ser reutilizadas juntas (D).
+46|arq|MVC — controller|O controller interpreta as entradas e as mapeia em comandos para o model e a view (C).
+47|arq|Endpoint|O endpoint expõe funcionalidades da API a sistemas externos (E).
+48|dev|XSLT|O template gera <html><body><table>, transformando XML em (X)HTML (B).
+49|dev|AJAX|O XMLHttpRequest é a base do AJAX (E).
+50|agil|Métodos ágeis|XP e ASD (Adaptive Software Development) são ágeis (A).
+51|engsw|UML — estereótipos|Os estereótipos são escritos entre aspas francesas « » (D).
+52|agil|Product Owner|O PO é o responsável pelo Product Backlog (A).
+53|bpm|BPMN — associação|A associação é representada por linha pontilhada (C).
+54|bi|Tipos de metadados|Os metadados descritivos servem à descoberta e identificação (B). Os estruturais descrevem a composição, e os administrativos a gestão e o ciclo de vida.
+55|bd|UNION|SELECT Nome FROM Cliente UNION SELECT Nome FROM Funcionario (E).
+56|bd|DELETE|DELETE FROM Item WHERE ID < 100 (D).
+57|redes|Balanceamento via DNS|O DNS responde com IPs diferentes para o mesmo nome (round-robin/GSLB) (C).
+58|devops|Escalabilidade vertical|Escalar verticalmente é aumentar a capacidade de um recurso individual (scale up) (A).
+59|seg|RPO|O RPO indica o quão recentes serão os dados recuperados (perda máxima tolerável) (E). O tempo de indisponibilidade é o RTO.
+60|redes|Camada de transporte|TCP e UDP (C).

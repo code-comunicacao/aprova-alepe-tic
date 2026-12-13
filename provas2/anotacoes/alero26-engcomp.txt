@@ -1,0 +1,41 @@
+# FGV · ALERO 2026 · Analista Legislativo – Engenharia de Computação (gerais comuns aos cargos de TI da ALERO já estão no app)
+41|engsw|Modelo cascata|Fases sequenciais, cada uma concluída e documentada antes da próxima, com requisitos estáveis: é o cascata (D).
+42|agil|Manifesto ágil|Software em funcionamento mais que documentação abrangente (D). As demais invertem os valores.
+43|engsw|Teste de unidade|A verificação das menores unidades de código, isoladas, feita pelo desenvolvedor, é o teste de unidade (C).
+44|engsw|Complexidade ciclomática|A complexidade de McCabe (V = E − N + 2P) conta os caminhos independentes (D).
+45|engsw|Modelo incremental|O sistema é entregue em versões parciais e operacionais, cada uma com mais funcionalidades (B). (C) descreve o espiral.
+46|engsw|DFD|O diagrama de fluxo de dados mostra como os dados fluem e são transformados entre processos, sem controle nem tempo (C).
+47|bd|3FN — dependência transitiva|ID_PROJETO → ID_DEPARTAMENTO → NOME_DEPARTAMENTO é dependência transitiva e viola a 3FN (C).
+48|bd|Mapeamento 1:N|A PK do lado 1 (DEPARTAMENTO) vai como FK para o lado N (FUNCIONARIO) (C).
+49|bd|LEFT OUTER JOIN|Para manter todas as linhas da tabela à esquerda, mesmo sem correspondência, usa-se LEFT OUTER JOIN (D).
+50|bd|Tuning — índices|Indexar a coluna do WHERE evita o full table scan (C).
+51|so|Arquitetura de von Neumann|Dados e instruções ficam na mesma memória e no mesmo barramento (B). Memórias separadas são a arquitetura Harvard.
+52|legest|Ética em engenharia — viés algorítmico|O engenheiro deve mitigar o viés, garantir equidade e priorizar o bem-estar público (C).
+53|so|Barramentos|O barramento de endereços é unidirecional (CPU → memória), e sua largura define a memória endereçável (2ⁿ) (C). O barramento de dados é bidirecional.
+54|legest|Ética — informação privilegiada|Usar informação privilegiada para ganho pessoal viola os deveres de honestidade e lealdade (insider trading) (C).
+55|aces|Inclusão digital|Inclusão digital envolve acesso, usabilidade e apropriação, e o projeto deve priorizar a acessibilidade (C).
+56|lgpd|LGPD — finalidade|Mudar a finalidade exige compatibilidade com a original ou nova base legal/consentimento (B). Atenção: dados realmente anonimizados não são pessoais (art. 12), mas a banca focou no princípio da finalidade.
+57|lgpd|LGPD — portabilidade|O art. 18, V, garante a portabilidade dos dados a outro fornecedor, mediante requisição expressa (B).
+58|lgpd|Marco Civil — neutralidade de rede|O art. 9º obriga tratamento isonômico dos pacotes. As exceções são requisitos técnicos indispensáveis e serviços de emergência (C).
+59|lgpd|Marco Civil — registros de conexão|O provedor de conexão guarda os registros por 1 ano (art. 13), e o fornecimento exige ordem judicial (B). Os registros de acesso a aplicações são guardados por 6 meses.
+60|lgpd|LAI — abrangência|A LAI vale para todos os Poderes e entes federativos, ressalvadas as informações sigilosas e pessoais (C). O órgão não é obrigado a criar documento novo.
+61|seg|Ransomware|Criptografar os dados e exigir resgate em criptomoeda é ransomware (D).
+62|bi|Visão computacional — classificação|Determinar se a imagem tem ou não EPI é classificação de imagens (A). Localizar o objeto seria detecção, e rotular pixels, segmentação.
+63|bi|PLN — tokenização|Dividir o texto em tokens (palavras, subpalavras, sentenças) é o primeiro passo do pré-processamento (E).
+64|bi|CNN — camada convolucional|Os filtros (kernels) extraem características locais e espaciais (bordas, texturas) (E). O pooling é que reduz a dimensionalidade.
+65|seg|Blockchain permissionada — PoA|Com validadores conhecidos, o Proof-of-Authority é eficiente em energia (C).
+66|devops|Nuvem privada|A exigência de infraestrutura exclusiva e soberania leva à nuvem privada (C).
+67|bd|PITR — logs de transação|Restaura-se o último full e aplicam-se em sequência todos os backups de log até o ponto desejado (C).
+68|redes|UART 8N1|São 1 start + 8 dados + 1 stop = 10 bits por caractere. A 9600 baud (1 bit por símbolo), a taxa é 9600 bps (A).
+69|bi|Sistemas especialistas — regras de produção|O conhecimento é representado por regras SE condição ENTÃO ação (C).
+70|bi|Métricas — recall|Quando o falso negativo é caro, maximiza-se o recall (sensibilidade) = VP/(VP + FN) (B).
+71|seg|Spear phishing|E-mail personalizado e direcionado a pessoas específicas é spear phishing (D). Whaling mira altos executivos.
+72|engsw|Modelo incremental|Planejamento inicial global com entregas operacionais periódicas é o incremental (B).
+73|redes|OSI × TCP/IP|Sessão, apresentação e aplicação do OSI equivalem à aplicação do TCP/IP (D).
+74|redes|IPv4 — classe e escopo|192.168.10.50 é classe C (192–223) e privado (RFC 1918) (E).
+75|engsw|Modelo V|Cada fase de desenvolvimento tem uma fase de teste correspondente, planejada em paralelo (C).
+76|engsw|SOLID — SRP|Acumular responsabilidades reduz a coesão e aumenta o acoplamento do módulo (C).
+77|engsw|RUP — elaboração|A elaboração estabelece a arquitetura de linha de base e mitiga os maiores riscos (B).
+78|engsw|Modelo V — sistemas críticos|Requisitos estáveis e verificação e validação rigorosas em cada fase levam ao Modelo V (C).
+79|redes|TCP — three-way handshake|A conexão TCP é aberta com SYN, SYN-ACK e ACK (C).
+80|redes|Broadcast /24|O broadcast de 172.16.10.0/24 é 172.16.10.255 (D).

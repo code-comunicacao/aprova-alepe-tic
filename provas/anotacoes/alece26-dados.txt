@@ -1,0 +1,71 @@
+# ALECE 2026 (IDECAN) — Analista Legislativo – Análise de Dados (gabarito PRELIMINAR)
+1|port|Coesão — intra × interparagráfica|Os dois “segundo” estão no mesmo parágrafo: o primeiro introduz a voz de autoridade (Paulo Freire) e o segundo a retoma, reforçando a coesão interna, sem articular parágrafos distintos (A).
+2|port|Funções sintáticas — predicativo|“marcadores culturais” (em “funcionam como marcadores culturais”) é predicativo do sujeito. Em (A), “um espaço” também é predicativo do sujeito (“a linguagem não é... mas [é] um espaço”) (A).
+3|port|Concordância — haver impessoal|“Haver” no sentido de existir é impessoal e transmite a impessoalidade ao auxiliar: “Há de haver sempre gírias” (B). Com “existir”, o verbo concordaria: “Hão de existir sempre gírias”.
+4|port|Período composto — orações|“de que a linguagem seja apenas um instrumento” é completiva nominal de “ideia”, dentro da concessiva (“Por mais que exista...”); a reduzida “para transmitir informações” exprime a finalidade atribuída a “instrumento” (C).
+5|port|Formação de palavras — empréstimo|“Farmar” vem do inglês to farm, integrado ao sistema verbal do português pela adaptação morfológica (tema -ar), formando um neologismo por empréstimo (E).
+6|port|Estrutura das palavras — alomorfia|Em “vitalidade”, o radical se realiza como vital- diante do sufixo -idade (vit- → vital-), variação de forma do morfema (alomorfia) condicionada pelo contexto morfofonológico (E).
+7|port|Regência com pronome relativo|“A moça a cuja mãe me referi”: referir-se a + cuja, preposição antes do relativo, conforme a norma (C). Corrigindo as demais: “à qual chegaram”, “implicam (sem em)”, “em que mais confiávamos”, “a que ele mais aspirava”.
+8|port|Orações reduzidas de infinitivo|“Cancelar”, “viralizar” e “stalkear” são sujeitos; “rejeitar...”, “espalhar...” e “investigar...” são núcleos de orações reduzidas de infinitivo com função de predicativo do sujeito (D).
+9|SKIP|Depende de legenda de símbolos (C = Z N E O) não reproduzida de forma interpretável.
+10|SKIP|Depende de símbolos gráficos sem legenda no caderno extraído.
+11|so|Sistemas operacionais — atalhos|O atalho (ou link simbólico no Linux) é uma referência que aponta para o objeto original, sem copiá-lo; se o original for excluído, o atalho fica quebrado (A).
+12|seg|Assinatura digital — finalidade|A assinatura digital permite verificar a autoria (autenticidade) e a integridade do documento, detectando alterações após a assinatura (B). Não garante sigilo nem impede cópias.
+13|so|Excel — dados externos (Power Query)|Com Obter Dados/Power Query, a conexão com a fonte permite atualizar periodicamente os dados preservando as etapas de transformação definidas (D).
+14|redes|URL|A URL identifica um recurso na rede: protocolo (https), domínio (www.exemplo.gov.br) e caminho (C). Quem resolve nomes é o DNS; quem cifra é o TLS.
+15|bi|IA generativa — engenharia de prompt|Prompts eficazes definem com clareza contexto, tarefa e formato desejado da resposta (podendo incluir exemplos e restrições), o que aumenta a precisão (E).
+16|legest|Código de Ética da ALECE|A resolução exige do indicado para funções de contratação declaração de inexistência de impedimentos administrativos, cíveis, eleitorais e penais, inclusive condenação por improbidade (C). Norma específica do Ceará.
+17|lgpd|LGPD — princípio da qualidade dos dados|“Exatidão, clareza, relevância e atualização dos dados” é a definição do princípio da qualidade dos dados (art. 6º, V) (D).
+18|legest|Estatuto do CE — estágio probatório|A avaliação especial de desempenho por comissão é condição obrigatória para a estabilidade (art. 41, § 4º, da CF, reproduzido no estatuto) (B).
+19|legest|Regimento da ALECE — 1º secretário|Pela Resolução 751/2022 (ALECE), cabe ao primeiro-secretário decidir em primeira instância recursos contra atos da Diretoria-Geral e colaborar na execução do Regimento (A). Norma específica.
+20|legest|PCCR da ALECE — gratificação|Pelo gabarito, a gratificação por condições especiais integra a base de contribuição e incorpora-se aos proventos após 5 anos ininterruptos ou 10 intercalados, nas regras de transição (E). Norma específica.
+21|bi|Qualidade de dados — consistência|Códigos de proposição em formatos distintos entre sistemas afetam a consistência; o tratamento é padronização, regras de validação e reconciliação entre fontes (E).
+22|lgpd|LGPD — base legal no Poder Público|O tratamento pode se fundamentar na execução de políticas públicas previstas em lei ou regulamento (art. 7º, III, e art. 23), sem depender de consentimento, observados os princípios (B).
+23|bi|DBSCAN|O DBSCAN forma grupos por densidade, com formatos arbitrários, e marca pontos em regiões de baixa densidade como ruído (E). O K-means exige K e força todos os pontos em algum grupo.
+24|bi|Classes desbalanceadas — recall|Com classes desbalanceadas, a acurácia engana. O recall (VP/(VP+FN)) mede quantos casos prioritários reais o modelo encontra (B).
+25|bi|PLN — embeddings|Embeddings semânticos representam textos como vetores que capturam contexto e proximidade de significado, superando a contagem literal de palavras (E).
+26|bi|PCA × t-SNE|O PCA faz projeção linear preservando a máxima variância; o t-SNE é não linear e preserva vizinhanças locais, voltado à visualização (C).
+27|bd|SQL — LEFT JOIN|Para listar todas as proposições, mesmo sem tramitação, usa-se LEFT JOIN a partir da tabela de proposições (B).
+28|bi|ETL|ETL = extrair das fontes, transformar segundo regras de negócio e carregar no ambiente analítico de destino (A).
+29|bi|Estatística — mediana|A mediana é medida de tendência central robusta a valores extremos (outliers), ao contrário da média (D).
+30|bi|Visualização de dados — dashboards|Boa visualização destaca o relevante, usa o gráfico adequado ao tipo de dado e reduz a carga cognitiva (B).
+31|bi|Regressão linear × logística|Tempo de tramitação (variável contínua) pede regressão linear; aprovação sim/não (variável binária) pede regressão logística (B).
+32|bi|Overfitting|Desempenho alto no treino e baixo em dados novos indica overfitting; diagnostica-se comparando treino × validação, com validação cruzada (E).
+33|bi|Random Forest|O Random Forest combina muitas árvores treinadas em amostras bootstrap e subconjuntos aleatórios de atributos (bagging), reduzindo a variância (A). Correção sequencial de erros é boosting.
+34|bi|Governança — catálogo, linhagem e metadados|A linhagem descreve o fluxo e as transformações dos dados; o catálogo organiza os ativos usando metadados para facilitar descoberta e compreensão (C).
+35|adm|LAI — publicidade como regra|O acesso à informação é a regra; restrições só nas hipóteses legais e fundamentadas (art. 3º, I, da LAI: publicidade como preceito geral e sigilo como exceção) (D).
+36|bi|OCR|Para documentos digitalizados (imagens em PDF), o OCR converte a imagem do texto em texto processável (E).
+37|bi|Séries temporais|Tendência é a direção de longo prazo; sazonalidade são padrões que se repetem em intervalos regulares, como o calendário legislativo (D).
+38|bi|IA explicável (XAI)|Explicabilidade é oferecer meios de compreender, justificar e interpretar as decisões do modelo, de forma adequada ao contexto de uso (C).
+39|devops|Git|O Git mantém o histórico das alterações, permite branches paralelos, colaboração, rastreabilidade e recuperação de versões (C).
+40|bi|Reprodutibilidade|Versionar dados, código, parâmetros e procedimentos permite que terceiros reproduzam e auditem os resultados (D).
+41|bi|Viés algorítmico|O viés pode vir dos dados, da modelagem ou dos critérios de avaliação; exige monitoramento contínuo e análise de equidade (D). Alta acurácia global não garante ausência de viés.
+42|bi|Bibliotecas Python|pandas: manipulação e análise de dados tabulares; scikit-learn: algoritmos de aprendizado de máquina (E).
+43|bi|Interoperabilidade de dados|Padrões comuns de representação, dicionários de dados, metadados compartilhados e integração semântica favorecem a interoperabilidade (E).
+44|lgpd|Anonimização|Anonimizar é aplicar técnicas para que o dado não possa ser associado ao titular, considerando os meios técnicos razoáveis de reidentificação (art. 5º, XI, da LGPD) (C). Remover só o nome não basta.
+45|bi|Fontes de dados para painel legislativo|Para uma visão integrada da atividade legislativa e de seus impactos: proposições, votações, orçamento e indicadores socioeconômicos externos (A).
+46|bi|XGBoost|O XGBoost é gradient boosting: árvores treinadas sequencialmente sobre os erros residuais, com regularização e otimizações computacionais (C).
+47|bi|Pré-processamento — outliers e padronização|A detecção de outliers identifica observações muito afastadas do padrão; a padronização uniformiza representações equivalentes (D).
+48|bi|APIs × web scraping|API é acesso estruturado e programático oferecido pelo sistema; raspagem extrai dados de páginas feitas para humanos (C).
+49|bi|Dado, informação, conhecimento e inferência|Dados são registros brutos; a inferência estatística tira conclusões sobre a população a partir de amostras (D).
+50|bi|PLN — sentimentos, tópicos e similaridade|A análise de sentimentos identifica opinião/polaridade; a modelagem de tópicos descobre temas recorrentes; a similaridade textual mede a proximidade semântica (A).
+51|bi|Análise exploratória de dados (EDA)|A EDA busca compreender os dados: distribuições, padrões, anomalias e relações, gerando hipóteses (C).
+52|bi|Notebooks (Jupyter/Colab)|Notebooks combinam código executável, texto, visualizações e resultados em um documento interativo (B).
+53|bi|Tipos de dados|Tabelas relacionais = dados estruturados; JSON = semiestruturado; PDF = não estruturado (A).
+54|bi|Métricas — recall|Quando deixar de detectar um caso positivo é caro, prioriza-se o recall (proporção de positivos reais identificados) (B).
+55|bi|Simulação e cenários|Simulações permitem avaliar consequências de decisões e condições hipotéticas, apoiando planejamento e gestão de riscos (B).
+56|lgpd|LGPD — princípio da necessidade|A necessidade limita o tratamento ao mínimo necessário: dados pertinentes, proporcionais e não excessivos (art. 6º, III) (D).
+57|bd|SQL na ciência de dados|O SQL serve para consultar, filtrar, combinar (JOIN) e transformar dados em bancos relacionais (E).
+58|bi|Correlação × causalidade|A correlação mede intensidade e direção da associação (−1 a 1), mas não prova causalidade (A).
+59|bi|Padronização semântica|Padrões de dados, dicionários corporativos, regras de correspondência e modelos semânticos compartilhados reduzem as inconsistências de integração (D).
+60|bi|PLN — representação de textos|O PLN transforma textos em representações estruturadas (tokens, vetores) para classificação, extração de informações e similaridade (A).
+61|bi|Curva ROC e AUC|A ROC plota a taxa de verdadeiros positivos × taxa de falsos positivos em vários limiares; a AUC resume a capacidade discriminatória (D).
+62|bi|K-means|O K-means particiona os dados em K grupos predefinidos, minimizando a distância (soma dos quadrados) dos pontos aos centroides (E).
+63|bd|SQL — GROUP BY|O GROUP BY agrupa linhas por atributos para aplicar funções agregadas (COUNT, SUM) a cada grupo (B). Filtrar grupos é papel do HAVING.
+64|bi|Ciclo de vida do dado|O ciclo de vida abrange coleta, armazenamento, processamento, análise, visualização e descarte, sob governança (C).
+65|adm|LAI — transparência ativa|Transparência ativa é a divulgação espontânea de informações de interesse coletivo, independentemente de pedido (art. 8º da LAI) (A).
+66|bi|Qualidade de dados — atualidade|Dados corretos, porém desatualizados, ferem a dimensão da atualidade (tempestividade) (E).
+67|bi|matplotlib e seaborn|O matplotlib é a base de gráficos em Python; o seaborn, construído sobre ele, oferece visualizações estatísticas de alto nível (B).
+68|bi|Dashboards interativos|Painéis interativos permitem filtros, segmentações e exploração dinâmica (drill-down) sem programação (A).
+69|bi|Explicabilidade — importância de variáveis|Mostrar a contribuição das variáveis para as previsões (feature importance, SHAP, LIME) aumenta a compreensão e a confiança (A).
+70|bi|Dados estruturados, semi e não estruturados|Estruturados têm esquema definido; semiestruturados, organização parcial (tags, chaves); não estruturados, conteúdo livre (C).

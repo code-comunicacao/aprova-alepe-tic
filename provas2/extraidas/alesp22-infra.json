@@ -1,0 +1,858 @@
+{
+ "meta": {
+  "orgao": "ALESP",
+  "ano": 2022,
+  "banca": "VUNESP",
+  "cargo": "Analista Legislativo – Infraestrutura de TI",
+  "ti": true,
+  "nalts": 5
+ },
+ "textos": {
+  "T1": "Leia o texto para responder às questões de números 03 a 10.\nMais inflação, juros e dúvidas\nO Brasil pode chegar ao fim do ano com inflação de 7%,\no dobro da meta oficial, e juros básicos avançando para 14%,\nsegundo projeções do mercado financeiro, turbinadas pela re-\ncente alta do petróleo e dos alimentos no mercado internacio-\nnal. A insegurança econômica gerada pela guerra na Ucrânia\ne pelas sanções impostas à Rússia torna mais escuro um hori-\nzonte já nublado. Apesar do cenário mais preocupante, a maio-\nria dos especialistas consultados pelo Estadão/Broadcast con-\ntinua prevendo uma alta de juros de 10,75% para 11,75% na\npróxima semana, quando será realizada a reunião periódica do\nCopom, o Comitê de Política Monetária do Banco Central (BC).\nO aperto mais forte da política monetária virá em segui-\nda, e poderá prolongar-se mais do que se estimava antes da\nguerra. As possibilidades de recuperação econômica a partir\nde 2023, já muito limitadas, tornam-se mais problemáticas\ncom as pressões inflacionárias e com as novas incertezas.\nPelas projeções do mercado conhecidas na última segunda-\n-feira, o Produto Interno Bruto (PIB) deverá crescer 0,42%\nneste ano e 1,5% no próximo. Se as condições de crédito\nficarem piores do que se esperava, as famílias serão mais\npressionadas, a retomada do emprego será mais complicada\ne a atividade econômica terá menos impulso para avançar.\nO cenário já tenebroso inclui uma inflação já muito alta,\numa produção industrial com 9 quedas em 12 meses e ven-\ndas do varejo 1% abaixo do patamar pré-pandemia. A recupe-\nração mensal de 0,8% em janeiro ficou longe de compensar a\nqueda de 1,5% em dezembro e de recriar o dinamismo perdi-\ndo a partir de 2020. Além do desemprego, também a alta de\npreços continua limitando severamente os gastos familiares.\nAlguma segurança econômica ainda é garantida pelo\nagronegócio, com produção suficiente de alimentos para supri-\nmento interno e para exportação. Problemas de abastecimen-\nto de fertilizantes, em consequência da guerra, geram alguma\npreocupação. Mas há estoques e, além disso, o plantio da pró-\nxima safra de verão só deverá começar no segundo semestre.\nAté lá, as condições internacionais poderão melhorar. Além\ndisso, haverá tempo para a procura de novos fornecedores de\nadubos para substituir a Rússia, se for o caso. De toda forma,\no espaço de tolerância para erros será quase nulo, neste ano.\n(https://opiniao.estadao.com.br. 11.03.2022. Adaptado)\n\n5 ALSP2101/023-AnLeg-InfraestruturaTI"
+ },
+ "questoes": [
+  {
+   "num": 1,
+   "enunciado": "Considerando a relação de sentido estabelecida entre os três primeiros quadrinhos e os dois últimos, é correto afirmar que aqueles indicam",
+   "enun_raw": "Considerando a relação de sentido estabelecida entre os três primeiros quadrinhos e os dois últimos, é correto afirmar que\naqueles indicam",
+   "alts": [
+    "lembrança.",
+    "emoção.",
+    "atenção.",
+    "agitação.",
+    "dispersão."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 2,
+   "enunciado": "Em conformidade com a norma-padrão e com o sentido da tira, a frase final – Não lembro! – pode ser substituída por:",
+   "enun_raw": "Em conformidade com a norma-padrão e com o sentido da tira, a frase final – Não lembro! – pode ser substituída por:",
+   "alts": [
+    "Não me lembro à sua pergunta!",
+    "Não lembro-me o que você perguntou!",
+    "Não lembro-me da sua pergunta!",
+    "Não lembro àquilo que você perguntou!",
+    "Não me lembra a sua pergunta! 4"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 3,
+   "enunciado": "As informações do texto deixam evidente que o atual cenário econômico",
+   "enun_raw": "As informações do texto deixam evidente que o atual ce-\nnário econômico",
+   "alts": [
+    "era previsto desde 2020, quando a produção industrial começou a perder dinamismo, mas tende a reverter-se a partir de 2023.",
+    "é irreversível, e, portanto, não existe no momento nenhuma chance do Brasil de se reabilitar na indústria e no agronegócio.",
+    "tem impactado negativamente a qualidade de vida das famílias, acossadas entre a alta da inflação e as altas taxas de desemprego.",
+    "começou a se tornar preocupante com a guerra entre Rússia e Ucrânia, já que o Brasil se encontra desabastecido de fertilizantes.",
+    "demonstrava desaceleração acentuada antes da pandemia, mas o agronegócio vem colocando o país à margem de problemas."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 4,
+   "enunciado": "A frase final do texto – De toda forma, o espaço de tolerância para erros será quase nulo, neste ano. – permite concluir corretamente que",
+   "enun_raw": "A frase final do texto – De toda forma, o espaço de tole-\nrância para erros será quase nulo, neste ano. – permite\nconcluir corretamente que",
+   "alts": [
+    "a retomada da economia é inevitável, o que certamente refletirá em um cenário amistoso e sem erros.",
+    "a situação econômica brasileira exige cautela, uma vez que o cenário é marcado por muitas incertezas.",
+    "a economia vive às voltas com erros, o que deverá ser comum principalmente com a pressão inflacionária.",
+    "a possibilidade de erros na economia é mínima, mas pode ocorrer em função da guerra entre Rússia e Ucrânia.",
+    "o ano de 2022 é tão atípico na economia que nenhum país do mundo terá espaço para tolerância na área."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 5,
+   "enunciado": "No texto, identifica-se expressão em sentido figurado com objetivo de intensificar uma informação no seguinte trecho:",
+   "enun_raw": "No texto, identifica-se expressão em sentido figurado\ncom objetivo de intensificar uma informação no seguinte\ntrecho:",
+   "alts": [
+    "... quando será realizada a reunião periódica do Copom, o Comitê de Política Monetária do Banco Central (BC).",
+    "... a retomada do emprego será mais complicada e a atividade econômica terá menos impulso para avançar.",
+    "... segundo projeções do mercado financeiro, turbinadas pela recente alta do petróleo e dos alimentos no mercado internacional.",
+    "Além do desemprego, também a alta de preços continua limitando severamente os gastos familiares.",
+    "Além disso, haverá tempo para a procura de novos fornecedores de adubos, para substituir a Rússia, se for o caso."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 6,
+   "enunciado": "Considere as passagens do texto: • \u0007 A insegurança econômica gerada pela guerra na Ucrânia e pelas sanções impostas à Rússia torna mais escuro um horizonte já nublado. (1o parágrafo) • \u0007 O aperto mais forte da política monetária virá em seguida, e poderá prolongar-se mais do que se estimava antes da guerra. (2o parágrafo) No contexto em que estão empregados, os termos destacados significam, correta e respectivamente:",
+   "enun_raw": "Considere as passagens do texto:\n•  \u0007\nA insegurança econômica gerada pela guerra na Ucrâ-\nnia e pelas sanções impostas à Rússia torna mais es-\ncuro um horizonte já nublado. (1o parágrafo)\n•  \u0007\nO aperto mais forte da política monetária virá em se-\nguida, e poderá prolongar-se mais do que se estimava\nantes da guerra. (2o parágrafo)\nNo contexto em que estão empregados, os termos desta-\ncados significam, correta e respectivamente:",
+   "alts": [
+    "assustador; coação.",
+    "preocupante; contratempo.",
+    "conturbado; ágio.",
+    "desconhecido; dificuldade.",
+    "inquieto; ajuste."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 7,
+   "enunciado": "Assinale a alternativa que atende à norma-padrão de concordância e de colocação pronominal.",
+   "enun_raw": "Assinale a alternativa que atende à norma-padrão de\nconcordância e de colocação pronominal.",
+   "alts": [
+    "Ainda prevê-se alta de juros em breve, embora hajam questões econômicas preocupantes.",
+    "Espera-se que até o plantio da próxima safra de verão esteja melhor as condições internacionais.",
+    "Se pressionarão mais as famílias, caso as condições de crédito fique pior do que o esperado.",
+    "Antes da próxima safra de verão, certamente se procurarão novos fornecedores de adubo.",
+    "No cenário atual, tem afetado-se os gastos familiares com o desemprego e a alta de preços."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 8,
+   "enunciado": "Identifica-se emprego de vírgula(s) para separar uma expressão explicativa no trecho:",
+   "enun_raw": "Identifica-se emprego de vírgula(s) para separar uma ex-\npressão explicativa no trecho:",
+   "alts": [
+    "... haverá tempo para a procura de novos fornecedores de adubos para substituir a Rússia, se for o caso.",
+    "Mas há estoques e, além disso, o plantio da próxima safra de verão só deverá começar no segundo semestre.",
+    "Além do desemprego, também a alta de preços continua limitando severamente os gastos familiares.",
+    "... as famílias serão mais pressionadas, a retomada do emprego será mais complicada e a atividade econômica terá menos impulso para avançar.",
+    "O Brasil pode chegar ao fim do ano com inflação de 7%, o dobro da meta oficial, e juros básicos avançando para 14%..."
+   ],
+   "texto": "T1",
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 9,
+   "enunciado": "O emprego de voz passiva é constatado na passagem:",
+   "enun_raw": "O emprego de voz passiva é constatado na passagem:",
+   "alts": [
+    "Alguma segurança econômica ainda é garantida pelo agronegócio...",
+    "... o Produto Interno Bruto (PIB) deverá crescer 0,42% neste ano...",
+    "O aperto mais forte da política monetária virá em seguida...",
+    "O cenário já tenebroso inclui uma inflação já muito alta...",
+    "Até lá, as condições internacionais poderão me­ lhorar."
+   ],
+   "texto": "T1",
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 10,
+   "enunciado": "Leia a charge. (Chargista Lute. Em: www.hojeemdia.com.br. 13.11.2021) Analisando as informações da charge e comparando-as com a do texto Mais inflação, juros e dúvidas, é correto afirmar que há",
+   "enun_raw": "Leia a charge.\n(Chargista Lute. Em: www.hojeemdia.com.br. 13.11.2021)\nAnalisando as informações da charge e comparando-as com a do texto Mais inflação, juros e dúvidas, é correto afirmar\nque há",
+   "alts": [
+    "um argumento comum entre ambos, referente à possibilidade da recuperação da economia mesmo com altos juros.",
+    "pouca relação de sentido entre ambos, uma vez que a charge não explicita a que tempos atuais está se referindo.",
+    "aproximação entre a argumentação estabelecida em ambos, no que diz respeito às limitações dos gastos familiares.",
+    "uma relação de oposição de informações, pois na charge a situação da família é preocupante, ao contrário do texto.",
+    "diálogo entre ambos, uma vez que mostram a limitação econômica devido às altas taxas de desemprego na indústria. 6 RAS C U NHO"
+   ],
+   "texto": "T1",
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 11,
+   "enunciado": "Meu irmão, que é 5 anos mais velho do que eu, falou que daqui a 3 anos a idade do nosso pai será o triplo das nossas duas idades somadas. Meu pai tinha 65 anos quando eu nasci. Daqui a 3 anos, quando isso acontecer, a minha idade somada com a idade do meu irmão será menor que a idade do nosso pai em um número de anos igual a",
+   "enun_raw": "Meu irmão, que é 5 anos mais velho do que eu, falou que\ndaqui a 3 anos a idade do nosso pai será o triplo das nos-\nsas duas idades somadas. Meu pai tinha 65 anos quando\neu nasci. Daqui a 3 anos, quando isso acontecer, a minha\nidade somada com a idade do meu irmão será menor que\na idade do nosso pai em um número de anos igual a",
+   "alts": [
+    "52.",
+    "56.",
+    "46.",
+    "50.",
+    "58."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 12,
+   "enunciado": "Comprei um terreno quadrado e em seguida comprei outro, retangular, cuja largura é igual ao lado do terreno quadrado, e o comprimento tem 3 metros a mais que a largura. Sabendo que a área total dos dois terrenos é de 324 m2, a diferença entre as áreas desses dois terrenos é, em metros quadrados, igual a",
+   "enun_raw": "Comprei um terreno quadrado e em seguida comprei\noutro, retangular, cuja largura é igual ao lado do terreno\nquadrado, e o comprimento tem 3 metros a mais que a\nlargura. Sabendo que a área total dos dois terrenos é de\n324 m2, a diferença entre as áreas desses dois terrenos\né, em metros quadrados, igual a",
+   "alts": [
+    "38.",
+    "36.",
+    "40.",
+    "42.",
+    "44."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 13,
+   "enunciado": "Em uma empresa com 420 funcionários, a razão entre funcionários homens e funcionárias é 1,4. A empresa dispensará 20 funcionários homens e contratará funcionárias, de modo que a razão entre funcionários homens e funcionárias seja igual a 1. Isto feito, o número total de funcionários da empresa aumentará em",
+   "enun_raw": "Em uma empresa com 420 funcionários, a razão entre\nfuncionários homens e funcionárias é 1,4. A empresa dis-\npensará 20 funcionários homens e contratará funcioná-\nrias, de modo que a razão entre funcionários homens e\nfuncionárias seja igual a 1. Isto feito, o número total de\nfuncionários da empresa aumentará em",
+   "alts": [
+    "40.",
+    "20.",
+    "50.",
+    "60.",
+    "30."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 14,
+   "enunciado": "Com a quantidade de blocos de concreto que tem, um pedreiro pretendia construir um muro de 240 metros cuja altura teria 9 fileiras de blocos. Uma alteração na planta fez com que o comprimento do muro diminuísse em 96 metros. Para não perder os blocos já comprados, o pedreiro aumentou a altura do muro. Desse modo, a altura do muro poderá ser aumentada em um número de fileiras igual a",
+   "enun_raw": "Com a quantidade de blocos de concreto que tem, um\npedreiro pretendia construir um muro de 240 metros cuja\naltura teria 9 fileiras de blocos. Uma alteração na planta\nfez com que o comprimento do muro diminuísse em 96\nmetros. Para não perder os blocos já comprados, o pe-\ndreiro aumentou a altura do muro. Desse modo, a altura\ndo muro poderá ser aumentada em um número de fileiras\nigual a",
+   "alts": [
+    "2.",
+    "6.",
+    "4.",
+    "5.",
+    "8. 7 ALSP2101/023-AnLeg-InfraestruturaTI"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 15,
+   "enunciado": "Para revestir o piso de uma sala retangular que mede 9 m por 6 m, serão utilizados 2 tipos de peças. Para cada peça maior que for usada, 4 peças iguais e menores serão necessárias para complementar. A área de cada peça maior é de 0,2 m2, e a área de cada peça menor é de 0,04 m2. Desconsiderando os espaços entre as peças, o número total de peças que precisam ser adquiridas para realizar esse trabalho é",
+   "enun_raw": "Para revestir o piso de uma sala retangular que mede\n9 m por 6 m, serão utilizados 2 tipos de peças. Para cada\npeça maior que for usada, 4 peças iguais e menores se-\nrão necessárias para complementar. A área de cada peça\nmaior é de 0,2 m2, e a área de cada peça menor é de\n0,04 m2. Desconsiderando os espaços entre as peças, o\nnúmero total de peças que precisam ser adquiridas para\nrealizar esse trabalho é",
+   "alts": [
+    "150.",
+    "300.",
+    "750.",
+    "450.",
+    "600."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 16,
+   "enunciado": "Supõe-se que cada convidado de uma festa consome, em média, 300 mililitros de refrigerante. Foram convidadas 420 pessoas e espera-se que haja uma ausência de 20% desses convidados. A encomenda de refrigerante foi feita de modo a sobrar o equivalente ao consumo de 10% das pessoas esperadas. O refrigerante virá em garrafas de 2,5 litros. A quantidade mínima de garrafas necessárias para atender essas condições é",
+   "enun_raw": "Supõe-se que cada convidado de uma festa consome,\nem média, 300 mililitros de refrigerante. Foram convida-\ndas 420 pessoas e espera-se que haja uma ausência de\n20% desses convidados. A encomenda de refrigerante foi\nfeita de modo a sobrar o equivalente ao consumo de 10%\ndas pessoas esperadas. O refrigerante virá em garrafas\nde 2,5 litros. A quantidade mínima de garrafas necessá-\nrias para atender essas condições é",
+   "alts": [
+    "41.",
+    "51.",
+    "38.",
+    "45.",
+    "48."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 17,
+   "enunciado": "Considere a afirmação: “Se Francisco é o diretor ou Ivete é a secretária, então Helena é a presidente.” Essa afirmação é necessariamente FALSA se, de fato:",
+   "enun_raw": "Considere a afirmação: “Se Francisco é o diretor ou Ivete\né a secretária, então Helena é a presidente.”\nEssa afirmação é necessariamente FALSA se, de fato:",
+   "alts": [
+    "Francisco é o diretor e Ivete é a secretária e Helena é a presidente.",
+    "Ivete não é a secretária e Helena é a presidente.",
+    "Francisco não é o diretor e Ivete não é a secretária e Helena é a presidente.",
+    "Ivete é a secretária e Helena não é a presidente.",
+    "Francisco é o diretor."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 18,
+   "enunciado": "Uma afirmação que corresponde à negação lógica da afirmação: “Troveja e chove muito, ou o dia está lindo”, é:",
+   "enun_raw": "Uma afirmação que corresponde à negação lógica da\nafirmação: “Troveja e chove muito, ou o dia está lindo”, é:",
+   "alts": [
+    "Troveja ou não chove muito, e o dia está lindo.",
+    "Não troveja ou chove muito, ou o dia está lindo.",
+    "Troveja ou chove muito, e o dia não está lindo.",
+    "Não troveja e não chove muito, ou o dia não está lindo.",
+    "Não troveja ou não chove muito, e o dia não está lindo. 8"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 19,
+   "enunciado": "A sequência de números a seguir foi construída com um padrão lógico e é uma sequência ilimitada: 1, 2, 3, 4, 5, 10, 11, 12, 13, 14, 15, 20, 21, 22, 23, 24, 25, 30, 31, 32, 33, 34, 35, 40, .... A partir dessas informações, identifique o termo da posição 74 e o termo da posição 95. A soma destes dois termos é igual a",
+   "enun_raw": "A sequência de números a seguir foi construída com um\npadrão lógico e é uma sequência ilimitada:\n1, 2, 3, 4, 5, 10, 11, 12, 13, 14, 15, 20, 21, 22, 23, 24, 25,\n30, 31, 32, 33, 34, 35, 40, ....\nA partir dessas informações, identifique o termo da po-\nsição 74 e o termo da posição 95. A soma destes dois\ntermos é igual a",
+   "alts": [
+    "266.",
+    "255.",
+    "277.",
+    "244.",
+    "233. RAS C U NHO"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 20,
+   "enunciado": "Os direitos políticos no sistema jurídico pátrio formam a base do regime democrático e referem-se ao direito de participação política como um todo. Sobre o tema, assinale a alternativa correta.",
+   "enun_raw": "Os direitos políticos no sistema jurídico pátrio formam a\nbase do regime democrático e referem-se ao direito de\nparticipação política como um todo. Sobre o tema, assi-\nnale a alternativa correta.",
+   "alts": [
+    "A suspensão de direitos políticos dos condenados criminalmente, com trânsito em julgado, prevista na Constituição da República, aplica-se no caso de substituição da pena privativa de liberdade pela restritiva de direitos.",
+    "A Constituição da República estabelece a ação de impugnação de mandato, instruída com provas de abuso do poder econômico, corrupção ou fraude, a ser proposta no prazo de quinze dias, a contar da data da posse.",
+    "O plebiscito e o referendo são instrumentos da democracia indireta.",
+    "A periodicidade do voto, expressa no texto constitucional, garante a renovação dos cargos eletivos e a temporariedade dos mandatos, mas não constitui cláusula pétrea.",
+    "A Constituição da República definiu que as eleições dos deputados federais, estaduais e dos vereadores efetivar-se-ão pelo critério majoritário, privilegiando a soberania popular."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 21,
+   "enunciado": "Em algumas hipóteses, a Constituição da República reserva a possibilidade de dar início ao processo legislativo a apenas algumas autoridades ou órgãos. Assinale a alternativa que se coaduna com o regramento constitucional sobre a matéria.",
+   "enun_raw": "Em algumas hipóteses, a Constituição da República re-\nserva a possibilidade de dar início ao processo legislativo\na apenas algumas autoridades ou órgãos. Assinale a al-\nternativa que se coaduna com o regramento constitucio-\nnal sobre a matéria.",
+   "alts": [
+    "A Assembleia Legislativa tem iniciativa privativa para leis que fixem a remuneração dos servidores in­ cluídos na organização do Tribunal de Contas do Estado.",
+    "Temas relacionados ao regime jurídico de servidores públicos civis e militares estão subordinados à iniciativa de lei reservada ao presidente da República.",
+    "É de iniciativa reservada do Superior Tribunal de Justiça a lei complementar, sobre o Estatuto da Magistratura.",
+    "A Constituição defere ao Ministério Público a iniciativa para propor ao Poder Executivo a criação ou extinção de seus órgãos e serviços auxiliares.",
+    "Os casos de iniciativa reservada são hipóteses de exceção, razão pela qual somente podem ser ampliados pela via interpretativa. 9 ALSP2101/023-AnLeg-InfraestruturaTI"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 22,
+   "enunciado": "Assinale a alternativa que está de acordo com o regramento estabelecido pela Constituição do Estado de São Paulo para as finanças públicas.",
+   "enun_raw": "Assinale a alternativa que está de acordo com o regra-\nmento estabelecido pela Constituição do Estado de São\nPaulo para as finanças públicas.",
+   "alts": [
+    "A criação de cargos ou a alteração de estrutura de carreiras, pelas fundações instituídas ou mantidas pelo Poder Público, dispensam prévia dotação orçamentária.",
+    "A concessão de aumento de remuneração pelos órgãos e entidades da administração indireta só poderá ocorrer se houver prévia dotação orçamentária.",
+    "Os recursos financeiros, provenientes da exploração de gás natural, que couberem ao Estado, estão condicionados à aplicação na construção, desenvolvimento e manutenção do sistema estadual de gás canalizado.",
+    "A despesa de pessoal inativo não ficará sujeita aos limites da lei complementar de responsabilidade fiscal.",
+    "Os recursos correspondentes às dotações orçamentárias, exceto os créditos suplementares e especiais, destinados ao Poder Legislativo serão entregues até o dia 20 de cada mês, em duodécimos."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 23,
+   "enunciado": "Quanto aos orçamentos públicos, assinale a alternativa que atende aos comandos da Constituição do Estado de São Paulo.",
+   "enun_raw": "Quanto aos orçamentos públicos, assinale a alternativa\nque atende aos comandos da Constituição do Estado de\nSão Paulo.",
+   "alts": [
+    "Leis de iniciativa do Poder Legislativo estabelecerão o plano plurianual, as diretrizes orçamentárias e os orçamentos anuais.",
+    "A lei de diretrizes orçamentárias compreenderá o orçamento fiscal referente aos Poderes do Estado, seus fundos, órgãos e entidades da administração direta e indireta.",
+    "A lei orçamentária será acompanhada de demonstrativo dos efeitos decorrentes de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia.",
+    "A lei que instituir o plano plurianual estabelecerá as diretrizes, objetivos e metas da administração pública estadual para as despesas relativas aos programas de duração continuada.",
+    "O Governador enviará à Assembleia Legislativa, nos prazos estabelecidos pela Constituição Estadual, a lei dispondo sobre o plano plurianual, a lei de diretrizes orçamentárias e a lei orçamentária para o exercício subsequente."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 24,
+   "enunciado": "A respeito dos princípios da Administração Pública, é correto afirmar que",
+   "enun_raw": "A respeito dos princípios da Administração Pública, é\ncorreto afirmar que",
+   "alts": [
+    "o princípio administrativo da prevalência dos direitos humanos impõe o respeito por parte da Administração Pública ao nome social de pessoas travestis e transexuais, desconsiderando-se o nome civil para usos administrativos internos.",
+    "o princípio administrativo da efetividade administrativa resulta da compreensão neoliberal de que se pode fazer mais com menos, adotando-se melhores técnicas de administração provenientes da prática empresarial.",
+    "não é relevante para a sua compreensão e aplicação o entendimento das diferentes espécies normativas existentes no ordenamento jurídico constitucional.",
+    "os princípios jurídicos são normas imediatamente descritivas, na medida em que estabelecem obrigações, permissões e proibições mediante a descrição da conduta a ser adotada ou omitida.",
+    "os princípios jurídicos consistem em espécie de normas jurídicas por meio da qual são estabelecidos deveres de otimização aplicáveis em vários graus, segundo as possibilidades normativas e fáticas."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 25,
+   "enunciado": "Assinale a alternativa que correlaciona corretamente a espécie de poder da administração à sua explicação.",
+   "enun_raw": "Assinale a alternativa que correlaciona corretamente a\nespécie de poder da administração à sua explicação.",
+   "alts": [
+    "Poder regulamentar é aquele que o Direito Positivo – a lei – confere à Administração Pública para a prática de ato de sua competência, determinando os elementos e requisitos necessários à sua formalização.",
+    "Poder de polícia é o poder atribuído à Administração Pública para aplicar sanções administrativas aos seus agentes pela prática de infrações de caráter funcional.",
+    "Poder hierárquico compreende a prerrogativa que tem a Administração para coordenar, controlar, ordenar e corrigir as atividades administrativas dos órgãos e agentes no seu âmbito interno.",
+    "Poder disciplinar é o poder que a Administração Pública tem para editar atos normativos, tais como regulamentos, instruções, portarias, resoluções e regimentos.",
+    "Poder normativo é o poder conferido à Administração para restringir, frenar, condicionar, limitar o exercício de direitos e atividades econômicas dos particulares para preservar os interesses da coletividade. 10"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 26,
+   "enunciado": "Os atos administrativos são atos jurídicos praticados pela Administração Pública para atingir suas finalidades, devendo apresentar para a sua existência e validade alguns elementos ou requisitos básicos. A esse respeito, é correto afirmar que",
+   "enun_raw": "Os atos administrativos são atos jurídicos praticados pela\nAdministração Pública para atingir suas finalidades, de-\nvendo apresentar para a sua existência e validade alguns\nelementos ou requisitos básicos. A esse respeito, é cor-\nreto afirmar que",
+   "alts": [
+    "atua em usurpação de função aquele indivíduo que, embora investido em cargo, emprego ou função, exorbita os limites de sua competência legal, podendo seus atos serem imputados à Administração.",
+    "os atos administrativos podem ou não ter um sujeito, ou seja, aquele a quem a lei atribui competência para a prática de um dado ato administrativo.",
+    "os atos administrativos devem sempre adotar a forma escrita, impressa em papel timbrado, com data e assinatura da autoridade competente, como condição de sua validade.",
+    "age com excesso de poder o agente que atua fora dos limites de suas atribuições legais, sendo possível, em regra, a convalidação dos seus atos pelo agente legalmente competente.",
+    "o objeto do ato administrativo consiste nas razões de fato e de direito que impõem ou autorizam a prática do ato administrativo pela Administração Pública."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 27,
+   "enunciado": "A Lei de Improbidade Administrativa foi um importante marco para a transparência e melhoria da governança na Administração Pública Brasileira. Recentemente, porém, o texto original vinha sofrendo críticas em relação à sua forma de aplicação, sob a premissa de que haveria excesso de rigor em relação a condutas não dolosas de administradores públicos, resultando na baixa atratividade da função pública entre profissionais capacitados. Nesse contexto, é correto afirmar com base na Lei no 8.429/1992 que",
+   "enun_raw": "A Lei de Improbidade Administrativa foi um importante\nmarco para a transparência e melhoria da governan-\nça na Administração Pública Brasileira. Recentemente,\nporém, o texto original vinha sofrendo críticas em rela-\nção à sua forma de aplicação, sob a premissa de que\nhaveria excesso de rigor em relação a condutas não do-\nlosas de administradores públicos, resultando na baixa\natratividade da função pública entre profissionais capa-\ncitados. Nesse contexto, é correto afirmar com base na\nLei no 8.429/1992 que",
+   "alts": [
+    "os atos de improbidade violam a probidade na organização do Estado e no exercício de suas funções e a integridade do patrimônio público e social dos Poderes Executivo, Legislativo e Judiciário, bem como da administração direta e indireta, no âmbito da União, dos Estados, dos Municípios e do Distrito Federal.",
+    "não se sujeita às sanções previstas nesta Lei o particular, pessoa física ou jurídica, que celebra com a administração pública convênio, contrato de repasse, contrato de gestão, termo de parceria, termo de cooperação ou ajuste administrativo equivalente.",
+    "os sócios, os cotistas, os diretores e os colaboradores de pessoa jurídica de direito privado respondem pelo ato de improbidade que venha a ser imputado à pessoa jurídica.",
+    "configura improbidade a ação ou omissão decorrente de divergência interpretativa da lei, baseada em jurisprudência ainda não pacificada que não venha a ser posteriormente prevalecente nas decisões dos órgãos de controle ou dos tribunais do Poder Judiciário.",
+    "o sucessor ou o herdeiro daquele que causar dano ao erário ou que se enriquecer ilicitamente estão sujeitos à obrigação de repará-lo integralmente independentemente do valor da herança ou do patrimônio transferido."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 28,
+   "enunciado": "Assinale a alternativa que está de acordo com a Resolução ALESP no 576, de 26 de junho de 1970.",
+   "enun_raw": "Assinale a alternativa que está de acordo com a Resolução\nALESP no 576, de 26 de junho de 1970.",
+   "alts": [
+    "As Comissões não poderão reunir-se no período da Ordem do Dia.",
+    "As reuniões extraordinárias de Comissões poderão ser convocadas pelo Presidente da Assembleia para apreciação de matéria em regime de urgência, desde que indicados o local, a hora e o objeto com antecedência mínima de 24 horas.",
+    "Os trabalhos das Comissões serão iniciados com a presença da maioria simples dos seus membros.",
+    "O “Diário da Assembleia” publicará, mensalmente, a relação das Comissões com a designação de local e hora em que se realizam suas reuniões.",
+    "O Parlamentar não poderá declinar de relatar mais de dez por cento das matérias a ele distribuídas no curso de cada sessão legislativa."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 29,
+   "enunciado": "Considere que Maria é a 1a Secretária da Mesa da Assembleia Legislativa do Estado de São Paulo e, por motivos pessoais, deseja renunciar ao cargo sete meses após o início do seu mandato na Mesa. Com base na situação hipotética e no disposto na Resolução ALESP no 576, de 26 de junho de 1970, é correto afirmar que",
+   "enun_raw": "Considere que Maria é a 1a Secretária da Mesa da\nAssembleia Legislativa do Estado de São Paulo e, por\nmotivos pessoais, deseja renunciar ao cargo sete meses\napós o início do seu mandato na Mesa. Com base na\nsituação hipotética e no disposto na Resolução ALESP\nno 576, de 26 de junho de 1970, é correto afirmar que",
+   "alts": [
+    "quem for eleito para o cargo que Maria ocupava, terá mandato de 02 anos.",
+    "a eleição respectiva deverá ser marcada dentro de 5 dias, para realizar-se nos 15 dias subsequentes à ocorrência da vaga.",
+    "como o mandato dos membros da Mesa é de 01 ano, só haverá eleição para o cargo então ocupado por Maria se não houver substituto.",
+    "enquanto membro efetivo da Mesa, Maria não poderia ser Líder, mas poderia fazer parte de Comissão.",
+    "nem Maria nem o seu substituto poderiam integrar a Comissão Representativa da Assembleia. 11 ALSP2101/023-AnLeg-InfraestruturaTI"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 30,
+   "enunciado": "Nenhuma emenda que modifique os serviços da Secretaria da Assembleia ou as condições do seu pessoal poderá ser submetida à deliberação do Plenário sem parecer da Mesa, que terá para tal fim o prazo",
+   "enun_raw": "Nenhuma emenda que modifique os serviços da Secretaria\nda Assembleia ou as condições do seu pessoal poderá ser\nsubmetida à deliberação do Plenário sem parecer da Mesa,\nque terá para tal fim o prazo",
+   "alts": [
+    "prorrogável de 20 sessões.",
+    "prorrogável de 05 sessões.",
+    "improrrogável de 10 sessões.",
+    "improrrogável de 05 sessões.",
+    "improrrogável de 20 sessões."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 31,
+   "enunciado": "De acordo com a Resolução ALESP no 576, de 26 de junho de 1970, não permitir a publicação de pronunciamentos ou expressões atentatórias ao decoro parlamentar é uma atribuição do",
+   "enun_raw": "De acordo com a Resolução ALESP no 576, de 26 de\njunho de 1970, não permitir a publicação de pronuncia-\nmentos ou expressões atentatórias ao decoro parlamentar\né uma atribuição do",
+   "alts": [
+    "deputado ofendido.",
+    "1o Secretário.",
+    "2o Secretário.",
+    "Presidente da Assembleia.",
+    "Ouvidor da Mesa."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 32,
+   "enunciado": "A respeito das Comissões Permanentes e sua Competência, assinale a alternativa que está de acordo com a Resolução ALESP no 576, de 26 de junho de 1970.",
+   "enun_raw": "A respeito das Comissões Permanentes e sua Compe-\ntência, assinale a alternativa que está de acordo com a\nResolução ALESP no 576, de 26 de junho de 1970.",
+   "alts": [
+    "A Comissão de Finanças, Orçamento e Planejamento é composta por 13 (treze) membros, e ela tem competência para tomar depoimento de autoridade e solicitar o de cidadão.",
+    "À Comissão de Constituição, Justiça e Redação compete manifestar-se quanto ao mérito das proposições nos casos de declaração de utilidade pública de associações civis.",
+    "Encaminhar, por meio da Mesa, requerimento escrito de informação ao Governador e aos Secretários de Estado é competência exclusiva da Comissão de Constituição, Justiça e Redação.",
+    "A Comissão Representativa da Assembleia é competente para conceder licença ao Governador e ao Vice-Governador para ausentar-se do Estado por mais de 15 dias, mas não para propor a sustação de ato normativo do Poder Executivo que exorbite do poder regulamentar.",
+    "Manifestar-se quanto ao mérito da proposição no caso de licença a Governador para interromper o exercício das suas funções é competência da Comissão da Administração Pública. Organização do Poder Legislativo"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 33,
+   "enunciado": "Considere que Débora é deputada do Estado de São Paulo e deseja obter licença para desempenhar missão diplomática. Com base na situação hipotética e na Resolução ALESP no 576, de 26 de junho de 1970, é correto afirmar que a licença",
+   "enun_raw": "Considere que Débora é deputada do Estado de São\nPaulo e deseja obter licença para desempenhar missão\ndiplomática. Com base na situação hipotética e na Reso-\nlução ALESP no 576, de 26 de junho de 1970, é correto\nafirmar que a licença",
+   "alts": [
+    "será submetida ao Plenário.",
+    "deverá ser concedida pelo Presidente da Assembleia.",
+    "deverá ter duração máxima de 120 dias.",
+    "só será deferida se o pedido feito por Débora for instruído com a resolução que regulamenta a missão diplomática.",
+    "terá duração mínima de 60 dias e máxima de 01 ano."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 34,
+   "enunciado": "Considere que João é deputado do Estado de São Paulo e se licenciou para tratar de assuntos particulares. Nesse caso hipotético, de acordo com a Resolução ALESP no 576, de 26 de junho de 1970, é correto afirmar que João",
+   "enun_raw": "Considere que João é deputado do Estado de São Paulo\ne se licenciou para tratar de assuntos particulares. Nesse\ncaso hipotético, de acordo com a Resolução ALESP no 576,\nde 26 de junho de 1970, é correto afirmar que João",
+   "alts": [
+    "somente não terá direito à ajuda de custo.",
+    "terá direito à 50% (cinquenta por cento) da remuneração.",
+    "não terá direito à remuneração.",
+    "apenas não terá direitos às verbas indenizatórias.",
+    "terá direito à 80% (oitenta por cento) da remuneração."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 35,
+   "enunciado": "A respeito Das Sessões, assinale a alternativa que está de acordo com a Resolução ALESP no 576, de 26 de junho de 1970.",
+   "enun_raw": "A respeito Das Sessões, assinale a alternativa que está\nde acordo com a Resolução ALESP no 576, de 26 de\njunho de 1970.",
+   "alts": [
+    "A duração das sessões extraordinárias será de 3 horas e 30 minutos, improrrogáveis.",
+    "Durante a sessão Parlamentares e seus respectivos assessores podem permanecer no Plenário.",
+    "Não poderão ser convocadas mais de 2 sessões extraordinárias entre 2 ordinárias.",
+    "O Presidente da Assembleia possui competência exclusiva para convocar sessão extraordinária.",
+    "A Assembleia realizará, nos dias úteis, uma sessão ordinária, a partir das 13 horas e com término às 19 horas. conhecimentos específicos"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 36,
+   "enunciado": "Uma resposta HTTP de um servidor web, ocasionada por uma requisição emitida por um navegador de um usuário na Internet, contém o seguinte cabeçalho: Set-Cookie: id=b4fWb; Max-Age=220222 É correto afirmar que",
+   "enun_raw": "Uma resposta HTTP de um servidor web, ocasionada por\numa requisição emitida por um navegador de um usuário\nna Internet, contém o seguinte cabeçalho:\nSet-Cookie: id=b4fWb; Max-Age=220222\nÉ correto afirmar que",
+   "alts": [
+    "o nome de usuário (login) que está acessando a área restrita do site é b4fWb.",
+    "o cookie só será enviado por outras requisições HTTP originadas do mesmo navegador a partir de 22/02/2022.",
+    "dois cookies estão sendo enviados pelo servidor: id e Max-Age.",
+    "o cookie é inválido, pois não especificou o domínio do host para o qual deve ser enviado.",
+    "se trata de um cookie que expira após 220222 segundos."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 37,
+   "enunciado": "O modelo de referência TCP/IP é baseado em quatro camadas, conhecidas como:",
+   "enun_raw": "O modelo de referência TCP/IP é baseado em quatro ca-\nmadas, conhecidas como:",
+   "alts": [
+    "Camada de Enlace, Camada de Transporte, Camada de Sessão e Camada de Apresentação.",
+    "Camada de Enlace, Camada Internet (ou Camada de Rede), Camada de Sessão e Camada de Apresentação.",
+    "Camada Física, Camada de Enlace, Camada de Apresentação e Camada de Aplicação.",
+    "Camada de Enlace, Camada Internet (ou Camada de Rede), Camada de Transporte e Camada de Aplicação.",
+    "Camada Física, Camada Internet (ou Camada de Rede), Camada de Sessão e Camada de Aplicação."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 38,
+   "enunciado": "Comparando-se o IPV4 com o IPv6, tem-se que o IPv6",
+   "enun_raw": "Comparando-se o IPV4 com o IPv6, tem-se que o IPv6",
+   "alts": [
+    "ampliou o formato do cabeçalho, sendo que alguns campos do cabeçalho IPv4 tornaram-se obrigatórios, aumentando o custo do processamento dos pacotes nos roteadores.",
+    "incluiu suporte a cabeçalhos de extensão, sendo que as opções não fazem mais parte do cabeçalho base, permitindo um roteamento mais eficaz, limites menos rigorosos em relação ao tamanho e a quantidade de opções, e uma maior flexibilidade para a introdução de novas opções no futuro.",
+    "aumentou o espaço para endereçamento de 32 bits para 64 bits, permitindo, por exemplo, níveis mais específicos de agregação de endereços, identificar uma quantidade muito maior de dispositivos na rede, e implementar mecanismos de autoconfiguração.",
+    "eliminou a capacidade de identificar fluxos de dados, removendo-se os recursos de identificação de pacotes que pertençam a determinados tráfegos de fluxos, com o intuito de reduzir o custo do processamento.",
+    "removeu o suporte a autenticação e privacidade, incluindo cabeçalhos de extensão capazes de fornecer mecanismos de autenticação, com o intuito de reduzir o custo do processamento. 12"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 39,
+   "enunciado": "O padrão IEEE 802.11g apresenta como uma de suas características",
+   "enun_raw": "O padrão IEEE 802.11g apresenta como uma de suas\ncaracterísticas",
+   "alts": [
+    "a velocidade de 54 Mbps.",
+    "utilizar a autenticação WEP (Wired Equivalent Privacy) estática, não aceitando o tipo de autenticação WPA (Wireless Protect Access).",
+    "operar em duas faixas: 2,4 GHz e 5 GHz.",
+    "a compatibilidade com os dispositivos dos demais padrões IEEE 802.11, como: a, b, ac e n.",
+    "operar em uma única faixa: 5 GHz."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 40,
+   "enunciado": "No servidor web Apache HTTP Server, tomando a versão 2.4 como referência, assinale a alternativa correta a respeito do recurso Virtual Host.",
+   "enun_raw": "No servidor web Apache HTTP Server, tomando a versão\n2.4 como referência, assinale a alternativa correta a res-\npeito do recurso Virtual Host.",
+   "alts": [
+    "Permite que a mesma máquina hospede dois ou mais sites distintos, ainda que todos os nomes de domínio desses sites direcionem para o mesmo endereço IP.",
+    "Requer a instalação do PHP, pois substitui o fornecimento de conteúdo estático por chamadas a scripts que irão gerar o conteúdo a ser devolvido ao cliente dinamicamente.",
+    "Tem a finalidade de redirecionar as requisições HTTP entrantes para um servidor FTP, consistindo apenas em um ponto de acesso “virtual” ao sistema de arquivos oferecido pelo FTP.",
+    "Tem a finalidade de configurar registros DNS para a resolução de múltiplos nomes de sites hospedados no mesmo servidor, dispensando a existência de servidores DNS para essa resolução.",
+    "Permite que uma mesma máquina hospede dois ou mais sites distintos, sendo que é necessário existir um endereço IP diferente para cada site."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 41,
+   "enunciado": "No sistema operacional Linux, em shell scripts para bash, a expressão $! fornece como conteúdo o",
+   "enun_raw": "No sistema operacional Linux, em shell scripts para bash,\na expressão $! fornece como conteúdo o",
+   "alts": [
+    "número de argumentos passados como parâmetros na chamada do script pela linha de comando.",
+    "código de status de saída do último comando executado.",
+    "UID (user ID) do usuário logado que está executando o script.",
+    "diretório corrente onde o terminal que executou o script está posicionado.",
+    "PID (process ID) do último job executado em background. 13 ALSP2101/023-AnLeg-InfraestruturaTI"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 42,
+   "enunciado": "No protocolo LDAP, a classe de um objeto determina",
+   "enun_raw": "No protocolo LDAP, a classe de um objeto determina",
+   "alts": [
+    "a relação hierárquica entre os objetos do diretório, para manutenção da estrutura na forma de árvore.",
+    "os contêineres onde o objeto pode ser armazenado.",
+    "os atributos que devem ser incluídos no objeto.",
+    "os métodos que podem ser invocados pelo objeto.",
+    "os controles de acessos entre os objetos do diretório."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 43,
+   "enunciado": "Em um arquivo em lotes no Windows (Batch), a inclusão de um sinal de arroba (@) antes de um comando tem a função de",
+   "enun_raw": "Em um arquivo em lotes no Windows (Batch), a inclusão\nde um sinal de arroba (@) antes de um comando tem a\nfunção de",
+   "alts": [
+    "identificar a linha para que o fluxo do programa seja desviado por meio da instrução “GOTO”.",
+    "indicar um arquivo externo para ser executado em segundo plano.",
+    "salvar o resultado/saída do comando em uma va­ riável.",
+    "declarar uma variável.",
+    "fazer com que o comando não seja impresso no terminal antes de ser executado."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 44,
+   "enunciado": "O ransomware faz parte da família dos malwares e causa muita preocupação aos usuários de computadores, pois sua principal característica é",
+   "enun_raw": "O ransomware faz parte da família dos malwares e causa\nmuita preocupação aos usuários de computadores, pois\nsua principal característica é",
+   "alts": [
+    "se propagar, inserindo cópias de si mesmo e se tornando parte de outros programas e arquivos do computador.",
+    "além de executar as funções para as quais foi aparentemente projetado, também executa outras funções, normalmente maliciosas, e sem o conhecimento do usuário.",
+    "permitir o retorno de um invasor a um equipamento comprometido, por meio da inclusão de serviços criados ou modificados para este fim.",
+    "tornar inacessíveis os dados armazenados em um equipamento e exigir pagamento de resgate para restabelecer o acesso aos dados.",
+    "se propagar automaticamente pelas redes, explorando vulnerabilidades nos programas instalados e enviando cópias de si mesmo de equipamento para equipamento."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 45,
+   "enunciado": "Um tipo de ataque a aplicações web ocorre pela injeção de código a ser executado no lado do cliente (navegador) em uma página. Esse código pode ser malicioso, tendo o potencial de ser executado quando outros usuários acessam a página explorada no ataque. Esse tipo de ataque é conhecido como",
+   "enun_raw": "Um tipo de ataque a aplicações web ocorre pela injeção\nde código a ser executado no lado do cliente (navegador)\nem uma página. Esse código pode ser malicioso, tendo o\npotencial de ser executado quando outros usuários aces-\nsam a página explorada no ataque. Esse tipo de ataque\né conhecido como",
+   "alts": [
+    "Path Traversal.",
+    "XSS.",
+    "IP Spoofing.",
+    "XML.",
+    "SQL Injection."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 46,
+   "enunciado": "No contexto de autenticação de usuários em sistemas, uma desvantagem do conceito Single Sign-On (SSO) é:",
+   "enun_raw": "No contexto de autenticação de usuários em sistemas,\numa desvantagem do conceito Single Sign-On (SSO) é:",
+   "alts": [
+    "requer que o usuário possua uma conta em alguma rede social, tal como Facebook ou LinkedIn.",
+    "não permite autenticação por dois ou mais fatores.",
+    "oferece múltiplas possibilidades de acesso indevido, caso as credenciais de um usuário sejam vazadas.",
+    "só pode ser usado em sistemas corporativos, requerendo um servidor LDAP.",
+    "requer o uso de tokens físicos do tipo Smart Card, sujeitos a perda e roubo."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 47,
+   "enunciado": "No contexto de virtualização, um sistema paravirtualizado requer",
+   "enun_raw": "No contexto de virtualização, um sistema paravirtualiza-\ndo requer",
+   "alts": [
+    "um sistema operacional compatível e adaptado para operar com esse tipo de virtualização.",
+    "que existam drivers disponíveis no sistema operacional convidado para todos os dispositivos do hospedeiro.",
+    "que todas instruções, críticas e não críticas, sejam executadas pelo hardware hospedeiro.",
+    "que o convidado utilize um sistema operacional diferente do hospedeiro.",
+    "que não seja realizado acesso às interfaces de rede."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 48,
+   "enunciado": "No Docker, uma das formas de fazer contêineres se comunicarem é utilizando",
+   "enun_raw": "No Docker, uma das formas de fazer contêineres se co-\nmunicarem é utilizando",
+   "alts": [
+    "o comando --public para que os contêineres tenham endereços IP públicos e se comuniquem.",
+    "apenas o comando --port para especificar as portas de cada contêiner.",
+    "os comandos --connect para conectar os contêineres e o --port para especificar as portas de cada contêiner.",
+    "o comando --internal para que os contêineres entrem em uma rede interna se comunicando.",
+    "os comandos --link para conectar os contêineres e o --port para especificar as portas de cada contêiner. 14"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 49,
+   "enunciado": "A definição de computação em nuvem do NIST (National Institute of Standards and Technology) faz referência a cinco características principais ou essenciais. Uma delas é conhecida como “amplo acesso à rede”. Assinale a alternativa que designa essa característica.",
+   "enun_raw": "A definição de computação em nuvem do NIST (National\nInstitute of Standards and Technology) faz referência a\ncinco características principais ou essenciais. Uma delas\né conhecida como “amplo acesso à rede”. Assinale a al-\nternativa que designa essa característica.",
+   "alts": [
+    "Capacidade de medir, monitorar, controlar e reportar o uso de recursos no provedor de nuvem, oferecendo transparência para o consumidor com relação às cobranças por uso.",
+    "Capacidade de expandir e reduzir os recursos utilizados na plataforma de computação em nuvem dinamicamente, conforme a demanda.",
+    "Disponibilização da infraestrutura do provedor de nuvem exclusivamente para uma única organização.",
+    "Recursos disponíveis na rede podem ser acessados por plataformas cliente heterogêneas, tais como smartphones, tablets e computadores convencionais.",
+    "Disponibilização de serviços de middleware e instâncias de bancos de dados para uma organização cliente executar sua aplicação, mas sem que esta tenha acesso direto a máquinas virtuais."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 50,
+   "enunciado": "No contexto da distribuição geográfica da computação em nuvem, a respeito de regiões e zonas de disponibilidade, é correto afirmar que",
+   "enun_raw": "No contexto da distribuição geográfica da computação\nem nuvem, a respeito de regiões e zonas de disponibili-\ndade, é correto afirmar que",
+   "alts": [
+    "as zonas de disponibilidade e regiões correspondem ao mesmo conceito, mas as primeiras nunca ficam indisponíveis e, portanto, possuem assinatura mais cara que a segunda.",
+    "as zonas de disponibilidade são locais isolados dentro de cada região.",
+    "uma região corresponde a um país, e uma zona de disponibilidade a um estado, província ou cidade.",
+    "uma região corresponde a um continente, e uma zona de disponibilidade a um país.",
+    "são abstrações lógicas para dividir recursos alocados aos clientes da computação em nuvem pelo mundo, pois o data center de cada provedor de nuvem fica no país da matriz. Uma região está contida em uma zona de disponibilidade."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 51,
+   "enunciado": "Considerando o ITIL v3, sua publicação Desenho de Serviço estabelece uma estratégia composta por quatro elementos que se iniciam com a letra P, sendo que dois desses elementos são:",
+   "enun_raw": "Considerando o ITIL v3, sua publicação Desenho de\nServiço estabelece uma estratégia composta por quatro\nelementos que se iniciam com a letra P, sendo que dois\ndesses elementos são:",
+   "alts": [
+    "Pessoas e Processos.",
+    "Padrões e Protocolos.",
+    "Protocolos e Pessoas.",
+    "Produtos e Pendências.",
+    "Parceiros e Pendências."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 52,
+   "enunciado": "O COBIT 5 estabelece um modelo de referência dividido em domínios e, em cada domínio, há um conjunto de processos, sendo correto afirmar que o processo denominado",
+   "enun_raw": "O COBIT 5 estabelece um modelo de referência dividi-\ndo em domínios e, em cada domínio, há um conjunto de\nprocessos, sendo correto afirmar que o processo deno-\nminado",
+   "alts": [
+    "Gerenciar Inovação está inserido no domínio Monitorar, Avaliar e Analisar.",
+    "Gerenciar Operações está inserido no domínio Alinhar, Planejar e Organizar.",
+    "Gerenciar Serviços de Segurança está inserido no domínio Entregar, Serviço e Suporte.",
+    "Gerenciar Mudanças está inserido no domínio Entregar, Serviço e Suporte.",
+    "Gerenciar Configuração está inserido no domínio Alinhar, Planejar e Organizar."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 53,
+   "enunciado": "A Norma ISO 31000 – Gestão de Riscos – Diretrizes estabelece alguns princípios a serem seguidos para a gestão de riscos. Dentre tais princípios, essa norma estabelece que a gestão de riscos deve ser",
+   "enun_raw": "A Norma ISO 31000 – Gestão de Riscos – Diretrizes esta-\nbelece alguns princípios a serem seguidos para a gestão\nde riscos. Dentre tais princípios, essa norma estabelece\nque a gestão de riscos deve ser",
+   "alts": [
+    "Personalizada e Particionada.",
+    "Dinâmica e Automatizada.",
+    "Inclusiva e Reduzida.",
+    "Estruturada e Generalizada.",
+    "Integrada e Personalizada."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 54,
+   "enunciado": "A norma ABNT NBR ISO/IEC 27002, tomando a versão de 2013 como referência, aborda o tópico relativo a procedimentos seguros de acesso a sistemas e aplicações (log-on). De acordo com a norma, é conveniente que um bom procedimento de entrada (log-on) em um sistema",
+   "enun_raw": "A norma ABNT NBR ISO/IEC 27002, tomando a versão\nde 2013 como referência, aborda o tópico relativo a pro-\ncedimentos seguros de acesso a sistemas e aplicações\n(log-on). De acordo com a norma, é conveniente que um\nbom procedimento de entrada (log-on) em um sistema",
+   "alts": [
+    "forneça mensagens de ajuda durante o procedimento que possam ajudar um usuário não autorizado a resolver seu problema e conseguir acesso.",
+    "exiba a data e hora da última entrada bem-sucedida no sistema após o procedimento de entrada (log-on) finalizar com sucesso.",
+    "indique qual parte dos dados de entrada estão corretos ou incorretos, caso ocorra uma condição de erro no log-on.",
+    "mostre identificadores do sistema ou da aplicação antes de o processo de log-on ser completado.",
+    "registre as tentativas de acesso ao sistema sem sucesso, não havendo necessidade de registrar as tentativas bem-sucedidas. 15 ALSP2101/023-AnLeg-InfraestruturaTI"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 55,
+   "enunciado": "O requisito conhecido como “resistência à colisão forte” para uma função de hash criptográfica qualquer, aqui denominada H, estabelece que",
+   "enun_raw": "O requisito conhecido como “resistência à colisão forte”\npara uma função de hash criptográfica qualquer, aqui de-\nnominada H, estabelece que",
+   "alts": [
+    "é computacionalmente impraticável encontrar qualquer par de blocos de dados (x,y) de modo que H(x) = H(y).",
+    "H pode ser aplicada em um bloco de dados de qualquer tamanho.",
+    "H produz uma saída de tamanho fixo.",
+    "para um bloco de dados x informado, é computacionalmente impraticável encontrar um bloco de dados y ≠ x com H(y) = H(x).",
+    "para qualquer valor de hash h informado, é computacionalmente impraticável encontrar um bloco de dados y tal que H(y) = h."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 56,
+   "enunciado": "Na modelagem entidade-relacionamento empregada no projeto de bancos de dados relacionais, o grau de um relacionamento representa o número",
+   "enun_raw": "Na modelagem entidade-relacionamento empregada no\nprojeto de bancos de dados relacionais, o grau de um\nrelacionamento representa o número",
+   "alts": [
+    "de tabelas que irá representar o relacionamento.",
+    "de atributos pertencentes ao relacionamento.",
+    "de chaves estrangeiras necessárias na conversão do modelo para tabelas.",
+    "de entidades que participam do relacionamento.",
+    "total de relacionamentos existentes em um modelo entidade-relacionamento."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 57,
+   "enunciado": "Considere a seguinte tabela de um banco de dados relacional: Produto (Codigo, Nome, Peso) O comando SQL para obter o nome dos produtos que contenham em sua composição a sequência ‘de’, em qualquer parte do nome, é: SELECT Nome FROM Produto Linha Z O conteúdo da Linha Z acima contida para que o comando SQL seja completado corretamente é:",
+   "enun_raw": "Considere a seguinte tabela de um banco de dados re-\nlacional:\nProduto (Codigo, Nome, Peso)\nO comando SQL para obter o nome dos produtos que\ncontenham em sua composição a sequência ‘de’, em\nqualquer parte do nome, é:\nSELECT Nome\nFROM Produto\nLinha Z\nO conteúdo da Linha Z acima contida para que o coman-\ndo SQL seja completado corretamente é:",
+   "alts": [
+    "WHERE Nome BETWEEN ‘&de&’;",
+    "WHERE Nome LIKE ‘%de%’;",
+    "WHERE Nome IS ‘%de%’;",
+    "WHERE Nome IN ‘%de%’;",
+    "WHERE Nome = ‘*de*’;"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 58,
+   "enunciado": "Quando se afirma que o Java Server Pages (JSP) é uma tecnologia que executa do lado do servidor (server side), quer se explicar que",
+   "enun_raw": "Quando se afirma que o Java Server Pages (JSP) é uma\ntecnologia que executa do lado do servidor (server side),\nquer se explicar que",
+   "alts": [
+    "a página somente pode ser exibida no servidor.",
+    "o código da página é imutável.",
+    "o código é interpretado pelo servidor e o cliente apenas visualiza o resultado do código.",
+    "a página é codificada pelo servidor do browser.",
+    "o código é interpretado pelo cliente e o servidor apenas visualiza o resultado do código."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 59,
+   "enunciado": "Sobre o pedido de acesso a informações, previsto na Lei de Acesso à Informação (Lei no 12.527, de 18/11/2011), tem-se que",
+   "enun_raw": "Sobre o pedido de acesso a informações, previsto na Lei\nde Acesso à Informação (Lei no 12.527, de 18/11/2011),\ntem-se que",
+   "alts": [
+    "o requerente deverá encaminhar a solicitação da informação de interesse público desejada e explicitar os motivos determinantes da solicitação.",
+    "para o acesso a informações de interesse público, a identificação do requerente não pode conter exigências que inviabilizem a solicitação.",
+    "o órgão ou a entidade não poderá oferecer meios para que o próprio requerente possa pesquisar a informação de que necessitar, sendo sua obrigação providenciar a pesquisa e fornecê-la ao requerente.",
+    "quando não for autorizado o acesso à informação solicitada por se ser ela total ou parcialmente sigilosa, o requerente deverá assinar um termo de comprometimento da manutenção do sigilo da informação recebida.",
+    "os órgãos e as entidades do poder público devem receber apenas os pedidos de acesso por meio de formulário próprio, preenchido e com a firma do requerente reconhecida em cartório."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 60,
+   "enunciado": "Nos termos da Lei Geral de Proteção de Dados Pessoais (LGPD) (Lei no 13.709, de 14/08/2018), tem-se que, ao titular dos dados, estão garantidos os direitos de",
+   "enun_raw": "Nos termos da Lei Geral de Proteção de Dados Pessoais\n(LGPD) (Lei no 13.709, de 14/08/2018), tem-se que, ao\ntitular dos dados, estão garantidos os direitos de",
+   "alts": [
+    "que toda pessoa natural ou jurídica tem assegurada a titularidade de seus dados pessoais e garantidos os direitos fundamentais de liberdade, de intimidade e de privacidade.",
+    "correção de dados incompletos ou inexatos, desde que o titular dos dados os tenha fornecido corretamente, e que a responsabilidade pela imprecisão ou erros tenha sido do Controlador dos dados.",
+    "portabilidade dos dados a outro fornecedor de serviço ou produto em até 180 (cento e oitenta) mediante requisição expressa, sendo que o titular dos dados arcará com os custos da portabilidade.",
+    "revogação do consentimento, respeitada a carência de 180 (cento e oitenta) dias que o Controlador dos dados terá para efetivá-la.",
+    "anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com o disposto na LGPD. 16 Redação"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  }
+ ]
+}

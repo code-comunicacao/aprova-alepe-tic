@@ -1,0 +1,70 @@
+# FGV · ALEP (Paraná) 2024 · Analista Legislativo – Analista de Desenvolvimento
+1|port|Interpretação — humor|“A coxa é minha” indica que ela não foi alterada por plástica, ao contrário do peito, “comprado” (B). O “sic” indica que o erro (“comprei ele”) é do original.
+2|port|Interpretação — afirmativa inadequada|“Seu Messias” indica apenas a relação de posse/pertença (o Messias dos judeus), não ligação afetiva. Por isso (E) é inadequada.
+3|port|Coesão — antecedente|“Daquela casa” retoma “alguém”, mas “daquela cidade” não tem antecedente explícito no trecho (A).
+4|port|Humor — ambiguidade|A graça está em “ser alguém”: ela quis ser “alguém” (importante), mas, literalmente, deveria ter dito quem (C).
+5|port|Nominalização|“Levantar-se cedo” nominaliza-se como “o levantar-se cedo/o despertar cedo”. “O levantamento” muda o sentido (A).
+6|port|Interpretação|Quem distribui as cartas (o destino) e quem as joga (você) são agentes diferentes (D).
+7|port|Linguagem figurada|“Macaco em cristaleira” = agitação desastrada; “acocorar-se” = acomodação/submissão (D).
+8|port|Definição × composição|(C) descreve a composição da inteligência em partes, não a define. As demais são definições (“X é Y”).
+9|port|Intertextualidade|“No Brasil, sucesso é ofensa pessoal” não remete a texto conhecido (D). As demais retomam provérbios (“Quem não deve não teme”, “Quem espera sempre alcança”...).
+11|rlm|Razão entre grandezas|8,3 min = 498 s, e 498 ÷ 1,3 ≈ 383,07 (E).
+12|rlm|Porcentagem|Ele pagou 1600, e o acréscimo seria de 400. 400 ÷ 1600 = 25% (D).
+13|rlm|Combinatória — subconjuntos|Com 5 portas utilizáveis e pelo menos uma aberta: 2⁵ − 1 = 31 (D).
+14|SKIP|A notação de frações e radicais se perdeu na extração.
+15|rlm|Velocidade média|O percurso tem 20 × 0,75 = 15 km, e 15 ÷ 1,25 h = 12 km/h (B).
+16|rlm|Geometria — retângulo|x · 3x = 12 dá x = 2 e lados de 2 e 6. Perímetro = 16 cm (C).
+17|rlm|Divisibilidade|23 − n deve ser múltiplo de 3. Com n = 9 sobram 14, que não é divisível por 3 (C).
+18|rlm|Geometria analítica|Base 4 e área 20 dão altura 10. O vértice fica na mediatriz x = 5: (5,10) (A).
+19|legest|Regimento ALEP — PEC|Se a CCJ conclui pela inadmissibilidade, o autor pode, em 10 dias, requerer a apreciação do parecer pelo Plenário (D). O quórum de aprovação é 3/5, não 2/3.
+20|legest|Regimento ALEP — CCJ|Cabe à CCJ manifestar-se sobre a perda de mandato, a autorização de processo contra o Governador, municípios, organização dos Poderes etc. (C). (A) mistura atribuições da Mesa; (D) são da comissão de fiscalização; (E), da de direitos humanos.
+21|legest|Regimento ALEP — audiências públicas|O convidado deve limitar-se ao tema e dispõe de 20 minutos, prorrogáveis, sem apartes, garantido o contraditório entre correntes (E).
+22|legest|Regimento ALEP — iniciativa popular|A exceção é (E): o projeto não é rejeitado por vícios de linguagem ou de técnica legislativa, cabendo à CCJ saná-los.
+23|legest|Constituição PR — Tribunal de Contas|Como no modelo federal (Súmula 653 do STF), são 4 conselheiros escolhidos pela Assembleia e 3 pelo Governador (1 auditor, 1 do MP de Contas, 1 de livre escolha) (E).
+24|legest|Constituição PR — PGE e jurisprudência do STF|O STF considera inconstitucional estender a inamovibilidade aos procuradores do Estado (B). A escolha do PGE fora da carreira é válida.
+25|legest|Constituição PR — ADI estadual|Reserva de plenário (maioria absoluta), e o PGJ é sempre ouvido (B).
+26|legest|Constituição PR — ordem social|A CE-PR garante exames periódicos gratuitos para prevenção do câncer e do diabetes, com fornecimento de medicamentos (C). Os mínimos do ensino são 25%, e é vedado subvencionar entidades com fins lucrativos.
+27|SKIP|Depende das figuras de IDH e esperança de vida.
+28|legest|Paraná — hidrovia Paraná-Tietê|I e III estão corretas (D). II descreve a hidrovia do Mercosul (Brasil–Uruguai), não a Paraná-Tietê.
+29|legest|Paraná — colonização (1853)|Para a banca, a primeira colônia de imigrantes europeus no território recém-emancipado foi Superagui (E).
+30|legest|Paraná — formação regional|I e II estão corretas (B). III erra: o tropeirismo entrou em declínio com as ferrovias, e houve êxodo.
+31|agil|Scrum, TDD e SOA|Scrum + TDD dão robustez ágil, e SOA facilita a integração com serviços externos (E). Pontos de função não são “metodologia ágil”.
+32|arq|MVC em três camadas|O MVC em três camadas facilita as mudanças e não substitui controle de versão nem CI (B).
+33|arq|MVC × três camadas|View na apresentação, Controller na camada de negócio e Model sobre a camada de dados (C).
+34|SKIP|O código Java do caderno não foi extraído.
+35|devops|npm × Maven|O npm é nativo do ecossistema JS. O Maven controla versões e dependências transitivas com mais rigor (E).
+36|dev|JavaScript puro × jQuery|Dominar o JS puro rende mais a longo prazo, enquanto o jQuery reduz o código (E). O jQuery não é a única forma de compatibilidade.
+37|SKIP|As alternativas (código Python) não foram extraídas.
+38|SKIP|O código do caderno não foi extraído.
+39|dev|JSON.parse — índices|Funcionarios[2] é o terceiro elemento: “P. Neto” (D).
+40|dev|React — virtual DOM|A incorreta é (B): o React usa o DOM virtual e reconcilia as diferenças, não manipula o DOM real diretamente.
+41|arq|REST|Transferência de representações de recursos por métodos HTTP padronizados e sem estado (B).
+42|dev|CSS box model|O box model é content, padding, border e margin (C).
+43|dev|Bootstrap — d-none|d-none é display:none em todas as resoluções (B). Variações como d-md-none ocultam por breakpoint.
+44|engsw|Teste de unidade|O teste de unidade verifica a menor unidade de software (C).
+45|devops|Gerência de configuração|O repositório de configuração deve rastrear e manter as dependências entre os itens de configuração (A).
+46|engsw|Modelos especializados|Pressman classifica como especializados os baseados em componentes, os métodos formais e o orientado a aspectos (C).
+47|alg|R — as.matrix|c(1,2,5:8) tem 6 elementos: dim = 6 1 e is.matrix = TRUE (D).
+48|bd|Independência de dados|Mudar a estrutura física sem alterar os programas é independência de dados (física) (C).
+49|SKIP|Símbolos da álgebra relacional perdidos na extração.
+50|bd|Serializabilidade × isolamento|A serializabilidade é o critério de correção do isolamento (E).
+51|bd|NewSQL — HTAP|O NewSQL combina ACID com escala e oferece HTAP (transacional + analítico) (B).
+52|bi|Dados ausentes — MAR|Em MAR, a ausência depende de outras variáveis observadas, não do próprio valor ausente (D). MCAR é ausência totalmente aleatória; MNAR depende do próprio valor.
+53|bi|DW × OLTP|O modelo multidimensional tem dimensões e níveis de agregação ilimitados (regras de Codd) (A). DW não é volátil nem unidimensional.
+54|bi|OLAP — drill-down|Aumentar o nível de detalhe é drill-down (A).
+55|SKIP|O código JUnit do caderno não foi extraído.
+56|SKIP|Depende do diagrama de casos de uso.
+57|SKIP|Depende do diagrama de sequência.
+58|SKIP|Depende do diagrama de atividades.
+59|SKIP|Depende do diagrama de casos de uso.
+60|alg|Python — listas|l *= 4 repete a lista 4 vezes. 4 não está na lista, e 'oi' está: False True (A).
+61|alg|C — pré-incremento e shift|i = 0: ++i = 1, e 1<<2 = 4. Depois i = 2 → 3 → 12, e i = 4 → 5 → 20. Imprime 4 12 20 (E).
+62|bd|Superchave mínima|Um atributo que só aceita valores únicos e identifica a tupla é uma superchave mínima (chave candidata) (E).
+63|SKIP|Depende do modelo conceitual do caderno.
+64|SKIP|Depende do modelo conceitual do caderno.
+65|bd|Divisão relacional em SQL|Os recursos alocados em todos os projetos se obtêm com NOT EXISTS duplo (não existe projeto sem alocação do recurso) (D).
+66|bd|LEFT JOIN … IS NULL|Lista os recursos sem nenhuma alocação (A).
+67|bd|Fragmentação horizontal derivada|Fragmentar COORDENADOR conforme os fragmentos de LOCALIDADE (via FK) é fragmentação horizontal derivada (B).
+68|bd|GRANT … WITH GRANT OPTION|U2 recebeu select e update com direito de propagar: GRANT select, update ON Autor, Relatorio TO U2 WITH GRANT OPTION (B).
+69|SKIP|Depende do diagrama de classes.
+70|SKIP|Depende do modelo multidimensional.

@@ -1,0 +1,61 @@
+# VUNESP · ALESP 2022 · Analista Legislativo – Infraestrutura de TI (1–35 são gerais comuns aos cargos de TI da ALESP)
+1|SKIP|Depende da tira (imagem).
+2|SKIP|Depende da tira (imagem).
+3|port|Interpretação|O texto mostra famílias pressionadas por inflação alta e desemprego (C). Ele não diz que o cenário é irreversível nem que estava previsto desde 2020.
+4|port|Inferência|“Espaço de tolerância quase nulo” indica cenário incerto, que exige cautela (B).
+5|port|Linguagem figurada|“Projeções turbinadas pela alta do petróleo” usa “turbinadas” em sentido figurado, para intensificar (C).
+6|port|Sentido contextual|No contexto, “escuro” = preocupante e “aperto” = contratempo/dificuldade (B), segundo a banca.
+7|port|Concordância e colocação pronominal|(D) está correta: “se procurarão novos fornecedores”, voz passiva sintética com o verbo no plural e próclise atraída por “certamente”. Erros: “prevê-se” após “ainda” (próclise), “hajam”, “esteja melhor as condições”, “se pressionarão” iniciando oração, “tem afetado-se”.
+8|port|Vírgula — aposto explicativo|“O dobro da meta oficial” é aposto explicativo de “inflação de 7%”, entre vírgulas (E).
+9|port|Voz passiva analítica|“É garantida pelo agronegócio” = ser + particípio + agente da passiva (A).
+10|SKIP|Depende da charge (imagem).
+11|rlm|Problemas de idades|Eu = x, irmão = x + 5, pai = x + 65. Daqui a 3 anos: x + 68 = 3(2x + 11), logo x = 7. As idades serão 10 + 15 = 25 e 75, diferença de 50 (D).
+12|rlm|Equação do 2º grau|x² + x(x + 3) = 324 dá x = 12. As áreas são 144 e 180, diferença de 36 m² (B).
+13|rlm|Razão e proporção|Homens = 245 e mulheres = 175. Com 225 homens, é preciso ter 225 mulheres (+50). Saldo: −20 + 50 = +30 (E).
+14|rlm|Grandezas inversamente proporcionais|240 × 9 = 2160 blocos por fileira-metro. 2160 ÷ 144 = 15 fileiras, ou seja, 6 a mais (B).
+15|rlm|Áreas — kits de peças|Cada kit (1 grande + 4 pequenas) cobre 0,36 m² e tem 5 peças. 54 ÷ 0,36 = 150 kits = 750 peças (C).
+16|rlm|Porcentagem e arredondamento|336 presentes + 10% = 369,6 consumos × 0,3 L = 110,88 L. 110,88 ÷ 2,5 = 44,35, então 45 garrafas (D).
+17|rlm|Condicional falso|O condicional é falso com antecedente V e consequente F: Ivete é secretária (antecedente V) e Helena não é presidente (D).
+18|rlm|Negação — De Morgan|~[(T ∧ C) ∨ L] = (~T ∨ ~C) ∧ ~L (E).
+19|rlm|Sequências|Após 1 a 5, os blocos têm 6 termos (10–15, 20–25...). A posição 74 é 122 e a posição 95 é 155: soma 277 (C).
+20|const|Direitos políticos|O STF (RE 601.182) aplica a suspensão dos direitos políticos mesmo com pena substituída por restritiva de direitos (A). A AIME tem prazo de 15 dias da diplomação; plebiscito e referendo são democracia direta; o voto periódico é cláusula pétrea.
+21|const|Iniciativa reservada|O regime jurídico dos servidores e militares é de iniciativa privativa do Presidente (art. 61, §1º, II, c e f) (B). O Estatuto da Magistratura é de iniciativa do STF.
+22|legest|Constituição de SP — finanças|O aumento de remuneração na administração indireta exige prévia dotação orçamentária (B).
+23|legest|Constituição de SP — orçamento|O PPA estabelece diretrizes, objetivos e metas para as despesas de programas de duração continuada (D).
+24|adm|Princípios como mandados de otimização|Os princípios são normas que impõem deveres de otimização, aplicáveis em graus (Alexy) (E).
+25|adm|Poderes administrativos|O poder hierárquico coordena, controla, ordena e corrige as atividades internas (C). As demais definições estão trocadas.
+26|adm|Vícios de competência|O excesso de poder (exorbitar a competência) admite, em regra, convalidação pelo agente competente (D). A usurpação de função é de quem não tem investidura.
+27|adm|Improbidade — Lei 14.230|O art. 1º protege a probidade e o patrimônio de todos os Poderes e entes (A). O particular em convênio se sujeita à lei; a divergência interpretativa não configura improbidade; o herdeiro responde até o limite da herança.
+28|legest|Regimento ALESP — comissões|As comissões não podem reunir-se durante a Ordem do Dia (A).
+29|legest|Regimento ALESP — vaga na Mesa|Vaga na Mesa: a eleição é marcada em 5 dias, para realizar-se nos 15 dias seguintes (B).
+30|legest|Regimento ALESP — parecer da Mesa|Emenda que altere serviços ou pessoal da Secretaria exige parecer da Mesa, em prazo improrrogável de 20 sessões (E).
+31|legest|Regimento ALESP — decoro|Compete ao Presidente não permitir a publicação de expressões atentatórias ao decoro (D).
+32|legest|Regimento ALESP — CCJR|A CCJR manifesta-se quanto ao mérito da declaração de utilidade pública de associações (B).
+33|legest|Regimento ALESP — licença para missão diplomática|A licença do deputado para missão diplomática é submetida ao Plenário (A).
+34|legest|Regimento ALESP — licença para assuntos particulares|A licença para tratar de interesse particular é sem remuneração (C).
+35|legest|Regimento ALESP — sessões|Não podem ser convocadas mais de 2 sessões extraordinárias entre 2 ordinárias (C).
+36|dev|Cookies — Max-Age|Max-Age=220222 define a expiração em 220222 segundos (E). O domínio é opcional (assume o host).
+37|redes|Modelo TCP/IP|Enlace (acesso à rede), Internet, Transporte e Aplicação (D).
+38|redes|IPv6 — cabeçalhos de extensão|As opções saem do cabeçalho base para cabeçalhos de extensão, o que torna o roteamento mais eficiente (B). O IPv6 tem 128 bits, rótulo de fluxo e suporte nativo a IPsec.
+39|redes|802.11g|54 Mbps em 2,4 GHz, compatível com 802.11b (A).
+40|devops|Apache — Virtual Host|Virtual hosts por nome permitem vários sites no mesmo IP (A).
+41|so|Bash — $!|$! é o PID do último processo em background (E). $# é o número de argumentos, e $? o status de saída.
+42|redes|LDAP — objectClass|A classe do objeto define os atributos obrigatórios (MUST) e opcionais (MAY) (C).
+43|so|Batch — @|O @ antes do comando impede que ele seja ecoado no terminal (E).
+44|seg|Ransomware|Torna os dados inacessíveis e exige resgate (D). (A) é vírus, (B) cavalo de Troia, (C) backdoor, (E) worm.
+45|seg|XSS|Injetar script que roda no navegador de outros usuários é Cross-Site Scripting (B).
+46|seg|SSO — desvantagem|Com uma única credencial, o vazamento dá acesso a vários sistemas (ponto único de falha) (C). O SSO combina com MFA.
+47|so|Paravirtualização|O SO convidado precisa ser modificado (adaptado) para usar hypercalls (A).
+48|devops|Docker — --link|O legado --link conecta contêineres. Hoje se preferem redes definidas pelo usuário (docker network) (E).
+49|devops|NIST — amplo acesso à rede|Recursos acessíveis pela rede por clientes heterogêneos (celulares, tablets, PCs) (D).
+50|devops|Regiões e zonas de disponibilidade|As AZs são locais isolados (data centers independentes) dentro de uma região (B).
+51|gov|ITIL v3 — 4 Ps do desenho|Pessoas, Processos, Produtos (tecnologia) e Parceiros (A).
+52|gov|COBIT 5 — DSS05|Gerenciar Serviços de Segurança (DSS05) pertence a Entregar, Serviço e Suporte (C). Mudanças e configuração estão em BAI, e inovação em APO.
+53|seg|ISO 31000 — princípios|A gestão de riscos deve ser integrada, estruturada e abrangente, personalizada, inclusiva, dinâmica etc. (E).
+54|seg|ISO 27002 — procedimento de log-on|Após o log-on bem-sucedido, exibir data e hora do último acesso bem-sucedido (B). Não se deve ajudar o invasor com mensagens nem indicar qual dado está errado.
+55|seg|Hash — resistência forte a colisão|É inviável achar qualquer par (x, y) com H(x) = H(y) (A). (D) é a resistência fraca (segunda pré-imagem), e (E) a resistência à pré-imagem.
+56|bd|Grau do relacionamento|O grau é o número de entidades participantes (binário, ternário...) (D).
+57|bd|LIKE|WHERE Nome LIKE '%de%' (B).
+58|dev|JSP — server side|O servidor processa o JSP e o cliente recebe apenas o HTML resultante (C).
+59|lgpd|LAI — pedido de acesso|A identificação não pode conter exigências que inviabilizem o pedido, e é vedado exigir motivos (art. 10) (B).
+60|lgpd|LGPD — direitos do titular|Anonimização, bloqueio ou eliminação de dados desnecessários ou excessivos (art. 18, IV) (E).

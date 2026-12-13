@@ -1,0 +1,46 @@
+# FGV · ALEAM 2025 · Técnico Legislativo – Design Gráfico (somente questões de informática; gerais comuns: ver aleam25-apoio)
+26|so|Formatos — vídeo|MP4 (MPEG-4 Part 14) é o contêiner de vídeo universalmente reconhecido (B). ZIP = compactação, DOCX = texto, PDF = documento, PNG = imagem.
+27|so|Word — quebra de seção|A Quebra de Seção – Próxima Página inicia nova página e permite numeração e rodapé próprios na nova seção (D). A quebra de página não cria seção.
+28|seg|Macros — proteção do projeto VBA|Para impedir que o código seja visto, protege-se o projeto VBA com senha (Ferramentas → Propriedades do Projeto → Proteção) (C). A assinatura digital só atesta a origem.
+29|so|Windows — atalhos|Ctrl+X recorta e Ctrl+V cola (B).
+30|redes|Upload × download|Enviar ao servidor é upload; baixar do servidor é download (B).
+41|SKIP|Especialidade fora de TIC (Design Gráfico).
+42|SKIP|Especialidade fora de TIC (Design Gráfico).
+43|SKIP|Especialidade fora de TIC (Design Gráfico).
+44|SKIP|Especialidade fora de TIC (Design Gráfico).
+45|SKIP|Especialidade fora de TIC (Design Gráfico).
+46|SKIP|Especialidade fora de TIC (Design Gráfico).
+47|SKIP|Especialidade fora de TIC (Design Gráfico).
+48|SKIP|Especialidade fora de TIC (Design Gráfico).
+49|SKIP|Especialidade fora de TIC (Design Gráfico).
+50|SKIP|Especialidade fora de TIC (Design Gráfico).
+51|SKIP|Especialidade fora de TIC (Design Gráfico).
+52|SKIP|Especialidade fora de TIC (Design Gráfico).
+53|SKIP|Especialidade fora de TIC (Design Gráfico).
+54|SKIP|Especialidade fora de TIC (Design Gráfico).
+55|SKIP|Especialidade fora de TIC (Design Gráfico).
+56|SKIP|Especialidade fora de TIC (Design Gráfico).
+57|SKIP|Especialidade fora de TIC (Design Gráfico).
+58|SKIP|Especialidade fora de TIC (Design Gráfico).
+59|SKIP|Especialidade fora de TIC (Design Gráfico).
+60|SKIP|Especialidade fora de TIC (Design Gráfico).
+61|SKIP|Especialidade fora de TIC (Design Gráfico).
+62|SKIP|Especialidade fora de TIC (Design Gráfico).
+63|SKIP|Especialidade fora de TIC (Design Gráfico).
+64|SKIP|Especialidade fora de TIC (Design Gráfico).
+65|SKIP|Especialidade fora de TIC (Design Gráfico).
+66|SKIP|Especialidade fora de TIC (Design Gráfico).
+67|SKIP|Especialidade fora de TIC (Design Gráfico).
+68|SKIP|Especialidade fora de TIC (Design Gráfico).
+69|SKIP|Especialidade fora de TIC (Design Gráfico).
+70|SKIP|Especialidade fora de TIC (Design Gráfico).
+71|SKIP|Especialidade fora de TIC (Design Gráfico).
+72|SKIP|Especialidade fora de TIC (Design Gráfico).
+73|SKIP|Especialidade fora de TIC (Design Gráfico).
+74|SKIP|Especialidade fora de TIC (Design Gráfico).
+75|SKIP|Especialidade fora de TIC (Design Gráfico).
+76|SKIP|Especialidade fora de TIC (Design Gráfico).
+77|SKIP|Especialidade fora de TIC (Design Gráfico).
+78|SKIP|Especialidade fora de TIC (Design Gráfico).
+79|SKIP|Especialidade fora de TIC (Design Gráfico).
+80|SKIP|Especialidade fora de TIC (Design Gráfico).

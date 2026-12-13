@@ -1,0 +1,31 @@
+# FGV · ALEMA 2023 · Técnico de Gestão Administrativa – Analista de Redes e Comunicação de Dados (gerais comuns: ver alema23-sis)
+31|redes|IPv4 em binário|192 = 11000000, 168 = 10101000, 10 = 00001010 e 50 = 00110010 (D).
+32|so|Windows — ipconfig|No cmd, ipconfig mostra a configuração de rede (E). ifconfig é do Unix/Linux.
+33|so|SO 32 × 64 bits|Um Windows de 32 bits enxerga cerca de 4 GB. Para usar 8 GB, é preciso reinstalar a versão de 64 bits (A).
+34|so|Linux — sudo|O sudo executa um comando com privilégios de outro usuário, em geral o root, conforme o sudoers (B).
+35|so|Arquitetura de computadores|O pipeline sobrepõe estágios de várias instruções (C). Separar dados e instruções é a arquitetura Harvard; o MESI tem Modified, Exclusive, Shared e Invalid; GPUs são usadas também em IA e HPC; o ARM é RISC.
+36|so|Alinhamento 4K|Alinhar as partições aos setores físicos de 4 KB evita leituras e gravações em dois setores, o que aumenta o desempenho (A).
+37|so|awk — campos|Na linha “Salário: 8000”, $1 = “Salário:” e $2 = 8000, então print $2 + 1000 imprime 9000 (C).
+38|alg|Decimal → hexadecimal|4096 = 16³, que se escreve 1000 em hexadecimal (D).
+39|so|Hipervisor tipo 1 × tipo 2|O tipo 1 (bare-metal: ESXi, Hyper-V, KVM) roda direto no hardware. O tipo 2 (VirtualBox, VMware Workstation) roda sobre um SO hospedeiro (A).
+40|so|RAID 5 — mínimo de discos|O RAID 5 distribui a paridade e exige no mínimo 3 discos (C). O RAID 6 exige 4.
+41|so|Backup completo|O backup completo copia todos os dados selecionados, independentemente de alteração (B).
+42|so|chmod +x|chmod +x acrescenta a permissão de execução sem alterar as demais (A). 644 e 664 substituem tudo e não dão execução.
+43|redes|IPv6 — tamanho|São 8 grupos × 4 dígitos hex × 4 bits = 128 bits (A).
+44|redes|DHCP|A atribuição automática de endereços IP é feita pelo DHCP (E).
+45|redes|DHCP — reservas e exclusões|Reserva-se ou exclui-se no DHCP uma faixa de pelo menos 5 endereços dentro do intervalo utilizável (.2 a .254), e o restante continua dinâmico (A).
+46|redes|Equipamentos × camadas OSI|Roteador = camada 3, hub = camada 1, switch = camada 2 (E).
+47|redes|TCP/IP × OSI|A camada de aplicação do TCP/IP engloba aplicação, apresentação e sessão do OSI (D).
+48|redes|Classificação por abrangência|Redes de abrangência nacional ou global são WANs (B).
+49|redes|Cabeamento estruturado — NBR 14565|O canal de cobre admite no máximo 100 m (90 m de enlace permanente + 10 m de cordões) (A).
+50|redes|IMAP|O IMAP mantém as mensagens no servidor e permite acessá-las sem baixar (E). O POP3 tradicionalmente baixa e remove.
+51|redes|Ethernet — velocidades|Ethernet = 10 Mbps, Fast Ethernet = 100 Mbps, Gigabit = 1 Gbps (C).
+52|redes|Roteamento estático × dinâmico|No estático, as rotas são configuradas manualmente. No dinâmico, são aprendidas por protocolos como OSPF e BGP (C).
+53|redes|Sub-rede /29|Em 220.42.17.6/29 o bloco vai de .0 a .7, e .7 é o broadcast. O gateway não pode ser o endereço de broadcast (C).
+54|devops|Apache — listagem de diretórios|Options -Indexes desativa a listagem automática de diretórios (B).
+55|redes|ARP|O ARP resolve o endereço IP para o MAC dentro da LAN (D).
+56|seg|SSH — known_hosts|O ~/.ssh/known_hosts guarda as chaves públicas dos servidores já acessados, o que permite detectar mudança de chave (MITM) (A).
+57|SKIP|As tabelas do caderno não foram extraídas.
+58|SKIP|O script do caderno não foi extraído.
+59|dev|HTML — readonly|readonly impede a edição, mas o valor é enviado no formulário (C). disabled não envia o valor.
+60|SKIP|O código HTML do caderno não foi extraído.

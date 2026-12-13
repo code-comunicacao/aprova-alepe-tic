@@ -1,0 +1,24 @@
+# FGV · ALETO 2024 · Analista Legislativo – Suporte de Infraestrutura (gerais comuns: ver aleto24-sis)
+41|redes|Camadas OSI — protocolos|V, F, V (A). O SNMP é de aplicação, não de rede.
+42|redes|802.11 — CSMA/CA|I e II estão corretas (B). A reserva opcional contra terminal oculto usa os quadros RTS/CTS. DIFS e SIFS são intervalos, não quadros.
+43|redes|Sub-rede — broadcast|Máscara /21 (248 no 3º octeto) gera blocos de 8: 216 a 223. O broadcast é 193.32.223.255 (C).
+44|redes|Portas bem conhecidas|21 = FTP, 23 = Telnet, 25 = SMTP, 53 = DNS: 2-4-3-1 (D).
+45|seg|Algoritmos criptográficos|Só III está correta (E). O DES é simétrico e rápido; o RSA usa exponenciação e é o mais lento; o RC4 é simétrico de fluxo.
+46|alg|Hexadecimal → decimal|2001 = 8193, bce4 = 48356, 5641 = 22081, 3412 = 13330, 341 = 833, 45ae = 17838, fe32 = 65074, 65 = 101 (A).
+47|so|Redirecionamento no shell|Todas são falsas (C). 1> /dev/null descarta a saída padrão e mostra os erros; > file 1> file2 redireciona o stdout duas vezes; &> sobrescreve (o acréscimo é &>>).
+48|so|Permissões Linux|Só II está correta (E). a+x só acrescenta execução, e 750 dá r-x ao grupo, não escrita e execução.
+50|redes|IPv6 — abreviação|O “::” só pode aparecer uma vez no endereço. Por isso 2003:0023::0065::0001:0003 é inválido (C).
+51|redes|Cabeamento estruturado — NBR 14565|Armário de telecomunicações (4), sala de equipamentos (1), rede secundária (3), rede primária (2) (E).
+52|redes|Protocolos de e-mail e ARP|SMTP envia, IMAP manipula no servidor, POP3 baixa e apaga, ARP faz IP → MAC: 2-1-4-3 (B).
+53|so|RAID 5|O RAID 5 usa no mínimo 3 discos e sacrifica o espaço de um disco com paridade distribuída (A). (B) é RAID 1, (C) RAID 10, (D) RAID 6, (E) RAID 0.
+54|alg|Binário → hexadecimal|Quatro bits (um nibble) correspondem a exatamente um dígito hexadecimal (E).
+56|so|Ligação simbólica|O link simbólico é um pequeno arquivo que contém o caminho (nome) de outro arquivo (A).
+57|so|PSW|A Program Status Word guarda o modo (núcleo ou usuário), a prioridade e os códigos de condição (E).
+58|so|Cache — LRU|LRU é uma política de substituição de blocos da cache (B).
+59|so|HD — trilhas e cilindros|Trilhas, setores e cilindros são a geometria do disco rígido magnético (A).
+60|so|RAID 3|O RAID 3 tem paridade concentrada em um disco dedicado, em nível de byte (E). O RAID 4 também usa disco dedicado, mas em nível de bloco.
+61|so|POLA — menor autoridade|ACL, listas de capacidades, arquitetura com tags e TCB são mecanismos de proteção. FIFO é política de fila/escalonamento (C).
+62|bd|SQL — SUM, GROUP BY, ORDER BY DESC|Os totais estão em ordem decrescente: sum(Valor) agrupado, ORDER BY total DESC LIMIT 5 (B).
+63|so|systemctl status|“enabled” indica que o serviço sobe na inicialização do sistema (D). O PID principal é 1073 e a porta é 22.
+64|bd|EXISTS e operador %|EXISTS (editora) é verdadeiro. Os livros com edição ímpar são o 5 (1), o 3 e o 4 (default 1): 3 linhas (D).
+65|bd|LEFT JOIN … IS NULL|nome_editora é NOT NULL, então o nulo só surge quando não há editora casada: livros não vinculados a editora (D).

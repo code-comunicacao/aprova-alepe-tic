@@ -1,0 +1,51 @@
+# FCC · ALEAP 2020 · Analista Legislativo – TI: Banco de Dados (1–20 gerais comuns aos cargos de TI da ALEAP)
+1|port|Interpretação — sentido contextual|“Dotações iniciais” e “lisura do processo” são as condições das quais depende haver justiça na distribuição: fatores condicionantes (B), não metas nem causas ocultas.
+2|port|Interpretação — síntese de parágrafo|O 2º parágrafo defende que a equidade nas condições iniciais amplia as escolhas e permite que os talentos se realizem (E). Ele afirma o contrário de (A).
+3|port|Sinonímia contextual|“Envenena os valores da convivência” = “corrompe a qualidade do convívio” (D). As demais trocas alteram o sentido (“licitações”, “discriminação equivalente”, “indisponibilidade”).
+4|port|Redação — clareza e correção|(C) está clara e correta. (A) “tem gente” é coloquial e “o determinam” não concorda; (B) “desempenha” deveria concordar com “as condições”; (D) “houvessem” (haver impessoal) e tempos incoerentes; (E) “devem corresponder sua realização” tem erro de concordância.
+5|port|Flexão e concordância verbal|(A) está correta: “contiverem” é o futuro do subjuntivo de conter. Erros nas demais: “retenham” (não “retenhem”), “requereram” (não “requiseram”), “vier” (não “vir”), “recompuserem” (não “recomporem”).
+6|port|Interpretação|Hobsbawm descreve o século XX como a desconstrução do que o longo século XIX construiu (catástrofes, crises) (C).
+7|port|Relação de causa e efeito|“Caem por terra os sistemas institucionais” (causa) dá lugar à “brutalização/barbárie da política” (efeito) (E).
+8|port|Substituição vocabular|“Previnem” pode ser trocado por “premunem” (acautelam) e “sistemas institucionais” por “instituições estruturadas”, sem prejuízo (D). Erros nas demais: “propiscia” não existe; “em cujo” está mal empregado; “aonde” exige verbo de movimento.
+9|port|Voz passiva e correlação verbal|“Foi-nos legado” é voz passiva analítica, e os tempos se articulam (perfeito/mais-que-perfeito) (A). Correlação errada nas demais: “ficamos... nos deparássemos”, “era de se esperar... venham”, “fossem... estejamos”, “viessem... impedirão”.
+10|port|Coesão — pronomes relativos e oblíquos|“cuja gravidade” (posse, sem artigo), “os solucionamos” (solucionar é transitivo direto) e “suas consequências” (B). “Em cuja”, “lhes solucionamos” e “onde” são incorretos.
+11|rlm|Proporcionalidade|Em 30 dias perde-se 1/3 da capacidade, ou seja, 1/90 por dia. Para chegar a 10%, perdem-se 90% = 0,9 × 90 = 81 dias (A).
+12|rlm|Lógica — contrapositiva|Trapezista → malabarista. “Contorcionista ∧ ~equilibrista → ~malabarista” equivale a “malabarista → ~contorcionista ∨ equilibrista”. Logo, trapezista → “é equilibrista ou não é contorcionista” (C).
+13|rlm|Porcentagem|Tomando os percentuais como de municípios: os rurais (30%) têm metade com agência, então 15% do total são rurais sem agência. Ao todo, 20% não têm agência, logo 20% − 15% = 5% são urbanos sem agência (E).
+14|rlm|Princípio da casa dos pombos|Dá para escolher até 26 pessoas sem vizinhas (posições 1, 3, 5, ..., 51). A 27ª escolhida forçosamente fica ao lado de alguma (B).
+15|legest|Geografia do Amapá|Laranjal do Jari é o município mais extenso do Amapá, e o terceiro em população e em PIB (D).
+16|legest|Geografia do Amapá — porção oeste|O oeste amapaense tem escudo cristalino antigo e planaltos erodidos com nascentes, e é a área menos chuvosa do estado (B).
+17|SKIP|Depende do gráfico do caderno.
+18|legest|História do Amapá|Na II Guerra, com a França ocupada, os EUA construíram uma base aérea no Amapá, gerando tensões com a Guiana Francesa (A).
+19|legest|História do Amapá — regime militar|Pela CF/1967, os territórios eram governados por governador nomeado pelo Presidente da República, após aprovação do Senado (C).
+20|legest|História do Amapá — Império|O deputado Cândido Mendes propôs a Província de Oiapókya, rejeitada pela Assembleia Geral do Império (D).
+21|bd|PostgreSQL — conexões|Segundo a banca, o servidor atende várias conexões simultâneas usando recursos de concorrência do sistema operacional, identificados como multithread (A). Tecnicamente, o PostgreSQL cria um processo por conexão, mas o gabarito é A.
+22|bd|Alta disponibilidade|Alta disponibilidade se obtém com cluster — vários nós com failover (C). BaaS e DRaaS são serviços de backup e de recuperação de desastre.
+23|bd|Triggers|A trigger e o comando que a disparou formam uma mesma transação: se a trigger falha, o comando é desfeito (B). Triggers não “ajudam em consultas”, são criadas com CREATE TRIGGER e só executam no evento associado.
+24|bd|PostgreSQL — VACUUM|O VACUUM [FULL] [VERBOSE] [ANALYZE] [tabela] recupera o espaço de tuplas mortas e atualiza estatísticas (E). REWRITE não existe.
+25|bi|Big Data — veracidade|Dados falsos ou manipulados afetam a veracidade (confiabilidade), dimensão que exige tratamento antes do uso (C).
+26|bi|ETL e ODS|Extrair para a staging area, transformar e consolidar (ODS) e carregar no DW é o processo de ETL (E).
+27|bi|Fato × dimensão|A tabela A tem métricas (quantidade, valor) por data e produto: é fato. A tabela B descreve o produto: é dimensão (B).
+28|bd|Triggers — atualização de estoque|Uma trigger AFTER INSERT em pedidos que dá baixa no estoque resolve no próprio SGBD, de forma automática e eficiente (A).
+29|bd|Redundância controlada|Na redundância controlada, o SGBD conhece as múltiplas cópias e garante sua sincronização (B).
+30|arq|Cliente-servidor — distribuição|No modelo de gerenciamento de dados distribuído, a gerência de dados fica parte no cliente e parte no servidor (D).
+31|bi|Data mining — classificação|Prever a categoria (adimplente × inadimplente) a partir de atributos é classificação (C).
+32|bd|Replicação — vantagem|Replicar aumenta a disponibilidade dos dados (e o desempenho de leitura), ao custo de overhead nas atualizações (D).
+33|bd|SQL Server — publicação de replicação|Durante a criação da publicação, a atividade no banco pode continuar normalmente (B).
+34|bd|Oracle — Redo Log Buffer|O redo log buffer guarda as entradas de redo (mudanças feitas por DML/DDL), que permitem reconstruir as alterações na recuperação (C).
+35|bd|Oracle — LGWR|O LGWR grava o redo log buffer no arquivo de redo, inclusive quando o processo do usuário faz commit da transação (A).
+36|bd|SQL Server — modo de usuário único|A opção de inicialização -m inicia a instância em modo single-user (B).
+37|bd|SQL Server — user connections|Aplicações ODBC precisam de uma conexão para cada atividade (statement) gerenciada pelo aplicativo (D).
+38|bd|PostgreSQL — SELECT FOR UPDATE|SELECT ... FOR UPDATE bloqueia as linhas lidas para alteração posterior (C).
+39|bd|PostgreSQL — pg_dump|Sintaxe de (A): pg_dump --host localhost --port 5432 --username postgres --format tar --file arquivo nome_do_banco. As demais têm opções inexistentes ou incompletas.
+40|bd|PL/SQL — variável de bind|Variáveis de bind/host são referenciadas com dois-pontos: INTO :resultado (E).
+41|bd|PL/SQL — laço FOR|O FOR numérico usa FOR i IN 1..vSal LOOP ... END LOOP, e a concatenação em PL/SQL é feita com o operador de duas barras verticais (não com +) (B).
+42|bd|SQL — subconsulta multicoluna|Comparar o par (salario, idDepartamento) com várias linhas exige IN (subconsulta de múltiplas linhas) (C). O “=” falha se a subconsulta retornar mais de uma linha.
+43|bd|PL/SQL — função|A função precisa de RETURN com a expressão, tratando nulos com NVL (B). ROUNDTO e DECIMAL não são funções do Oracle.
+44|bd|ISNULL × NVL|No T-SQL, ISNULL(valor, substituto); no Oracle, NVL (D). COALESCE existe nos dois.
+45|bd|Oracle — CREATE ROLE|CREATE ROLE gerentes IDENTIFIED BY senha (E). PROFILE é para limites de recursos.
+46|legest|Constituição do Amapá — Tribunal de Contas|Segundo a Constituição amapaense, o TCE edita acórdãos, resoluções e pareceres prévios de cumprimento obrigatório pelas administrações (E).
+47|adm|Atos discricionários × vinculados|No ato discricionário, a lei dá ao administrador margem de escolha, mas dentro de limites legais — não é totalmente livre (B).
+48|adm|Princípios administrativos|I correto (indisponibilidade do interesse público). IV correto (continuidade). II é falso: a supremacia do interesse público não anula direitos fundamentais. III é falso: assistência jurídica gratuita não é segurança jurídica (D).
+49|adm|Controle judicial — revogação|O Judiciário anula atos ilegais de outro Poder, mas não os revoga; só revoga seus próprios atos, quando atua administrativamente (C).
+50|adm|Teoria dos motivos determinantes|O ato se vincula aos motivos declarados: se forem falsos ou inexistentes, o ato é nulo, mesmo que a motivação fosse facultativa (A).

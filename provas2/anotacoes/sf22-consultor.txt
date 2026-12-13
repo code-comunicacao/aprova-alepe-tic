@@ -1,0 +1,88 @@
+# FGV · Senado Federal 2022 · Consultor Legislativo – Comunicações e TI (blocos de Ciência Política, Comunicação Social e língua inglesa omitidos)
+1|port|Discurso político|O discurso de Churchill expressa uma visão do problema, vincula os ouvintes ao ideal (vitória) e cria esperança: (E) é a observação mais adequada.
+2|port|Discurso de renúncia|A carta (Jânio Quadros) faz um apelo sentimental e patriótico, apresentando a renúncia como valorização pessoal (C).
+3|port|Introdução de discurso|O patrono começa por uma frase inesperada e bem-humorada, fugindo do lugar-comum (D).
+5|port|Descrição — finalidade|A descrição da Monalisa tem finalidade estética: mostra as técnicas do pintor e seus efeitos (C).
+6|port|Polissemia × ambiguidade|“Modelos” é polissêmico (pessoas, roupas ou produtos), e “exibição dos novos modelos” é ambíguo (quem exibe ou quem é exibido) (E).
+7|port|Reescrita|“Não o sente e nunca sabe que o é” equivale a “não só não o sente como também nunca sabe que o é” (E). O primeiro “o” retoma a felicidade, e o segundo, “feliz”.
+8|port|Argumentação|Os argumentos (ritmo de vida, música, filmes) apelam à evidência cotidiana e são difíceis de refutar (B).
+9|port|Argumentação — analogia|As comparações entre árvore e liberdade apoiam-se em valores universalmente aceitos, ainda que em linguagem figurada (D).
+10|port|Discurso político — ideologia|O discurso de Martin Luther King aborda questões ideológicas do seu contexto (direitos civis) (A).
+11|rlm|Porcentagem|A recebe 0,42 × 8 = 3,36, e B recebe 0,27 × 8 = 2,16. A nova diferença é 10 + 3,36 − 2,16 = 11,2 pontos (E).
+12|rlm|Semelhança — volume do cone|Até a metade da altura, o volume é (1/2)³ = 1/8 do total, o que leva 1 h. O total leva 8 h, faltando 7 h (D).
+13|rlm|Equações diofantinas|11a + 21b + 31c = 150, com a, b, c ≥ 1, dá a = 7, b = 2, c = 1: 10 peças (C).
+15|SKIP|Depende da figura da malha.
+16|SKIP|O gabarito oficial diverge da negação lógica do condicional.
+17|rlm|Encontro — velocidade|Dora dirigiu 35 min desde casa até o encontro. A volta leva mais 35 min: chegam às 17h10 (C).
+18|SKIP|Língua inglesa (texto ou cartum não extraído).
+19|SKIP|Língua inglesa (texto ou cartum não extraído).
+20|SKIP|Língua inglesa (texto ou cartum não extraído).
+21|SKIP|Língua inglesa (texto ou cartum não extraído).
+22|SKIP|Língua inglesa (texto ou cartum não extraído).
+23|SKIP|Língua inglesa (texto ou cartum não extraído).
+24|SKIP|Língua inglesa (texto ou cartum não extraído).
+25|SKIP|Língua inglesa (texto ou cartum não extraído).
+26|const|Comissões — proporcionalidade|A CF (art. 58, §1º) assegura, tanto quanto possível, a representação proporcional dos partidos e dos blocos parlamentares (C).
+27|const|Iniciativa reservada — vício|Aumento de remuneração de servidores é iniciativa privativa do Presidente (art. 61, §1º, II, a). A sanção não supre o vício (D).
+28|const|Urgência constitucional — códigos|O projeto do Presidente começa na Câmara, e os prazos da urgência (art. 64, §4º) não se aplicam a projetos de código (B).
+29|const|Emenda × revisão|Só III está correta (C). A revisão foi feita uma única vez (art. 3º do ADCT), por maioria absoluta em sessão unicameral, um quórum menor.
+30|const|TCU — julgamento de contas de gestão|O TCU julga as contas dos administradores e pode aplicar multa e imputar débito (art. 71, II e VIII) (C).
+31|SKIP|Especialidade fora de TIC (Ciência Política e Políticas Públicas).
+32|SKIP|Especialidade fora de TIC (Ciência Política e Políticas Públicas).
+33|SKIP|Especialidade fora de TIC (Ciência Política e Políticas Públicas).
+34|SKIP|Especialidade fora de TIC (Ciência Política e Políticas Públicas).
+35|SKIP|Especialidade fora de TIC (Ciência Política e Políticas Públicas).
+36|SKIP|Especialidade fora de TIC (Ciência Política e Políticas Públicas).
+37|SKIP|Especialidade fora de TIC (Ciência Política e Políticas Públicas).
+38|SKIP|Especialidade fora de TIC (Ciência Política e Políticas Públicas).
+39|SKIP|Especialidade fora de TIC (Ciência Política e Políticas Públicas).
+40|SKIP|Especialidade fora de TIC (Ciência Política e Políticas Públicas).
+41|SKIP|Especialidade fora de TIC (Ciência Política e Políticas Públicas).
+42|SKIP|Especialidade fora de TIC (Ciência Política e Políticas Públicas).
+43|SKIP|Especialidade fora de TIC (Ciência Política e Políticas Públicas).
+44|SKIP|Especialidade fora de TIC (Ciência Política e Políticas Públicas).
+45|lgpd|LAI — transparência ativa|Os órgãos devem divulgar as informações de interesse coletivo independentemente de requerimento, obrigatoriamente na internet (art. 8º, §2º) (E).
+46|adm|Lei 8.112 — afastamento para pós-graduação|No interesse da Administração, o servidor pode afastar-se com remuneração para mestrado ou doutorado no país (art. 96-A) (A).
+47|adm|Lei 9.784 — delegação vedada|É vedado delegar a edição de atos de caráter normativo (art. 13, I) (D).
+48|adm|Lei 14.133 — dispensa|Peças do fornecedor original durante a garantia técnica: dispensa (art. 75, IV, a) (B).
+49|adm|Responsabilidade civil do Estado|O Senado não tem personalidade jurídica, por isso a ação é contra a União (responsabilidade objetiva), com regresso contra a servidora por dolo ou culpa (D).
+50|adm|Improbidade — art. 11|Pela Lei 14.230/2021, o art. 11 (princípios) prevê multa e proibição de contratar, mas não a perda da função nem a suspensão de direitos políticos (D).
+51|adm|MROSC — termo de colaboração|Quando as finalidades são propostas pela administração, com transferência de recursos, o instrumento é o termo de colaboração (Lei 13.019) (C). O termo de fomento é para propostas da OSC.
+52|lgpd|LGPD — empresa pública executando política pública|Quando operacionaliza políticas públicas, a empresa pública tem o tratamento dado ao Poder Público (art. 24, parágrafo único) (A).
+53|const|Estado de sítio|A instabilidade com participação de estruturas estatais não se enquadra nas hipóteses do art. 137 (comoção grave ou guerra) (D).
+54|const|Promoção de juízes|A matéria é do Estatuto da Magistratura (LC federal, art. 93), o que gera vício formal. O sorteio viola os critérios constitucionais, o que gera vício material (B).
+55|const|Extinção de cargos por decreto|O decreto autônomo só extingue cargos vagos (art. 84, VI, b), e a competência é delegável a Ministros (parágrafo único) (C).
+56|const|TCU — registro de aposentadoria|O TCU nega registro ao ato ilegal (art. 71, III), e o órgão de origem adota as providências (E). Antes de 5 anos não há contraditório obrigatório (SV 3).
+57|const|Acúmulo — vereador e cargo efetivo|Com compatibilidade de horários, acumula e recebe ambos, e o teto é aplicado a cada vínculo isoladamente (STF, Temas 377 e 384) (A).
+58|const|Perda de nacionalidade|A naturalização voluntária, sem imposição da lei estrangeira, gera perda da nacionalidade brasileira (art. 12, §4º, II), o que permite a extradição (C).
+59|const|ADPF contra lei municipal anterior a 1988|A lei pré-constitucional municipal é impugnável por ADPF no STF, e o partido com representação no Congresso é legitimado (B).
+60|const|Intervenção — ensino|Na intervenção da União nos Estados por violação de princípio sensível (art. 34, VII, e), é provocada (representação do PGR). Na do Estado no Município (art. 35, III), é espontânea (A).
+71|SKIP|Especialidade fora de TIC (políticas de comunicação e audiovisual).
+72|SKIP|Especialidade fora de TIC (políticas de comunicação e audiovisual).
+73|SKIP|Especialidade fora de TIC (políticas de comunicação e audiovisual).
+74|SKIP|Especialidade fora de TIC (políticas de comunicação e audiovisual).
+75|SKIP|Especialidade fora de TIC (políticas de comunicação e audiovisual).
+76|SKIP|Especialidade fora de TIC (políticas de comunicação e audiovisual).
+77|SKIP|Especialidade fora de TIC (políticas de comunicação e audiovisual).
+78|SKIP|Especialidade fora de TIC (políticas de comunicação e audiovisual).
+80|redes|5G × 4G|O 5G busca baixa latência, e não alta (B). As demais (taxa, densidade, eficiência espectral e energética) são avanços.
+81|SKIP|Especialidade fora de TIC (comunicação, audiovisual, contábil ou eleitoral).
+82|SKIP|Especialidade fora de TIC (comunicação, audiovisual, contábil ou eleitoral).
+83|SKIP|Especialidade fora de TIC (comunicação, audiovisual, contábil ou eleitoral).
+84|SKIP|Especialidade fora de TIC (comunicação, audiovisual, contábil ou eleitoral).
+85|SKIP|Especialidade fora de TIC (comunicação, audiovisual, contábil ou eleitoral).
+86|lgpd|ANPD — planejamento estratégico|A visão da ANPD é ser órgão de referência nacional e internacional em proteção de dados (E).
+87|lgpd|CNPD — composição|Depois do Executivo (5), as maiores representações são as das confederações sindicais, da sociedade civil e das ICTs (3 cada) (D).
+88|lgpd|História da internet no Brasil|Só I está correta (A): a operação comercial começou em 1995, e o CGI.br foi criado no mesmo ano.
+89|lgpd|Domínios .br|.com.br destina-se preferencialmente a atividades comerciais, de pessoa física ou jurídica (D).
+90|lgpd|CGI.br|Só II está correta (B). São 21 membros (não 25), a maioria não é de governo, e não há pró-labore.
+91|lgpd|Marco Civil — Poder Público|O art. 24 manda a União, os Estados, o DF e os Municípios preferirem tecnologias e padrões abertos e livres e publicarem dados abertos (C).
+92|lgpd|Decálogo do CGI.br|Um dos princípios é a padronização e a interoperabilidade com padrões abertos (C).
+93|SKIP|Especialidade fora de TIC (comunicação, audiovisual, contábil ou eleitoral).
+94|SKIP|Especialidade fora de TIC (comunicação, audiovisual, contábil ou eleitoral).
+95|SKIP|Especialidade fora de TIC (comunicação, audiovisual, contábil ou eleitoral).
+96|const|Publicidade institucional — impessoalidade|Só o segundo ato é compatível. Símbolos que remetem ao apelido do prefeito violam a impessoalidade (art. 37, §1º) (C).
+97|SKIP|Especialidade fora de TIC (comunicação, audiovisual, contábil ou eleitoral).
+98|lgpd|Direito autoral — registro|A proteção autoral independe de registro (Lei 9.610, art. 18) (A).
+99|SKIP|Especialidade fora de TIC (comunicação, audiovisual, contábil ou eleitoral).
+100|lgpd|Assinatura eletrônica — Lei 14.063/2020|Só João está certo (E): a assinatura qualificada (ICP-Brasil) é aceita em qualquer interação com o ente público. As assinaturas simples e avançada não exigem ICP-Brasil.

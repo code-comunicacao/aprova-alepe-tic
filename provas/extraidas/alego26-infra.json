@@ -1,0 +1,1061 @@
+{
+ "meta": {
+  "orgao": "ALEGO",
+  "ano": 2026,
+  "banca": "FGV",
+  "cargo": "Analista Legislativo – Analista de Infraestrutura"
+ },
+ "textos": {},
+ "questoes": [
+  {
+   "num": 1,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Leia com atenção o seguinte texto, retirado do Livro dos Erros, organizado por Mário Goulart: “Conta a jornalista Virginie Leite que Gilberto Chateaubriand comprou um quadro de Di Cavalcanti ainda fresco e o deixou secando no atelier do pintor. Quando foi buscar a obra no dia seguinte, Di tinha vendido. Chateaubriand escolheu então outro quadro”, Mulheres de Pescadores, que recebia as últimas pinceladas. Mas, dessa vez, precaveu-se: - Esse vai secar lá em casa.” Assinale a afirmativa correta obre os nomes próprios empregados nesse pequeno texto.",
+   "enun_raw": "Leia com atenção o seguinte texto, retirado do Livro dos Erros,\norganizado por Mário Goulart:\n“Conta a jornalista Virginie Leite que Gilberto Chateaubriand\ncomprou um quadro de Di Cavalcanti ainda fresco e o deixou\nsecando no atelier do pintor. Quando foi buscar a obra no dia\nseguinte, Di tinha vendido. Chateaubriand escolheu então outro\nquadro”, Mulheres de Pescadores, que recebia as últimas\npinceladas. Mas, dessa vez, precaveu-se: - Esse vai secar lá em\ncasa.”\nAssinale a afirmativa correta obre os nomes próprios empregados\nnesse pequeno texto.",
+   "alts": [
+    "Virginie Leite é identificada por sua profissão, jornalista, para dar mais credibilidade ao narrado.",
+    "Gilberto Chateaubriand não recebe inicialmente qualquer identificação, pois sua identidade é revelada na continuidade do texto.",
+    "A primeira menção do nome do pintor é feita da forma pela qual o artista é mais conhecido.",
+    "A segunda menção do nome do pintor foi reduzida a “Di”, forma inadequada em função da formalidade do texto.",
+    "Na segunda menção do nome do comprador, foi empregada a forma Chateaubriand, forma adequada, já que nomes de homens são sempre abreviados pelo sobrenome."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 2,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Observe este segmento: “Conta a jornalista Virginie Leite que Gilberto Chateaubriand comprou um quadro de Di Cavalcanti ainda fresco e o deixou secando no atelier do pintor.” Nesse trecho, aparece um galicismo, ou seja, uma palavra de origem francesa presente na língua portuguesa: atelier. Entre as frases abaixo, aquela que mostra um galicismo com seu equivalente em língua portuguesa, corretamente indicado, é:",
+   "enun_raw": "Observe este segmento:\n“Conta a jornalista Virginie Leite que Gilberto Chateaubriand\ncomprou um quadro de Di Cavalcanti ainda fresco e o deixou\nsecando no atelier do pintor.”\nNesse trecho, aparece um galicismo, ou seja, uma palavra de\norigem francesa presente na língua portuguesa: atelier.\nEntre as frases abaixo, aquela que mostra um galicismo com seu\nequivalente em língua portuguesa, corretamente indicado, é:",
+   "alts": [
+    "O cinema apresentava naquela semana a avant-première do filme mais moderno de Walt Disney. / primeira versão.",
+    "Como exigia a moda da época, o cavalheiro trazia em seus braços um bouquet de flores. / a caixa.",
+    "O cliente do restaurante sempre solicitava que retirassem do arroz o champignon. / a pimenta.",
+    "Os funcionários eram obrigados a usar crachat colocado em volta do pescoço. / cartaz.",
+    "Os restaurantes são obrigados a deixar um menu na porta de entrada para consulta dos clientes. / cardápio."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 3,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "A coesão é uma das marcas da textualidade e pode ser construída por meio de diferentes processos. Em todas as opções abaixo, há um termo sublinhado que é referido na continuidade do texto. A opção, em que o processo de coesão está corretamente identificado, é:",
+   "enun_raw": "A coesão é uma das marcas da textualidade e pode ser construída\npor meio de diferentes processos.\nEm todas as opções abaixo, há um termo sublinhado que é referido\nna continuidade do texto. A opção, em que o processo de coesão\nestá corretamente identificado, é:",
+   "alts": [
+    "“Conta a jornalista Virginie Leite que Gilberto Chateaubriand comprou um quadro de Di Cavalcanti ainda fresco e o deixou secando no atelier do pintor.” / substituição por um pronome demonstrativo.",
+    "“Conta a jornalista Virginie Leite que Gilberto Chateaubriand comprou um quadro de Di Cavalcanti ainda fresco e o deixou secando no atelier do pintor.” / substituição por um termo sinônimo.",
+    "“Quando foi buscar a obra no dia seguinte, Di tinha vendido.” / omissão por elipse.",
+    "“Chateaubriand escolheu então outro quadro, Mulheres de Pescadores, que recebia as últimas pinceladas.” / substituição por pronome indefinido.",
+    "“Chateaubriand escolheu então outro quadro, Mulheres de Pescadores. Mas dessa vez, precaveu-se: - Esse vai secar lá em casa.” / substituição por advérbio."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 4,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "O verbo agradecer é geralmente empregado com objeto direto de coisa e objeto indireto de pessoa. Assinale a frase abaixo em que esse verbo mostra uma regência diferente dessa.",
+   "enun_raw": "O verbo agradecer é geralmente empregado com objeto direto de\ncoisa e objeto indireto de pessoa.\nAssinale a frase abaixo em que esse verbo mostra uma regência\ndiferente dessa.",
+   "alts": [
+    "As pessoas agradeciam-lhe a simpatia e o obséquio.",
+    "Quando chegaram, os demais convidados agradeceram-lhes os elogios.",
+    "Ouvimos missa na catedral; ao levantar a Deus, agradecia a vida e a saúde de meu filho.",
+    "Os candidatos eleitos agradeceram aos eleitores todos os votos recebidos.",
+    "Os feirantes agradeceram os fregueses por todas as compras feitas."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 5,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "A frase abaixo, retirada de obras machadianas, com maior número de adjetivos é:",
+   "enun_raw": "A frase abaixo, retirada de obras machadianas, com maior número\nde adjetivos é:",
+   "alts": [
+    "“Carlos Maria achava os homens declamadores, grosseiros, cansativos, pesados, frívolos, chulos, triviais.” (Quincas Borba)",
+    "“Duas tristes luzes alumiavam aquela pequena sala.” (Helena)",
+    "“As roupas eram rafadas; o chapéu velho que lhe cobria a cabeça tinha já uma cor inverossímil.” (Helena)",
+    "“Luís Garcia tinha o costume de guar tudo, cartas, exemplares de jornais em que havia alguma coisa de interesse, apontamentos, simples cópias.” (Iaiá Garcia)",
+    "Quincas Borba mal podia encobrir a satisfação do triunfo. Tinha uma asa de frango no prato e trincava-a com filosófica serenidade.” (Memórias Póstumas de Brás Cubas)"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 6,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "A frase abaixo, retirada do romance O Coruja, de Aluísio Azevedo, que mostra uma troca indevida entre acidente e incidente, é:",
+   "enun_raw": "A frase abaixo, retirada do romance O Coruja, de Aluísio Azevedo,\nque mostra uma troca indevida entre acidente e incidente, é:",
+   "alts": [
+    "“Não procuravam as suas relações, nem ele as de ninguém, e, apesar das vaias e das repetidas pilhérias dos colegas, teria passado tranquilamente os primeiros dias da sua nova existência, se um incidente desagradável não o viesse perturbar.”",
+    "“Amavam-se brutalmente, e ambos sabiam disso. Esse amor irracional e empírico carregara-se muito mais, de parte a parte, com o trágico incidente da viagem, em que ele fora vítima.”",
+    "“Chegaram sem o menor incidente ao destino que levaram.”",
+    "“Coruja resignou-se, sem um gesto de contrariedade e não falou a ninguém sobre esse incidente, nem mesmo ao amigo.”",
+    "“E às quatro da tarde, sem nenhum outro incidente desagradável, voltavam à fazenda, trazendo consigo o tal Hipólito, que parecia embirrar com o Coruja ainda mais do que a própria noiva.”"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 7,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Dentre as frases a seguir, retiradas do romance O Coruja, de Aluísio Azevedo, assinale aquela em que o acento grave indicativo da crase foi corretamente usado.",
+   "enun_raw": "Dentre as frases a seguir, retiradas do romance O Coruja, de Aluísio\nAzevedo, assinale aquela em que o acento grave indicativo da\ncrase foi corretamente usado.",
+   "alts": [
+    "“... mas caiu logo em si, lembrando-se de que já se fazia tarde e naquele dia, distraído com a morte do amigo, descuidara-se da gente que tinha à sua conta.”",
+    "“Nunca fazia à ninguém interrogação de espécie alguma, e, certo dia perguntando-lhe o padre se ele o estimava, o menino sacudiu com a cabeça, negativamente.”",
+    "“Mas, no íntimo, abominava o pupilo; mil vezes preferia não o ter à seu lado; suportava-o, sabia Deus como! como quem suporta uma obrigação inevitável e aborrecida.”",
+    "“E cada vez detestava mais o pequeno; afinal era já um ódio violento, uma antipatia especial, que se manifestava à todo o instante...”",
+    "“- Ora, que mono fora ele descobrir!... dizia de si para si, à contemplar o rapaz por cima dos óculos.”"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 8,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Entre as palavras sublinhadas nas frases abaixo, aquela em que o U (em QUE ou QUI) deve ser pronunciado, é:",
+   "enun_raw": "Entre as palavras sublinhadas nas frases abaixo, aquela em que o\nU (em QUE ou QUI) deve ser pronunciado, é:",
+   "alts": [
+    "Ser ou não ser: eis a questão. (Shakespeare)",
+    "Quem abre o coração à ambição, fecha-o à tranquilidade. (provérbio chinês)",
+    "Cada ideologia tem a inquisição que merece. (Millôr Fernandes)",
+    "Antes dele, outros quatro chefes de polícia saíram da instituição, responsável por um inquérito interno sobre o caso que começou em 2007 com a denúncia de uma vítima, mas que foi arquivado sem chegar a nenhuma conclusão. (FSP- 26/06/2009)",
+    "Descubra a Europa sobre trilhos Segóvia exibe aqueduto romano bem conservado Biarritz combina surfe, glamour e bons restaurantes. (FSP-18/10/2012)"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 9,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Entre as palavras sublinhadas nas frases abaixo, propositalmente grafadas sem acentos, aquela que deve ser pronunciada como paroxítona, é:",
+   "enun_raw": "Entre as palavras sublinhadas nas frases abaixo, propositalmente\ngrafadas sem acentos, aquela que deve ser pronunciada como\nparoxítona, é:",
+   "alts": [
+    "A história do viúvo pudico, que se apaixona por uma prostituta com vocação para amante e, graças às armações do irmão invejoso, acaba traído pelo filho e pela amada, traz as marcas inconfundíveis do autor, que a definia como \"uma obsessão em três atos\". (FSP-01/11/2012)",
+    "O valor do pagamento de benefícios da Previdência Social superou a arrecadação em julho e provocou um deficit de R$ 3,09 bilhões. (FSP-19/08/2009)",
+    "Uma fábrica chinesa de iPhones, da Apple, informou que suspendeu o trabalho de funcionários, após um empregado ter cometido suicídio, aparentemente sob ameaça quando um prototipo foi perdido. (FSP-22/07/2009)",
+    "Qualquer violeta ou crisantemo de supermercado já ajuda. (FSP-26/07/2011)",
+    "Nesse interim, Colting vê seu livro ser traduzido para o húngaro e para o coreano --línguas em que jamais sonhara publicar. (FSP-11/12/2010)"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 10,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Assinale o segmento textual a seguir que é classificado como de tipo textual publicitário.",
+   "enun_raw": "Assinale o segmento textual a seguir que é classificado como de\ntipo textual publicitário.",
+   "alts": [
+    "As mulheres sofrem de ansiedade com mais frequência do que os homens: Especialistas revelam o porquê.",
+    "Enem em Sergipe: mais de 78 mil candidatos devem fazer provas de matemática e ciências da natureza.",
+    "Fundada em homenagem a Gregório Thaumaturgo de Azevedo, figura histórica da anexação do Acre ao Brasil, a cidade de Marechal Thaumaturgo é um retrato singular do Brasil profundo.",
+    "Estudo do Observatório Nacional da Violência contra Educadores traça cenário de desvalorização e violência enfrentados por docentes em instituições públicas e privadas no país.",
+    "O benefício que motiva, retém e alimenta resultados. Com Ticket Restaurante, sua empresa cuida de quem faz acontecer com menos custo e mais valor percebido."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 11,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Na pronúncia descuidada, muitas palavras são proferidas com eliminação ou troca de fonemas; em todas as opções abaixo, há palavras sublinhadas que mostram esse problema. A única opção em que a palavra sublinhada mostra forma correta, é:",
+   "enun_raw": "Na pronúncia descuidada, muitas palavras são proferidas com\neliminação ou troca de fonemas; em todas as opções abaixo, há\npalavras sublinhadas que mostram esse problema.\nA única opção em que a palavra sublinhada mostra forma correta,\né:",
+   "alts": [
+    "Para enterter as crianças durante o recesso escolar -determinado pela Secretaria de Estado da Saúde em função da gripe A--, os apresentadores do \"Cambalhota\" também dão dicas de brincadeiras e atividades que podem ser realizadas dentro de casa. (FSP-05/08/2009)",
+    "Bistrô crepe de Paris Aqui, a raclette (prato com queijo suíço homônimo derretido) é acompanhada por batatas, tauba de frios, pães caseiros e molhos (R$ 58, por pessoa). (FSP- 17/07/2009)",
+    "O supérfluo dos ricos é propiedade dos pobres. (Santo Agostinho)",
+    "Outras 251 pessoas morreram ao atravessar regularmente a fronteira, principalmente por enfarte, disseram os pesquisadores. (FSP-12/08/2009)",
+    "Uma conduta irrepreensível consiste em manter cada um a sua dignidade sem perjudicar a liberdade alheia. (Voltaire)"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 12,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Assinale o segmento textual abaixo que é classificado como de modo injuntivo.",
+   "enun_raw": "Assinale o segmento textual abaixo que é classificado como de\nmodo injuntivo.",
+   "alts": [
+    "O Instituto Nacional de Meteorologia (Inmet) emitiu, neste domingo (16), um alerta de tempestade severa para municípios de quatro estados brasileiros — Rio Grande do Sul, Santa Catarina, Paraná e Mato Grosso do Sul.",
+    "Para os idosos, o conforto e a segurança são aspectos cruciais na escolha de um carro. O Fiat 500e, por exemplo, é um carro compacto que facilita manobras e estacionamento, equipado com sensores de estacionamento 360º para maior segurança ao dirigir.",
+    "A dinâmica do relacionamento pode ser complexa, mas o que dizemos e como falamos pode ter um grande impacto em como o nosso parceiro se sente.",
+    "André declarou: “Ganhei mais músculos nesse último mês do que nos últimos 3 anos de academia. Incrível! Queria ter descoberto isso antes.”",
+    "Sentir-se cansado após um dia longo ou depois de atividades físicas intensas é comum e geralmente normal"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 13,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Entre as palavras destacadas nas frases a seguir, aquela em que, na forma plural, a pronúncia é feita com O aberto (ó) é:",
+   "enun_raw": "Entre as palavras destacadas nas frases a seguir, aquela em que,\nna forma plural, a pronúncia é feita com O aberto (ó) é:",
+   "alts": [
+    "O aeroporto mais prejudicado é o de Heathrow, onde centenas de pessoas passaram a noite no terminal. (FSP-21/12/2010)",
+    "Segundo Yigit, o produto não tem o objetivo de ser um mero adorno decorativo: também tem a pretensão de dialogar com o conjunto arquitetônico do espaço. (FSP-05/07/2012)",
+    "Considero como uma das felicidades da minha vida não escrever nos jornais; isto faz mal ao meu bolso, mas faz bem à minha consciência. (Gustave Flaubert)",
+    "O planeta, porém, está longe demais para que astrônomos consigam enxergar seu contorno diretamente. (FSP- 15/09/2011)",
+    "O clássico é também um esboço para 2013, ano em que as duas equipes podem polarizar a rivalidade estadual. (FSP- 02/12/2012)"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 14,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Nas opções abaixo há termos destacados que são referidos de forma diferente na continuidade do texto; a opção em que essa segunda referência é feita por uma intensificação do termo anterior, é:",
+   "enun_raw": "Nas opções abaixo há termos destacados que são referidos de\nforma diferente na continuidade do texto; a opção em que essa\nsegunda referência é feita por uma intensificação do termo\nanterior, é:",
+   "alts": [
+    "O mesmo dever que prende o servo ao soberano, liga, ao tutor, o cachorro.",
+    "Enquanto alguns já estão na terceira onda, outros ainda não saíram da primeira marola.",
+    "Muitas pessoas têm vontade de morar no interior enquanto outros mostram ânsia em morar na cidade.",
+    "Há bons casamentos, porém não há compromissos deliciosos.",
+    "É ruim dois cônjuges se aborrecerem mutuamente; porém é muito pior somente um dos parceiros aborrecer o outro."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 15,
+   "disciplina": "Raciocínio Lógico",
+   "enunciado": "Considere verdadeiras as afirmações: • Todos os sapos são verdes. • Nenhum animal verde vive na água. É correto concluir que",
+   "enun_raw": "Considere verdadeiras as afirmações:\n• Todos os sapos são verdes.\n• Nenhum animal verde vive na água.\nÉ correto concluir que",
+   "alts": [
+    "alguns sapos vivem na água.",
+    "nenhum sapo vive na água.",
+    "nem todo sapo é verde.",
+    "todos os animais verdes são sapos.",
+    "todos os animais que não vivem na água não são verdes."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 16,
+   "disciplina": "Raciocínio Lógico",
+   "enunciado": "Sejam 𝑝 e 𝑞 duas proposições. Considere a sentença 𝑆 dada por: (𝑝 → 𝑞) ↔ (~𝑝 ∨ 𝑞) e a tabela verdade abaixo. 𝑝 𝑞 𝑆 V V V F F V F F Construindo a tabela verdade acima, os valores lógicos da sentença 𝑆 (de cima para baixo) são:",
+   "enun_raw": "Sejam 𝑝 e 𝑞 duas proposições. Considere a sentença 𝑆 dada por:\n(𝑝 → 𝑞) ↔ (~𝑝 ∨ 𝑞) e a tabela verdade abaixo.\n𝑝 𝑞 𝑆\nV V\nV F\nF V\nF F\nConstruindo a tabela verdade acima, os valores lógicos da\nsentença 𝑆 (de cima para baixo) são:",
+   "alts": [
+    "V – V – V – V.",
+    "V – F – V – V.",
+    "V – V – V – F.",
+    "V – F – F – V.",
+    "V – F – V – F."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 17,
+   "disciplina": "Raciocínio Lógico",
+   "enunciado": "Cinco bolinhas iguais estão em uma caixa e cada uma delas contém uma letra diferente da sigla ALEGO. Retirando ao acaso duas bolinhas da caixa em sequência e sem reposição, a probabilidade de que uma bolinha contenha uma vogal e a outra uma consoante é",
+   "enun_raw": "Cinco bolinhas iguais estão em uma caixa e cada uma delas contém\numa letra diferente da sigla ALEGO.\nRetirando ao acaso duas bolinhas da caixa em sequência e sem\nreposição, a probabilidade de que uma bolinha contenha uma\nvogal e a outra uma consoante é",
+   "alts": [
+    "1/2.",
+    "2/3.",
+    "3/4.",
+    "2/5.",
+    "3/5."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 18,
+   "disciplina": "Raciocínio Lógico",
+   "enunciado": "Na faixa quadriculada abaixo, as linhas verticais estão numeradas da esquerda para a direita e o lado de cada quadradinho mede 1 unidade. Um objeto iniciou seu movimento no ponto A e andou sobre as linhas mais escuras do desenho mantendo o padrão visível na figura. Após percorrer 2026 unidades o objeto estará na linha vertical de número",
+   "enun_raw": "Na faixa quadriculada abaixo, as linhas verticais estão numeradas\nda esquerda para a direita e o lado de cada quadradinho mede 1\nunidade.\nUm objeto iniciou seu movimento no ponto A e andou sobre as\nlinhas mais escuras do desenho mantendo o padrão visível na\nfigura.\nApós percorrer 2026 unidades o objeto estará na linha vertical de\nnúmero",
+   "alts": [
+    "867.",
+    "868.",
+    "869.",
+    "870.",
+    "871."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 19,
+   "disciplina": "Raciocínio Lógico",
+   "enunciado": "Considere a afirmação: ”se tenho febre então não vou trabalhar”. A negação dessa afirmação é:",
+   "enun_raw": "Considere a afirmação:\n”se tenho febre então não vou trabalhar”.\nA negação dessa afirmação é:",
+   "alts": [
+    "se não tenho febre então vou trabalhar.",
+    "tenho febre e vou trabalhar.",
+    "não tenho febre e não vou trabalhar.",
+    "não tenho febre ou não vou trabalhar.",
+    "tenho febre ou vou trabalhar."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 20,
+   "disciplina": "Raciocínio Lógico",
+   "enunciado": "Considere todas as sequências de 5 letras diferentes utilizando as letras da sigla A L E G O. Essas sequências são escritas em ordem alfabética. Nessa ordenação, a sequência G E L O A ocupa a posição de número",
+   "enun_raw": "Considere todas as sequências de 5 letras diferentes utilizando as\nletras da sigla A L E G O. Essas sequências são escritas em ordem\nalfabética.\nNessa ordenação, a sequência G E L O A ocupa a posição de\nnúmero",
+   "alts": [
+    "55.",
+    "56.",
+    "57.",
+    "58.",
+    "59."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 21,
+   "disciplina": "Realidade Étnica, Social, Histórica,",
+   "enunciado": "O período de maior intensidade do Ciclo do Ouro em Goiás ocorreu entre os séculos XVIII e XIX, quando a região se tornou um importante centro de mineração no Brasil colonial. A descoberta de grandes depósitos de ouro atraiu trabalhadores, comerciantes e aventureiros, estimulando o crescimento de assentamentos na região. Assinale a opção que apresenta corretamente os impactos da mineração na ocupação de Goiás durante o auge do ciclo do ouro.",
+   "enun_raw": "O período de maior intensidade do Ciclo do Ouro em Goiás ocorreu\nentre os séculos XVIII e XIX, quando a região se tornou um\nimportante centro de mineração no Brasil colonial. A descoberta\nde grandes depósitos de ouro atraiu trabalhadores, comerciantes\ne aventureiros, estimulando o crescimento de assentamentos na\nregião.\nAssinale a opção que apresenta corretamente os impactos da\nmineração na ocupação de Goiás durante o auge do ciclo do ouro.",
+   "alts": [
+    "A técnica de perfuração permitiu uma exploração intensa e prolongada das lavras, o que evitou seu esgotamento e favoreceu o assentamento de uma população permanente.",
+    "O uso predominante da mão de obra indígena, valorizada por suas habilidades específicas na mineração, contribuiu para o crescimento da população nativa na região.",
+    "A extração do ouro de aluvião exigiu a presença de especialistas e tecnologia avançada na região, o que deu origem a um polo industrial local.",
+    "O uso do mercúrio na mineração facilitou a extração do ouro, o que tornou a atividade mais produtiva e atraiu trabalhadores, resultando no surgimento de vilas e arraiais.",
+    "A mineração de morro tornou a agropecuária a principal atividade econômica da região, voltada à criação de animais de tração, o que resultou no assentamento da população."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 22,
+   "disciplina": "Realidade Étnica, Social, Histórica,",
+   "enunciado": "Leia o trecho a seguir. O bandeirismo no período colonial deu origem a democracia brasileira, graças a mobilidade externa que conseguiu uma geografia antitotalitária; hierarquização do negro e do índio, que foram deslocados do comunismo tribal para a área social em que operavam os bandeirantes; absorção de grupos étnicos através da assimilação de seus elementos; desfeudalização dos engenhos. O objetivo era incrementar o povoamento. O “Projeto Rondon”, hoje em pleno desenvolvimento, completa o bandeirismo. Portanto, o bandeirismo como foi praticado pelos paulistas durante três séculos pertence, naturalmente, a História. Até hoje existe uma “personalidade bandeirante” na sociedade brasileira. Quando se fala em “Estado bandeirante”, já se sabe qual é; “povo bandeirante”, também. Mas “bandeirar”, hoje em dia, é imposição do Brasil inteiro, que atende ao seu “imperialismo interno” e depende, muito ainda, da aventura criadora tradicional do período colonial. Adaptado de: RICARDO, Cassiano. Marcha para Oeste. São Paulo: Universidade de São Paulo, 4 edição, 1970, pp. xxxi – xxxix. O trecho, de Cassiano Ricardo, ideólogo do Estado Novo e publicado em 1940, serviu de base para a política de “Marcha para o Oeste” do governo Vargas. Com base na sua leitura, é correto afirmar que a imagem do bandeirismo do período colonial brasileiro foi usada pelo governo Vargas como símbolo de",
+   "enun_raw": "Leia o trecho a seguir.\nO bandeirismo no período colonial deu origem a democracia\nbrasileira, graças a mobilidade externa que conseguiu uma\ngeografia antitotalitária; hierarquização do negro e do índio, que\nforam deslocados do comunismo tribal para a área social em que\noperavam os bandeirantes; absorção de grupos étnicos através da\nassimilação de seus elementos; desfeudalização dos engenhos. O\nobjetivo era incrementar o povoamento. O “Projeto Rondon”, hoje\nem pleno desenvolvimento, completa o bandeirismo. Portanto, o\nbandeirismo como foi praticado pelos paulistas durante três\nséculos pertence, naturalmente, a História. Até hoje existe uma\n“personalidade bandeirante” na sociedade brasileira. Quando se\nfala em “Estado bandeirante”, já se sabe qual é; “povo\nbandeirante”, também. Mas “bandeirar”, hoje em dia, é imposição\ndo Brasil inteiro, que atende ao seu “imperialismo interno” e\ndepende, muito ainda, da aventura criadora tradicional do período\ncolonial.\nAdaptado de: RICARDO, Cassiano. Marcha para Oeste. São Paulo:\nUniversidade de São Paulo, 4 edição, 1970, pp. xxxi – xxxix.\nO trecho, de Cassiano Ricardo, ideólogo do Estado Novo e\npublicado em 1940, serviu de base para a política de “Marcha para\no Oeste” do governo Vargas.\nCom base na sua leitura, é correto afirmar que a imagem do\nbandeirismo do período colonial brasileiro foi usada pelo governo\nVargas como símbolo de",
+   "alts": [
+    "decadência, ao destacar o período colonial como atrasado, em consonância com o projeto modernizador e de desenvolvimento do Estado Novo para a superação desse passado.",
+    "expansão territorial, ao destacar a ampliação do espaço geográfico e a ocupação do interior do país, em consonância com os projetos do Estado Novo de integração do território nacional.",
+    "heroísmo, ao destacar o extermínio dos povos nativos pelos bandeirantes como elemento positivo, em consonância com o projeto do Estado Novo de conquista e integração das populações indígenas ao Estado brasileiro.",
+    "mobilidade social, ao destacar a participação igualitária dos grupos sociais na sociedade brasileira, em consonância com o ideal de democracia racial defendido pelo Estado Novo.",
+    "valentia, ao destacar a atuação dos bandeirantes europeus na ocupação do território nacional, em consonância com a busca do Estado Novo por modelos estrangeiros para a construção da identidade nacional."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 23,
+   "disciplina": "Realidade Étnica, Social, Histórica,",
+   "enunciado": "O Cerrado em Goiás, um dos biomas mais ricos em biodiversidade do Brasil, vem sofrendo intensa devastação nos últimos anos, com grande parte de sua vegetação nativa sendo destruída, o que ameaça diversas espécies de fauna e flora e compromete a qualidade da água e do solo. As opções a seguir descrevem corretamente fatores que explicam a devastação do cerrado goiano, à exceção de uma. Assinale-a.",
+   "enun_raw": "O Cerrado em Goiás, um dos biomas mais ricos em biodiversidade\ndo Brasil, vem sofrendo intensa devastação nos últimos anos, com\ngrande parte de sua vegetação nativa sendo destruída, o que\nameaça diversas espécies de fauna e flora e compromete a\nqualidade da água e do solo.\nAs opções a seguir descrevem corretamente fatores que explicam\na devastação do cerrado goiano, à exceção de uma. Assinale-a.",
+   "alts": [
+    "A construção de rodovias e estrada fragmenta o Cerrado e compromete a biodiversidade e os recursos naturais da região.",
+    "O crescimento desordenado de cidades e vilarejos, ocupando áreas do Cerrado, leva à destruição da vegetação e ao aumento da pressão sobre os recursos naturais da região.",
+    "A expansão da agricultura e da pecuária em larga escala contribui para a destruição da vegetação nativa e a degradação do solo no Cerrado.",
+    "O uso frequente do fogo para preparar o solo, aliado à inexistência de bacias hidrográficas no Cerrado, favorece a ocorrência de incêndios fora de controle.",
+    "A introdução de espécies exóticas, ao competir com a flora nativa, dificulta a regeneração natural do Cerrado e provoca alterações em seus ecossistemas."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 24,
+   "disciplina": "Realidade Étnica, Social, Histórica,",
+   "enunciado": "Em 2023, foi sancionada a Lei Complementar nº 181, que cria a Região Metropolitana do Entorno do Distrito Federal (RME). A legislação prevê a realização de ações integradas entre os governos de Goiás, do Distrito Federal e da União. Fazem parte da RME os seguintes municípios: Águas Lindas de Goiás, Cidade Ocidental, Cocalzinho de Goiás, Cristalina, Formosa, Luziânia, Novo Gama, Padre Bernardo, Planaltina, Santo Antônio do Descoberto e Valparaíso de Goiás. Assinale a opção que apresenta corretamente os objetivos da criação da Região Metropolitana do Entorno do Distrito Federal (RME).",
+   "enun_raw": "Em 2023, foi sancionada a Lei Complementar nº 181, que cria a\nRegião Metropolitana do Entorno do Distrito Federal (RME). A\nlegislação prevê a realização de ações integradas entre os\ngovernos de Goiás, do Distrito Federal e da União.\nFazem parte da RME os seguintes municípios: Águas Lindas de\nGoiás, Cidade Ocidental, Cocalzinho de Goiás, Cristalina, Formosa,\nLuziânia, Novo Gama, Padre Bernardo, Planaltina, Santo Antônio\ndo Descoberto e Valparaíso de Goiás.\nAssinale a opção que apresenta corretamente os objetivos\nda criação da Região Metropolitana do Entorno do Distrito Federal\n(RME).",
+   "alts": [
+    "Controlar o crescimento populacional na região, a fim de reduzir os problemas socioeconômicos decorrentes da expansão urbana.",
+    "Estruturar a administração de Goiás segundo as demandas do Distrito Federal, de modo a articular políticas públicas que atendam às prioridades da capital.",
+    "Garantir a proteção dos recursos e do desenvolvimento da região, que se destaca positivamente nos indicadores sociais em comparação às demais localidades do estado de Goiás.",
+    "Incentivar o desenvolvimento dos municípios goianos geograficamente distantes do Distrito Federal por meio de estruturas conjuntas de gestão.",
+    "Promover soluções integradas na região, com planejamento e implementação de serviços públicos essenciais e infraestrutura de interesse comum."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 25,
+   "disciplina": "Legislação do Estado de Goiás",
+   "enunciado": "Com base na Resolução nº 1.073/2001, avalie se ao servidor é proibido, entre outras ações: I. Referir-se de modo depreciativo em informação, parecer ou despacho, às autoridades e atos da administração da Assembleia Legislativa, ou censurá-los pela imprensa ou qualquer outro órgão de divulgação pública, podendo, porém, criticá-los, do ponto de vista doutrinário ou da organização do serviço. II. Valer-se do cargo ou função para lograr proveito pessoal em detrimento da dignidade da função pública. III. Coagir ou aliciar subordinados com objetivo de natureza partidária. IV. Participar, de fato e de direito, de gerência ou administração de sociedade empresária, ainda que unipessoal, personificada ou não, bem como atuar como empresário durante a jornada de trabalho, mediante o exercício profissional de atividade econômica organizada para a produção ou circulação de bens ou de serviços, na caracterização determinada na legislação civil e observadas as exceções ali constantes. São efetivamente proibidas ao servidor as ações",
+   "enun_raw": "Com base na Resolução nº 1.073/2001, avalie se ao servidor é\nproibido, entre outras ações:\nI. Referir-se de modo depreciativo em informação, parecer ou\ndespacho, às autoridades e atos da administração da\nAssembleia Legislativa, ou censurá-los pela imprensa ou\nqualquer outro órgão de divulgação pública, podendo, porém,\ncriticá-los, do ponto de vista doutrinário ou da organização do\nserviço.\nII. Valer-se do cargo ou função para lograr proveito pessoal em\ndetrimento da dignidade da função pública.\nIII. Coagir ou aliciar subordinados com objetivo de natureza\npartidária.\nIV. Participar, de fato e de direito, de gerência ou administração\nde sociedade empresária, ainda que unipessoal, personificada\nou não, bem como atuar como empresário durante a jornada\nde trabalho, mediante o exercício profissional de atividade\neconômica organizada para a produção ou circulação de bens\nou de serviços, na caracterização determinada na legislação\ncivil e observadas as exceções ali constantes.\nSão efetivamente proibidas ao servidor as ações",
+   "alts": [
+    "I e II, apenas.",
+    "III e IV, apenas.",
+    "I, II e III, apenas.",
+    "II, III e IV, apenas.",
+    "I, II, III e IV."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 26,
+   "disciplina": "Legislação do Estado de Goiás",
+   "enunciado": "De acordo com a Resolução nº 1.073/2001, o conjunto de atribuições agrupadas, pela espécie de atividade e pela especialização exigível ao seu desempenho, é denominado",
+   "enun_raw": "De acordo com a Resolução nº 1.073/2001, o conjunto de\natribuições agrupadas, pela espécie de atividade e pela\nespecialização exigível ao seu desempenho, é denominado",
+   "alts": [
+    "classe.",
+    "grupo.",
+    "categoria funcional.",
+    "cargo.",
+    "padrão."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 27,
+   "disciplina": "Legislação do Estado de Goiás",
+   "enunciado": "O Art. 10 da Resolução 1.073/2001 estabelece que os cargos de provimento em comissão se destinam a atender a encargos de Direção, Chefia, Assessoramento Superior e Intermediário e Função Especial de Confiança e são providos mediante ato do Presidente, podendo recair em servidor público efetivo, inclusive inativo, ou mesmo em pessoa estranha ao serviço público, observados os requisitos necessários, inclusive a habilitação profissional para a respectiva investidura. Em relação ao tema, avalie se as afirmativas a seguir estão corretas. I. 50% (cinquenta por cento) dos cargos em comissão, com nível de Direção e Chefia, serão preenchidos por servidor efetivo da Assembleia Legislativa, com observância do critério de confiança. II. Recaindo a nomeação em servidor público, esse optará pelo vencimento do cargo em comissão ou pela percepção da remuneração de seu cargo efetivo, sendo, em qualquer hipótese, acrescido de uma gratificação correspondente ao valor fixado para a do cargo em comissão. III. O servidor ocupante, exclusivamente, de cargo em comissão e de função especial de confiança, é segurado obrigatório do Regime Geral da Previdência Social – RGPS, na qualidade de empregado. IV. O inativo provido em cargo em comissão ou função especial de confiança perceberá, integralmente, o vencimento e a gratificação para esses fixados, cumulativamente com o respectivo provento, desde que obedecido o teto constitucional. Está correto o que se afirma em",
+   "enun_raw": "O Art. 10 da Resolução 1.073/2001 estabelece que os cargos de\nprovimento em comissão se destinam a atender a encargos de\nDireção, Chefia, Assessoramento Superior e Intermediário e\nFunção Especial de Confiança e são providos mediante ato do\nPresidente, podendo recair em servidor público efetivo, inclusive\ninativo, ou mesmo em pessoa estranha ao serviço público,\nobservados os requisitos necessários, inclusive a habilitação\nprofissional para a respectiva investidura.\nEm relação ao tema, avalie se as afirmativas a seguir estão\ncorretas.\nI. 50% (cinquenta por cento) dos cargos em comissão, com nível\nde Direção e Chefia, serão preenchidos por servidor efetivo da\nAssembleia Legislativa, com observância do critério de\nconfiança.\nII. Recaindo a nomeação em servidor público, esse optará pelo\nvencimento do cargo em comissão ou pela percepção da\nremuneração de seu cargo efetivo, sendo, em qualquer\nhipótese, acrescido de uma gratificação correspondente ao\nvalor fixado para a do cargo em comissão.\nIII. O servidor ocupante, exclusivamente, de cargo em comissão e\nde função especial de confiança, é segurado obrigatório do\nRegime Geral da Previdência Social – RGPS, na qualidade de\nempregado.\nIV. O inativo provido em cargo em comissão ou função especial de\nconfiança perceberá, integralmente, o vencimento e a\ngratificação para esses fixados, cumulativamente com o\nrespectivo provento, desde que obedecido o teto\nconstitucional.\nEstá correto o que se afirma em",
+   "alts": [
+    "I e II, apenas.",
+    "III e IV, apenas.",
+    "I, II e III, apenas.",
+    "II, III e IV, apenas.",
+    "I, II, III e IV."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 28,
+   "disciplina": "Legislação do Estado de Goiás",
+   "enunciado": "O Art. 56 da Resolução 1.073/2001 dispõe que, cumprido satisfatoriamente o estágio probatório, o servidor detentor de cargo efetivo adquirirá estabilidade no serviço público ao completar 3 (três) anos de efetivo exercício. Em relação ao tema, avalie se o servidor público estável perderá o cargo nas seguintes hipóteses: I. Em virtude de sentença judicial transitada em julgado. II. Mediante processo administrativo em que lhe seja assegurada ampla defesa. III. Mediante procedimento de avaliação periódica de desempenho, nos termos de regulamento próprio, assegurada ampla defesa. IV. Se for extinto o cargo ou declarada sua desnecessidade. Está correto o que se afirma em",
+   "enun_raw": "O Art. 56 da Resolução 1.073/2001 dispõe que, cumprido\nsatisfatoriamente o estágio probatório, o servidor detentor de\ncargo efetivo adquirirá estabilidade no serviço público ao\ncompletar 3 (três) anos de efetivo exercício.\nEm relação ao tema, avalie se o servidor público estável perderá o\ncargo nas seguintes hipóteses:\nI. Em virtude de sentença judicial transitada em julgado.\nII. Mediante processo administrativo em que lhe seja assegurada\nampla defesa.\nIII. Mediante procedimento de avaliação periódica de\ndesempenho, nos termos de regulamento próprio, assegurada\nampla defesa.\nIV. Se for extinto o cargo ou declarada sua desnecessidade.\nEstá correto o que se afirma em",
+   "alts": [
+    "I e II, apenas.",
+    "III e IV, apenas.",
+    "I, II e III, apenas.",
+    "II, III e IV, apenas.",
+    "I, II, III e IV."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 29,
+   "disciplina": "Direito Constitucional",
+   "enunciado": "A rede de telecomunicação Alfa, com forte representatividade e capilaridade, vem publicando uma série de reportagens para demonstrar que a população almeja ser consultada diretamente sobre os assuntos de relevância nacional, por meio de plebiscitos. Nesse cenário, considerando as disposições da Constituição Federal, é correto afirmar que convocar plebiscito é uma competência",
+   "enun_raw": "A rede de telecomunicação Alfa, com forte representatividade e\ncapilaridade, vem publicando uma série de reportagens para\ndemonstrar que a população almeja ser consultada diretamente\nsobre os assuntos de relevância nacional, por meio de plebiscitos.\nNesse cenário, considerando as disposições da Constituição\nFederal, é correto afirmar que convocar plebiscito é uma\ncompetência",
+   "alts": [
+    "comum entre o Congresso Nacional e o Poder Executivo.",
+    "privativa da Câmara dos Deputados.",
+    "exclusiva do Congresso Nacional.",
+    "privativa do Poder Executivo.",
+    "exclusiva do Senado Federal."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 30,
+   "disciplina": "Direito Constitucional",
+   "enunciado": "Lucas, candidato ao cargo de Deputado Federal, defendeu, durante a sua campanha eleitoral, a necessidade de se proceder a mudanças no texto constitucional, com o objetivo de alterar a forma federativa de Estado, bem como o voto secreto. Nesse cenário, considerando as disposições da Constituição Federal, é correto afirmar que as bandeiras de Lucas",
+   "enun_raw": "Lucas, candidato ao cargo de Deputado Federal, defendeu,\ndurante a sua campanha eleitoral, a necessidade de se proceder a\nmudanças no texto constitucional, com o objetivo de alterar a\nforma federativa de Estado, bem como o voto secreto.\nNesse cenário, considerando as disposições da Constituição\nFederal, é correto afirmar que as bandeiras de Lucas",
+   "alts": [
+    "podem prosperar em parte, pois não há qualquer vedação na deliberação de proposta de emenda tendente a abolir a forma federativa de Estado. Contudo, não se admite qualquer discussão que busque alterar o caráter secreto do voto.",
+    "podem prosperar em parte, pois não há qualquer vedação na deliberação de proposta de emenda tendente a abolir o voto secreto. Contudo, não se admite qualquer discussão que busque alterar a forma federativa de Estado.",
+    "não podem prosperar, pois não será objeto de deliberação a proposta de emenda tendente a abolir a forma federativa de Estado ou o voto secreto, salvo se realizado referido constitucional em sentido contrário.",
+    "podem prosperar, pois não há qualquer vedação na deliberação de proposta de emenda tendente a abolir a forma federativa de Estado ou o voto secreto.",
+    "não podem prosperar, pois não será objeto de deliberação a proposta de emenda tendente a abolir a forma federativa de Estado ou o voto secreto."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 31,
+   "disciplina": "Direito Constitucional",
+   "enunciado": "Após a observância do contraditório e da ampla defesa, Mário, brasileiro naturalizado, foi condenado, definitivamente, pela prática do crime de extorsão mediante sequestro, de natureza hedionda. Em seguida, as autoridades brasileiras competentes o extraditaram para um determinado país no exterior. Registre-se, por fim, que a conduta delitiva foi praticada por Mário após o encerramento do seu processo de naturalização. Nesse cenário, considerando as disposições da Constituição Federal, é correto afirmar que as autoridades brasileiras agiram",
+   "enun_raw": "Após a observância do contraditório e da ampla defesa, Mário,\nbrasileiro naturalizado, foi condenado, definitivamente, pela\nprática do crime de extorsão mediante sequestro, de natureza\nhedionda. Em seguida, as autoridades brasileiras competentes o\nextraditaram para um determinado país no exterior. Registre-se,\npor fim, que a conduta delitiva foi praticada por Mário após o\nencerramento do seu processo de naturalização.\nNesse cenário, considerando as disposições da Constituição\nFederal, é correto afirmar que as autoridades brasileiras agiram",
+   "alts": [
+    "incorretamente, pois a Constituição Federal só admite a extradição do brasileiro naturalizado em caso de crime comum, praticado antes da naturalização ou de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei.",
+    "incorretamente, pois a Constituição Federal só admite a extradição do brasileiro naturalizado em caso de crime comum, praticado antes da naturalização ou de comprovado envolvimento em crimes hediondos, na forma da lei complementar.",
+    "acertadamente, pois a Constituição Federal admite a extradição de brasileiros naturalizados, em caso de condenação definitiva pela prática de crime hediondo.",
+    "acertadamente, pois a Constituição Federal admite a extradição de brasileiros, natos ou naturalizados, em caso de condenação definitiva pela prática de crime hediondo.",
+    "acertadamente, pois a Constituição Federal admite a extradição de brasileiros naturalizados."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 32,
+   "disciplina": "Direito Constitucional",
+   "enunciado": "Jorge, interessado em ocupar um cargo público no âmbito do Poder Público, resolveu estudar as normas constitucionais que versam sobre a matéria, tomando conhecimento de que a Administração Pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência. De acordo com a narrativa e considerando as disposições da Constituição Federal, analise as afirmativas a seguir: I. O servidor público titular de cargo efetivo poderá ser reintegrado para exercício de cargo cujas atribuições e responsabilidades sejam compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental, enquanto permanecer nesta condição, desde que possua a habilitação e o nível de escolaridade exigidos para o cargo de destino, fazendo jus à remuneração deste. II. A autonomia gerencial, orçamentária e financeira dos órgãos e entidades da administração direta e indireta poderá ser ampliada mediante contrato, a ser firmado entre seus administradores e o poder público, que tenha por objeto a fixação de metas de desempenho para o órgão ou entidade. III. Os órgãos e entidades da administração pública, individual ou conjuntamente, poderão realizar, periodicamente, avaliação das políticas públicas, inclusive com divulgação do objeto a ser avaliado e dos resultados alcançados, na forma da lei complementar. Nesse cenário, considerando as disposições da Constituição Federal, é correto o que se afirma em",
+   "enun_raw": "Jorge, interessado em ocupar um cargo público no âmbito do\nPoder Público, resolveu estudar as normas constitucionais que\nversam sobre a matéria, tomando conhecimento de que a\nAdministração Pública direta e indireta de qualquer dos Poderes\nda União, dos Estados, do Distrito Federal e dos Municípios\nobedecerá aos princípios de legalidade, impessoalidade,\nmoralidade, publicidade e eficiência.\nDe acordo com a narrativa e considerando as disposições da\nConstituição Federal, analise as afirmativas a seguir:\nI. O servidor público titular de cargo efetivo poderá ser\nreintegrado para exercício de cargo cujas atribuições e\nresponsabilidades sejam compatíveis com a limitação que\ntenha sofrido em sua capacidade física ou mental, enquanto\npermanecer nesta condição, desde que possua a habilitação e\no nível de escolaridade exigidos para o cargo de destino,\nfazendo jus à remuneração deste.\nII. A autonomia gerencial, orçamentária e financeira dos órgãos e\nentidades da administração direta e indireta poderá ser\nampliada mediante contrato, a ser firmado entre seus\nadministradores e o poder público, que tenha por objeto a\nfixação de metas de desempenho para o órgão ou entidade.\nIII. Os órgãos e entidades da administração pública, individual ou\nconjuntamente, poderão realizar, periodicamente, avaliação\ndas políticas públicas, inclusive com divulgação do objeto a ser\navaliado e dos resultados alcançados, na forma da lei\ncomplementar.\nNesse cenário, considerando as disposições da Constituição\nFederal, é correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "II, apenas.",
+    "III, apenas.",
+    "I e III, apenas.",
+    "I, II e III,"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 33,
+   "disciplina": "Direito Constitucional",
+   "enunciado": "Após meses de negociações infrutíferas, surgiu complexo conflito entre o Estado Alfa e o Estado Beta, dando ensejo à propositura de uma demanda em juízo, para a resolução do litígio apresentado. Assim, considerando as disposições da Constituição Federal, é correto afirmar que caberá ao",
+   "enun_raw": "Após meses de negociações infrutíferas, surgiu complexo conflito\nentre o Estado Alfa e o Estado Beta, dando ensejo à propositura\nde uma demanda em juízo, para a resolução do litígio apresentado.\nAssim, considerando as disposições da Constituição Federal, é\ncorreto afirmar que caberá ao",
+   "alts": [
+    "Tribunal de Justiça do Estado Alfa ou ao Tribunal de Justiça do Estado Beta processar e julgar, em sede recursal, a demanda, por prevenção.",
+    "Tribunal de Justiça do Estado Alfa ou ao Tribunal de Justiça do Estado Beta processar e julgar, originariamente, a demanda, por prevenção.",
+    "Superior Tribunal de Justiça processar e julgar, originariamente, a demanda.",
+    "Superior Tribunal de Justiça processar e julgar, em sede recursal, a demanda.",
+    "Supremo Tribunal Federal processar e julgar, originariamente, a demanda."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 34,
+   "disciplina": "Direito Constitucional",
+   "enunciado": "A sociedade empresária Alfa demonstrou interesse em prestar serviços de comunicação social no Brasil. Dessa forma, os dirigentes da referida entidade estudaram a matéria, constatando que compete ao Poder Executivo outorgar e renovar concessão, permissão e autorização para o serviço de radiodifusão sonora e de sons e imagens, observado o princípio da complementaridade dos sistemas privado, público e estatal. De acordo com a narrativa e considerando as disposições da Constituição Federal, analise as afirmativas a seguir: I. A não renovação da concessão ou permissão dependerá de aprovação de, no mínimo, três quintos do Congresso Nacional, em votação secreta. II. O cancelamento da concessão ou permissão, antes de vencido o prazo, depende de decisão judicial. III. O prazo da concessão ou permissão será de dez anos para as emissoras de rádio e de quinze para as de televisão. Nesse cenário, considerando as disposições da Constituição Federal, é correto o que se afirma em",
+   "enun_raw": "A sociedade empresária Alfa demonstrou interesse em prestar\nserviços de comunicação social no Brasil. Dessa forma, os\ndirigentes da referida entidade estudaram a matéria, constatando\nque compete ao Poder Executivo outorgar e renovar concessão,\npermissão e autorização para o serviço de radiodifusão sonora e\nde sons e imagens, observado o princípio da complementaridade\ndos sistemas privado, público e estatal.\nDe acordo com a narrativa e considerando as disposições da\nConstituição Federal, analise as afirmativas a seguir:\nI. A não renovação da concessão ou permissão dependerá de\naprovação de, no mínimo, três quintos do Congresso Nacional,\nem votação secreta.\nII. O cancelamento da concessão ou permissão, antes de vencido\no prazo, depende de decisão judicial.\nIII. O prazo da concessão ou permissão será de dez anos para as\nemissoras de rádio e de quinze para as de televisão.\nNesse cenário, considerando as disposições da Constituição\nFederal, é correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "II, apenas.",
+    "III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 35,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Após o devido processo licitatório, a sociedade empresária Alfa celebrou contrato administrativo com o Estado Beta. Registre-se, contudo, que, durante a execução, o contrato foi extinto, por meio de um ato unilateral e escrito da Administração. Irresignada com a situação posta, a entidade privada contratada procurou o auxílio de especialistas na matéria, para entender os direitos que possui. Nesse cenário, considerando as disposições da Lei no 14.133/2021, é correto afirmar que, em face da extinção do contrato administrativo,",
+   "enun_raw": "Após o devido processo licitatório, a sociedade empresária Alfa\ncelebrou contrato administrativo com o Estado Beta. Registre-se,\ncontudo, que, durante a execução, o contrato foi extinto, por meio\nde um ato unilateral e escrito da Administração. Irresignada com a\nsituação posta, a entidade privada contratada procurou o auxílio\nde especialistas na matéria, para entender os direitos que possui.\nNesse cenário, considerando as disposições da Lei\nno 14.133/2021, é correto afirmar que, em face da extinção do\ncontrato administrativo,",
+   "alts": [
+    "caberá recurso, no prazo de cinco dias, desde que a contratada demonstre que suportou grave prejuízo com a efetivação da medida.",
+    "não caberá recurso, já que a Administração Pública fez uso de uma cláusula exorbitante aplicável ao contrato administrativo.",
+    "não caberá recurso, à exceção do pedido de reconsideração, no prazo de três dias úteis.",
+    "não caberá recurso, por se tratar de um direito potestativo da Administração Pública.",
+    "caberá recurso, no prazo de três dias úteis."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 36,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Com o objetivo de ser qualificada como organização social (OS) e, por consequência, estar apta a celebrar contratos de gestão com o Poder Público, a associação privada Alfa passou a adotar todas as providências legais cabíveis, alterando, na forma da lei, o seu ato constitutivo. Nesse cenário, considerando as disposições da Lei no 9.637/1998, para que a entidade privada Alfa seja qualificada como organização social, o seu ato constitutivo deverá dispor sobre a",
+   "enun_raw": "Com o objetivo de ser qualificada como organização social (OS) e,\npor consequência, estar apta a celebrar contratos de gestão com\no Poder Público, a associação privada Alfa passou a adotar todas\nas providências legais cabíveis, alterando, na forma da lei, o seu\nato constitutivo.\nNesse cenário, considerando as disposições da Lei no 9.637/1998,\npara que a entidade privada Alfa seja qualificada como\norganização social, o seu ato constitutivo deverá dispor sobre a",
+   "alts": [
+    "proibição de distribuição de bens ou de parcela do patrimônio líquido em qualquer hipótese, inclusive em razão de desligamento, retirada ou falecimento de associado ou membro da entidade.",
+    "possibilidade de investimento de seus excedentes financeiros no desenvolvimento das suas atividades ou de distribuição dos excedentes em benefício dos associados, de forma fundamentada.",
+    "previsão expressa de a entidade ter, além de um órgão colegiado de deliberação superior, um conselho fiscal, composto por cinco membros.",
+    "obrigatoriedade de publicação semestral, no Diário Oficial da União, dos relatórios financeiros e do relatório de execução do contrato de gestão.",
+    "vedação à participação, no órgão colegiado de deliberação superior, de representantes do Poder Público."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 37,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Henrique, servidor público no Estado Alfa, de forma dolosa, concedeu benefício fiscal à sociedade empresária Beta, sem a observância das formalidades legais aplicáveis à espécie, causando prejuízo ao ente público. Os fatos foram comunicados ao Ministério Público, que estudou a possibilidade de requerer, em juízo, a indisponibilidade dos bens do referido agente público. Nesse cenário, considerando as disposições da Lei no 8.429/1992, é correto afirmar que o valor da indisponibilidade considerará",
+   "enun_raw": "Henrique, servidor público no Estado Alfa, de forma dolosa,\nconcedeu benefício fiscal à sociedade empresária Beta, sem a\nobservância das formalidades legais aplicáveis à espécie, causando\nprejuízo ao ente público. Os fatos foram comunicados ao\nMinistério Público, que estudou a possibilidade de requerer, em\njuízo, a indisponibilidade dos bens do referido agente público.\nNesse cenário, considerando as disposições da Lei no 8.429/1992,\né correto afirmar que o valor da indisponibilidade considerará",
+   "alts": [
+    "a estimativa de dano e o valor da multa, indicados na petição inicial, permitida a sua substituição por caução idônea, por fiança bancária ou por seguro-garantia judicial, a requerimento do juiz.",
+    "a estimativa de dano indicada pelo ente público lesado, permitida a sua substituição por caução idônea, por fiança bancária ou por seguro-garantia judicial, a requerimento do juiz.",
+    "a estimativa de dano indicada na petição inicial, permitida a sua substituição por caução idônea, por fiança bancária ou por seguro-garantia judicial, a requerimento do réu.",
+    "o valor da multa indicado pelo ente público lesado, permitida a sua substituição por caução idônea, por fiança bancária ou por seguro-garantia judicial, a requerimento do réu.",
+    "o valor da multa indicado na petição inicial, permitida a sua substituição por caução idônea, por fiança bancária ou por seguro-garantia judicial, a requerimento do juiz."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 38,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "João ingressou com processo administrativo junto à Administração Pública do Estado de Goiás. Após a observância das formalidades legais, foi proferida decisão contrária aos interesses do administrativo. Irresignado, João recorreu da decisão, mas acabou por interpor o recurso perante autoridade incompetente na esfera administrativa. Nesse cenário, considerando as disposições da Lei Estadual no 13.800/2001, é correto afirmar que o recurso interposto por João",
+   "enun_raw": "João ingressou com processo administrativo junto à Administração\nPública do Estado de Goiás. Após a observância das formalidades\nlegais, foi proferida decisão contrária aos interesses do\nadministrativo. Irresignado, João recorreu da decisão, mas acabou\npor interpor o recurso perante autoridade incompetente na esfera\nadministrativa.\nNesse cenário, considerando as disposições da Lei Estadual\nno 13.800/2001, é correto afirmar que o recurso interposto por\nJoão",
+   "alts": [
+    "não será conhecido, mas indicar-se-á ao recorrente a autoridade competente para futuras impugnações, vedada a devolução do prazo para recurso.",
+    "não será conhecido, mas indicar-se-á ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para recurso.",
+    "será conhecido e, no mérito, julgado improcedente, em razão da oposição perante autoridade incompetente.",
+    "será conhecido e, no mérito, julgado prejudicado, em razão da oposição perante autoridade incompetente.",
+    "não será conhecido, vedada a devolução do prazo para recurso."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 39,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "O Prefeito do Município Alfa, no âmbito do Estado Beta, solicitou à sua equipe jurídica a confecção de parecer dos contornos da legislação que versa sobre o regime de concessão e permissão da prestação de serviços públicos. Nesse cenário, considerando as disposições da Lei no 8.987/1995, é correto afirmar que o Município Alfa poderá atuar como poder concedente, celebrando contratos administrativos de",
+   "enun_raw": "O Prefeito do Município Alfa, no âmbito do Estado Beta, solicitou\nà sua equipe jurídica a confecção de parecer dos contornos da\nlegislação que versa sobre o regime de concessão e permissão da\nprestação de serviços públicos.\nNesse cenário, considerando as disposições da Lei no 8.987/1995,\né correto afirmar que o Município Alfa poderá atuar como poder\nconcedente, celebrando contratos administrativos de",
+   "alts": [
+    "concessão de serviços públicos que se encontrem no seu espectro de competências. Contudo, as permissões de serviços públicos só podem ser pactuadas com a União ou com os Estados.",
+    "concessão de serviços públicos que se encontrem no seu espectro de competências. Contudo, as permissões de serviços públicos só podem ser pactuadas com os Estados.",
+    "concessão ou de permissão de serviços públicos que se encontrem no seu espectro de competências, desde que haja a concordância do Estado Beta.",
+    "concessão ou de permissão de serviços públicos que se encontrem no seu espectro de competências, desde que haja a concordância da União.",
+    "concessão ou de permissão de serviços públicos que se encontrem no seu espectro de competências."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 40,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Lucas, Prefeito do Município Charlie, pretende, por meio da descentralização administrativa, criar pessoas jurídicas que integrarão a Administração Indireta do referido ente federativo. Busca-se, em síntese, a instituição de uma autarquia, de uma empresa pública, de uma sociedade de economia mista e de uma fundação. Nesse cenário, considerando as disposições da Constituição Federal, é correto afirmar que",
+   "enun_raw": "Lucas, Prefeito do Município Charlie, pretende, por meio da\ndescentralização administrativa, criar pessoas jurídicas que\nintegrarão a Administração Indireta do referido ente federativo.\nBusca-se, em síntese, a instituição de uma autarquia, de uma\nempresa pública, de uma sociedade de economia mista e de uma\nfundação.\nNesse cenário, considerando as disposições da Constituição\nFederal, é correto afirmar que",
+   "alts": [
+    "exige-se lei específica para autorizar a criação da autarquia, da empresa pública e da sociedade de economia mista. A fundação, por outro lado, pode ser criada por meio de decreto do Chefe do Poder Executivo.",
+    "a autarquia deve ser criada por meio de uma lei específica. Por sua vez, exige-se lei específica para autorizar a criação da empresa pública, da sociedade de economia mista e da fundação.",
+    "a empresa pública e a sociedade de economia mista devem ser criadas por meio de uma lei específica. Por sua vez, exige-se lei específica para autorizar a criação da autarquia e da fundação.",
+    "a autarquia, a empresa pública, a sociedade de economia mista e a fundação devem ser criadas por meio de leis específicas.",
+    "exige-se lei específica para autorizar a criação da autarquia, da empresa pública, da sociedade de economia mista e da fundação. Analista de Infraestrutura"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 41,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Paulo e Oscar são analistas de infraestrutura da ALEGO. Eles precisam usar endereçamento IPV6 nas interfaces de redes dos dispositivos ligados a LAN da Assembleia. Os tipos de endereços IPv6 que eles podem utilizar são categorizados como sendo",
+   "enun_raw": "Paulo e Oscar são analistas de infraestrutura da ALEGO. Eles\nprecisam usar endereçamento IPV6 nas interfaces de redes dos\ndispositivos ligados a LAN da Assembleia.\nOs tipos de endereços IPv6 que eles podem utilizar são\ncategorizados como sendo",
+   "alts": [
+    "unicast e widecast, apenas.",
+    "broadcast e unicast, apenas.",
+    "anycast, multicast e unicast, apenas.",
+    "unicast, widecast e multicast, apenas.",
+    "localcast, multicast, globalcast e broadcast, apenas."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 42,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Os modelos OSI e TCP/IP dividem as funções de comunicação em camadas distintas. O quantitativo de camadas dos modelos OSI e TCP/IP estendido são, respectivamente,",
+   "enun_raw": "Os modelos OSI e TCP/IP dividem as funções de comunicação em\ncamadas distintas. O quantitativo de camadas dos modelos OSI e\nTCP/IP estendido são, respectivamente,",
+   "alts": [
+    "5 e 7.",
+    "9 e 4.",
+    "7 e 5.",
+    "8 e 6.",
+    "9 e 5."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 43,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Joaquim deseja prevenir loops na rede na ALEGO. Ela sabe que o protocolo Spanning Tree (STP) realiza gerenciamento de enlaces de camada 2 e fornece redundância de caminho, evitando loops. Com relação ao funcionamento do STP, analise as alternativas a seguir. I. A operação do STP é transparente para as estações finais que não conseguem detectar se estão conectadas a um único segmento de LAN ou a uma LAN com múltiplos segmentos. II. Dispositivos como os roteadores sem fio enviam e recebem quadros de árvore de abrangência, chamados de STPDU. Os dispositivos encaminham esses quadros e os utilizam para construir um caminho livre de loops. III. Quando duas interfaces fazem parte de um loop, as configurações de prioridade de porta e custo de caminho da árvore de abrangência determinam qual interface será colocada no estado de encaminhamento e qual será colocada no estado de bloqueio. Está correto o que se afirma em",
+   "enun_raw": "Joaquim deseja prevenir loops na rede na ALEGO. Ela sabe que o\nprotocolo Spanning Tree (STP) realiza gerenciamento de enlaces\nde camada 2 e fornece redundância de caminho, evitando loops.\nCom relação ao funcionamento do STP, analise as alternativas a\nseguir.\nI. A operação do STP é transparente para as estações finais que\nnão conseguem detectar se estão conectadas a um único\nsegmento de LAN ou a uma LAN com múltiplos segmentos.\nII. Dispositivos como os roteadores sem fio enviam e recebem\nquadros de árvore de abrangência, chamados de STPDU. Os\ndispositivos encaminham esses quadros e os utilizam para\nconstruir um caminho livre de loops.\nIII. Quando duas interfaces fazem parte de um loop, as\nconfigurações de prioridade de porta e custo de caminho da\nárvore de abrangência determinam qual interface será\ncolocada no estado de encaminhamento e qual será colocada\nno estado de bloqueio.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, II e III.",
+    "III, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 44,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Com relação ao padrão IEEE 802.11ax, também conhecido como WiFi 6, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F). ( ) Admite que a empresas e provedores de serviços ofereçam suporte a aplicações novas e emergentes na mesma WLAN, ao mesmo tempo que proporcionam uma qualidade de serviço superior para aplicações mais antigas. ( ) Permite que os pontos de acesso suportem mais clientes em ambientes densos e ofereçam uma usabilidade melhor para redes LAN sem fio típicas. Proporciona um desempenho mais previsível para aplicações avançadas, como por exemplo, vídeo 4K e IoT. ( ) Adota a tecnologia OFDMA que permite que até mesmo os pontos de acesso 802.11ax de primeira geração suportem oito fluxos espaciais e ofereçam até 4800 Mbps na camada física, dependendo da implementação do fornecedor. As afirmativas são, respectivamente,",
+   "enun_raw": "Com relação ao padrão IEEE 802.11ax, também conhecido como\nWiFi 6, avalie se as afirmativas a seguir são verdadeiras (V) ou\nfalsas (F).\n( ) Admite que a empresas e provedores de serviços ofereçam\nsuporte a aplicações novas e emergentes na mesma WLAN, ao\nmesmo tempo que proporcionam uma qualidade de serviço\nsuperior para aplicações mais antigas.\n( ) Permite que os pontos de acesso suportem mais clientes em\nambientes densos e ofereçam uma usabilidade melhor para\nredes LAN sem fio típicas. Proporciona um desempenho mais\nprevisível para aplicações avançadas, como por exemplo,\nvídeo 4K e IoT.\n( ) Adota a tecnologia OFDMA que permite que até mesmo os\npontos de acesso 802.11ax de primeira geração suportem oito\nfluxos espaciais e ofereçam até 4800 Mbps na camada física,\ndependendo da implementação do fornecedor.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "F – F – F.",
+    "F – V – F.",
+    "V – V – F.",
+    "V – F – V.",
+    "V – V – V."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 45,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Existe uma tecnologia de encaminhamento de pacotes que utiliza rótulos curtos em vez de endereços IP para tomar decisões sobre o destino dos dados, essa tecnologia oferece benefícios para a criação de redes privadas virtuais (VPNs) e garantias de qualidade de serviço (QoS) para diferentes tipos de tráfego de rede. Essa tecnologia se denomina",
+   "enun_raw": "Existe uma tecnologia de encaminhamento de pacotes que utiliza\nrótulos curtos em vez de endereços IP para tomar decisões sobre\no destino dos dados, essa tecnologia oferece benefícios para a\ncriação de redes privadas virtuais (VPNs) e garantias de qualidade\nde serviço (QoS) para diferentes tipos de tráfego de rede.\nEssa tecnologia se denomina",
+   "alts": [
+    "RIP.",
+    "BGP.",
+    "SDN.",
+    "MPLS.",
+    "SDWAN."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 46,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "O protocolo SIP v2.0 constitui-se como um dos recursos centrais das modernas redes de comunicação em tempo real da ALEGO, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F). ( ) O protocolo de comunicação SIP é usado para estabelecer, modificar e encerrar sessões. ( ) É um protocolo da camada de aplicação que incorpora muitos elementos do RTP, SDP e RSVP. ( ) Tem um design modular e pode funcionar em conjunto com outros protocolos necessários para estabelecer e suportar sessões de comunicação, incluindo o HTTP e SMTP. As afirmativas são, respectivamente,",
+   "enun_raw": "O protocolo SIP v2.0 constitui-se como um dos recursos centrais\ndas modernas redes de comunicação em tempo real da ALEGO,\navalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n( ) O protocolo de comunicação SIP é usado para estabelecer,\nmodificar e encerrar sessões.\n( ) É um protocolo da camada de aplicação que incorpora muitos\nelementos do RTP, SDP e RSVP.\n( ) Tem um design modular e pode funcionar em conjunto com\noutros protocolos necessários para estabelecer e suportar\nsessões de comunicação, incluindo o HTTP e SMTP.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "F – F – V.",
+    "F – V – F.",
+    "V – F – F.",
+    "V – F – V.",
+    "V – V – F."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 47,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "A camada de transporte do modelo TCP/IP tem a função de gerenciar a comunicação de ponta a ponta entre as aplicações em execução em dispositivos distintos. Com relação ao protocolo UDP, analise as alternativas a seguir. I. Não garante a entrega dos datagramas, nem a ordem em que chegam, nem a ausência de duplicação. II. Cabeçalho pequeno e pouca sobrecarga de processamento, pois não tem controle de fluxo ou retransmissão. III. Não oferece uma detecção de erros no cabeçalho e dados, mas a correção é opcional. Está correto o que se afirma em",
+   "enun_raw": "A camada de transporte do modelo TCP/IP tem a função de\ngerenciar a comunicação de ponta a ponta entre as aplicações em\nexecução em dispositivos distintos. Com relação ao protocolo\nUDP, analise as alternativas a seguir.\nI. Não garante a entrega dos datagramas, nem a ordem em que\nchegam, nem a ausência de duplicação.\nII. Cabeçalho pequeno e pouca sobrecarga de processamento,\npois não tem controle de fluxo ou retransmissão.\nIII. Não oferece uma detecção de erros no cabeçalho e dados, mas\na correção é opcional.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, II e III.",
+    "III, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 48,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "De acordo com a norma TIA-942-B (2017), data centers podem ter classificações distintas (ratings) para as diferentes partes de sua infraestrutura. A norma deixa claro que um data center é tão forte quanto seu ponto mais vulnerável. A classificação denominada “tolerantes a falhas” corresponde ao rating.",
+   "enun_raw": "De acordo com a norma TIA-942-B (2017), data centers podem ter\nclassificações distintas (ratings) para as diferentes partes de sua\ninfraestrutura.\nA norma deixa claro que um data center é tão forte quanto seu\nponto mais vulnerável. A classificação denominada “tolerantes a\nfalhas” corresponde ao rating.",
+   "alts": [
+    "3.",
+    "4.",
+    "5.",
+    "6.",
+    "7."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 49,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Raimundo tem urgência em implementar na ALEGO o armazenamento baseados em objetos para gerenciar grandes volumes de dados não estruturados de forma confiável, eficiente e econômica. Com relação a esse tipo de armazenamento, analise as alternativas a seguir. I. Cada objeto consiste em dados, metadados e um identificador exclusivo, podem ser acessados em um sistema de armazenamento em objetos por meio de APIs. II. Os objetos podem ser armazenados localmente em data centers, em servidores de nuvem ou em ambientes híbridos, com acessibilidade de qualquer lugar da mundo. III. O armazenamento de objetos elimina a necessidade de diretórios, pastas e outras organizações hierárquicas complexas, ele é uma boa solução para dados dinâmicos que estão mudando constantemente. Está correto o que se afirma em",
+   "enun_raw": "Raimundo tem urgência em implementar na ALEGO o\narmazenamento baseados em objetos para gerenciar grandes\nvolumes de dados não estruturados de forma confiável, eficiente\ne econômica.\nCom relação a esse tipo de armazenamento, analise as alternativas\na seguir.\nI. Cada objeto consiste em dados, metadados e um identificador\nexclusivo, podem ser acessados em um sistema de\narmazenamento em objetos por meio de APIs.\nII. Os objetos podem ser armazenados localmente em data\ncenters, em servidores de nuvem ou em ambientes híbridos,\ncom acessibilidade de qualquer lugar da mundo.\nIII. O armazenamento de objetos elimina a necessidade de\ndiretórios, pastas e outras organizações hierárquicas\ncomplexas, ele é uma boa solução para dados dinâmicos que\nestão mudando constantemente.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, II e III.",
+    "III, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 50,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "O HAProxy é uma ferramenta amplamente utilizada em infraestruturas de TI em todo o mundo. Selecione a alternativa descreve a principal finalidade da ferramenta quando posicionada à frente de uma fazenda de servidores.",
+   "enun_raw": "O HAProxy é uma ferramenta amplamente utilizada em\ninfraestruturas de TI em todo o mundo.\nSelecione a alternativa descreve a principal finalidade da\nferramenta quando posicionada à frente de uma fazenda de\nservidores.",
+   "alts": [
+    "Atuar exclusivamente como um servidor de banco de dados distribuído para armazenar sessões de usuários.",
+    "Distribuir o tráfego de rede ou de aplicações entre vários servidores para garantir disponibilidade e desempenho.",
+    "Funcionar como um equalizador de imagens kubernets para em torná-las arquivos binários executáveis mais eficientes.",
+    "Prover armazenamento físico para aumentar a segurança de arquivos temporários que contém as tabelas de roteamento de um data center.",
+    "Operar como um proxy de camada 1 para conectar cabos de fibra óptica entre racks para otimizar o balanceamento de carga entre eles."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 51,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Considere um cenário de auditoria de sistemas na ALEGO. Um administrador percebe que os logs de erro do servidor de Banco de Dados indicam um horário 5 minutos à frente do horário do servidor de aplicação Web, impossibilitando a correlação de eventos. O protocolo deve ser configurado para corrigir essa falha de infraestrutura é o",
+   "enun_raw": "Considere um cenário de auditoria de sistemas na ALEGO. Um\nadministrador percebe que os logs de erro do servidor de Banco\nde Dados indicam um horário 5 minutos à frente do horário do\nservidor de aplicação Web, impossibilitando a correlação de\neventos.\nO protocolo deve ser configurado para corrigir essa falha de\ninfraestrutura é o",
+   "alts": [
+    "HTTPS.",
+    "DHCP.",
+    "LDAP.",
+    "DNS.",
+    "NTP."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 52,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Suponha que um administrador de um servidor Rocky Linux da ALEGO precisa criar volumes físicos em uma partição de um disco rígido do servidor. O comando a ser utilizado pelo administrador é o",
+   "enun_raw": "Suponha que um administrador de um servidor Rocky Linux da\nALEGO precisa criar volumes físicos em uma partição de um disco\nrígido do servidor.\nO comando a ser utilizado pelo administrador é o",
+   "alts": [
+    "pvcreate.",
+    "vgcreate.",
+    "lvcreate.",
+    "kcreate.",
+    "create."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 53,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Marina, uma analista de infraestrutura da ALEGO, precisa implementar uma solução hiperconvergente que combine o armazenamento, o processamento e a rede e sejam gerenciados de forma unificada e escalável horizontalmente e com baixos custos de licenciamento. Sabe-se que ela precisará utilizar um hipervisor construído com base no CentOS KVM (Kernel-based Virtual Machine). A ferramenta mais indicada para Marina instalar é o",
+   "enun_raw": "Marina, uma analista de infraestrutura da ALEGO, precisa\nimplementar uma solução hiperconvergente que combine o\narmazenamento, o processamento e a rede e sejam gerenciados\nde forma unificada e escalável horizontalmente e com baixos\ncustos de licenciamento. Sabe-se que ela precisará utilizar um\nhipervisor construído com base no CentOS KVM (Kernel-based\nVirtual Machine).\nA ferramenta mais indicada para Marina instalar é o",
+   "alts": [
+    "VirtualBox.",
+    "Kubernets.",
+    "Acropolis.",
+    "Docker.",
+    "Xen."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 54,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "O analista Raimundo precisa configurar urgentemente o syslog-ng (versão Open Source Edition) na ALEGO. Ele sabe que o syslog-ng permitirá a criação de uma infraestrutura de logs flexível e escalável. Os cenários típicos de operação do syslog-ng são",
+   "enun_raw": "O analista Raimundo precisa configurar urgentemente o syslog-ng\n(versão Open Source Edition) na ALEGO. Ele sabe que o syslog-ng\npermitirá a criação de uma infraestrutura de logs flexível e\nescalável.\nOs cenários típicos de operação do syslog-ng são",
+   "alts": [
+    "trust e trustee apenas.",
+    "cloud e web farm, apenas.",
+    "client, server e relay, apenas.",
+    "managed e unmanaged, apenas.",
+    "filter, scope, key e agreggate, apenas."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 55,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Um analista precisa configurar uma instância do Apache Tomcat 11 em servidor Linux para hospedar uma aplicação crítica da ALEGO. O nome do atributo que indica o número da porta TCP/IP na qual Tomcat aguardará um comando de desligamento e o nome do arquivo onde a configuração será efetivada são respectivamente",
+   "enun_raw": "Um analista precisa configurar uma instância do Apache Tomcat\n11 em servidor Linux para hospedar uma aplicação crítica da\nALEGO.\nO nome do atributo que indica o número da porta TCP/IP na qual\nTomcat aguardará um comando de desligamento e o nome do\narquivo onde a configuração será efetivada são respectivamente",
+   "alts": [
+    "portoffset e context.xml.",
+    "shutdown e config.xml.",
+    "adress e config.xml.",
+    "shutdown e web.xml.",
+    "port e server.xml."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 56,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Os sistemas gerenciadores de bancos de dados relacionais podem implementar diversos tipos de bloqueio como controle de concorrência. Considere que X é um item de banco de dados, com relação aos tipos de bloqueio, analise as alternativas a seguir. I. Os bloqueios do tipo binário podem ter dois estados: bloqueado (valor 1) ou desbloqueado (valor 0). Se o valor do bloqueio de X for 1, o item não pode ser acessado por outra operação de banco de dados que necessita daquele item. Se o valor do bloqueio for 0, o item pode ser acessado quando requisitado e o valor do bloqueio é alterado para 1. II. Nos bloqueios do tipo leitura/gravação existem três operações de bloqueio: read_lock(X), write_lock(X) e unlock(X). Logo, um bloqueio associado ao item X pode ter três estados possíveis bloqueado para leitura, bloqueado para gravação ou desbloqueado. III. Nos bloqueios do tipo alta vazão existem três modos de bloqueio: leitura, gravação e otimização. Logo, o estado lock(X) para o item X pode ser bloqueado para leitura, bloqueado para gravação, bloqueado para otimização ou desbloqueado. Está correto o que se afirma em",
+   "enun_raw": "Os sistemas gerenciadores de bancos de dados relacionais podem\nimplementar diversos tipos de bloqueio como controle de\nconcorrência. Considere que X é um item de banco de dados, com\nrelação aos tipos de bloqueio, analise as alternativas a seguir.\nI. Os bloqueios do tipo binário podem ter dois estados:\nbloqueado (valor 1) ou desbloqueado (valor 0). Se o valor do\nbloqueio de X for 1, o item não pode ser acessado por outra\noperação de banco de dados que necessita daquele item. Se o\nvalor do bloqueio for 0, o item pode ser acessado quando\nrequisitado e o valor do bloqueio é alterado para 1.\nII. Nos bloqueios do tipo leitura/gravação existem três operações\nde bloqueio: read_lock(X), write_lock(X) e unlock(X). Logo, um\nbloqueio associado ao item X pode ter três estados possíveis\nbloqueado para leitura, bloqueado para gravação ou\ndesbloqueado.\nIII. Nos bloqueios do tipo alta vazão existem três modos de\nbloqueio: leitura, gravação e otimização. Logo, o estado lock(X)\npara o item X pode ser bloqueado para leitura, bloqueado para\ngravação, bloqueado para otimização ou desbloqueado.\nEstá correto o que se afirma em",
+   "alts": [
+    "II e III, apenas.",
+    "I e II, apenas.",
+    "II, apenas.",
+    "I, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 57,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Os índices são estruturas de dados no banco de dados relacionais que demandam uma manutenção específica para manter os dados organizados. No SQL Server, a fragmentação e a densidade da página estão entre os fatores que os analistas da ALEGO devem considerar ao decidir se a manutenção do índice deve ser executada e qual método de manutenção será usado. Com relação aos conceitos de fragmentação e densidade de página, analise as alternativas a seguir. I. Quando a densidade da página for baixa, mais páginas serão necessárias para armazenar uma mesma quantidade de dados. Isso significa que mais operações de E/S serão necessárias para ler e gravar esses dados, assim como mais espaço em memória será necessária para armazenar esses dados em cache. Quando a memória é limitada, menos páginas exigidas por uma consulta serão armazenadas em cache, causando ainda mais operações de E/S em disco. Consequentemente, a densidade de página baixa afeta negativamente o desempenho. II. O mecanismo de banco de dados modifica os índices automaticamente sempre que são executadas operações de inserção, atualização ou exclusão nos dados subjacentes. Por exemplo, a adição de linhas em uma tabela pode fazer com que as páginas existentes nos índices de columnstore se dividam, liberando espaço para a inserção de novas linhas. Com o decorrer do tempo, essas modificações podem fazer com que os dados do índice sejam fragmentados e dispersados pelo banco de dados. III. Quando o otimizador de consulta do SQL Server compila um plano de consulta, ele considera o custo das operações de E/S necessárias para ler os dados exigidos pela consulta. Quando a densidade de página baixa, há mais páginas a serem lidas, portanto, o custo das operações de E/S será maior. Isso pode afetar a escolha do plano de consulta. Por exemplo, à medida que a densidade de página diminui ao longo do tempo devido a divisões de página, o otimizador pode compilar um plano diferente para a mesma consulta, com um perfil de consumo de recursos e desempenho diferente. IV. Para as consultas SQL que leem muitas páginas usando varreduras de índices completas ou de intervalo, índices pouco fragmentados podem prejudicar o desempenho da consulta quando operações de E/S adicionais são necessárias para ler os dados. Em vez de algumas solicitações com poucas operações de E/S, a consulta exigiria muitas solicitações com poucas operações de E/S para ler a mesma quantidade de dados. Está correto o que se afirma em",
+   "enun_raw": "Os índices são estruturas de dados no banco de dados relacionais\nque demandam uma manutenção específica para manter os dados\norganizados. No SQL Server, a fragmentação e a densidade da\npágina estão entre os fatores que os analistas da ALEGO devem\nconsiderar ao decidir se a manutenção do índice deve ser\nexecutada e qual método de manutenção será usado. Com relação\naos conceitos de fragmentação e densidade de página, analise as\nalternativas a seguir.\nI. Quando a densidade da página for baixa, mais páginas serão\nnecessárias para armazenar uma mesma quantidade de dados.\nIsso significa que mais operações de E/S serão necessárias para\nler e gravar esses dados, assim como mais espaço em memória\nserá necessária para armazenar esses dados em cache.\nQuando a memória é limitada, menos páginas exigidas por\numa consulta serão armazenadas em cache, causando ainda\nmais operações de E/S em disco. Consequentemente, a\ndensidade de página baixa afeta negativamente o\ndesempenho.\nII. O mecanismo de banco de dados modifica os índices\nautomaticamente sempre que são executadas operações de\ninserção, atualização ou exclusão nos dados subjacentes. Por\nexemplo, a adição de linhas em uma tabela pode fazer com\nque as páginas existentes nos índices de columnstore se\ndividam, liberando espaço para a inserção de novas linhas.\nCom o decorrer do tempo, essas modificações podem fazer\ncom que os dados do índice sejam fragmentados e dispersados\npelo banco de dados.\nIII. Quando o otimizador de consulta do SQL Server compila um\nplano de consulta, ele considera o custo das operações de E/S\nnecessárias para ler os dados exigidos pela consulta. Quando a\ndensidade de página baixa, há mais páginas a serem lidas,\nportanto, o custo das operações de E/S será maior. Isso pode\nafetar a escolha do plano de consulta. Por exemplo, à medida\nque a densidade de página diminui ao longo do tempo devido\na divisões de página, o otimizador pode compilar um plano\ndiferente para a mesma consulta, com um perfil de consumo\nde recursos e desempenho diferente.\nIV. Para as consultas SQL que leem muitas páginas usando\nvarreduras de índices completas ou de intervalo, índices pouco\nfragmentados podem prejudicar o desempenho da consulta\nquando operações de E/S adicionais são necessárias para ler\nos dados. Em vez de algumas solicitações com poucas\noperações de E/S, a consulta exigiria muitas solicitações com\npoucas operações de E/S para ler a mesma quantidade de\ndados.\nEstá correto o que se afirma em",
+   "alts": [
+    "III e IV, apenas.",
+    "II e III, apenas.",
+    "II e IV, apenas.",
+    "I e III, apenas.",
+    "I, II, III e IV."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 58,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Autenticação de usuário em banco de dados é o processo de verificar a identidade de um usuário antes de conceder acesso. O PostgreSQL (versão 18) suporta vários métodos para autenticação de usuários, exceto a autenticação via",
+   "enun_raw": "Autenticação de usuário em banco de dados é o processo de\nverificar a identidade de um usuário antes de conceder acesso.\nO PostgreSQL (versão 18) suporta vários métodos para\nautenticação de usuários, exceto a autenticação via",
+   "alts": [
+    "LDAP.",
+    "Radius.",
+    "OAuth.",
+    "GSSAPI.",
+    "Biometria direta."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 59,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Os bancos de dados em nuvem representam uma importante mudança do processamento tradicional para sistemas escaláveis, distribuídos e elásticos. Atualmente, a Google é um grande provedor de implementações de DBaaS (Database as a Service). Selecione a alternativa que apresenta implementações de DBaaS que são aderentes aos paradigmas relacional e não relacional respectivamente.",
+   "enun_raw": "Os bancos de dados em nuvem representam uma importante\nmudança do processamento tradicional para sistemas escaláveis,\ndistribuídos e elásticos. Atualmente, a Google é um grande\nprovedor de implementações de DBaaS (Database as a Service).\nSelecione a alternativa que apresenta implementações de DBaaS\nque são aderentes aos paradigmas relacional e não relacional\nrespectivamente.",
+   "alts": [
+    "Azure e AlloyDB.",
+    "VertexAI e RedShift.",
+    "Spanner e Firestore.",
+    "DynamoDB e Cloudera.",
+    "BigTable e Memorystore."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 60,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Manuel é um analista da ALEGO, ele está configurando o recurso Cloud Manager do MongoDB para emitir alertas quando determinadas condições de uso de CPU e de espaço em disco forem atingidas. Quando uma condição acionar um alerta, o analista receberá alertas em intervalos regulares até que o problema seja resolvido ou o Cloud Manager cancele alerta. Selecione a alternativa que indica a frequência mínima para um alerta.",
+   "enun_raw": "Manuel é um analista da ALEGO, ele está configurando o recurso\nCloud Manager do MongoDB para emitir alertas quando\ndeterminadas condições de uso de CPU e de espaço em disco\nforem atingidas. Quando uma condição acionar um alerta, o\nanalista receberá alertas em intervalos regulares até que o\nproblema seja resolvido ou o Cloud Manager cancele alerta.\nSelecione a alternativa que indica a frequência mínima para um\nalerta.",
+   "alts": [
+    "1 hora.",
+    "24 horas.",
+    "1 minuto.",
+    "5 minutos.",
+    "90 segundos."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 61,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "No contexto de sistemas de gerenciamento de banco de dados relacionais, considere um cenário hipotético em que duas transações simultâneas (T1 e T2) tentam atualizar o saldo da conta bancária de um analista de infraestrutura da ALEGO. A transação T1 lê o saldo de R$100,00 da conta, a Transação T2 também lê o mesmo saldo R$100,00 da conta. A Transação T1 adiciona R$ 50,00 na conta e grava e, logo em seguida a Transação T2 adiciona R$ 30,00 na conta e grava. O resultando do saldo final é de R$130,00 em vez de R$180,00. O problema de concorrência e propriedade ACID que foi violada são, respectivamente,",
+   "enun_raw": "No contexto de sistemas de gerenciamento de banco de dados\nrelacionais, considere um cenário hipotético em que duas\ntransações simultâneas (T1 e T2) tentam atualizar o saldo da conta\nbancária de um analista de infraestrutura da ALEGO. A transação\nT1 lê o saldo de R$100,00 da conta, a Transação T2 também lê o\nmesmo saldo R$100,00 da conta. A Transação T1 adiciona R$ 50,00\nna conta e grava e, logo em seguida a Transação T2 adiciona R$\n30,00 na conta e grava. O resultando do saldo final é de R$130,00\nem vez de R$180,00.\nO problema de concorrência e propriedade ACID que foi violada\nsão, respectivamente,",
+   "alts": [
+    "leitura suja e durabilidade.",
+    "atualização perdida e isolamento.",
+    "escrita não repetível e consistência.",
+    "conflito de escrita-escrita e atomicidade.",
+    "conflito de leitura-escrita e inconsistência."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 62,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Pedro, um experiente analista da ALEGO, atualizou o MySQL da versão 8.4 para a versão 9.0 Enterprise Edition com sucesso e sem nenhum tipo de erro ou intercorrências. Com relação aos novos recursos adicionados no MySQL 9.0. I. Essa versão inclui suporte para programas armazenados escritos em ShellScript, como o exemplo a seguir criado usando a CREATE FUNCTION: CREATE FUNCTION gcd(a INT, b INT) RETURNS INT NO SQL LANGUAGE SHELLSCRIPT AS !/bin/bash gcd() { local x=${1#-} local y=${2#-} while [ \"$y\" -ne 0 ]; do local t=$y y=$((x % y)) x=$t done echo \"$x\" }. II. Essa versão agora suporta uma coluna do tipo vetor. Um vetor é uma estrutura de dados que consiste em uma lista de entradas (valores de ponto flutuante de 4 bytes) que podem ser expressas como um valor de string binária ou uma string formatada como lista. III. Essa versão agora não impõe especificações de chave estrangeira embutidas, que antes eram aceitas pelo analisador sintático. O MySQL 9.0 também aceita referências implícitas às colunas da chave primária de uma tabela filha. Está correto o que se afirma em",
+   "enun_raw": "Pedro, um experiente analista da ALEGO, atualizou o MySQL da\nversão 8.4 para a versão 9.0 Enterprise Edition com sucesso e sem\nnenhum tipo de erro ou intercorrências. Com relação aos novos\nrecursos adicionados no MySQL 9.0.\nI. Essa versão inclui suporte para programas armazenados\nescritos em ShellScript, como o exemplo a seguir criado\nusando a CREATE FUNCTION:\nCREATE FUNCTION gcd(a INT, b INT)\nRETURNS INT\nNO SQL\nLANGUAGE SHELLSCRIPT AS\n!/bin/bash\ngcd() {\nlocal x=${1#-}\nlocal y=${2#-}\nwhile [ \"$y\" -ne 0 ]; do\nlocal t=$y\ny=$((x % y))\nx=$t\ndone\necho \"$x\"\n}.\nII. Essa versão agora suporta uma coluna do tipo vetor. Um vetor\né uma estrutura de dados que consiste em uma lista de\nentradas (valores de ponto flutuante de 4 bytes) que podem\nser expressas como um valor de string binária ou uma string\nformatada como lista.\nIII. Essa versão agora não impõe especificações de chave\nestrangeira embutidas, que antes eram aceitas pelo analisador\nsintático. O MySQL 9.0 também aceita referências implícitas às\ncolunas da chave primária de uma tabela filha.\nEstá correto o que se afirma em",
+   "alts": [
+    "II e III, apenas.",
+    "I e III, apenas.",
+    "I e II, apenas.",
+    "II, apenas.",
+    "I, apenas."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 63,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "A engenharia social é um método usado para enganar, manipular ou explorar a confiança das pessoas. A engenharia social pode impactar os profissionais da ALEGO por meio de ataques a dispositivos móveis ou de mesa. No entanto, eles também podem sofrer ameaças pessoalmente. Esses ataques podem se sobrepor e se acumular uns aos outros para criar golpes. Correlacione os métodos engenharia social que usam os golpistas às respectivas descrições. 1. Phishing. 2. Baiting. 3. Tailgating. 4. Scareware. ( ) Esse tipo de golpe abusa da curiosidade natural dos usuários para o convencer a se expor a um agressor. Tipicamente, o potencial de receber algo gratuito ou exclusivo é usado para manipular e explorar o usuário. O golpe normalmente consiste em infectar o dispositivo do usuário com malwares. Os métodos populares podem incluir desde Pen drives deixados em espaços públicos até anexos de e-mail incluindo detalhes sobre uma oferta gratuita ou software gratuito fraudulento. ( ) é o ato de seguir um membro autorizado da equipe em uma área de acesso restrito. Os agressores podem se aproveitar da cortesia social para fazer com que se segure a porta para conceder acesso físico ou convencimento de que eles também estão autorizados a estar na área. ( ) É uma forma de malware usada para assustar e fazer o usuário agir. Esse recurso enganador utiliza advertências alarmantes que relatam infecções falsas por malware ou afirmam que uma de suas contas foi comprometida. Esse ataque induz o usuário a comprar softwares fraudulentos de cibersegurança ou divulgar detalhes privados como suas credenciais de conta. ( ) Os golpistas desse tipo de ataque fingem ser uma instituição ou um indivíduo confiável na tentativa de persuadi-lo a expor dados pessoais e outros bens valiosos. Esse tipo de ataque pode ser generalizado dirigido a muitos usuários ou utilizar informações personalizadas para direcionar usuários específicos. Assinale a opção que indica a relação correta, segundo a ordem apresentada.",
+   "enun_raw": "A engenharia social é um método usado para enganar, manipular\nou explorar a confiança das pessoas. A engenharia social pode\nimpactar os profissionais da ALEGO por meio de ataques a\ndispositivos móveis ou de mesa. No entanto, eles também podem\nsofrer ameaças pessoalmente. Esses ataques podem se sobrepor\ne se acumular uns aos outros para criar golpes.\nCorrelacione os métodos engenharia social que usam os golpistas\nàs respectivas descrições.\n1. Phishing.\n2. Baiting.\n3. Tailgating.\n4. Scareware.\n( ) Esse tipo de golpe abusa da curiosidade natural dos usuários\npara o convencer a se expor a um agressor. Tipicamente, o\npotencial de receber algo gratuito ou exclusivo é usado para\nmanipular e explorar o usuário. O golpe normalmente consiste\nem infectar o dispositivo do usuário com malwares. Os\nmétodos populares podem incluir desde Pen drives deixados\nem espaços públicos até anexos de e-mail incluindo detalhes\nsobre uma oferta gratuita ou software gratuito fraudulento.\n( ) é o ato de seguir um membro autorizado da equipe em uma\nárea de acesso restrito. Os agressores podem se aproveitar da\ncortesia social para fazer com que se segure a porta para\nconceder acesso físico ou convencimento de que eles também\nestão autorizados a estar na área.\n( ) É uma forma de malware usada para assustar e fazer o usuário\nagir. Esse recurso enganador utiliza advertências alarmantes\nque relatam infecções falsas por malware ou afirmam que uma\nde suas contas foi comprometida. Esse ataque induz o usuário\na comprar softwares fraudulentos de cibersegurança ou\ndivulgar detalhes privados como suas credenciais de conta.\n( ) Os golpistas desse tipo de ataque fingem ser uma instituição ou\num indivíduo confiável na tentativa de persuadi-lo a expor\ndados pessoais e outros bens valiosos. Esse tipo de ataque\npode ser generalizado dirigido a muitos usuários ou utilizar\ninformações personalizadas para direcionar usuários\nespecíficos.\nAssinale a opção que indica a relação correta, segundo a ordem\napresentada.",
+   "alts": [
+    "1 – 4 – 3 – 2.",
+    "2 – 3 – 4 – 1.",
+    "3 – 4 – 2 – 1.",
+    "4 – 1 – 3 – 2.",
+    "4 – 2 – 1 – 3."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 64,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Com relação a importância da segurança na nuvem em organizações públicas e privadas. Analise as alternativas a seguir. I. A mitigação de ameaças cibernéticas é importante pois os ambientes de nuvem são alvos frequentes de ataques cibernéticos, incluindo ataques do phishing, ransomware e DDoS. As soluções eficazes de segurança em nuvem protegem contra essas ameaças, garantindo a continuidade dos negócios. II. Na computação em nuvem o modelo de responsabilidade é compartilhado, a segurança é uma responsabilidade compartilhada entre o provedor de serviços e os clientes. As ferramentas e práticas de segurança permitem que as organizações participem dessa parceria. III. As violações de dados ou falhas de segurança podem prejudicar a reputação de uma organização e corroer a confiança dos cidadãos. Medidas robustas de segurança na nuvem ajudam a manter a confiança e a fidelidade dos cidadãos. Está correto o que se afirma em",
+   "enun_raw": "Com relação a importância da segurança na nuvem em\norganizações públicas e privadas. Analise as alternativas a seguir.\nI. A mitigação de ameaças cibernéticas é importante pois os\nambientes de nuvem são alvos frequentes de ataques\ncibernéticos, incluindo ataques do phishing, ransomware e\nDDoS. As soluções eficazes de segurança em nuvem protegem\ncontra essas ameaças, garantindo a continuidade dos\nnegócios.\nII. Na computação em nuvem o modelo de responsabilidade é\ncompartilhado, a segurança é uma responsabilidade\ncompartilhada entre o provedor de serviços e os clientes. As\nferramentas e práticas de segurança permitem que as\norganizações participem dessa parceria.\nIII. As violações de dados ou falhas de segurança podem\nprejudicar a reputação de uma organização e corroer a\nconfiança dos cidadãos. Medidas robustas de segurança na\nnuvem ajudam a manter a confiança e a fidelidade dos\ncidadãos.\nEstá correto o que se afirma em",
+   "alts": [
+    "II e III, apenas.",
+    "I e III, apenas.",
+    "I e II, apenas.",
+    "I, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 65,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Segundo o relatório OWASP Top10:2021, os ataques do tipo injeção (A03:2021 - Injection), ocupam a terceira posição na lista. Analise as alternativas a seguir. I. Para evitar injeções, é necessário manter os dados separados dos comandos e das consultas. A opção preferencial é usar APIs seguras, que evitam o uso do interpretador de comandos por completo, fornecendo uma interface parametrizada ou migração para ferramentas de mapeamento objeto-relacional (ORMs). II. Recomenda-se a validação positiva de entrada no servidor. Isso por si só não é uma defesa completa, pois muitos aplicativos exigem caracteres especiais, como áreas de texto ou APIs para aplicativos móveis. III. Para quaisquer consultas SQL estáticas ou dinâmica não se recomenda a utilização de caracteres de escape junto o interpretador de comandos devido às questões de compatibilidade entre sistemas heterogêneos recomenda-se apenas os caracteres literais. Está correto o que se afirma em",
+   "enun_raw": "Segundo o relatório OWASP Top10:2021, os ataques do tipo\ninjeção (A03:2021 - Injection), ocupam a terceira posição na lista.\nAnalise as alternativas a seguir.\nI. Para evitar injeções, é necessário manter os dados separados\ndos comandos e das consultas. A opção preferencial é usar\nAPIs seguras, que evitam o uso do interpretador de comandos\npor completo, fornecendo uma interface parametrizada ou\nmigração para ferramentas de mapeamento objeto-relacional\n(ORMs).\nII. Recomenda-se a validação positiva de entrada no servidor.\nIsso por si só não é uma defesa completa, pois muitos\naplicativos exigem caracteres especiais, como áreas de texto\nou APIs para aplicativos móveis.\nIII. Para quaisquer consultas SQL estáticas ou dinâmica não se\nrecomenda a utilização de caracteres de escape junto o\ninterpretador de comandos devido às questões de\ncompatibilidade entre sistemas heterogêneos recomenda-se\napenas os caracteres literais.\nEstá correto o que se afirma em",
+   "alts": [
+    "II e III, apenas.",
+    "I e III, apenas.",
+    "I e II, apenas.",
+    "I, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 66,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Há muitos tipos de firewalls que são categorizados de diversas formas. Correlacione os tipos de firewall listados a seguir às respectivas descrições. 1. Firewall de rede. 2. Firewall baseado em host. 3. Firewall de perímetro. 4. Firewall de próxima geração. ( ) Este tipo de firewall é um programa que opera em um único dispositivo dentro de uma rede. Ele é instalado diretamente em computadores ou dispositivos individuais, oferecendo uma camada específica de proteção contra possíveis ameaças. Ao examinar o tráfego de entrada e saída desse dispositivo específico, ele filtra efetivamente o conteúdo nocivo, garantindo que malware, vírus e outras atividades malintencionadas não se infiltrem no sistema. ( ) Este tipo de firewall amplia os recursos dos firewalls tradicionais, oferecendo soluções de segurança mais abrangentes. Diferentemente de seus antecessores, que se concentravam principalmente na inspeção de estado, esse tipo de firewall oferece recursos aprimorados para entender e controlar o tráfego de aplicativos, integrar mecanismos de prevenção contra ameaças e utilizar a inteligência de ameaças com base na nuvem. Além do controle de acesso, são capazes de enfrentar desafios modernos, como malware avançado e ataques sofisticados à camada de aplicativos. ( ) Este tipo de firewall estabelece o limite entre uma rede privada e o domínio público da Internet. Funcionando como a defesa principal, esse tipo de firewall inspeciona meticulosamente cada byte de dados que tenta passar por ele. Isso protege a rede privada de dados injustificados e potencialmente prejudiciais. Uma função importante desse tipo de firewall envolve diferenciar e, posteriormente, permitir ou proibir o tráfego com base em parâmetros predefinidos, garantindo que somente os dados legítimos e seguros tenham acesso. ( ) Este tipo de firewall está posicionado na junção entre redes confiáveis e não confiáveis, como sistemas internos e a Internet. Sua função principal é monitorar, controlar e decidir sobre a validade do tráfego de entrada e saída com base em um conjunto predefinido de regras. Essas regras foram criadas para impedir o acesso não autorizado e manter a integridade da rede. A função operacional desse tipo de firewall está em sua capacidade de examinar cada pacote de dados. Ao comparar os atributos dos pacotes, como endereços IP de origem e destino, protocolo e números de porta, com as regras estabelecidas, ele bloqueia com eficácia as possíveis ameaças ou o fluxo de dados indesejados. Assinale a opção que indica a relação correta, segundo a ordem apresentada.",
+   "enun_raw": "Há muitos tipos de firewalls que são categorizados de diversas\nformas. Correlacione os tipos de firewall listados a seguir às\nrespectivas descrições.\n1. Firewall de rede.\n2. Firewall baseado em host.\n3. Firewall de perímetro.\n4. Firewall de próxima geração.\n( ) Este tipo de firewall é um programa que opera em um único\ndispositivo dentro de uma rede. Ele é instalado diretamente\nem computadores ou dispositivos individuais, oferecendo uma\ncamada específica de proteção contra possíveis ameaças. Ao\nexaminar o tráfego de entrada e saída desse dispositivo\nespecífico, ele filtra efetivamente o conteúdo nocivo,\ngarantindo que malware, vírus e outras atividades mal-\nintencionadas não se infiltrem no sistema.\n( ) Este tipo de firewall amplia os recursos dos firewalls\ntradicionais, oferecendo soluções de segurança mais\nabrangentes. Diferentemente de seus antecessores, que se\nconcentravam principalmente na inspeção de estado, esse tipo\nde firewall oferece recursos aprimorados para entender e\ncontrolar o tráfego de aplicativos, integrar mecanismos de\nprevenção contra ameaças e utilizar a inteligência de ameaças\ncom base na nuvem. Além do controle de acesso, são capazes\nde enfrentar desafios modernos, como malware avançado e\nataques sofisticados à camada de aplicativos.\n( ) Este tipo de firewall estabelece o limite entre uma rede\nprivada e o domínio público da Internet. Funcionando como a\ndefesa principal, esse tipo de firewall inspeciona\nmeticulosamente cada byte de dados que tenta passar por ele.\nIsso protege a rede privada de dados injustificados e\npotencialmente prejudiciais. Uma função importante desse\ntipo de firewall envolve diferenciar e, posteriormente, permitir\nou proibir o tráfego com base em parâmetros predefinidos,\ngarantindo que somente os dados legítimos e seguros tenham\nacesso.\n( ) Este tipo de firewall está posicionado na junção entre redes\nconfiáveis e não confiáveis, como sistemas internos e a\nInternet. Sua função principal é monitorar, controlar e decidir\nsobre a validade do tráfego de entrada e saída com base em\num conjunto predefinido de regras. Essas regras foram criadas\npara impedir o acesso não autorizado e manter a integridade\nda rede. A função operacional desse tipo de firewall está em\nsua capacidade de examinar cada pacote de dados. Ao\ncomparar os atributos dos pacotes, como endereços IP de\norigem e destino, protocolo e números de porta, com as regras\nestabelecidas, ele bloqueia com eficácia as possíveis ameaças\nou o fluxo de dados indesejados.\nAssinale a opção que indica a relação correta, segundo a ordem\napresentada.",
+   "alts": [
+    "1 – 3 – 2 – 4.",
+    "3 – 1 – 4 – 2.",
+    "2 – 4 – 3 – 1.",
+    "4 – 3 – 1 – 2.",
+    "3 – 2 – 1 – 4."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 67,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "A Lei nº 13.709/2018 - Lei Geral de Proteção de Dados Pessoais (LGPD), regulamenta tratamento de dados pessoais, inclusive nos meios digitais, por pessoas naturais ou jurídicas de direito público ou privado. A LGPD foi inspirada no Regulamento europeu EU 2016/679 conhecido por General Data Protection Regulation (GDPR). Com relação as semelhanças entre LGPD e a GDPR, analise as alternativas a seguir. I. Ambas definem dados pessoais como qualquer informação relacionada a uma pessoa natural identificada ou identificável. II. Ambas estabelecem uma categoria especial de dados, mas os dados pessoais sensíveis são definidos apenas como aqueles relacionados a dados financeiros, religiosos e de localização, e não os de saúde, genéticos ou de origem racial. III. Ambas definem que os agentes de tratamento devem adotar medidas de segurança, técnicas e administrativas aptas a proteger os dados pessoais e tem prazo para notificação de incidentes fixados em sete dias úteis. Está correto o que se afirma em",
+   "enun_raw": "A Lei nº 13.709/2018 - Lei Geral de Proteção de Dados Pessoais\n(LGPD), regulamenta tratamento de dados pessoais, inclusive nos\nmeios digitais, por pessoas naturais ou jurídicas de direito público\nou privado. A LGPD foi inspirada no Regulamento europeu EU\n2016/679 conhecido por General Data Protection Regulation\n(GDPR).\nCom relação as semelhanças entre LGPD e a GDPR, analise as\nalternativas a seguir.\nI. Ambas definem dados pessoais como qualquer informação\nrelacionada a uma pessoa natural identificada ou identificável.\nII. Ambas estabelecem uma categoria especial de dados, mas os\ndados pessoais sensíveis são definidos apenas como aqueles\nrelacionados a dados financeiros, religiosos e de localização, e\nnão os de saúde, genéticos ou de origem racial.\nIII. Ambas definem que os agentes de tratamento devem adotar\nmedidas de segurança, técnicas e administrativas aptas a\nproteger os dados pessoais e tem prazo para notificação de\nincidentes fixados em sete dias úteis.\nEstá correto o que se afirma em",
+   "alts": [
+    "II e III, apenas.",
+    "I e II, apenas.",
+    "III, apenas.",
+    "II, apenas.",
+    "I, apenas."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 68,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Fábio e Carlos são analistas de infraestrutura, eles precisam aprimorar a gestão da segurança da informação na ALEGO e decidiram adotar o Cybersecurity Framework (CSF), versão 2.0, do NIST (National Institute of Standards and Technology). O framework está estruturado em torno de funções para gerenciar riscos de segurança cibernética. As funções elencadas no CSF são denominadas por",
+   "enun_raw": "Fábio e Carlos são analistas de infraestrutura, eles precisam\naprimorar a gestão da segurança da informação na ALEGO e\ndecidiram adotar o Cybersecurity Framework (CSF), versão 2.0, do\nNIST (National Institute of Standards and Technology). O\nframework está estruturado em torno de funções para gerenciar\nriscos de segurança cibernética.\nAs funções elencadas no CSF são denominadas por",
+   "alts": [
+    "manage, recognize, protect, detect, react, recover e prevent, apenas.",
+    "control, identify, guard, detect, respond, encourage, apenas.",
+    "govern, identify, protect, detect, respond, recover, apenas.",
+    "determine, protect, detect, respond, prevent, apenas.",
+    "rule, protect, discover, respond, impede, apenas."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 69,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "Padilha é um analista que precisa implementar o controle organizacional denominado “Contato com grupos de interesse específico” presente na norma ISO/IEC 27002:2022. Através desse controle a organização deve estabelecer e manter contato com grupos de interesse específico ou outros fóruns especializados em segurança e associações profissionais. Considerando a ISO/IEC 27002:2022, o atributo do domínio de segurança deste controle a ser implementado pelo analista se denomina",
+   "enun_raw": "Padilha é um analista que precisa implementar o controle\norganizacional denominado “Contato com grupos de interesse\nespecífico” presente na norma ISO/IEC 27002:2022. Através desse\ncontrole a organização deve estabelecer e manter contato com\ngrupos de interesse específico ou outros fóruns especializados em\nsegurança e associações profissionais.\nConsiderando a ISO/IEC 27002:2022, o atributo do domínio de\nsegurança deste controle a ser implementado pelo analista se\ndenomina",
+   "alts": [
+    "defesa.",
+    "resiliência.",
+    "inteligência.",
+    "ecossistema.",
+    "governabilidade."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 70,
+   "disciplina": "Direito Administrativo",
+   "enunciado": "A disponibilidade é um dos elementos críticos no contexto da segurança da informação. Em relação às características do conceito de disponibilidade, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) Oportunidade, significa que as informações estarão disponíveis quando necessário. ( ) Continuidade, significa que os usuários conseguem continuar trabalhando no caso da ocorrência de falhas. ( ) Versatilidade, significa que todos os usuários trabalhem nos sistemas apesar da ocorrência de falhas As afirmativas são, respectivamente,",
+   "enun_raw": "A disponibilidade é um dos elementos críticos no contexto da\nsegurança da informação.\nEm relação às características do conceito de disponibilidade, avalie\nas afirmativas a seguir e assinale (V) para a verdadeira e (F) para a\nfalsa.\n( ) Oportunidade, significa que as informações estarão\ndisponíveis quando necessário.\n( ) Continuidade, significa que os usuários conseguem continuar\ntrabalhando no caso da ocorrência de falhas.\n( ) Versatilidade, significa que todos os usuários trabalhem nos\nsistemas apesar da ocorrência de falhas\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – V – V.",
+    "F – F – V.",
+    "V – F – V.",
+    "V – V – F.",
+    "F – V – V. Prova discursiva 1 A camada de transporte do modelo de referência TCP/IP é responsável pela comunicação fim a fim entre aplicações e o protocolo TCP (Transmission Control Protocol) garante que os dados sejam entregues. Descreva detalhadamente o processo utilizado pelo TCP para o estabelecimento de uma conexão entre um cliente e um servidor antes do início da transferência de dados propriamente dito. Em sua resposta, a) Identifique o nome do processo. b) Descreva todas as etapas que compõem esse processo e apresente as principais sinalizações de controle envolvidas em cada etapa. c) Explique por que esse processo é importante nas redes de computadores. 1 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 2 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 3 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 4 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 5 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 6 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 7 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 8 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 9 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 10 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 11 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 12 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 13 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 14 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 15 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 16 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 17 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 18 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 19 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 20 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 21 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 22 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 23 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 24 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 25 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 26 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 27 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 28 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 29 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 30 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 2 Considere o seguinte cenário. O setor de TI da ALEGO utiliza um banco de dados relacional para gerenciar o suporte técnico. O esquema é composto por três tabelas: • Analistas: contém os dados dos técnicos (id_analista, nome, departamento). • Chamados: contém os registros dos atendimentos (id_chamado, titulo, data_abertura, status, fk_analista). A tabela Chamados possui uma chave estrangeira fk_analista • Categorias: contém os tipos de problemas (id_categoria, nome_categoria). Escreva as declarações SQL (considere SQL padrão) para a criação das três tabelas garantidos a integridade referencial do modelo. 1 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 2 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 3 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 4 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 5 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 6 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 7 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 8 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 9 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 10 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 11 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 12 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 13 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 14 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 15 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 16 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 17 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 18 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 19 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 20 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 21 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 22 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 23 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 24 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 25 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 26 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 27 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 28 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 29 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 30 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  }
+ ]
+}

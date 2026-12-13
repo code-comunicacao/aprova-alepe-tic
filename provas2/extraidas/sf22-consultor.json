@@ -1,0 +1,1413 @@
+{
+ "meta": {
+  "orgao": "Senado Federal",
+  "ano": 2022,
+  "banca": "FGV",
+  "cargo": "Consultor Legislativo – Comunicações e TI",
+  "ti": true,
+  "nalts": 5
+ },
+ "textos": {},
+ "questoes": [
+  {
+   "num": 1,
+   "enunciado": "Leia o fragmento a seguir. “Estamos na fase preliminar de uma das maiores batalhas da história (...) Que estamos em ação em muitos pontos — na Noruega e na Holanda — (...) que temos que estar preparados no Mediterrâneo. Que a batalha aérea é contínua, e que muitos preparativos têm que ser feitos aqui em casa. Eu diria à Câmara como disse àqueles que aderiram a este governo: \"Não tenho nada a oferecer além de sangue, labuta, lágrimas e suor\". Temos diante de nós uma provação do tipo mais grave. Temos diante de nós muitos, muitos longos meses de luta e de sofrimento. Você pergunta, qual é a nossa política? Direi: É travar uma guerra, pelo mar, terra e ar, com toda a nossa força e com toda a força que Deus pode nos dar; para travar uma guerra contra uma tirania monstruosa, nunca superada no catálogo sombrio e lamentável do crime humano. Essa é a nossa política. Você pergunta, qual é o nosso objetivo? Eu posso responder em uma palavra: Vitória. Vitória a todo custo — vitória apesar de todo o terror — Vitória, por mais longa e difícil que seja o caminho, pois sem vitória não há sobrevivência.” CHURCHILL, Winston, pronunciamento na Câmara dos Comuns do Parlamento Britânico, em 13 de maio de 1940. A seguir aparecem algumas observações sobre o discurso político; entre essas observações, assinale a que se relaciona mais diretamente a esse fragmento do discurso de Churchill, considerando exclusivamente esse segmento e sua situação de produção.",
+   "enun_raw": "Leia o fragmento a seguir.\n“Estamos na fase preliminar de uma das maiores batalhas da\nhistória (...) Que estamos em ação em muitos pontos — na\nNoruega e na Holanda — (...) que temos que estar preparados no\nMediterrâneo. Que a batalha aérea é contínua, e que muitos\npreparativos têm que ser feitos aqui em casa.\nEu diria à Câmara como disse àqueles que aderiram a este\ngoverno: \"Não tenho nada a oferecer além de sangue, labuta,\nlágrimas e suor\". Temos diante de nós uma provação do tipo mais\ngrave. Temos diante de nós muitos, muitos longos meses de luta e\nde sofrimento.\nVocê pergunta, qual é a nossa política? Direi: É travar uma\nguerra, pelo mar, terra e ar, com toda a nossa força e com toda a\nforça que Deus pode nos dar; para travar uma guerra contra uma\ntirania monstruosa, nunca superada no catálogo sombrio e\nlamentável do crime humano. Essa é a nossa política. Você\npergunta, qual é o nosso objetivo? Eu posso responder em uma\npalavra: Vitória. Vitória a todo custo — vitória apesar de todo o\nterror — Vitória, por mais longa e difícil que seja o caminho, pois\nsem vitória não há sobrevivência.”\nCHURCHILL, Winston, pronunciamento na Câmara dos Comuns do\nParlamento Britânico, em 13 de maio de 1940.\nA seguir aparecem algumas observações sobre o discurso\npolítico; entre essas observações, assinale a que se relaciona mais\ndiretamente a esse fragmento do discurso de Churchill,\nconsiderando exclusivamente esse segmento e sua situação de\nprodução.",
+   "alts": [
+    "O discurso apresenta uma tese exposta na primeira frase do texto e, da mesma forma, também tem um argumento que a apoia. Portanto, a afirmação que se pretende comunicar aos destinatários é defendida com fatos reais ou raciocínio plausível.",
+    "A construção de um discurso tem um senso estratégico de ação, isto é, na exposição de sua ideia, existem objetivos definidos, modos ou maneiras claras de alcançá-los e antagonistas ou obstáculos que podem se apresentar como ameaças no campo de jogo.",
+    "Nesse tipo de fala, o receptor está em uma posição em que deve decidir e tomar uma posição em relação a eventos passados, ocorrendo um provável julgamento do desempenho dos líderes.",
+    "O discurso político nesses casos concentra-se em demonstrar que ações precisas e necessárias foram tomadas no desenvolvimento da gestão, abordando meios de subsistência suficientes e, além de convincente, garantindo que a coisa certa foi feita sobre uma questão transcendental e futura.",
+    "É uma ferramenta essencial para os atores políticos, pois é usada por eles para expressar sua maneira de ver certos problemas, vincular os ouvintes aos seus ideais, gerar perguntas sobre o exercício do poder ou criar esperança para quem recebe a mensagem."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 2,
+   "enunciado": "Leia o fragmento a seguir. “Fui vencido pela reação e assim deixo o governo. Nestes sete meses cumpri o meu dever. Tenho-o cumprido dia e noite, trabalhando infatigavelmente, sem prevenções, nem rancores. Mas baldaram-se os meus esforços para conduzir esta nação, que pelo caminho de sua verdadeira libertação política e econômica, a única que possibilitaria o progresso efetivo e a justiça social, a que tem direito o seu generoso povo. Desejei um Brasil para os brasileiros, afrontando, nesse sonho, a corrupção, a mentira e a covardia que subordinam os interesses gerais aos apetites e às ambições de grupos ou de indivíduos, inclusive do exterior. Sinto-me, porém, esmagado. Forças terríveis levantam-se contra mim e me intrigam ou infamam, até com a desculpa de colaboração. Se permanecesse, não manteria a confiança e a tranquilidade, ora quebradas, indispensáveis ao exercício da minha autoridade. Creio mesmo que não manteria a própria paz pública. Encerro, assim, com o pensamento voltado para a nossa gente, para os estudantes, para os operários, para a grande família do Brasil, esta página da minha vida e da vida nacional.” QUADROS, Jânio. Carta enviada ao Congresso Nacional. Brasília, 25 de agosto de 1961. Assinale a opção que indica a marca formal e semântica que melhor define o texto da carta de Jânio Quadros.",
+   "enun_raw": "Leia o fragmento a seguir.\n“Fui vencido pela reação e assim deixo o governo. Nestes sete\nmeses cumpri o meu dever. Tenho-o cumprido dia e noite,\ntrabalhando infatigavelmente, sem prevenções, nem rancores.\nMas baldaram-se os meus esforços para conduzir esta nação, que\npelo caminho de sua verdadeira libertação política e econômica, a\núnica que possibilitaria o progresso efetivo e a justiça social, a\nque tem direito o seu generoso povo.\nDesejei um Brasil para os brasileiros, afrontando, nesse sonho, a\ncorrupção, a mentira e a covardia que subordinam os interesses\ngerais aos apetites e às ambições de grupos ou de indivíduos,\ninclusive do exterior. Sinto-me, porém, esmagado. Forças terríveis\nlevantam-se contra mim e me intrigam ou infamam, até com a\ndesculpa de colaboração.\nSe permanecesse, não manteria a confiança e a tranquilidade, ora\nquebradas, indispensáveis ao exercício da minha autoridade.\nCreio mesmo que não manteria a própria paz pública.\nEncerro, assim, com o pensamento voltado para a nossa gente,\npara os estudantes, para os operários, para a grande família do\nBrasil, esta página da minha vida e da vida nacional.”\nQUADROS, Jânio. Carta enviada ao Congresso Nacional.\nBrasília, 25 de agosto de 1961.\nAssinale a opção que indica a marca formal e semântica que\nmelhor define o texto da carta de Jânio Quadros.",
+   "alts": [
+    "Enumeração de problemas enfrentados pelo presidente no exercício de sua função, justificando a sua decisão de renunciar à Presidência e apresentando os motivos de sua desistência de forma objetiva.",
+    "Relato dos feitos realizados no período do mandato, numa espécie de prestação de contas a seus eleitores.",
+    "Apelo sentimental e patriótico aos eleitores no sentido de que o presidente mostre seu ato como um motivo a mais de valorização pessoal.",
+    "Explicação dada a seus eleitores, demonstrando a impossibilidade de cumprir os ideais partidários com que o presidente se havia comprometido no período eleitoral.",
+    "Tentativa de manipulação da opinião pública contra as estruturas vigentes a fim de incentivar a eleição de novos mandatários comprometidos com o povo brasileiro e seus anseios."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 3,
+   "enunciado": "Num cenário de formatura colegial, o professor encarregado do discurso de patrono da turma, começou-o da seguinte forma: “Senhores pais aqui presentes, meus caros ex-alunos: neste meu discurso vou seguir os conselhos de Millôr Fernandes, que recomendava que discursos de formatura e governos de ditadura, quanto mais curtos, melhor!” Assinale a opção que apresenta a recomendação do especialista Jorge David Cortés Moreno sobre a maneira de introduzir-se um discurso, que foi seguida pelo patrono da turma.",
+   "enun_raw": "Num cenário de formatura colegial, o professor encarregado do\ndiscurso de patrono da turma, começou-o da seguinte forma:\n“Senhores pais aqui presentes, meus caros ex-alunos: neste meu\ndiscurso vou seguir os conselhos de Millôr Fernandes, que\nrecomendava que discursos de formatura e governos de ditadura,\nquanto mais curtos, melhor!”\nAssinale a opção que apresenta a recomendação do especialista\nJorge David Cortés Moreno sobre a maneira de introduzir-se um\ndiscurso, que foi seguida pelo patrono da turma.",
+   "alts": [
+    "Enumerar todas as pessoas presentes a fim de que se sintam valorizadas e participem da fala do orador.",
+    "Indicar previamente o conteúdo da fala, tentando despertar a curiosidade dos ouvintes.",
+    "Valorizar o discurso com uma citação culta no sentido de prender a atenção do público.",
+    "Começar por uma frase inesperada dentro da situação de enunciação, fugindo de um lugar-comum.",
+    "Destacar ironicamente um aspecto do discurso, aspecto esse que corrobora as marcas tradicionais do mesmo tipo de"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 4,
+   "enunciado": "O texto publicitário a seguir anuncia um curso sobre o liberalismo. Falar em nome do liberalismo virou moda, e muitos tentam usurpar o termo para diferentes escolas de pensamento. Venha mergulhar nas ideias dos grandes pensadores da liberdade, desde os clássicos até os contemporâneos. Conheça a fundo as obras das principais referências do liberalismo e conservadorismo, com quem está há pelo menos 20 anos estudando o tema e que atuou diretamente na disseminação da filosofia liberal, muito antes da polarização atual. Entenda, de uma vez por todas, os conceitos das diferentes vertentes do liberalismo. Pensadores da Liberdade é o manual definitivo para entender os principais argumentos que sustentam o liberalismo. Por meio da influência desses mestres, o curso oferece uma visão e um entendimento a respeito da liberdade e o que devemos fazer para chegarmos mais perto desse ideal. O melhor antídoto contra o obscurantismo e a desinformação é o conhecimento. O curso apresenta matéria consistente para que cada pessoa possa construir a própria reflexão sobre os valores de uma sociedade verdadeiramente democrática. (Adaptado) Assinale a opção que indica a instrução destinada à produção de um texto como esse, que foi seguida pelo seu autor.",
+   "enun_raw": "O texto publicitário a seguir anuncia um curso sobre o\nliberalismo.\nFalar em nome do liberalismo virou moda, e muitos tentam\nusurpar o termo para diferentes escolas de pensamento. Venha\nmergulhar nas ideias dos grandes pensadores da liberdade, desde\nos clássicos até os contemporâneos.\nConheça a fundo as obras das principais referências do\nliberalismo e conservadorismo, com quem está há pelo menos 20\nanos estudando o tema e que atuou diretamente na\ndisseminação da filosofia liberal, muito antes da polarização\natual. Entenda, de uma vez por todas, os conceitos das diferentes\nvertentes do liberalismo. Pensadores da Liberdade é o manual\ndefinitivo para entender os principais argumentos que sustentam\no liberalismo.\nPor meio da influência desses mestres, o curso oferece uma visão\ne um entendimento a respeito da liberdade e o que devemos fazer\npara chegarmos mais perto desse ideal.\nO melhor antídoto contra o obscurantismo e a desinformação é o\nconhecimento. O curso apresenta matéria consistente para que\ncada pessoa possa construir a própria reflexão sobre os valores de\numa sociedade verdadeiramente democrática.\n(Adaptado)\nAssinale a opção que indica a instrução destinada à produção de\num texto como esse, que foi seguida pelo seu autor.",
+   "alts": [
+    "Fazer pesquisas sobre o tema. Se você deve informar ou persuadir o público, sua credibilidade é essencial. Então, você deve conhecer seu tema de forma exaustiva. Não o focalize sob o seu ponto de vista pessoal e procure todos os argumentos ligados a ele. Você poderá, assim, enfrentar toda pergunta do público e convencê-lo de forma mais eficiente.",
+    "Se seu texto visa a convencer alguém, você pode apresentá-lo sob a forma de problema a resolver. O corpo do texto será composto de duas partes: a primeira destaca as questões de mais interesse e a segunda as desenvolve, apresentando também as soluções, com respostas para cada elemento evocado na primeira parte.",
+    "Encontre uma focalização eficaz. Os primeiros minutos de seu discurso são capitais para despertar o interesse e a atenção do público; você pode, por exemplo, introduzir o texto de forma a destacar um traço marcante do tema ou uma cifra eloquente.",
+    "Organize suas ideias de forma lógica. Um texto é proporcionalmente mais eficaz à medida que é simples no fundo e na forma. Faça seu desenvolvimento em torno de três ou quatro pontos mais importantes, seguindo uma ordem cronológica ou estabelecendo comparações.",
+    "Cuide das ligações entre as partes do texto, fazendo um texto fluido e coerente. Na falta desses elementos de transição, seu"
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 5,
+   "enunciado": "O texto descritivo a seguir tem por objeto o famoso quadro de Leonardo Da Vinci, a Monalisa. A mulher pintada é representada no modelo de uma pirâmide, numa geometrização triangular, em que as mãos cruzadas formam a base da pirâmide. O centro do quadro é o peito da mulher e está alinhado com o olho esquerdo e os dedos da mão direita. Seu braço esquerdo está confortavelmente apoiado no braço da cadeira e é cruzado pelo braço direito. A posição dos braços, junto com a da cadeira, transmite uma distância entre ela e o observador. A cabeça é coberta por um véu que simboliza a castidade, frequente nos retratos de uma esposa. Não apresenta joias ou sinais particulares de ostentação ou poder econômico. A postura da Monalisa indica serenidade e, junto com o olhar de soslaio, mas direto para o espectador, mostra o domínio dos sentimentos, algo que normalmente não era atribuído a uma mulher naquela época. O rosto não tem sobrancelhas. A expressão da mulher na pintura é enigmática ou ambígua. Isso porque o olhar, o corpo e as mãos são direcionados em ângulos sutilmente diferentes. Na borda esquerda da pintura você pode ver a base de uma coluna, sugerindo que a mulher está sentada em uma galeria. A paisagem ao fundo é pintada com uma perspectiva aérea. O azul esfumaçado e a perspectiva difusa e pouco nítida dão à composição maior profundidade. A paisagem de fundo apresenta um certo desequilíbrio, pois cria a ilusão de uma paisagem que se divide em duas. No entanto, não há continuidade entre os dois. Parece que não há correspondência em termos de alturas e linhas. Sobre essa descrição, assinale a afirmativa correta.",
+   "enun_raw": "O texto descritivo a seguir tem por objeto o famoso quadro de\nLeonardo Da Vinci, a Monalisa.\nA mulher pintada é representada no modelo de uma pirâmide,\nnuma geometrização triangular, em que as mãos cruzadas\nformam a base da pirâmide. O centro do quadro é o peito da\nmulher e está alinhado com o olho esquerdo e os dedos da mão\ndireita. Seu braço esquerdo está confortavelmente apoiado no\nbraço da cadeira e é cruzado pelo braço direito. A posição dos\nbraços, junto com a da cadeira, transmite uma distância entre ela\ne o observador. A cabeça é coberta por um véu que simboliza a\ncastidade, frequente nos retratos de uma esposa. Não apresenta\njoias ou sinais particulares de ostentação ou poder econômico.\nA postura da Monalisa indica serenidade e, junto com o olhar de\nsoslaio, mas direto para o espectador, mostra o domínio dos\nsentimentos, algo que normalmente não era atribuído a uma\nmulher naquela época. O rosto não tem sobrancelhas.\nA expressão da mulher na pintura é enigmática ou ambígua. Isso\nporque o olhar, o corpo e as mãos são direcionados em ângulos\nsutilmente diferentes. Na borda esquerda da pintura você pode\nver a base de uma coluna, sugerindo que a mulher está sentada\nem uma galeria. A paisagem ao fundo é pintada com uma\nperspectiva aérea. O azul esfumaçado e a perspectiva difusa e\npouco nítida dão à composição maior profundidade. A paisagem\nde fundo apresenta um certo desequilíbrio, pois cria a ilusão de\numa paisagem que se divide em duas. No entanto, não há\ncontinuidade entre os dois. Parece que não há correspondência\nem termos de alturas e linhas.\nSobre essa descrição, assinale a afirmativa correta.",
+   "alts": [
+    "A finalidade da descrição pode ser caracterizada como sentimental, já que o observador mostra sua profunda admiração pela obra.",
+    "O observador, focalizando o quadro como real conhecedor de pintura, destaca técnicas geométricas que construíram a beleza do quadro e, como admirador, indica a composição progressiva da imagem da mulher.",
+    "A descrição tem finalidade estética, ou seja, procura mostrar ao leitor os caminhos de uma real observação estética da pintura, com total conhecimento das estratégias e técnicas do pintor e dos efeitos produzidos.",
+    "O texto mostra nítido valor simbólico, em que abundam os exemplos de linguagem figurada a fim de retratar de forma fiel uma obra tão importante.",
+    "Os detalhes destacados na pintura e no modelo são bastante objetivos, com informações sobre as técnicas pictóricas utilizadas e sobre detalhes intrigantes do quadro, com os esclarecimentos necessários ao seu entendimento. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 5"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 6,
+   "enunciado": "Os textos podem apresentar problemas de entendimento quando mostram mais de uma possibilidade de sentido. Esse tipo de problema pode ser causado por um vocábulo que, no contexto, apresenta mais de um significado (polissemia) e também pode ser provocado por uma estruturação sintática inadequada (ambiguidade). Assinale a opção que mostra simultaneamente polissemia e ambiguidade.",
+   "enun_raw": "Os textos podem apresentar problemas de entendimento quando\nmostram mais de uma possibilidade de sentido. Esse tipo de\nproblema pode ser causado por um vocábulo que, no contexto,\napresenta mais de um significado (polissemia) e também pode\nser provocado por uma estruturação sintática inadequada\n(ambiguidade).\nAssinale a opção que mostra simultaneamente polissemia e\nambiguidade.",
+   "alts": [
+    "Os problemas políticos no Ministério da Educação foram resolvidos pela troca do ministro.",
+    "O presidente e o ministro viajam para a Europa na próxima semana.",
+    "O passageiro enjoado dirigiu-se ao banheiro da aeronave.",
+    "Você chegou a ver a coleira do cachorro que Heitor comprou ontem?",
+    "A exibição dos novos modelos agradou a todos os frequentadores do desfile."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 7,
+   "enunciado": "Um orador parlamentar terminou um de seus discursos com a seguinte frase de efeito: “Quem é feliz não o sente e nunca sabe que o é!” Sobre a estruturação sintático-semântica dessa frase, assinale a afirmativa correta.",
+   "enun_raw": "Um orador parlamentar terminou um de seus discursos com a\nseguinte frase de efeito:\n“Quem é feliz não o sente e nunca sabe que o é!”\nSobre a estruturação sintático-semântica dessa frase, assinale a\nafirmativa correta.",
+   "alts": [
+    "O termo “Quem é feliz” pode ser substituído no contexto da frase por “O felizardo”.",
+    "O final da frase mostra uma elipse do termo “feliz”.",
+    "A frase pode ser reescrita, com a eliminação das negativas, por “Quem é feliz é insensível e ignora que o é”.",
+    "As duas ocorrências do pronome “o” substituem o adjetivo “feliz”.",
+    "A frase tem como equivalente a construção “Quem é feliz não só não o sente como também nunca sabe que o é”."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 8,
+   "enunciado": "Um escritor francês aborda, no texto argumentativo a seguir, a influência americana na França atual. “Eu certamente admiro o povo americano; mas esse povo, por muitos aspectos de seu gênio, me é mais estrangeiro que qualquer outro. Eu nunca visitei os EUA. Mas eles fizeram muito mais do que nos visitar: eles nos transformaram. O ritmo de nossa vida cotidiana segue o modelo deles. Sua música aparece em milhões de discos. Milhares de filmes, sobre todas as telas de Paris e do interior, nos impõem seus modelos: a idolatria da técnica, de todas as técnicas criadas pelo homem, a loucura pela velocidade... “Não se compreende nada da civilização moderna, se não se admite antes que ela é uma conspiração universal contra toda vida interior...” escrevia Georges Bernanos, em 1945. Sim, contra tudo o que tinha valor para as pessoas de minha raça: uma vida recolhida numa mansão antiga onde viveram antes de nós aqueles de quem viemos e que nos amaram.” Sobre esse texto argumentativo, assinale a afirmativa correta.",
+   "enun_raw": "Um escritor francês aborda, no texto argumentativo a seguir, a\ninfluência americana na França atual.\n“Eu certamente admiro o povo americano; mas esse povo, por\nmuitos aspectos de seu gênio, me é mais estrangeiro que\nqualquer outro. Eu nunca visitei os EUA. Mas eles fizeram muito\nmais do que nos visitar: eles nos transformaram. O ritmo de nossa\nvida cotidiana segue o modelo deles. Sua música aparece em\nmilhões de discos. Milhares de filmes, sobre todas as telas de\nParis e do interior, nos impõem seus modelos: a idolatria da\ntécnica, de todas as técnicas criadas pelo homem, a loucura pela\nvelocidade... “Não se compreende nada da civilização moderna,\nse não se admite antes que ela é uma conspiração universal\ncontra toda vida interior...” escrevia Georges Bernanos, em 1945.\nSim, contra tudo o que tinha valor para as pessoas de minha raça:\numa vida recolhida numa mansão antiga onde viveram antes de\nnós aqueles de quem viemos e que nos amaram.”\nSobre esse texto argumentativo, assinale a afirmativa correta.",
+   "alts": [
+    "O texto protesta contra um colonialismo de um novo tipo: a influência crescente da cultura americana sobre a Europa, rejeitando-a parcialmente, sobretudo no terreno artístico.",
+    "Os argumentos apresentados para demonstrar a influência americana são dificilmente refutáveis, já que apelam para a evidência cotidiana.",
+    "A presença de termos como “idolatria” e “loucura” mostra, implicitamente, apreço pela cultura dos Estados Unidos, que o autor aparentemente rejeita.",
+    "Um contra-argumento que se poderia opor ao pensamento do autor do texto é o de que a influência americana só atinge os países culturalmente mais débeis.",
+    "A visão do autor do texto é bastante otimista, no sentido de que o mundo futuro será apoiado em brilhante tecnologia e vida exterior intensa, facilitando o enriquecimento mútuo das nações."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 9,
+   "enunciado": "Leia o fragmento textual a seguir. “É com alegria que eu me rendo aos apelos de meus concidadãos e venho saudar, no meio deles, as esperanças de emancipação, de ordem e de paz que vão germinar, misturadas às raízes desta árvore da liberdade. A árvore é um belo e verdadeiro símbolo da liberdade! A liberdade tem raízes no coração do povo, como a árvore no coração da terra; como a árvore, ela desenvolve seus ramos no céu; como a árvore, ela cresce sem cessar e cobre as gerações com sua sombra.” (Discurso de Victor Hugo em 1848, no ato de plantar uma árvore). Sobre a estruturação desse pequeno texto, assinale a afirmativa correta.",
+   "enun_raw": "Leia o fragmento textual a seguir.\n“É com alegria que eu me rendo aos apelos de meus concidadãos\ne venho saudar, no meio deles, as esperanças de emancipação, de\nordem e de paz que vão germinar, misturadas às raízes desta\nárvore da liberdade. A árvore é um belo e verdadeiro símbolo da\nliberdade! A liberdade tem raízes no coração do povo, como a\nárvore no coração da terra; como a árvore, ela desenvolve seus\nramos no céu; como a árvore, ela cresce sem cessar e cobre as\ngerações com sua sombra.”\n(Discurso de Victor Hugo em 1848, no ato de plantar uma árvore).\nSobre a estruturação desse pequeno texto, assinale a afirmativa\ncorreta.",
+   "alts": [
+    "O autor do discurso apela, inicialmente, para o patriotismo dos ouvintes a fim de que seu discurso seja bem recebido.",
+    "Todo o discurso se apoia na comparação entre as raízes de uma árvore e as raízes da liberdade.",
+    "O autor, na afirmação de que a liberdade desenvolve seus ramos no céu, quer referir-se à proteção divina dada àqueles que lutam pela liberdade.",
+    "As afirmações comparativas do autor se fundamentam em valores universalmente admitidos, ainda que em linguagem figurada.",
+    "A referência à sombra da árvore, além do papel de proteção, mostra os movimentos ocultos que lutam pela liberdade dos povos. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 6"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 10,
+   "enunciado": "Leia o fragmento a seguir. “Estou contente de me reunir hoje com vocês nesta que será conhecida como a maior demonstração pela liberdade na história de nossa nação. Há dez décadas, um grande americano, sob cuja sombra simbólica nos encontramos hoje, assinou a Proclamação da Emancipação. Esse magnífico decreto surgiu como um grande farol de esperança para milhões de escravos negros que arderam nas chamas da árida injustiça. Ele surgiu como uma aurora de júbilo para pôr fim à longa noite de cativeiro. Mas cem anos depois, o negro ainda não é livre. Cem anos depois, a vida do negro ainda está tristemente debilitada pelas algemas da segregação e pelos grilhões da discriminação. Cem anos depois, o negro vive isolado numa ilha de pobreza em meio a um vasto oceano de prosperidade material. Cem anos depois, o negro ainda vive abandonado nos recantos da sociedade na América, exilado em sua própria terra. Assim, hoje viemos aqui para representar a nossa vergonhosa condição.” LUTHER KING, Martin. Eu tenho um sonho. Washington DC. 28 de agosto de 1963. Assinale a opção que apresenta a afirmação adequada ao fragmento acima.",
+   "enun_raw": "Leia o fragmento a seguir.\n“Estou contente de me reunir hoje com vocês nesta que será\nconhecida como a maior demonstração pela liberdade na história\nde nossa nação.\nHá dez décadas, um grande americano, sob cuja sombra\nsimbólica nos encontramos hoje, assinou a Proclamação da\nEmancipação. Esse magnífico decreto surgiu como um grande\nfarol de esperança para milhões de escravos negros que arderam\nnas chamas da árida injustiça. Ele surgiu como uma aurora de\njúbilo para pôr fim à longa noite de cativeiro.\nMas cem anos depois, o negro ainda não é livre. Cem anos depois,\na vida do negro ainda está tristemente debilitada pelas algemas\nda segregação e pelos grilhões da discriminação.\nCem anos depois, o negro vive isolado numa ilha de pobreza em\nmeio a um vasto oceano de prosperidade material. Cem anos\ndepois, o negro ainda vive abandonado nos recantos da\nsociedade na América, exilado em sua própria terra. Assim, hoje\nviemos aqui para representar a nossa vergonhosa condição.”\nLUTHER KING, Martin. Eu tenho um sonho. Washington DC.\n28 de agosto de 1963.\nAssinale a opção que apresenta a afirmação adequada ao\nfragmento acima.",
+   "alts": [
+    "Os discursos políticos, como esse, abordam questões ideológicas relacionadas ao contexto em que estão se desenvolvendo.",
+    "O fragmento apresenta uma tese, apoiada em argumentos que citam fatos reais, retirados do cotidiano da população negra dos EUA.",
+    "O trecho inicial do discurso de Martin Luther King tem como objetivo de persuasão o adversário político das ideias defendidas.",
+    "Como a maioria dos discursos políticos, esse também se apoia numa linguagem bastante objetiva, como meio mais fácil de convencimento.",
+    "Nesse fragmento, o enunciador está em uma posição em que deve decidir e tomar uma posição em relação a eventos passados, mostrando sua responsabilidade de governante."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 11,
+   "enunciado": "Três candidatos disputam uma vaga para o Senado Federal. Segundo pesquisas eleitorais, o candidato A abriu uma vantagem de 10 pontos percentuais em relação ao candidato B, o segundo colocado. O candidato C, terceiro colocado, aparece com 8% das preferências do eleitorado. Há pressões para que C desista da disputa. Caso isso ocorra, 42% de seus eleitores migrariam para a candidatura A, ao passo que 27% optariam por B, segundo as mesmas pesquisas. Nesse cenário de apenas dois candidatos, a nova diferença percentual entre os candidatos A e B será de",
+   "enun_raw": "Três candidatos disputam uma vaga para o Senado Federal.\nSegundo pesquisas eleitorais, o candidato A abriu uma vantagem\nde 10 pontos percentuais em relação ao candidato B, o segundo\ncolocado. O candidato C, terceiro colocado, aparece com 8% das\npreferências do eleitorado.\nHá pressões para que C desista da disputa. Caso isso ocorra, 42%\nde seus eleitores migrariam para a candidatura A, ao passo que\n27% optariam por B, segundo as mesmas pesquisas.\nNesse cenário de apenas dois candidatos, a nova diferença\npercentual entre os candidatos A e B será de",
+   "alts": [
+    "15,6%.",
+    "14,3%.",
+    "13,8%.",
+    "12,5%.",
+    "11,2%."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 12,
+   "enunciado": "Um reservatório tem o formato de um cone reto. Ele está invertido, com o vértice para baixo e a base para cima. Um líquido é despejado no reservatório a uma vazão constante. Após uma hora, o líquido atinge uma altura igual à metade da altura do reservatório. O número de horas adicionais necessárias para encher todo o reservatório é igual a",
+   "enun_raw": "Um reservatório tem o formato de um cone reto. Ele está\ninvertido, com o vértice para baixo e a base para cima. Um\nlíquido é despejado no reservatório a uma vazão constante. Após\numa hora, o líquido atinge uma altura igual à metade da altura do\nreservatório.\nO número de horas adicionais necessárias para encher todo o\nreservatório é igual a",
+   "alts": [
+    "1.",
+    "3.",
+    "5.",
+    "7.",
+    "8."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 13,
+   "enunciado": "Uma empresa constrói ferrovias usando 3 tipos de peças de encaixe, de 110, 210 e 310 metros de comprimento. Ela pretende construir um trecho com exatamente 1,5 quilômetros de extensão, usando ao menos uma peça de cada um dos 3 tipos. O número total de peças que ela deve usar para montar o trecho da ferrovia é igual a",
+   "enun_raw": "Uma empresa constrói ferrovias usando 3 tipos de peças de\nencaixe, de 110, 210 e 310 metros de comprimento. Ela pretende\nconstruir um trecho com exatamente 1,5 quilômetros de\nextensão, usando ao menos uma peça de cada um dos 3 tipos.\nO número total de peças que ela deve usar para montar o trecho\nda ferrovia é igual a",
+   "alts": [
+    "8.",
+    "9.",
+    "10.",
+    "11.",
+    "12."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 14,
+   "enunciado": "Uma urna contém três bolas brancas. Uma segunda urna contém uma bola branca e duas pretas. Retira-se uma bola ao acaso de uma das urnas e verifica-se que ela é branca, desconhecendo-se qual urna foi escolhida. A seguir, retira-se uma segunda bola, ainda se desconhecendo de qual urna se trata, e verifica-se que ela também é branca. A probabilidade de que uma terceira bola retirada de uma das urnas seja preta é igual a",
+   "enun_raw": "Uma urna contém três bolas brancas. Uma segunda urna contém\numa bola branca e duas pretas. Retira-se uma bola ao acaso de\numa das urnas e verifica-se que ela é branca, desconhecendo-se\nqual urna foi escolhida. A seguir, retira-se uma segunda bola,\nainda se desconhecendo de qual urna se trata, e verifica-se que\nela também é branca.\nA probabilidade de que uma terceira bola retirada de uma das\nurnas seja preta é igual a",
+   "alts": [
+    "1/2.",
+    "1/3.",
+    "1/4.",
+    "3/4.",
+    "2/3. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 7"
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 15,
+   "enunciado": "Luciana deseja ir do vértice A ao vértice B da malha abaixo. Ela pode caminhar em linha reta, indo de baixo para cima ou da esquerda para a direita, ao longo das linhas da malha. O número de modos diferentes de Luciana realizar o seu trajeto é igual a",
+   "enun_raw": "Luciana deseja ir do vértice A ao vértice B da malha abaixo.\nEla pode caminhar em linha reta, indo de baixo para cima ou da\nesquerda para a direita, ao longo das linhas da malha.\nO número de modos diferentes de Luciana realizar o seu trajeto é\nigual a",
+   "alts": [
+    "32.",
+    "56.",
+    "64.",
+    "70.",
+    "84."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 16,
+   "enunciado": "A negativa da frase “Se fizer sol amanhã, eu vou à praia.” é",
+   "enun_raw": "A negativa da frase\n“Se fizer sol amanhã, eu vou à praia.”\né",
+   "alts": [
+    "Se fizer sol amanhã, eu vou ficar em casa.",
+    "Amanhã fará sol, mas eu não vou à praia.",
+    "Se fizer sol amanhã, eu não vou à praia.",
+    "Se não fizer sol amanhã, eu não vou à praia.",
+    "Amanhã não fará sol e eu vou à praia."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 17,
+   "enunciado": "Paulo termina seus estudos na faculdade às 16h. Nessa mesma hora, Dora sai de casa para buscá-lo de carro. Ela demora 1 hora para ir até a faculdade e 1 hora para voltar da faculdade à casa, andando sempre à mesma velocidade. Certo dia, ao final das aulas, Paulo resolveu alugar uma bicicleta e tomar o caminho de casa, para ganhar tempo. Com isso, ele se encontrou com Dora após 35 minutos e os dois voltaram para casa de carro. Paulo e Dora chegaram em casa no seguinte horário:",
+   "enun_raw": "Paulo termina seus estudos na faculdade às 16h. Nessa mesma\nhora, Dora sai de casa para buscá-lo de carro. Ela demora 1 hora\npara ir até a faculdade e 1 hora para voltar da faculdade à casa,\nandando sempre à mesma velocidade.\nCerto dia, ao final das aulas, Paulo resolveu alugar uma bicicleta e\ntomar o caminho de casa, para ganhar tempo. Com isso, ele se\nencontrou com Dora após 35 minutos e os dois voltaram para\ncasa de carro.\nPaulo e Dora chegaram em casa no seguinte horário:",
+   "alts": [
+    "17h.",
+    "17h05min.",
+    "17h10min.",
+    "17h15min.",
+    "17h20min."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 18,
+   "enunciado": "Based on Text I, mark the statements below as true (T) or false (F). ( ) Advertising firms will be majorly affected by changes in data privacy rules. ( ) Formerly, control over personal data for commercial purposes followed tight guidelines. ( ) Legislators have currently been lax on users’ assent of their data. The statements are, respectively,",
+   "enun_raw": "Based on Text I, mark the statements below as true (T) or false\n(F).\n( ) Advertising firms will be majorly affected by changes in data\nprivacy rules.\n( ) Formerly, control over personal data for commercial\npurposes followed tight guidelines.\n( ) Legislators have currently been lax on users’ assent of their\ndata.\nThe statements are, respectively,",
+   "alts": [
+    "T – F – F.",
+    "F – F – T.",
+    "F – T – T.",
+    "F – T – F.",
+    "T – F – T."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 19,
+   "enunciado": "The word “troves” in “troves of customer data” (3rd paragraph) refers to a(n):",
+   "enun_raw": "The word “troves” in “troves of customer data” (3rd paragraph)\nrefers to a(n):",
+   "alts": [
+    "sensible batch.",
+    "classified input.",
+    "controlled bunch.",
+    "sensitive network.",
+    "valuable collection."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 20,
+   "enunciado": "According to the 2nd paragraph, in relation to the industry’s practices, the function of the “digital curtain” was to",
+   "enun_raw": "According to the 2nd paragraph, in relation to the industry’s\npractices, the function of the “digital curtain” was to",
+   "alts": [
+    "spur them.",
+    "forbid them.",
+    "endure them.",
+    "conceal them.",
+    "sponsor them."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 21,
+   "enunciado": "In “Federal lawmakers are moving to curtail the power of big tech” (5th paragraph), it is implied that, in relation to the power of big tech, federal lawmakers aim at",
+   "enun_raw": "In “Federal lawmakers are moving to curtail the power of big\ntech” (5th paragraph), it is implied that, in relation to the power of\nbig tech, federal lawmakers aim at",
+   "alts": [
+    "spreading it out.",
+    "cutting it down.",
+    "taking it away.",
+    "crossing it off.",
+    "tangling it up."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 22,
+   "enunciado": "“As” in “Leading firms are already adapting to the new reality as it unfolds” (4th paragraph) signals a",
+   "enun_raw": "“As” in “Leading firms are already adapting to the new reality as\nit unfolds” (4th paragraph) signals a",
+   "alts": [
+    "contrast.",
+    "condition.",
+    "conclusion.",
+    "comparison.",
+    "concomitance."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 23,
+   "enunciado": "In the extract “now they struggle” (5th paragraph), the pronoun refers to",
+   "enun_raw": "In the extract “now they struggle” (5th paragraph), the pronoun\nrefers to",
+   "alts": [
+    "requirements.",
+    "legislatures.",
+    "lawmakers.",
+    "companies.",
+    "regulators. Read Text II and answer the two questions that follow it. Text II From: https://www.glasbergen.com/ngg_tag/legal-department/"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 24,
+   "enunciado": "The gist of this cartoon depends on the reader",
+   "enun_raw": "The gist of this cartoon depends on the reader",
+   "alts": [
+    "sighting the arrow.",
+    "mastering the rules.",
+    "understanding the pun.",
+    "handling the hardware.",
+    "noticing the straight faces."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 25,
+   "enunciado": "The character’s speech reveals that the legal department has",
+   "enun_raw": "The character’s speech reveals that the legal department has",
+   "alts": [
+    "praised the quality of the software.",
+    "sent at least one memorandum before.",
+    "scoffed at the scope of current cursors.",
+    "been demanding highly skilled employees.",
+    "considered computers a shrewd investment. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 9 Processo Legislativo Constitucional"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 26,
+   "enunciado": "No início da legislatura, seriam definidos os integrantes de determinada Comissão permanente do Senado Federal. Os senadores filiados aos Partidos Políticos Alfa, Beta e Gama, em total de 9 (nove), atuavam sob uma liderança comum no âmbito dessa Casa Legislativa, o que fez que os líderes dos referidos partidos perdessem suas atribuições e prerrogativas regimentais. Com isso, ao ver dos senadores, aumentavam suas chances de participar da referida Comissão. Considerando os termos dessa narrativa e à luz da sistemática constitucional vigente, é correto afirmar que",
+   "enun_raw": "No início da legislatura, seriam definidos os integrantes de\ndeterminada Comissão permanente do Senado Federal. Os\nsenadores filiados aos Partidos Políticos Alfa, Beta e Gama, em\ntotal de 9 (nove), atuavam sob uma liderança comum no âmbito\ndessa Casa Legislativa, o que fez que os líderes dos referidos\npartidos perdessem suas atribuições e prerrogativas regimentais.\nCom isso, ao ver dos senadores, aumentavam suas chances de\nparticipar da referida Comissão.\nConsiderando os termos dessa narrativa e à luz da sistemática\nconstitucional vigente, é correto afirmar que",
+   "alts": [
+    "todos os partidos políticos têm o direito assegurado de participar da referida Comissão.",
+    "todos os senadores, independente da reunião descrita no enunciado da questão, têm o direito subjetivo de participar da referida comissão.",
+    "deve ser assegurada, tanto quanto possível, a representação proporcional, na referida Comissão, dos partidos políticos e dos partidos reunidos sob uma liderança comum, como descrito no enunciado.",
+    "deve ser sempre assegurada a representação proporcional dos partidos políticos na referida Comissão, mas não a participação de partidos reunidos sob uma liderança comum, como descrito no enunciado.",
+    "deve ser assegurada, tanto quanto possível, a representação proporcional dos partidos políticos na referida Comissão, mas não a participação de partidos reunidos sob uma liderança comum, como descrito no enunciado."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 27,
+   "enunciado": "O parlamentar federal XX estava muito sensibilizado com a reinvindicação de reajuste remuneratório insistentemente apresentada por diversas associações de servidores públicos federais. Por essa razão, solicitou que sua assessoria jurídica elaborasse o respectivo projeto de lei, o qual tinha convicção que seria aprovado, sequencialmente, por cada Casa do Congresso Nacional e sancionado pelo Presidente da República. Caso fosse promulgada uma lei resultante do processo legislativo descrito na narrativa, seria correto afirmar que ela",
+   "enun_raw": "O parlamentar federal XX estava muito sensibilizado com a\nreinvindicação de reajuste remuneratório insistentemente\napresentada por diversas associações de servidores públicos\nfederais. Por essa razão, solicitou que sua assessoria jurídica\nelaborasse o respectivo projeto de lei, o qual tinha convicção que\nseria aprovado, sequencialmente, por cada Casa do Congresso\nNacional e sancionado pelo Presidente da República.\nCaso fosse promulgada uma lei resultante do processo legislativo\ndescrito na narrativa, seria correto afirmar que ela",
+   "alts": [
+    "não apresentaria qualquer vício, tendo total higidez jurídica perante a ordem constitucional.",
+    "apresentaria apenas vício de iniciativa, que seria suprido pela sanção do Presidente da República.",
+    "apresentaria apenas vício procedimental, em relação à sanção do Presidente da República.",
+    "apresentaria apenas vício de iniciativa, que não seria suprido pela sanção do Presidente da República.",
+    "não apresentaria qualquer vício, desde que o projeto tenha sido aprovado pela maioria de três quintos de cada Casa."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 28,
+   "enunciado": "Com base em alentado anteprojeto elaborado por uma comissão de notáveis, o Presidente da República apresentou projeto de lei veiculando um “Código Empresarial”, que foi muito elogiado em razão de sua elevada sistematização, além de aumentar a confiabilidade dos empresários, principalmente estrangeiros, na legislação brasileira. O Chefe do Poder Executivo, sensível a essa constatação e com o objetivo de superar alguns problemas enfrentados pela República Federativa do Brasil junto à Organização Mundial do Comércio, solicitou que o referido projeto tramitasse em regime de urgência, a começar pela Casa Legislativa iniciadora. À luz da sistemática constitucional, é correto afirmar que a Casa Legislativa iniciadora será",
+   "enun_raw": "Com base em alentado anteprojeto elaborado por uma comissão\nde notáveis, o Presidente da República apresentou projeto de lei\nveiculando um “Código Empresarial”, que foi muito elogiado em\nrazão de sua elevada sistematização, além de aumentar a\nconfiabilidade dos empresários, principalmente estrangeiros, na\nlegislação brasileira.\nO Chefe do Poder Executivo, sensível a essa constatação e com o\nobjetivo de superar alguns problemas enfrentados pela República\nFederativa do Brasil junto à Organização Mundial do Comércio,\nsolicitou que o referido projeto tramitasse em regime de\nurgência, a começar pela Casa Legislativa iniciadora.\nÀ luz da sistemática constitucional, é correto afirmar que a Casa\nLegislativa iniciadora será",
+   "alts": [
+    "o Senado Federal, sendo que a aprovação, ou não, do regime de urgência, dependerá de deliberação do plenário da Casa Legislativa.",
+    "a Câmara dos Deputados, sendo que os prazos afetos ao regime de urgência não são aplicados na situação descrita na narrativa.",
+    "o Senado Federal, sendo que a aprovação, ou não, do regime de urgência, dependerá de deliberação da mesa diretora da Casa Legislativa.",
+    "a Câmara dos Deputados, não havendo margem de liberdade para a Casa Legislativa aprovar, ou não, o regime de urgência solicitado pelo Presidente da República.",
+    "a Câmara dos Deputados, não havendo margem de liberdade para a Casa Legislativa aprovar, ou não, o regime de urgência solicitado pelo Presidente da República."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 29,
+   "enunciado": "João e Maria travaram intenso debate a respeito do processo para aprovação da emenda constitucional, mais especificamente a respeito de sua distinção em relação à revisão constitucional. Ao final, concluíram que I. enquanto a emenda constitucional pode ser promulgada a qualquer momento, a revisão constitucional somente pode ser realizada a cada cinco anos; II. o processo legislativo da revisão constitucional é mais qualificado que o da emenda constitucional, exigindo um quórum de aprovação maior; III. os limites a serem observados para a aprovação da emenda constitucional não se identificam com os da revisão constitucional. Em relação às conclusões de João e Maria",
+   "enun_raw": "João e Maria travaram intenso debate a respeito do processo\npara aprovação da emenda constitucional, mais especificamente\na respeito de sua distinção em relação à revisão constitucional.\nAo final, concluíram que\nI. enquanto a emenda constitucional pode ser promulgada a\nqualquer momento, a revisão constitucional somente pode\nser realizada a cada cinco anos;\nII. o processo legislativo da revisão constitucional é mais\nqualificado que o da emenda constitucional, exigindo um\nquórum de aprovação maior;\nIII. os limites a serem observados para a aprovação da emenda\nconstitucional não se identificam com os da revisão\nconstitucional.\nEm relação às conclusões de João e Maria",
+   "alts": [
+    "apenas a conclusão I está correta.",
+    "apenas a conclusão II está correta.",
+    "apenas a conclusão III está correta.",
+    "apenas as conclusões I e III estão corretas.",
+    "todas estão corretas. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 10"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 30,
+   "enunciado": "O Presidente da autarquia federal Alfa foi informado pelo órgão de controle interno que era chegado o momento de apresentar suas contas de gestão ao Tribunal de Contas da União. Ao se informar sobre o procedimento a ser seguido na apreciação de suas contas, foi-lhe corretamente informado que o Tribunal de Contas",
+   "enun_raw": "O Presidente da autarquia federal Alfa foi informado pelo órgão\nde controle interno que era chegado o momento de apresentar\nsuas contas de gestão ao Tribunal de Contas da União.\nAo se informar sobre o procedimento a ser seguido na apreciação\nde suas contas, foi-lhe corretamente informado que o Tribunal de\nContas",
+   "alts": [
+    "julgaria suas contas, sendo cabível a interposição de recurso para o Congresso Nacional.",
+    "se limitaria a apresentar parecer prévio sobre suas contas, o qual seriam livremente apreciadas pelo Congresso Nacional.",
+    "julgaria suas contas, podendo decorrer da decisão, entre outras consequências, a aplicação de multa e a imputação de débito.",
+    "se limitaria a apresentar parecer prévio sobre suas contas, o qual somente deixaria de prevalecer pelo voto de dois terços dos membros do Congresso Nacional.",
+    "julgaria suas contas, estando autorizado a realizar a imputação de débito, não a aplicar multa, não sendo cabível a interposição de recurso para o Congresso Nacional. BLOCO II - CONHECIMENTOS ESPECÍFICOS Ciência Política"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 31,
+   "enunciado": "A formulação do conceito de Estado moderno remonta ao século XVI, quando a crise dos grandes poderes universais e dos poderes senhoriais feudais abriu o espaço para a formação de monarquias centralizadas dinástico-territoriais, em conflito pela hegemonia da Europa. Na França, em um contexto de guerras interestatais e civis religiosas, o jurista Jean Bodin desenvolveu uma das primeiras teorias sobre o poder soberano como principal agente da racionalização política: Aquele que é soberano não deve estar sujeito ao comando de outrem em modo algum, e deve poder dar a lei aos seus súditos e apagar ou anular as palavras inúteis nela substituindo-as por outras, o que não pode ser feito por quem está sujeito às leis ou a pessoas que exercitem o poder sobre ele. Por isso, a lei afirma que o príncipe não está sujeito à autoridade das leis, e em latim a palavra lei significa o comando de quem tem o poder soberano. Assim como o papa, segundo os canonistas, nunca pode atar as próprias mãos, também não as pode atar o príncipe soberano, mesmo que o quisesse. Por isso, no fim dos editos e das ordenanças vemos as palavras “pois tal é o nosso prazer”, para que esteja claro que as leis do príncipe soberano, mesmo que fundadas em motivos válidos e concretos, dependem apenas de sua pura e livre vontade. Quanto, porém, às leis naturais e divinas, todos os príncipes da terra estão sujeitos a elas, nem possuem poder para transgredi-las, se não quiserem serem culpados de lesa majestade divina, pondo-se em guerra contra aquele Deus a cuja majestade todos os príncipes da terra devem se submeter, com absoluto temor e reverência. Adaptado de J. Bodin, I sei libri dello Stato. Torino: Utet, 1964, livro I, cap. VIII, p. 358-362. Com base no trecho e em seus conhecimentos, assinale a afirmativa que caracteriza corretamente o conceito moderno de estado e de soberania em Bodin.",
+   "enun_raw": "A formulação do conceito de Estado moderno remonta ao século\nXVI, quando a crise dos grandes poderes universais e dos poderes\nsenhoriais feudais abriu o espaço para a formação de monarquias\ncentralizadas dinástico-territoriais, em conflito pela hegemonia\nda Europa.\nNa França, em um contexto de guerras interestatais e civis\nreligiosas, o jurista Jean Bodin desenvolveu uma das primeiras\nteorias sobre o poder soberano como principal agente da\nracionalização política:\nAquele que é soberano não deve estar sujeito ao comando de\noutrem em modo algum, e deve poder dar a lei aos seus súditos e\napagar ou anular as palavras inúteis nela substituindo-as por\noutras, o que não pode ser feito por quem está sujeito às leis ou a\npessoas que exercitem o poder sobre ele. Por isso, a lei afirma que\no príncipe não está sujeito à autoridade das leis, e em latim a\npalavra lei significa o comando de quem tem o poder soberano.\nAssim como o papa, segundo os canonistas, nunca pode atar as\npróprias mãos, também não as pode atar o príncipe soberano,\nmesmo que o quisesse. Por isso, no fim dos editos e das\nordenanças vemos as palavras “pois tal é o nosso prazer”, para\nque esteja claro que as leis do príncipe soberano, mesmo que\nfundadas em motivos válidos e concretos, dependem apenas de\nsua pura e livre vontade. Quanto, porém, às leis naturais e\ndivinas, todos os príncipes da terra estão sujeitos a elas, nem\npossuem poder para transgredi-las, se não quiserem serem\nculpados de lesa majestade divina, pondo-se em guerra contra\naquele Deus a cuja majestade todos os príncipes da terra devem\nse submeter, com absoluto temor e reverência.\nAdaptado de J. Bodin, I sei libri dello Stato.\nTorino: Utet, 1964, livro I, cap. VIII, p. 358-362.\nCom base no trecho e em seus conhecimentos, assinale a\nafirmativa que caracteriza corretamente o conceito moderno de\nestado e de soberania em Bodin.",
+   "alts": [
+    "Exercer a soberania absoluta, fazendo uso integral dos poderes da soberania, significa poder modificar o direito ordinário, consuetudinário e as leis fundamentais do Reino.",
+    "Para que o poder seja absoluto, deve se sobrepor a todos os demais poderes, por isso ele se manifesta na prerrogativa de não se submeter à autoridade das leis.",
+    "O poder absoluto consiste na faculdade de derrogar as leis civis, no caráter juridicamente incondicionado da soberania e em sua limitação pelo direito divino e natural.",
+    "O Estado moderno é caracterizado por uma entidade soberana, o Estado, que exerce o poder coercitivo sobre um território e possui o monopólio do uso legitimo da força.",
+    "A soberania moderna baseia-se na divisibilidade de poderes exercidos por um Estado sobre uma comunidade política, submetida aos poderes soberano, divino e natural. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 11"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 32,
+   "enunciado": "Democracia e partidos: quatro princípios teóricos. Na segunda metade do século XX, a ciência política analisou os efeitos da combinação entre instituições de governo e estruturas políticas sobre o desempenho democrático. Os estudos de Duverger (1957) sobre a democracia bipartidária; a tese de Linz (1990) sobre as vantagens do parlamentarismo; as hipóteses de Mainwaring (1993) sobre a instabilidade do presidencialismo, entre outros, permitiram estabelecer os princípios que consideram o desempenho democrático de instituições e estruturas políticas: 1º. A democracia em sistema parlamentarista ou presidencialista é estável quando combinada com o bipartidarismo; 2º. A democracia em sistema parlamentarista é estável quando combinada com o multipartidarismo; 3º. A democracia em sistema semipresidencialista é estável qualquer que seja o sistema de partidos com o qual esteja combinada; 4º. A democracia em sistema presidencialista é instável quando combinada com o multipartidarismo. Adaptado de CHASQUETTI, D. Democracia, multipartidismo y coaliciones en América Latina. Buenos Aires: CLACSO, 2001. Com base no exposto, é correto afirmar que",
+   "enun_raw": "Democracia e partidos: quatro princípios teóricos.\nNa segunda metade do século XX, a ciência política analisou os\nefeitos da combinação entre instituições de governo e estruturas\npolíticas sobre o desempenho democrático. Os estudos de\nDuverger (1957) sobre a democracia bipartidária; a tese de Linz\n(1990) sobre as vantagens do parlamentarismo; as hipóteses de\nMainwaring (1993) sobre a instabilidade do presidencialismo,\nentre outros, permitiram estabelecer os princípios que\nconsideram o desempenho democrático de instituições e\nestruturas políticas:\n1º. A democracia em sistema parlamentarista ou presidencialista\né estável quando combinada com o bipartidarismo;\n2º. A democracia em sistema parlamentarista é estável quando\ncombinada com o multipartidarismo;\n3º. A democracia em sistema semipresidencialista é estável\nqualquer que seja o sistema de partidos com o qual esteja\ncombinada;\n4º. A democracia em sistema presidencialista é instável quando\ncombinada com o multipartidarismo.\nAdaptado de CHASQUETTI, D. Democracia, multipartidismo y coaliciones en América\nLatina. Buenos Aires: CLACSO, 2001.\nCom base no exposto, é correto afirmar que",
+   "alts": [
+    "o primeiro princípio é exemplificado pelos casos da Austrália, Nova Zelândia, Canadá, Estados Unidos, Costa Rica, Colômbia, Venezuela (até 1993) e Uruguai (até 1971).",
+    "o segundo princípio é verificado em muitas democracias parlamentares europeias, como as da Grã-Bretanha, Alemanha, Holanda, Itália, Noruega, Suécia, Grécia e Turquia.",
+    "o terceiro princípio, relativo ao semipresidencialismo, tem correspondência empírica nos casos da Quinta República Francesa, da Bélgica e da Finlândia.",
+    "o quarto princípio é exemplificado pelo êxito das democracias que combinam presidencialismo e multipartidarismo como no Brasil, Equador, Jamaica e Chile.",
+    "a instabilidade indicada no quarto princípio se baseia na natureza colegiada do Executivo e na ausência do mecanismo do voto de desconfiança para a autonomia do Legislativo."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 33,
+   "enunciado": "As atribuições a seguir exemplificam corretamente a força política do Senado brasileiro e das principais câmaras altas nos sistemas políticos bicamerais ocidentais vigentes, à exceção de uma. Assinale-a.",
+   "enun_raw": "As atribuições a seguir exemplificam corretamente a força\npolítica do Senado brasileiro e das principais câmaras altas nos\nsistemas políticos bicamerais ocidentais vigentes, à exceção de\numa. Assinale-a.",
+   "alts": [
+    "Participar da aprovação de alterações na Constituição.",
+    "Aprovar o endividamento externo de estados e municípios.",
+    "Autorizar o decreto de estado de guerra, de emergência ou de lei marcial ad referendum da câmara baixa.",
+    "Aprovar a escolha de autoridades na área econômica, tais como presidente e diretores do Banco Central.",
+    "Participar da destituição legal de ocupante do cargo de presidente, primeiro-ministro ou ministros de Estado."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 34,
+   "enunciado": "No Brasil, o debate sobre o pacto federativo é recorrente em momentos de crise econômica e de governabilidade, estando associado ao desequilíbrio estrutural entre a descentralização de recursos, estabelecida pela Constituição de 1988, e a correspondente indefinição da redistribuição das responsabilidades sobre os serviços. Esse cenário teria se agravado nas últimas décadas, com o aumento das obrigações estaduais e municipais em relação a áreas como saúde, segurança e educação, por exemplo, sem o devido crescimento de arrecadação destinada a essas entidades federativas. Adaptado de https://www12.senado.leg.br/noticias/entenda-o-assunto/pactofederativo. Sobre os conflitos de ordem fiscal, institucional e política associados ao pacto federativo vigente, analise as afirmativas a seguir. I. As reivindicações de governadores e prefeitos para revisão das dívidas destes com a União, e para receber compensações tributárias decorrentes de desonerações promovidas pela União em relação às exportações e aos produtos da cesta básica, entre outros, exemplificam como a concentração de competências tributárias e de recursos financeiros na União afeta criticamente o pacto federativo. II. As disputas sobre o orçamento público autorizativo ou impositivo, o peso das despesas com empregados celetistas e estatutários - e seus custos previdenciários - para estadosmembros e municípios, e a revisão das regras dos Fundos Federais de Participação de estados e municípios, entre outros, exemplificam como o desequilíbrio institucional entre a União e os entes federados contribui para a crise do pacto federativo. III. A exacerbação do multipartidarismo, a inexistência de fidelidade partidária e a dificuldade de o Executivo garantir uma maioria legislativa induzem à formação de coalizões, mediante alianças políticas, mas também por práticas de clientelismo, nepotismo e rent-seeking, o que exemplifica como o presidencialismo de coalização pode fomentar um quadro de corrupção e ineficiência na alocação de recursos públicos, sendo um elemento de instabilidade para o pacto federativo. Está correto o que se afirma em",
+   "enun_raw": "No Brasil, o debate sobre o pacto federativo é recorrente em\nmomentos de crise econômica e de governabilidade, estando\nassociado ao desequilíbrio estrutural entre a descentralização de\nrecursos, estabelecida pela Constituição de 1988, e a\ncorrespondente indefinição da redistribuição das\nresponsabilidades sobre os serviços. Esse cenário teria se\nagravado nas últimas décadas, com o aumento das obrigações\nestaduais e municipais em relação a áreas como saúde,\nsegurança e educação, por exemplo, sem o devido crescimento de\narrecadação destinada a essas entidades federativas.\nAdaptado de https://www12.senado.leg.br/noticias/entenda-o-assunto/pacto-\nfederativo.\nSobre os conflitos de ordem fiscal, institucional e política\nassociados ao pacto federativo vigente, analise as afirmativas a\nseguir.\nI. As reivindicações de governadores e prefeitos para revisão\ndas dívidas destes com a União, e para receber\ncompensações tributárias decorrentes de desonerações\npromovidas pela União em relação às exportações e aos\nprodutos da cesta básica, entre outros, exemplificam como a\nconcentração de competências tributárias e de recursos\nfinanceiros na União afeta criticamente o pacto federativo.\nII. As disputas sobre o orçamento público autorizativo ou\nimpositivo, o peso das despesas com empregados celetistas e\nestatutários - e seus custos previdenciários - para estados-\nmembros e municípios, e a revisão das regras dos Fundos\nFederais de Participação de estados e municípios, entre\noutros, exemplificam como o desequilíbrio institucional entre\na União e os entes federados contribui para a crise do pacto\nfederativo.\nIII. A exacerbação do multipartidarismo, a inexistência de\nfidelidade partidária e a dificuldade de o Executivo garantir\numa maioria legislativa induzem à formação de coalizões,\nmediante alianças políticas, mas também por práticas de\nclientelismo, nepotismo e rent-seeking, o que exemplifica\ncomo o presidencialismo de coalização pode fomentar um\nquadro de corrupção e ineficiência na alocação de recursos\npúblicos, sendo um elemento de instabilidade para o pacto\nfederativo.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas",
+    "I, II e III. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 12"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 35,
+   "enunciado": "A respeito dos conceitos de governabilidade e governança em um contexto democrático, relacione corretamente essas categorias a seus respectivos atributos. 1. Governabilidade 2. Governança ( ) Refere-se às condições substantivas e materiais de exercício do poder e de legitimidade do Estado e do seu governo, decorrentes de sua postura diante da sociedade civil e do mercado. ( ) Entende-se como a formulação e implementação das políticas de um governo para a consecução das metas coletivas que compõem o seu programa, legitimado pelas urnas. ( ) Concebe-se como a autoridade política do Estado em si, sua capacidade para agregar os múltiplos interesses dispersos pela sociedade e apresentar-lhes um objetivo comum para os curto, médio e longo prazos. ( ) Apoia-se nos agentes públicos ou servidores do Estado que possibilitam a formulação e implementação das políticas públicas e representam o Estado diante da sociedade civil e do mercado. Assinale a opção que estabelece a relação correta, na ordem apresentada.",
+   "enun_raw": "A respeito dos conceitos de governabilidade e governança em um\ncontexto democrático, relacione corretamente essas categorias a\nseus respectivos atributos.\n1. Governabilidade\n2. Governança\n( ) Refere-se às condições substantivas e materiais de exercício\ndo poder e de legitimidade do Estado e do seu governo,\ndecorrentes de sua postura diante da sociedade civil e do\nmercado.\n( ) Entende-se como a formulação e implementação das políticas\nde um governo para a consecução das metas coletivas que\ncompõem o seu programa, legitimado pelas urnas.\n( ) Concebe-se como a autoridade política do Estado em si, sua\ncapacidade para agregar os múltiplos interesses dispersos\npela sociedade e apresentar-lhes um objetivo comum para os\ncurto, médio e longo prazos.\n( ) Apoia-se nos agentes públicos ou servidores do Estado que\npossibilitam a formulação e implementação das políticas\npúblicas e representam o Estado diante da sociedade civil e\ndo mercado.\nAssinale a opção que estabelece a relação correta, na ordem\napresentada.",
+   "alts": [
+    "1, 2, 2 e 1.",
+    "2, 1, 1 e 2.",
+    "1, 1, 2 e 1.",
+    "1, 2, 1 e 2.",
+    "2, 2, 1 e 1."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 36,
+   "enunciado": "A respeito dos sistemas de votação majoritário, proporcional, distrital e distrital misto, assinale a afirmativa correta.",
+   "enun_raw": "A respeito dos sistemas de votação majoritário, proporcional,\ndistrital e distrital misto, assinale a afirmativa correta.",
+   "alts": [
+    "Nas eleições majoritária e distrital mista, os eleitores têm dois votos: um para candidatos no distrito e outro para as legendas partidárias.",
+    "Na eleição proporcional, a representação política é distribuída entre partidos políticos ou coligações, considerando a votação do candidato e de seu partido ou coligação.",
+    "Nos Estados Unidos, França e Itália aplicam-se diversos tipos de voto distrital e no Brasil ele foi adotado na experiência parlamentarista da década de 1960.",
+    "Nas eleições proporcionais, leva-se em consideração o quociente partidário, isto é, a soma do número de votos válidos, dividida pelo número de cadeiras em disputa.",
+    "No Brasil, o voto proporcional é usado para a eleição de vereadores, deputados estaduais, federais e distritais, apenas com base nos votos atribuídos ao partido político."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 37,
+   "enunciado": "Os critérios de eficiência, eficácia e efetividade podem ser usados para avaliar os impactos da aplicação de uma legislação. Nesse caso, a avaliação legislativa examina se a legislação é efetiva, vale dizer, se o comportamento adotado pelos destinatários da norma está de acordo com o esperado; eficaz, vale dizer, se o texto legal está formulado para que os objetivos sejam alcançados; e eficiente, isto é, se os benefícios oriundos da lei compensam os custos impostos por ela, além de serem os menores possíveis. Adaptado de Avaliação de impacto legislativo: cenários e perspectivas para sua aplicação. Brasília: Senado Federal, CET, 2017. Com base no exposto, considere uma lei que torne obrigatório o uso de capacete especial para condutores e passageiros de motocicletas, visando a reduzir as mortes por traumatismo craniano nos acidentes com choque de veículos. Em seguida, avalie se as afirmativas a seguir são (V) verdadeiras ou (F) falsas. ( ) Se for constatado que as pessoas passaram a utilizar o capacete em função da nova lei, esta pode ser considerada efetiva. ( ) Se os óbitos em virtude de traumatismo craniano decorrentes de incidentes com motocicletas persistirem, a nova lei deve ser considerada ineficaz. ( ) Se a obrigatoriedade do uso do capacete levou os motociclistas a serem menos cautelosos no trânsito, gerando mais acidentes, a eficiência e a efetividade da lei são baixas. Assinale a opção que apresenta a sequência correta, de cima para baixo.",
+   "enun_raw": "Os critérios de eficiência, eficácia e efetividade podem ser usados\npara avaliar os impactos da aplicação de uma legislação. Nesse\ncaso, a avaliação legislativa examina se a legislação é efetiva,\nvale dizer, se o comportamento adotado pelos destinatários da\nnorma está de acordo com o esperado; eficaz, vale dizer, se o\ntexto legal está formulado para que os objetivos sejam\nalcançados; e eficiente, isto é, se os benefícios oriundos da lei\ncompensam os custos impostos por ela, além de serem os\nmenores possíveis.\nAdaptado de Avaliação de impacto legislativo: cenários e perspectivas para sua\naplicação. Brasília: Senado Federal, CET, 2017.\nCom base no exposto, considere uma lei que torne obrigatório o\nuso de capacete especial para condutores e passageiros de\nmotocicletas, visando a reduzir as mortes por traumatismo\ncraniano nos acidentes com choque de veículos. Em seguida,\navalie se as afirmativas a seguir são (V) verdadeiras ou (F) falsas.\n( ) Se for constatado que as pessoas passaram a utilizar o\ncapacete em função da nova lei, esta pode ser considerada\nefetiva.\n( ) Se os óbitos em virtude de traumatismo craniano decorrentes\nde incidentes com motocicletas persistirem, a nova lei deve\nser considerada ineficaz.\n( ) Se a obrigatoriedade do uso do capacete levou os\nmotociclistas a serem menos cautelosos no trânsito, gerando\nmais acidentes, a eficiência e a efetividade da lei são baixas.\nAssinale a opção que apresenta a sequência correta, de cima para\nbaixo.",
+   "alts": [
+    "V, V e F.",
+    "V, F e V.",
+    "F, F e V.",
+    "V, F e F.",
+    "V, V e V. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 13 Avaliação de Políticas Públicas"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 38,
+   "enunciado": "Considerada uma área do conhecimento contida na Ciência Política, as políticas públicas foram adquirindo autonomia e status científico a partir de meados do século XX na Europa e Estados Unidos. Com relação às diferentes conceituações de políticas públicas, analise os itens a seguir: I. Em 1936, Lasswell publica o livro “Política: quem ganha o quê, quando e como”, título considerado uma das definições de políticas públicas. II. O conceito de políticas públicas inclui tanto temas do governo como do Estado. III. As políticas públicas são o resultado da atividade política, requerem várias ações estratégicas destinadas a implementar os objetivos desejados e, por isso, envolvem mais de uma decisão política. Está correto o que se afirma em",
+   "enun_raw": "Considerada uma área do conhecimento contida na Ciência\nPolítica, as políticas públicas foram adquirindo autonomia e\nstatus científico a partir de meados do século XX na Europa e\nEstados Unidos.\nCom relação às diferentes conceituações de políticas públicas,\nanalise os itens a seguir:\nI. Em 1936, Lasswell publica o livro “Política: quem ganha o\nquê, quando e como”, título considerado uma das definições\nde políticas públicas.\nII. O conceito de políticas públicas inclui tanto temas do governo\ncomo do Estado.\nIII. As políticas públicas são o resultado da atividade política,\nrequerem várias ações estratégicas destinadas a implementar\nos objetivos desejados e, por isso, envolvem mais de uma\ndecisão política.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, II e III.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, apenas."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 39,
+   "enunciado": "A avaliação de políticas públicas tem como objeto de estudo as decisões políticas e os programas de ação dos governos. Com relação às teorias e modelos de análise contemporâneos de políticas públicas, assinale (V) para a afirmativa verdadeira e (F) para a falsa. ( ) No modelo de coligações de causa ou de interesse (Advocacy Coalition Framework - ACF), se analisa de que forma as questões são reconhecidas e os motivos que as levam a compor a agenda do governo. ( ) No modelo sequencial, as políticas públicas são tomadas como resultado de um processo que se desenvolve em etapas, em um ciclo político que se repete. ( ) No modelo do equilíbrio interrompido, o foco está voltado para a mudança de imagem da política pública. As afirmativas são, respectivamente,",
+   "enun_raw": "A avaliação de políticas públicas tem como objeto de estudo as\ndecisões políticas e os programas de ação dos governos.\nCom relação às teorias e modelos de análise contemporâneos de\npolíticas públicas, assinale (V) para a afirmativa verdadeira e (F)\npara a falsa.\n( ) No modelo de coligações de causa ou de interesse (Advocacy\nCoalition Framework - ACF), se analisa de que forma as\nquestões são reconhecidas e os motivos que as levam a\ncompor a agenda do governo.\n( ) No modelo sequencial, as políticas públicas são tomadas\ncomo resultado de um processo que se desenvolve em\netapas, em um ciclo político que se repete.\n( ) No modelo do equilíbrio interrompido, o foco está voltado\npara a mudança de imagem da política pública.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "F, V e F.",
+    "F, V e V.",
+    "V, F e F.",
+    "V, V e F.",
+    "V, F e V."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 40,
+   "enunciado": "A agenda em políticas públicas é o conjunto de problemas públicos relevantes que podem se tornar um programa específico de governo. A relativa falta de clareza da agenda de políticas públicas é resultado da coexistência de várias agendas que nem sempre coincidem. Relacione os tipos de agenda com suas respectivas definições: 1. Agenda da sociedade 2. Agenda do governo 3. Agenda de decisão ( ) problemas de curto e médio prazo que podem afetar não só o governo, mas também os poderes Executivo, Legislativo e Judiciário. ( ) questões que preocupam permanentemente diversos atores políticos e sociais. ( ) problemas que um governo específico escolheu tratar, consoante a ideologia partidária e os projetos políticos. Assinale a opção que indica a relação correta, na ordem apresentada.",
+   "enun_raw": "A agenda em políticas públicas é o conjunto de problemas\npúblicos relevantes que podem se tornar um programa específico\nde governo. A relativa falta de clareza da agenda de políticas\npúblicas é resultado da coexistência de várias agendas que nem\nsempre coincidem.\nRelacione os tipos de agenda com suas respectivas definições:\n1. Agenda da sociedade\n2. Agenda do governo\n3. Agenda de decisão\n( ) problemas de curto e médio prazo que podem afetar não só o\ngoverno, mas também os poderes Executivo, Legislativo e\nJudiciário.\n( ) questões que preocupam permanentemente diversos atores\npolíticos e sociais.\n( ) problemas que um governo específico escolheu tratar,\nconsoante a ideologia partidária e os projetos políticos.\nAssinale a opção que indica a relação correta, na ordem\napresentada.",
+   "alts": [
+    "1, 3 e 2.",
+    "1, 2 e 3.",
+    "2, 1 e 3.",
+    "3, 1 e 2.",
+    "3, 2 e 1."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 41,
+   "enunciado": "A avaliação de uma política pública compreende a definição de critérios, indicadores e padrões (performance standards). Os critérios são mecanismos lógicos que servem como base para escolhas ou julgamentos. Os critérios se fundamentam em entendimentos valorativos da realidade e abastecem o avaliador de parâmetros para julgar se uma política pública funcionou bem ou mal. Com relação aos critérios usados para avaliações de políticas públicas, assinale (V) para a afirmativa verdadeira e (F) para a falsa. ( ) Economicidade refere-se ao nível de recursos utilizados (inputs). ( ) Eficiência administrativa trata da relação entre produtividade (outputs) e recursos utilizados (inputs). ( ) Efetividade corresponde aos resultados sociais (outcomes) com a redução do problema e a geração de valor para a população. As afirmativas são, respectivamente,",
+   "enun_raw": "A avaliação de uma política pública compreende a definição de\ncritérios, indicadores e padrões (performance standards).\nOs critérios são mecanismos lógicos que servem como base para\nescolhas ou julgamentos. Os critérios se fundamentam em\nentendimentos valorativos da realidade e abastecem o avaliador\nde parâmetros para julgar se uma política pública funcionou bem\nou mal.\nCom relação aos critérios usados para avaliações de políticas\npúblicas, assinale (V) para a afirmativa verdadeira e (F) para a\nfalsa.\n( ) Economicidade refere-se ao nível de recursos utilizados\n(inputs).\n( ) Eficiência administrativa trata da relação entre produtividade\n(outputs) e recursos utilizados (inputs).\n( ) Efetividade corresponde aos resultados sociais (outcomes)\ncom a redução do problema e a geração de valor para a\npopulação.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "F, V e F.",
+    "F, V e V.",
+    "V, F e F.",
+    "V, V e F.",
+    "V, F e V. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 14"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 42,
+   "enunciado": "A avaliação ex ante é um trabalho de investigação das possíveis consequências de cada alternativa com objetivo de trazer informações que ajudem o processo decisório de política pública. Existem duas tradições de avaliação ex ante: a análise racionalista e a análise argumentativa. Sobre a avaliação ex ante, assinale (V) para a afirmativa verdadeira e (F) para a falsa. ( ) A análise racionalista privilegia a investigação de evidências quanto aos custos e benefícios de maneira estruturada. ( ) A análise argumentativa utiliza prevalentemente projeções e predições. ( ) A análise racionalista usa método de conjecturas para a avaliação ex ante de alternativa de política pública. As afirmativas são, respectivamente,",
+   "enun_raw": "A avaliação ex ante é um trabalho de investigação das possíveis\nconsequências de cada alternativa com objetivo de trazer\ninformações que ajudem o processo decisório de política pública.\nExistem duas tradições de avaliação ex ante: a análise racionalista\ne a análise argumentativa.\nSobre a avaliação ex ante, assinale (V) para a afirmativa\nverdadeira e (F) para a falsa.\n( ) A análise racionalista privilegia a investigação de evidências\nquanto aos custos e benefícios de maneira estruturada.\n( ) A análise argumentativa utiliza prevalentemente projeções e\npredições.\n( ) A análise racionalista usa método de conjecturas para a\navaliação ex ante de alternativa de política pública.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "F, V e F.",
+    "F, V e V.",
+    "V, F e F.",
+    "V, V e F.",
+    "V, F e V."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 43,
+   "enunciado": "Na literatura das ciências políticas, os atores são aqueles indivíduos, grupos ou organizações que desempenham um papel na arena política. Relacione os tipos de atores com suas respectivas características: 1. Políticos 2. Designados politicamente 3. Burocratas 4. Grupos de Interesse ( ) Podem ser considerados uma patologia do sistema democrático, pois conseguem desvirtuar, a seu favor, as decisões sobre políticas públicas. ( ) Sua discricionariedade pode ser considerada necessária para aumentar a eficácia da ação pública. ( ) Podem ser considerados uma fonte valiosa de poder para que a administração pública seja sensível às mudanças nas preferências do eleitorado. ( ) São vistos como representantes legítimos de interesses com acesso privilegiado às esferas de poder estatal. Assinale a opção que indica a relação correta, na ordem apresentada.",
+   "enun_raw": "Na literatura das ciências políticas, os atores são aqueles\nindivíduos, grupos ou organizações que desempenham um papel\nna arena política.\nRelacione os tipos de atores com suas respectivas características:\n1. Políticos\n2. Designados politicamente\n3. Burocratas\n4. Grupos de Interesse\n( ) Podem ser considerados uma patologia do sistema\ndemocrático, pois conseguem desvirtuar, a seu favor, as\ndecisões sobre políticas públicas.\n( ) Sua discricionariedade pode ser considerada necessária para\naumentar a eficácia da ação pública.\n( ) Podem ser considerados uma fonte valiosa de poder para que\na administração pública seja sensível às mudanças nas\npreferências do eleitorado.\n( ) São vistos como representantes legítimos de interesses com\nacesso privilegiado às esferas de poder estatal.\nAssinale a opção que indica a relação correta, na ordem\napresentada.",
+   "alts": [
+    "1, 3, 2 e 4.",
+    "1, 4, 2 e 3.",
+    "4, 2, 3 e 1.",
+    "2, 4, 3 e 1.",
+    "4, 3, 2 e 1."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 44,
+   "enunciado": "O papel do Poder Legislativo na produção e na avaliação de políticas públicas é sancionar e promulgar as normas estabelecidas pela autoridade pública. A função legislativa pode ser um meio eficiente para realizar mudanças sociais de forma pacífica, de acordo com o direito, por meio da revisão, da modificação e da sanção de leis. Entre os formatos que uma política pública pode assumir, o Poder Legislativo desenvolve, por meio do orçamento público, políticas públicas",
+   "enun_raw": "O papel do Poder Legislativo na produção e na avaliação de\npolíticas públicas é sancionar e promulgar as normas\nestabelecidas pela autoridade pública. A função legislativa pode\nser um meio eficiente para realizar mudanças sociais de forma\npacífica, de acordo com o direito, por meio da revisão, da\nmodificação e da sanção de leis.\nEntre os formatos que uma política pública pode assumir, o\nPoder Legislativo desenvolve, por meio do orçamento público,\npolíticas públicas",
+   "alts": [
+    "distributivas.",
+    "redistributivas.",
+    "regulatórias.",
+    "constitutivas.",
+    "sequenciais."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 45,
+   "enunciado": "João, servidor público, acaba de assumir a chefia de determinado órgão público federal e, como sua primeira providência, solicitou ao Consultor Legislativo Márcio parecer sobre transparência ativa. Com base na lei de acesso à informação (Lei nº 12.527/2011), Márcio consignou que é dever daquele órgão público promover a divulgação, em local de fácil acesso, no âmbito de suas competências, de informações de interesse coletivo ou geral por ele produzidas ou custodiadas",
+   "enun_raw": "João, servidor público, acaba de assumir a chefia de determinado\nórgão público federal e, como sua primeira providência, solicitou\nao Consultor Legislativo Márcio parecer sobre transparência\nativa. Com base na lei de acesso à informação\n(Lei nº 12.527/2011), Márcio consignou que é dever daquele\nórgão público promover a divulgação, em local de fácil acesso, no\nâmbito de suas competências, de informações de interesse\ncoletivo ou geral por ele produzidas ou custodiadas",
+   "alts": [
+    "independentemente de requerimentos, que podem ser substituídos pela realização de audiências ou consultas públicas e incentivo à participação popular, em substituição à divulgação em sítio oficial da rede mundial de computadores (internet).",
+    "mediante provocação do interessado, sendo facultativa a divulgação em sítio oficial da rede mundial de computadores (internet).",
+    "mediante provocação de qualquer cidadão, sendo facultativa a divulgação em sítio oficial da rede mundial de computadores (internet).",
+    "mediante provocação de qualquer associação ou partido político, sendo facultativa a divulgação em sítio oficial da rede mundial de computadores (internet).",
+    "independentemente de requerimentos, sendo obrigatória a divulgação em sítio oficial da rede mundial de computadores (internet). SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 15"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 46,
+   "enunciado": "Cláudia é servidora pública federal ocupante do mesmo cargo efetivo há dez anos e deseja afastar-se do serviço para participar, como aluna, em programa de pós-graduação stricto sensu consistente em mestrado em Direito Constitucional e Processo Legislativo em instituição de ensino superior no país, a fim de melhor se qualificar para o exercício de suas funções públicas. No entanto, diante da intensa carga horária do curso e dos horários oferecidos para as disciplinas obrigatórias, Cláudia verificou não ser possível que sua participação ocorra simultaneamente com o exercício do cargo ou mediante compensação de horário. De acordo com o regime jurídico da Lei nº 8.112/1990, preenchidos os requisitos legais, Cláudia",
+   "enun_raw": "Cláudia é servidora pública federal ocupante do mesmo cargo\nefetivo há dez anos e deseja afastar-se do serviço para participar,\ncomo aluna, em programa de pós-graduação stricto sensu\nconsistente em mestrado em Direito Constitucional e Processo\nLegislativo em instituição de ensino superior no país, a fim de\nmelhor se qualificar para o exercício de suas funções públicas. No\nentanto, diante da intensa carga horária do curso e dos horários\noferecidos para as disciplinas obrigatórias, Cláudia verificou não\nser possível que sua participação ocorra simultaneamente com o\nexercício do cargo ou mediante compensação de horário.\nDe acordo com o regime jurídico da Lei nº 8.112/1990,\npreenchidos os requisitos legais, Cláudia",
+   "alts": [
+    "pode, no interesse da Administração, afastar-se do exercício do cargo efetivo, com a respectiva remuneração.",
+    "tem direito subjetivo à participação em programa de pósgraduação stricto sensu, sem a respectiva remuneração.",
+    "pode, no interesse da Administração, afastar-se do exercício do cargo efetivo, sem a respectiva remuneração.",
+    "tem direito subjetivo à participação em programa de pósgraduação stricto sensu, sem a respectiva remuneração, desde que que não tenha se afastado por licença para tratar de assuntos particulares nos cinco anos anteriores à data do requerimento de afastamento.",
+    "tem direito subjetivo à participação em programa de pósgraduação stricto sensu, com a respectiva remuneração, mas terá que permanecer no exercício de suas funções, após seu retorno, por um período mínimo igual ao dobro do afastamento concedido, sob pena de ressarcir os gastos do erário com seu aperfeiçoamento."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 47,
+   "enunciado": "O Presidente do Senado Federal, por estar sobrecarregado de trabalho, pretende delegar sua competência para editar ato normativo referente a determinada questão de pessoal ao servidor público Moacir, Diretor do Departamento de Recursos Humanos, que é especializado em gestão de pessoal no serviço público. No caso em tela, de acordo com a Lei nº 9.784/1999, a pretensão de delegação é",
+   "enun_raw": "O Presidente do Senado Federal, por estar sobrecarregado de\ntrabalho, pretende delegar sua competência para editar ato\nnormativo referente a determinada questão de pessoal ao\nservidor público Moacir, Diretor do Departamento de Recursos\nHumanos, que é especializado em gestão de pessoal no serviço\npúblico.\nNo caso em tela, de acordo com a Lei nº 9.784/1999, a pretensão\nde delegação é",
+   "alts": [
+    "viável, desde que seja comprovada a qualificação técnica do servidor, no bojo de processo administrativo.",
+    "viável, desde que a delegação seja aprovada pela maioria dos Senadores da República.",
+    "inviável, pois a competência administrativa é, em regra, indelegável, irrenunciável e prorrogável.",
+    "inviável, por vedação legal de delegação para a matéria indicada.",
+    "inviável, por vedação legal de delegação de qualquer matéria para servidor público, mas seria possível delegação para outro parlamentar."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 48,
+   "enunciado": "O Senado Federal pretende realizar contratação que tem por objeto aquisição de peças de origem nacional necessárias à manutenção de equipamentos a serem adquiridas do fornecedor original desses equipamentos durante o período de garantia técnica, sendo certo que essa condição de exclusividade é indispensável para a vigência da garantia. No caso em tela, nos termos da Lei nº 14.133/2021, a contratação pretendida",
+   "enun_raw": "O Senado Federal pretende realizar contratação que tem por\nobjeto aquisição de peças de origem nacional necessárias à\nmanutenção de equipamentos a serem adquiridas do fornecedor\noriginal desses equipamentos durante o período de garantia\ntécnica, sendo certo que essa condição de exclusividade é\nindispensável para a vigência da garantia.\nNo caso em tela, nos termos da Lei nº 14.133/2021, a\ncontratação pretendida",
+   "alts": [
+    "deve ser precedida de necessário procedimento licitatório, haja vista a origem nacional das peças a serem adquiridas.",
+    "pode ser objeto de dispensa de licitação, diante de expressa previsão legal.",
+    "pode ser objeto de inexigibilidade de licitação, diante de expressa previsão legal.",
+    "deve ser precedida de necessário procedimento licitatório, cuja modalidade é definida em razão do valor estimado da contratação.",
+    "deve ser precedida de necessário procedimento licitatório, cuja modalidade é definida em razão da natureza da contratação."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 49,
+   "enunciado": "Maria, ocupante do cargo efetivo de Consultor Legislativo do Senado Federal, no exercício da função, na condução de determinado processo administrativo que tratava de questão meramente patrimonial, praticou ato ilícito que causou danos materiais a Carla, administrada que figurava como parte no mencionado processo. Inconformada, Carla ajuizou ação indenizatória em face",
+   "enun_raw": "Maria, ocupante do cargo efetivo de Consultor Legislativo do\nSenado Federal, no exercício da função, na condução de\ndeterminado processo administrativo que tratava de questão\nmeramente patrimonial, praticou ato ilícito que causou danos\nmateriais a Carla, administrada que figurava como parte no\nmencionado processo.\nInconformada, Carla ajuizou ação indenizatória em face",
+   "alts": [
+    "do Poder Legislativo Federal, com base em sua responsabilidade civil subjetiva, que independe da comprovação do dolo ou culpa de Maria, que está sujeita à ação regressiva, caso presente o elemento subjetivo em sua conduta.",
+    "do Senado Federal, com base em sua responsabilidade civil objetiva, que independe da comprovação do dolo ou culpa de Maria, que está sujeita à ação regressiva, em razão de sua responsabilidade civil subjetiva.",
+    "do Senado Federal, com base em sua responsabilidade civil subjetiva, que depende da comprovação do dolo ou culpa de Maria, que está sujeita à ação regressiva, caso presente o elemento subjetivo em sua conduta.",
+    "da União, com base em sua responsabilidade civil objetiva, que independe da comprovação do dolo ou culpa de Maria, que, em caso de condenação da União, está sujeita à ação regressiva, diante de sua responsabilidade civil subjetiva.",
+    "da União, com base em sua responsabilidade civil objetiva, e Maria, em caso de condenação da União, está sujeita à ação regressiva para ressarcimento ao erário, independentemente de ter agido com dolo ou culpa. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 16"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 50,
+   "enunciado": "O Ministério Público Federal ajuizou ação de improbidade administrativa em face de João, ocupante do cargo efetivo de Consultor Legislativo do Senado Federal, imputando-lhe a prática de conduta ímproba comissiva dolosa que atentou contra os princípios da administração pública, por violação dos deveres de honestidade, de imparcialidade e de legalidade. De acordo com a acusação, o servidor João, de forma livre e consciente, no mês de agosto de 2022, revelou fato de que tinha ciência em razão das atribuições e que devia permanecer em segredo, propiciando beneficiamento por informação privilegiada. No caso narrado, de acordo com a Lei de Improbidade Administrativa (com redação dada pela Lei nº 14.230/21),",
+   "enun_raw": "O Ministério Público Federal ajuizou ação de improbidade\nadministrativa em face de João, ocupante do cargo efetivo de\nConsultor Legislativo do Senado Federal, imputando-lhe a prática\nde conduta ímproba comissiva dolosa que atentou contra os\nprincípios da administração pública, por violação dos deveres de\nhonestidade, de imparcialidade e de legalidade. De acordo com a\nacusação, o servidor João, de forma livre e consciente, no mês de\nagosto de 2022, revelou fato de que tinha ciência em razão das\natribuições e que devia permanecer em segredo, propiciando\nbeneficiamento por informação privilegiada.\nNo caso narrado, de acordo com a Lei de Improbidade\nAdministrativa (com redação dada pela Lei nº 14.230/21),",
+   "alts": [
+    "o servidor João praticou ato de improbidade administrativa e ainda teria praticado o ato ímprobo, mesmo que sua conduta tivesse sido omissiva ou culposa, diante da inequívoca violação a princípios da administração pública.",
+    "o juízo competente deve proferir sentença na ação de improbidade administrativa aplicando a João sanções como a perda da função pública e o pagamento de multa civil de até 24 (vinte e quatro) vezes o valor da remuneração percebida pelo agente.",
+    "o servidor João não praticou ato de improbidade administrativa, exceto se for comprovada a efetiva ocorrência de dano ao patrimônio público e, na ausência de prejuízo ao erário, deve ser responsabilizado apenas nas esferas criminal e administrativa.",
+    "o juízo competente, ao proferir sentença na ação de improbidade administrativa, não pode condenar João a perda da função pública, por ausência de previsão legal dessa sanção para o tipo de ato ímprobo praticado.",
+    "o juízo competente deve proferir sentença na ação de improbidade administrativa aplicando a João sanções, como a suspensão dos direitos políticos até 14 (catorze) anos e a proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, pelo prazo não superior a 12 (doze) anos."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 51,
+   "enunciado": "O Município Alfa firmou parceria com a Organização da Sociedade Civil Beta, pessoa jurídica de direito privado sem fins lucrativos, para atuação na oferta de serviços de proteção social especial para população em situação de vulnerabilidades e riscos sociais oriundas de condições de dependência química relacionada ao álcool. Sabe-se que a citada parceria foi estabelecida para a consecução de finalidades de interesse público e recíproco propostas pela administração pública, para consecução de planos de trabalho de sua iniciativa, que envolveram a transferência de recursos financeiros. Conforme dispõe a Lei nº 13.019/14, o instrumento jurídico por meio do qual foi formalizada tal parceria é o(a)",
+   "enun_raw": "O Município Alfa firmou parceria com a Organização da\nSociedade Civil Beta, pessoa jurídica de direito privado sem fins\nlucrativos, para atuação na oferta de serviços de proteção social\nespecial para população em situação de vulnerabilidades e riscos\nsociais oriundas de condições de dependência química\nrelacionada ao álcool. Sabe-se que a citada parceria foi\nestabelecida para a consecução de finalidades de interesse\npúblico e recíproco propostas pela administração pública, para\nconsecução de planos de trabalho de sua iniciativa, que\nenvolveram a transferência de recursos financeiros.\nConforme dispõe a Lei nº 13.019/14, o instrumento jurídico por\nmeio do qual foi formalizada tal parceria é o(a)",
+   "alts": [
+    "termo de fomento.",
+    "contrato de gestão.",
+    "termo de colaboração.",
+    "parceria público-privada.",
+    "acordo de cooperação."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 52,
+   "enunciado": "A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) dispõe sobre o tratamento de dados pessoais, inclusive nos meios digitais, por pessoa natural ou por pessoa jurídica de direito público ou privado, com o objetivo de proteger os direitos fundamentais de liberdade e de privacidade e o livre desenvolvimento da personalidade da pessoa natural. Nesse contexto de tratamento de dados pessoais, de acordo com a citada lei, a empresa pública federal Alfa, quando estiver operacionalizando políticas públicas e no âmbito da execução delas, terá o",
+   "enun_raw": "A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) dispõe\nsobre o tratamento de dados pessoais, inclusive nos meios\ndigitais, por pessoa natural ou por pessoa jurídica de direito\npúblico ou privado, com o objetivo de proteger os direitos\nfundamentais de liberdade e de privacidade e o livre\ndesenvolvimento da personalidade da pessoa natural.\nNesse contexto de tratamento de dados pessoais, de acordo com\na citada lei, a empresa pública federal Alfa, quando estiver\noperacionalizando políticas públicas e no âmbito da execução\ndelas, terá o",
+   "alts": [
+    "mesmo tratamento dispensado aos órgãos e às entidades do Poder Público.",
+    "tratamento específico que lhe conferir o Tribunal de Contas da União, na qualidade de órgão gestor de dados.",
+    "tratamento específico que lhe conferir a autoridade nacional de proteção de dados, similar à iniciativa privada.",
+    "mesmo tratamento dispensado às pessoas jurídicas de direito privado particulares.",
+    "tratamento específico que lhe conferir o Conselho Nacional de Proteção de Dados Pessoais e da Privacidade, similar à iniciativa privada. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 17"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 53,
+   "enunciado": "Em razão de grave instabilidade institucional ocorrida em determinada região do País, com a participação direta de certas estruturas estatais de poder, um assessor sugeriu ao Presidente da República que decretasse o estado de sítio. A sugestão apresentada, considerando os balizamentos oferecidos pela sistemática constitucional, mostra-se",
+   "enun_raw": "Em razão de grave instabilidade institucional ocorrida em\ndeterminada região do País, com a participação direta de certas\nestruturas estatais de poder, um assessor sugeriu ao Presidente\nda República que decretasse o estado de sítio.\nA sugestão apresentada, considerando os balizamentos\noferecidos pela sistemática constitucional, mostra-se",
+   "alts": [
+    "incorreta, pois o estado de sítio é decretado pelo Congresso Nacional, cumprindo ao Presidente da República apenas executá-lo.",
+    "correta, devendo o Chefe do Poder Executivo solicitar autorização ao Congresso Nacional para decretar a medida.",
+    "correta, devendo o Chefe do Poder Executivo editar o respectivo decreto, submetendo-o, em seguida, ao Congresso nacional.",
+    "incorreta, pois os fatos descritos não permitem a decretação do estado de sítio.",
+    "correta, devendo o Presidente da República ouvir os Conselhos da República e de Defesa Nacional, e solicitar autorização do Congresso Nacional para decretar a medida."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 54,
+   "enunciado": "Com o objetivo de tornar mais equânimes os critérios de promoção dos magistrados, o Estatuto da Magistratura do Estado Alfa dispôs que as promoções dos Juízes de Direito, de entrância para entrância, observariam alternadamente, conforme surgissem as vagas, os critérios do merecimento, da antiguidade e do sorteio, o que foi muito festejado pelos juízes do respectivo Estado. Insatisfeito com o teor do referido diploma normativo, o Partido Político Alfa, com legitimidade para deflagrar o controle concentrado de constitucionalidade perante o Supremo Tribunal Federal, solicitou que seu advogado se manifestasse sobre a constitucionalidade, ou não, desse diploma normativo. O advogado respondeu corretamente que o Estatuto da Magistratura do Estado Alfa é",
+   "enun_raw": "Com o objetivo de tornar mais equânimes os critérios de\npromoção dos magistrados, o Estatuto da Magistratura do Estado\nAlfa dispôs que as promoções dos Juízes de Direito, de entrância\npara entrância, observariam alternadamente, conforme\nsurgissem as vagas, os critérios do merecimento, da antiguidade\ne do sorteio, o que foi muito festejado pelos juízes do respectivo\nEstado.\nInsatisfeito com o teor do referido diploma normativo, o Partido\nPolítico Alfa, com legitimidade para deflagrar o controle\nconcentrado de constitucionalidade perante o Supremo Tribunal\nFederal, solicitou que seu advogado se manifestasse sobre a\nconstitucionalidade, ou não, desse diploma normativo.\nO advogado respondeu corretamente que o Estatuto da\nMagistratura do Estado Alfa é",
+   "alts": [
+    "formal e materialmente constitucional.",
+    "formal e materialmente inconstitucional.",
+    "formalmente inconstitucional e materialmente constitucional.",
+    "formalmente constitucional e materialmente inconstitucional.",
+    "formal e materialmente constitucional desde que os preceitos do referido diploma normativo estejam lastreados em permissivo da Constituição Estadual."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 55,
+   "enunciado": "O Presidente da República foi comunicado por determinado Ministro de Estado sobre a existência de cem cargos públicos de provimento efetivo que não mais se mostravam necessários, sendo sugerida a sua extinção. Nesse caso, à luz da sistemática constitucional, é correto afirmar que a extinção dos referidos cargos públicos",
+   "enun_raw": "O Presidente da República foi comunicado por determinado\nMinistro de Estado sobre a existência de cem cargos públicos de\nprovimento efetivo que não mais se mostravam necessários,\nsendo sugerida a sua extinção.\nNesse caso, à luz da sistemática constitucional, é correto afirmar\nque a extinção dos referidos cargos públicos",
+   "alts": [
+    "quer estejam vagos, quer estejam ocupados, pode ser realizada via decreto do Presidente da República, vedada a delegação da respectiva competência ao Ministro de Estado.",
+    "quer estejam vagos, quer estejam ocupados, pode ser realizada via decreto do Presidente da República, permitida a delegação da respectiva competência ao Ministro de Estado.",
+    "pode ser promovida por decreto do Presidente da República apenas se estiverem vagos, permitida a delegação da respectiva competência ao Ministro de Estado.",
+    "pode ser promovida por decreto do Presidente da República apenas se estiverem vagos, vedada a delegação da respectiva competência ao Ministro de Estado.",
+    "em razão do princípio da paridade das formas, deve ser necessariamente realizada na forma prevista em lei, quer estejam vagos, quer ocupados."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 56,
+   "enunciado": "Cerca de um ano após o deferimento de sua aposentaria pelo órgão federal competente, Joana tomou conhecimento, por meio de uma colega, de que o Tribunal de Contas da União (TCU) identificou irregularidades na contagem de seu tempo de serviço, o que resultou na conclusão de que o benefício previdenciário foi concedido de maneira irregular, sendo, portanto, ilegal. Surpresa com a informação, Joana consultou um advogado, sendo-lhe corretamente informado que",
+   "enun_raw": "Cerca de um ano após o deferimento de sua aposentaria pelo\nórgão federal competente, Joana tomou conhecimento, por meio\nde uma colega, de que o Tribunal de Contas da União (TCU)\nidentificou irregularidades na contagem de seu tempo de serviço,\no que resultou na conclusão de que o benefício previdenciário foi\nconcedido de maneira irregular, sendo, portanto, ilegal.\nSurpresa com a informação, Joana consultou um advogado,\nsendo-lhe corretamente informado que",
+   "alts": [
+    "a aposentadoria de Joana somente poderia produzir efeitos após a aprovação do respectivo ato pelo TCU.",
+    "a manifestação do TCU foi ilícita, pois deveria se restringir à emissão de parecer, cabendo ao Poder Legislativo a decisão final.",
+    "a manifestação do TCU afrontou a autonomia política do ente federativo que concedeu a aposentadoria, sendo nitidamente ilícita.",
+    "a manifestação do TCU foi ilícita, pois Joana não foi ouvida no curso do processo administrativo, o que afrontou o contraditório e a ampla defesa.",
+    "a manifestação do TCU produz, como efeito, a negativa de registro do ato de aposentadoria, cabendo ao órgão de origem a adoção das medidas necessárias. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 18"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 57,
+   "enunciado": "João, ocupante, no âmbito do Estado Alfa, do cargo de provimento efetivo de engenheiro, foi eleito Vereador do Município Beta. Por ter dúvida em relação à possibilidade, ou não, de acumular os cargos e, em caso positivo, se os estipêndios recebidos em cada qual poderiam ser recebidos de maneira cumulativa, João consultou um advogado, o qual lhe respondeu corretamente que ele",
+   "enun_raw": "João, ocupante, no âmbito do Estado Alfa, do cargo de\nprovimento efetivo de engenheiro, foi eleito Vereador do\nMunicípio Beta. Por ter dúvida em relação à possibilidade, ou\nnão, de acumular os cargos e, em caso positivo, se os estipêndios\nrecebidos em cada qual poderiam ser recebidos de maneira\ncumulativa, João consultou um advogado, o qual lhe respondeu\ncorretamente que ele",
+   "alts": [
+    "pode acumular o cargo eletivo com o de provimento efetivo, caso haja compatibilidade de horários, devendo receber os estipêndios de ambos, sendo cada qual cotejado isoladamente com o teto remuneratório constitucional.",
+    "pode acumular o cargo eletivo com o de provimento efetivo, caso haja compatibilidade de horários, devendo receber os estipêndios de ambos, os quais, somados, serão cotejados com o teto remuneratório constitucional.",
+    "pode acumular o cargo eletivo com o de provimento efetivo, caso haja compatibilidade de horários, devendo optar pelo estipêndio de um ou outro.",
+    "não pode acumular o cargo eletivo com o de provimento efetivo, mas pode optar pelo recebimento do estipêndio de valor mais elevado.",
+    "não pode acumular o cargo eletivo com o de provimento efetivo, recebendo apenas os subsídios afetos ao primeiro."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 58,
+   "enunciado": "Juan, brasileiro nato e artista plástico de renome internacional, embora fosse apaixonado pelo Brasil, requereu a nacionalidade do País Alfa, que integra a União Europeia, de modo a facilitar o recebimento de financiamentos e a realização de negócios no âmbito dos demais países que integram o referido bloco. O seu requerimento foi deferido, o que aumentou, inclusive, a facilidade do ingresso de Juan no território de Alfa nas sucessivas viagens que realizava, no curso do ano, a partir do território brasileiro. Anos depois, Juan foi condenado, em sentença transitada em julgado, pela prática de crime no País Alfa. Como se encontrava em território brasileiro, o referido País solicitou a sua extradição. À luz da sistemática constitucional, é correto afirmar, consoante a narrativa, que Juan",
+   "enun_raw": "Juan, brasileiro nato e artista plástico de renome internacional,\nembora fosse apaixonado pelo Brasil, requereu a nacionalidade\ndo País Alfa, que integra a União Europeia, de modo a facilitar o\nrecebimento de financiamentos e a realização de negócios no\nâmbito dos demais países que integram o referido bloco. O seu\nrequerimento foi deferido, o que aumentou, inclusive, a\nfacilidade do ingresso de Juan no território de Alfa nas sucessivas\nviagens que realizava, no curso do ano, a partir do território\nbrasileiro.\nAnos depois, Juan foi condenado, em sentença transitada em\njulgado, pela prática de crime no País Alfa. Como se encontrava\nem território brasileiro, o referido País solicitou a sua extradição.\nÀ luz da sistemática constitucional, é correto afirmar, consoante a\nnarrativa, que Juan",
+   "alts": [
+    "possui dupla nacionalidade, sendo uma delas brasileira, o que obsta o deferimento da extradição pretendida, qualquer que seja o crime praticado.",
+    "por ter a nacionalidade do País requerente, a extradição sempre deve ser deferida, ainda que mantenha, regularmente, a nacionalidade brasileira.",
+    "deve ter declarada a perda da nacionalidade brasileira pelo órgão competente, sendo possível, atendidos os requisitos formais exigidos, que seja deferida a extradição requerida.",
+    "é brasileiro nato, o que significa dizer que a nacionalidade do País Alfa, também ostentada por ele, não possui validade perante a lei brasileira, o que impede o deferimento da extradição.",
+    "possui dupla nacionalidade, sendo uma delas brasileira, o que obsta o deferimento da extradição pretendida, salvo se o crime praticado for o de tráfico ilícito de substâncias entorpecentes."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 59,
+   "enunciado": "O Partido Político Alfa, que somente contava com representantes na Câmara dos Deputados, não no Senado Federal, foi procurado pelo Prefeito de uma grande capital brasileira, seu filiado, e questionado sobre a possibilidade de a Lei municipal nº XX/1987 ser submetida ao controle concentrado de constitucionalidade, considerando os diversos problemas que vinha causando à administração municipal, embora fosse visível a sua incompatibilidade com a ordem constitucional vigente, afrontando um de seus princípios estruturais. Ao consultar seu advogado, foi corretamente informado ao Partido Político Alfa que a Lei municipal nº XX/1987",
+   "enun_raw": "O Partido Político Alfa, que somente contava com representantes\nna Câmara dos Deputados, não no Senado Federal, foi procurado\npelo Prefeito de uma grande capital brasileira, seu filiado, e\nquestionado sobre a possibilidade de a Lei municipal nº XX/1987\nser submetida ao controle concentrado de constitucionalidade,\nconsiderando os diversos problemas que vinha causando à\nadministração municipal, embora fosse visível a sua\nincompatibilidade com a ordem constitucional vigente,\nafrontando um de seus princípios estruturais.\nAo consultar seu advogado, foi corretamente informado ao\nPartido Político Alfa que a Lei municipal nº XX/1987",
+   "alts": [
+    "somente poderia ser impugnada em sede de controle difuso de constitucionalidade.",
+    "poderia ser impugnada em sede de controle concentrado de constitucionalidade, apenas perante o Supremo Tribunal Federal, e Alfa teria legitimidade para deflagrá-lo.",
+    "poderia ser impugnada em sede de controle concentrado de constitucionalidade, apenas perante o Supremo Tribunal Federal, e Alfa não teria legitimidade para deflagrá-lo.",
+    "poderia ser impugnada em sede de controle concentrado de constitucionalidade, apenas perante o Tribunal de Justiça do respectivo Estado, mas Alfa não teria legitimidade para deflagrá-lo.",
+    "poderia ser impugnada em sede de controle concentrado de constitucionalidade, perante o Tribunal de Justiça do respectivo Estado ou perante o Supremo Tribunal Federal, e Alfa teria legitimidade para deflagrá-lo."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 60,
+   "enunciado": "Ana, professora e estudiosa do federalismo, foi questionada por uma aluna a respeito dos balizamentos constitucionais a serem observados para a decretação de intervenção no ente federativo que não aplicar a receita mínima exigida na manutenção e desenvolvimento do ensino, conforme previsto na Constituição da República. Ao contínuo ao questionamento, Ana respondeu corretamente no sentido de que",
+   "enun_raw": "Ana, professora e estudiosa do federalismo, foi questionada por\numa aluna a respeito dos balizamentos constitucionais a serem\nobservados para a decretação de intervenção no ente federativo\nque não aplicar a receita mínima exigida na manutenção e\ndesenvolvimento do ensino, conforme previsto na Constituição\nda República.\nAo contínuo ao questionamento, Ana respondeu corretamente\nno sentido de que",
+   "alts": [
+    "a intervenção da União nos Estados e no Distrito Federal será da espécie provocada, enquanto a intervenção do Estado em seus Municípios será espontânea.",
+    "a intervenção da União nos Estados e no Distrito Federal será da espécie espontânea, enquanto a intervenção do Estado em seus Municípios será provocada.",
+    "se trata de violação a um dos princípios sensíveis previstos na ordem constitucional, sendo que a intervenção, nesse caso, em qualquer ente federativo, sempre será provocada.",
+    "se trata de violação a um dos princípios sensíveis previstos na ordem constitucional, sendo que a intervenção, nesse caso, em qualquer ente federativo, sempre será espontânea.",
+    "embora a ordem constitucional admitida a decretação da intervenção, observados os princípios do contraditório e da ampla defesa, é imperativa a realização de prévia mediação, sob supervisão do Supremo Tribunal Federal. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 19 Conhecimento Específicos da Subárea"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 61,
+   "enunciado": "Suponha uma economia de dois bens e preferências dos consumidores monotônicas. Se um bem é inferior então, necessariamente,",
+   "enun_raw": "Suponha uma economia de dois bens e preferências dos\nconsumidores monotônicas.\nSe um bem é inferior então, necessariamente,",
+   "alts": [
+    "o outro bem é de Giffen, como corolário da agregação de Engel.",
+    "a equação de Slutsky não é válida, pois a soma das elasticidades-preço da demanda ponderadas deve ser nula.",
+    "o outro bem é de luxo, segundo a agregação de Cournot.",
+    "o outro bem é normal, segundo a derivada em relação à renda da expressão da Lei de Walras.",
+    "o outro bem é normal, segundo a derivação da expressão da agregação de Engel em relação à renda."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 62,
+   "enunciado": "Sobre mercado de concorrência imperfeita (monopólio), assinale (V) para a afirmativa verdadeira e (F) para a falsa. ( ) A condição “o custo marginal de se produzir a primeira unidade (c’(0)) menor do que o valor que os consumidores desejam pagar por essa primeira unidade (p(0))” é necessária e suficiente para que o monopolista produza quantidade positiva. ( ) No nível de lucro ótimo, o monopolista pode operar tanto na parte elástica como inelástica da demanda. ( ) O markup do monopolista tende a ser menor quanto mais elástica for a demanda, sendo que se essa for perfeitamente elástica, o preço será igual à solução de concorrência perfeita. As afirmativas são, respectivamente,",
+   "enun_raw": "Sobre mercado de concorrência imperfeita (monopólio), assinale\n(V) para a afirmativa verdadeira e (F) para a falsa.\n( ) A condição “o custo marginal de se produzir a primeira\nunidade (c’(0)) menor do que o valor que os consumidores\ndesejam pagar por essa primeira unidade (p(0))” é necessária\ne suficiente para que o monopolista produza quantidade\npositiva.\n( ) No nível de lucro ótimo, o monopolista pode operar tanto na\nparte elástica como inelástica da demanda.\n( ) O markup do monopolista tende a ser menor quanto mais\nelástica for a demanda, sendo que se essa for perfeitamente\nelástica, o preço será igual à solução de concorrência perfeita.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V, V e V.",
+    "F, V e V.",
+    "F, F e V.",
+    "F, V e F.",
+    "F, F e F."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 63,
+   "enunciado": "Considere o seguinte caso do Dilema dos Prisioneiros: Dois criminosos são presos e interrogados em salas separadas, sem possibilidade de comunicação entre ambos. Para cada criminoso, o interrogador propõe que ele confesse o crime e sirva de testemunha. Cada criminoso pode escolher apenas uma vez se confessa ou não. Se um dos criminosos confessar o crime, e o outro não, aquele que confessou será posto em liberdade e o outro cumprirá pena de 5 anos. Caso os dois confessem, ambos ficarão presos por 2 anos. Se nenhum dos dois confessar, a penalidade será de apenas 1 ano. O equilíbrio de Nash em estratégias puras e sua respectiva característica será",
+   "enun_raw": "Considere o seguinte caso do Dilema dos Prisioneiros:\nDois criminosos são presos e interrogados em salas separadas,\nsem possibilidade de comunicação entre ambos.\nPara cada criminoso, o interrogador propõe que ele confesse o\ncrime e sirva de testemunha. Cada criminoso pode escolher\napenas uma vez se confessa ou não.\nSe um dos criminosos confessar o crime, e o outro não, aquele\nque confessou será posto em liberdade e o outro cumprirá pena\nde 5 anos. Caso os dois confessem, ambos ficarão presos por\n2 anos. Se nenhum dos dois confessar, a penalidade será de\napenas 1 ano.\nO equilíbrio de Nash em estratégias puras e sua respectiva\ncaracterística será",
+   "alts": [
+    "ambos confessarem, sendo estratégia dominante para ambos.",
+    "ambos confessarem, sendo estratégia não dominante para ambos.",
+    "ambos confessarem, sendo um equilíbrio eficiente no sentido de Pareto.",
+    "ambos confessarem ou ambos não confessarem, sendo dois equilíbrios com estratégias fracamente dominantes.",
+    "inexistente, pois a escolha ótima de um depende do outro não realizar a melhor escolha para si."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 64,
+   "enunciado": "Considere as seguintes siglas: NFSP = Necessidade de Financiamento do Setor Público  G = Gastos públicos não financeiros  T = Arrecadação não financeira  B = Estoque da dívida pública  i = taxa nominal de juros  r = taxa real de juros  π = inflação Além disso, na frente da sigla NFSP podem vir os seguintes termos em subscritos:  cn = conceito nominal  co = conceito operacional  cp = conceito primário Assinale a opção que, do ponto de vista das Finanças Públicas, apresenta a expressão correta.",
+   "enun_raw": "Considere as seguintes siglas:\nNFSP = Necessidade de Financiamento do Setor Público\n G = Gastos públicos não financeiros\n T = Arrecadação não financeira\n B = Estoque da dívida pública\n i = taxa nominal de juros\n r = taxa real de juros\n π = inflação\nAlém disso, na frente da sigla NFSP podem vir os seguintes\ntermos em subscritos:\n cn = conceito nominal\n co = conceito operacional\n cp = conceito primário\nAssinale a opção que, do ponto de vista das Finanças Públicas,\napresenta a expressão correta.",
+   "alts": [
+    "NFSPcn = G – T.",
+    "NFSPco = G – T + iB.",
+    "NFSPcp = NFSPco – (Receitas e Despesas Não Financeiras).",
+    "NFSPco = Variação de B + Emissão Monetária, se o BACEN adquire uma parcela da dívida.",
+    "Déficit Primário + (Receitas e Despesas Financeiras) = NFSPco – πB."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 65,
+   "enunciado": "Considere uma economia grande com mobilidade imperfeita de capital e sob regime de câmbio fixo. No caso de uma política monetária expansionista, geram-se nível de renda _____ e taxa de juros _____. No caso de uma política fiscal expansionista, geram-se nível de renda _____ e taxa de juros _____. As lacunas são corretamente preenchidas respectivamente por",
+   "enun_raw": "Considere uma economia grande com mobilidade imperfeita de\ncapital e sob regime de câmbio fixo.\nNo caso de uma política monetária expansionista, geram-se nível\nde renda _____ e taxa de juros _____.\nNo caso de uma política fiscal expansionista, geram-se nível de\nrenda _____ e taxa de juros _____.\nAs lacunas são corretamente preenchidas respectivamente por",
+   "alts": [
+    "constante, constante, constante e constante.",
+    "maior, maior, constante e constante.",
+    "constante, constante, maior e maior.",
+    "maior, maior, maior e maior.",
+    "constante, constante, maior e constante."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 66,
+   "enunciado": "Considere a Teoria dos Ciclos Reais de Negócios, a qual busca explicar os ciclos de negócios a partir do referencial clássico. Considerando a possibilidade de substituição intertemporal na oferta de trabalho, no caso de um choque tecnológico, a oferta e demanda agregadas",
+   "enun_raw": "Considere a Teoria dos Ciclos Reais de Negócios, a qual busca\nexplicar os ciclos de negócios a partir do referencial clássico.\nConsiderando a possibilidade de substituição intertemporal na\noferta de trabalho, no caso de um choque tecnológico, a oferta e\ndemanda agregadas",
+   "alts": [
+    "podem aumentar ou diminuir, a depender da elasticidade da mão de obra em relação aos salários e dos investimentos em relação aos juros.",
+    "são ampliadas, devido, respectivamente ao aumento da produtividade e dos investimentos, com efeito ambíguo sobre preços.",
+    "se reduz e se amplia, respectivamente, em decorrência da elevação dos juros e a demanda se amplia devido à maior oferta de trabalho.",
+    "permanecem inalteradas, no nível de pleno emprego, no caso da dotação de fatores se mantiver constante.",
+    "crescem, devido ao aumento da demanda por mão-de-obra e a maior investimento privado, elevando o nível de preços no curto prazo. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 20"
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 67,
+   "enunciado": "Segundo a Teoria do Consumidor, assumindo preferências monotônicas, a demanda do consumidor apresenta as seguintes propriedades, à exceção de uma. Assinale-a.",
+   "enun_raw": "Segundo a Teoria do Consumidor, assumindo preferências\nmonotônicas, a demanda do consumidor apresenta as seguintes\npropriedades, à exceção de uma. Assinale-a.",
+   "alts": [
+    "É homogênea de grau zero, ou seja, quando os preços e a renda dobram, a cesta escolhida não se altera.",
+    "Se o reescalonamento de preços e renda não afeta o conjunto orçamentário, eles não devem também afetar a escolha do consumidor.",
+    "Atende à agregação de Cournot, e a soma das elasticidades preço e renda da demanda é nula.",
+    "Se a função utilidade é estritamente quase-côncava, então a demanda ótima será um único ponto para qualquer preço e renda.",
+    "A curva de preço-consumo é linear e crescente para dois bens substitutos perfeitos."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 68,
+   "enunciado": "Em relação à Teoria do Bem-Estar Social e a existência de externalidades, assinale (V) para a afirmativa verdadeira e (F) para a falsa. ( ) O 1º Teorema do Bem-Estar Social afirma que um mercado livre e competitivo, com informações completas e preferências localmente não saciáveis, gera um equilíbrio eficiente de Pareto. ( ) Na presença de externalidades, a definição dos direitos de propriedade permite que as trocas gerem um equilíbrio eficiente de Pareto. ( ) Se as preferências forem quase-lineares, a quantidade eficiente de uma externalidade sobre consumo independe da distribuição dos direitos de propriedade. As afirmativas são, respectivamente,",
+   "enun_raw": "Em relação à Teoria do Bem-Estar Social e a existência de\nexternalidades, assinale (V) para a afirmativa verdadeira e (F)\npara a falsa.\n( ) O 1º Teorema do Bem-Estar Social afirma que um mercado\nlivre e competitivo, com informações completas e\npreferências localmente não saciáveis, gera um equilíbrio\neficiente de Pareto.\n( ) Na presença de externalidades, a definição dos direitos de\npropriedade permite que as trocas gerem um equilíbrio\neficiente de Pareto.\n( ) Se as preferências forem quase-lineares, a quantidade\neficiente de uma externalidade sobre consumo independe da\ndistribuição dos direitos de propriedade.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V, V e V.",
+    "V, F e V.",
+    "V, V e F.",
+    "F, V e V.",
+    "F, F e F."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 69,
+   "enunciado": "Uma das principais medidas de desempenho econômico de um país é o Produto Interno Bruto (PIB). No entanto, outras medidas também consideradas são o Produto Interno Líquido (PIL) e o Produto Nacional Bruto (PNB). Em relação ao PIB, PIL e PNB e suas diferentes formas de mensuração, é possível afirmar que",
+   "enun_raw": "Uma das principais medidas de desempenho econômico de um\npaís é o Produto Interno Bruto (PIB). No entanto, outras medidas\ntambém consideradas são o Produto Interno Líquido (PIL) e o\nProduto Nacional Bruto (PNB).\nEm relação ao PIB, PIL e PNB e suas diferentes formas de\nmensuração, é possível afirmar que",
+   "alts": [
+    "o PIB corresponde à soma do valor dos bens e serviços intermediários e finais produzidos.",
+    "o PIB, calculado pelo lado da renda, é igual à soma de salários, juros e aluguéis.",
+    "o PIL a custo de fatores é igual ao PIB a custo de fatores adicionado à depreciação.",
+    "o PIB a preços de mercado é igual ao PIB a custo de fatores adicionado de impostos indiretos e deduzido dos subsídios.",
+    "o PNB a custo de fatores é igual ao PIB a preços de mercado deduzido da Renda Líquida Enviada ao Exterior."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 70,
+   "enunciado": "Na Teoria Macroeconômica, um agregado macroeconômico relevante é o Investimento, definido como a aquisição de bens de produção ou de capital visando a elevar a capacidade produtiva da economia e, portanto, a oferta de produtos. Outro termo bastante usado é o de taxa de acumulação de capital. Considere o modelo de dois períodos em que as famílias decidem quanto investir (modelo de alocação intertemporal de Fisher com depreciação). Considerando esse modelo, assinale a afirmativa correta.",
+   "enun_raw": "Na Teoria Macroeconômica, um agregado macroeconômico\nrelevante é o Investimento, definido como a aquisição de bens de\nprodução ou de capital visando a elevar a capacidade produtiva\nda economia e, portanto, a oferta de produtos. Outro termo\nbastante usado é o de taxa de acumulação de capital.\nConsidere o modelo de dois períodos em que as famílias decidem\nquanto investir (modelo de alocação intertemporal de Fisher com\ndepreciação).\nConsiderando esse modelo, assinale a afirmativa correta.",
+   "alts": [
+    "A riqueza da família é maximizada quando a produtividade marginal do capital no primeiro ano é igual ao custo do capital deduzido da depreciação.",
+    "A riqueza da família é maximizada quando a produtividade marginal do capital no segundo ano iguala a soma da taxa de juros e da depreciação.",
+    "As famílias elevam o investimento em todos períodos quando o valor de mercado do capital no mercado acionário supera o custo de reposição do capital instalado.",
+    "Quando o coeficiente de depreciação se eleva, as famílias aumentam a alocação para investimento, de forma a elevar a produtividade marginal do capital.",
+    "As famílias se preocupam com a produção e consumo em termos nominais e, por isso, a variável de taxa de juros relevante é a nominal para sua decisão sobre investimentos."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 71,
+   "enunciado": "Ao assumir interinamente a Presidência da República, em 2016, Michel Temer, em sua primeira Medida Provisória, a MP 726/16, reduziu de 32 para 23 o número de ministérios, extinguindo inclusive o Ministério das Comunicações. Suas atribuições foram incorporadas ao antigo Ministério",
+   "enun_raw": "Ao assumir interinamente a Presidência da República, em 2016,\nMichel Temer, em sua primeira Medida Provisória, a MP 726/16,\nreduziu de 32 para 23 o número de ministérios, extinguindo\ninclusive o Ministério das Comunicações.\nSuas atribuições foram incorporadas ao antigo Ministério",
+   "alts": [
+    "da Transparência, Fiscalização e Controle.",
+    "da Educação e Cultura.",
+    "do Planejamento, Desenvolvimento e Gestão.",
+    "da Ciência, Tecnologia e Inovação.",
+    "do Desenvolvimento Social, Telecomunicações e Cidadania."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 72,
+   "enunciado": "A Secretaria Especial de Comunicação Social integra a estrutura do Ministério das Comunicações e seu organograma compreende",
+   "enun_raw": "A Secretaria Especial de Comunicação Social integra a estrutura\ndo Ministério das Comunicações e seu organograma compreende",
+   "alts": [
+    "As empresas Telebras, EBC e Correios.",
+    "Os Departamentos de Publicidade e Pesquisa, de Mídia e Patrocínio e de Comunicação Internacional.",
+    "As Secretarias de Radiodifusão, de Telecomunicações e de Imprensa.",
+    "As Assessorias Especiais de Comunicação Social, de Controle Interno e de Assuntos Internacionais.",
+    "As Coordenações Gerais de Serviços de Gabinete, de Cerimonial e de Entidades Vinculadas. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 21"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 73,
+   "enunciado": "Segundo a portaria MCOM Nº 3.525, de setembro de 2021, que aprova os Regimentos Internos dos órgãos do Ministério das Comunicações e divulga o quadro demonstrativo de cargos em comissão e de funções de confiança do órgão, compete ao Chefe da Assessoria Especial de Comunicação Social",
+   "enun_raw": "Segundo a portaria MCOM Nº 3.525, de setembro de 2021, que\naprova os Regimentos Internos dos órgãos do Ministério das\nComunicações e divulga o quadro demonstrativo de cargos em\ncomissão e de funções de confiança do órgão, compete ao Chefe\nda Assessoria Especial de Comunicação Social",
+   "alts": [
+    "planejar e coordenar eventos como inaugurações, visitas, conferências, seminários, congressos, entrevistas coletivas, exposições, reuniões e homenagens na Sede do Ministério.",
+    "acompanhar e assessorar as autoridades do Ministério em audiências com parlamentares e em suas visitas ao Congresso Nacional.",
+    "gerir as interações com os cidadãos por meio das redes sociais nas quais o Ministério possua perfil.",
+    "coordenar as atividades de ouvidoria, em especial em relação às solicitações de acesso à informação e supervisionar o Serviço de Informações ao Cidadão do Ministério.",
+    "coordenar, em articulação com as demais unidades organizacionais, a posição do Ministério em temas internacionais e a sua participação em eventos e processos de negociação."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 74,
+   "enunciado": "De acordo com a Lei nº 5.785, que dispõe sobre a prorrogação do prazo das concessões e permissões para a execução dos serviços de radiodifusão sonora, caso expire a outorga de radiodifusão, sem decisão sobre o pedido de renovação, o serviço deverá",
+   "enun_raw": "De acordo com a Lei nº 5.785, que dispõe sobre a prorrogação do\nprazo das concessões e permissões para a execução dos serviços\nde radiodifusão sonora, caso expire a outorga de radiodifusão,\nsem decisão sobre o pedido de renovação, o serviço deverá",
+   "alts": [
+    "ser mantido em funcionamento, mas com a suspensão dos direitos e deveres da concessionária.",
+    "ter a concessão integral automaticamente renovada por igual período ao anteriormente obtido.",
+    "ser cancelado em caráter irrevogável.",
+    "ser interrompido até a decisão sobre a renovação ou não da concessão.",
+    "ser mantido em funcionamento em caráter precário."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 75,
+   "enunciado": "Define-se Serviço de Radiodifusão Comunitária, segundo a Lei Nº 9.612, como “a radiodifusão sonora, em frequência modulada, operada em baixa potência e cobertura restrita, outorgada a fundações e associações comunitárias, sem fins lucrativos, com sede na localidade de prestação do serviço”. Nesses termos, o período de outorga estabelecido pela redação dada pela Lei nº 10.597, de 2002 terá validade de",
+   "enun_raw": "Define-se Serviço de Radiodifusão Comunitária, segundo a Lei Nº\n9.612, como “a radiodifusão sonora, em frequência modulada,\noperada em baixa potência e cobertura restrita, outorgada a\nfundações e associações comunitárias, sem fins lucrativos, com\nsede na localidade de prestação do serviço”.\nNesses termos, o período de outorga estabelecido pela redação\ndada pela Lei nº 10.597, de 2002 terá validade de",
+   "alts": [
+    "dez anos, permitida a renovação por igual período, se cumpridas as exigências da lei e demais disposições legais vigentes.",
+    "cinco anos, permitida a renovação por igual período, se cumpridas as exigências da lei e demais disposições legais vigentes.",
+    "quinze anos, permitida a renovação por até dez anos, se cumpridas as exigências da lei e demais disposições legais vigentes.",
+    "quinze anos, permitida a renovação por até cinco anos, se cumpridas as exigências da lei e demais disposições legais vigentes.",
+    "dez anos, permitida a renovação por até cinco anos, se cumpridas as exigências da lei e demais disposições legais vigentes."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 76,
+   "enunciado": "Segundo a Lei 10.610, de 2002, que dispõe sobre a participação de capital estrangeiro nas empresas jornalísticas e de radiodifusão sonora e de sons e imagens, avalie as afirmativas a seguir: I. A participação de estrangeiros ou de brasileiros naturalizados há menos de dez anos no capital social de empresas jornalísticas e de radiodifusão não poderá exceder a trinta por cento do capital total e do capital votante dessas empresas e somente se dará de forma indireta, por intermédio de pessoa jurídica constituída sob as leis brasileiras e que tenha sede no País. II. As alterações de controle societário de empresas jornalísticas e de radiodifusão sonora e de sons e imagens deverão ser aprovadas pelo Congresso Nacional e comunicadas diretamente à Presidência da República. III. As empresas jornalísticas deverão apresentar, até o último dia útil de cada ano, aos órgãos de registro comercial ou de registro civil das pessoas jurídicas, declaração com a composição de seu capital social, incluindo a nomeação dos brasileiros natos ou naturalizados há mais de cinco anos titulares, direta ou indiretamente, de pelo menos cinquenta por cento (50%) do capital total e do capital votante. Está correto o que se afirma em",
+   "enun_raw": "Segundo a Lei 10.610, de 2002, que dispõe sobre a participação\nde capital estrangeiro nas empresas jornalísticas e de\nradiodifusão sonora e de sons e imagens, avalie as afirmativas a\nseguir:\nI. A participação de estrangeiros ou de brasileiros naturalizados\nhá menos de dez anos no capital social de empresas\njornalísticas e de radiodifusão não poderá exceder a trinta\npor cento do capital total e do capital votante dessas\nempresas e somente se dará de forma indireta, por\nintermédio de pessoa jurídica constituída sob as leis\nbrasileiras e que tenha sede no País.\nII. As alterações de controle societário de empresas jornalísticas\ne de radiodifusão sonora e de sons e imagens deverão ser\naprovadas pelo Congresso Nacional e comunicadas\ndiretamente à Presidência da República.\nIII. As empresas jornalísticas deverão apresentar, até o último\ndia útil de cada ano, aos órgãos de registro comercial ou de\nregistro civil das pessoas jurídicas, declaração com a\ncomposição de seu capital social, incluindo a nomeação dos\nbrasileiros natos ou naturalizados há mais de cinco anos\ntitulares, direta ou indiretamente, de pelo menos cinquenta\npor cento (50%) do capital total e do capital votante.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "II, apenas.",
+    "III, apenas.",
+    "I e II, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 77,
+   "enunciado": "Entre os objetivos estratégicos estabelecidos pelo Comitê Gestor do Fundo Setorial do Audiovisual (FSA) em sua Resolução nº 222, encontra-se",
+   "enun_raw": "Entre os objetivos estratégicos estabelecidos pelo Comitê Gestor\ndo Fundo Setorial do Audiovisual (FSA) em sua Resolução nº 222,\nencontra-se",
+   "alts": [
+    "direcionar a produção nacional de audiovisuais para mercados emergentes e que proponham linguagens inovadoras em detrimento das já estabelecidas.",
+    "estimular a inserção de profissionais, sistemas de produção internacionais, que valorizem aspectos universais, no setor audiovisual brasileiro",
+    "restringir a inserção internacional do setor audiovisual brasileiro.",
+    "promover a regionalização do fomento ao setor audiovisual brasileiro.",
+    "garantir a equalização da situação orçamentária e financeira do FSA, apoiando apenas os projetos cujo retorno financeiro seja garantido. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 22"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 78,
+   "enunciado": "A Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional - CONDECINE possui três modalidades de remessa: Condecine Título, Condecine Remessa e Condecine Teles. A primeira",
+   "enun_raw": "A Contribuição para o Desenvolvimento da Indústria\nCinematográfica Nacional - CONDECINE possui três modalidades\nde remessa: Condecine Título, Condecine Remessa e Condecine\nTeles.\nA primeira",
+   "alts": [
+    "é cobrada e fiscalizada pela Receita Federal e estabelece um valor único de para as obras não publicitárias de curta, média ou longa duração, sendo ou não seriadas, sendo esse valor será acrescido em 50%, caso as obras sejam de cunho publicitário.",
+    "é cobrada e fiscalizada pela Receita Federal e corresponde a 7% dos valores enviados ao exterior relativos aos rendimentos referentes a exploração de obras cinematográficas e videofonográficas.",
+    "é cobrada e fiscalizada pela Ancine e isenta as programadoras que optarem por aplicar o valor correspondente a 3% do que deveria ser enviado ao exterior em projetos de produção de conteúdo audiovisual independente.",
+    "é cobrada anualmente e fiscalizada pela Receita Federal e é devida pelas concessionárias, permissionárias e autorizadas a distribuir conteúdos audiovisuais através de serviços de telecomunicações",
+    "é cobrada e fiscalizada pela Ancine, incide sobre a exploração comercial de obras audiovisuais em diversos segmentos de mercado, sendo devida a cada cinco anos para as obras não publicitárias e a cada 12 meses para as publicitárias."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 79,
+   "enunciado": "Sobre a nova tecnologia 5G, avalie as afirmativas a seguir: I. A nova tecnologia 5G possui três modos de uso: Banda Larga Móvel Avançada, Controle de Missão Crítica e Internet das Coisas Massiva. II. Diferentemente das mudanças nas gerações passadas (2G, 3G e 4G), o foco desta tecnologia restringe-se ao incremento de taxas de transmissão. III. Uma das funcionalidades previstas para o 5G é o network slicing, processo em que as características da rede podem ser adaptadas de acordo com a necessidade. Assinale:",
+   "enun_raw": "Sobre a nova tecnologia 5G, avalie as afirmativas a seguir:\nI. A nova tecnologia 5G possui três modos de uso: Banda Larga\nMóvel Avançada, Controle de Missão Crítica e Internet das\nCoisas Massiva.\nII. Diferentemente das mudanças nas gerações passadas (2G, 3G\ne 4G), o foco desta tecnologia restringe-se ao incremento de\ntaxas de transmissão.\nIII. Uma das funcionalidades previstas para o 5G é o network\nslicing, processo em que as características da rede podem ser\nadaptadas de acordo com a necessidade.\nAssinale:",
+   "alts": [
+    "I, apenas.",
+    "II, apenas.",
+    "III, apenas.",
+    "I e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 80,
+   "enunciado": "O 5G é o mais recente padrão tecnológico para serviços móveis. São esperados os seguintes avanços em relação ao 4G, à exceção de um. Assinale-o.",
+   "enun_raw": "O 5G é o mais recente padrão tecnológico para serviços móveis.\nSão esperados os seguintes avanços em relação ao 4G, à exceção\nde um. Assinale-o.",
+   "alts": [
+    "Aumento das taxas de transmissão.",
+    "Alta latência.",
+    "Maior densidade de conexões.",
+    "Maior eficiência espectral.",
+    "Maior eficiência energética dos equipamentos."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 81,
+   "enunciado": "Leia o texto abaixo sobre a União Internacional de Telecomunicações A UIT é a principal agência internacional para temas relacionados a telecomunicações e tecnologias de informação e comunicação (TICs). Como agência da _____, a UIT tem mandato para coordenar posicionamentos dos estados membros e representantes dos setores na agenda internacional de TICs. O Conselho, composto exclusivamente por estados membros, atua como órgão máximo da UIT nos intervalos entre as Conferências de Plenipotenciários. Ao final do processo eleitoral realizado durante a Conferência de Plenipotenciários da UIT (PP- 22), em Bucareste, na Romênia foram escolhidos os _____ representantes do Conselho e os _____, do Conselho de Regulamentação de Radiocomunicações. O Brasil obteve 166 votos, de 182 possíveis, tornando-se o _____ país mais votado para integrar o Conselho. Primeira vez, a UIT terá uma _____ como secretária geral. Assinale a opção que completa corretamente as lacunas do fragmento acima.",
+   "enun_raw": "Leia o texto abaixo sobre a União Internacional de\nTelecomunicações\nA UIT é a principal agência internacional para temas relacionados\na telecomunicações e tecnologias de informação e comunicação\n(TICs). Como agência da _____, a UIT tem mandato para\ncoordenar posicionamentos dos estados membros e\nrepresentantes dos setores na agenda internacional de TICs.\nO Conselho, composto exclusivamente por estados membros,\natua como órgão máximo da UIT nos intervalos entre as\nConferências de Plenipotenciários. Ao final do processo eleitoral\nrealizado durante a Conferência de Plenipotenciários da UIT (PP-\n22), em Bucareste, na Romênia foram escolhidos os _____\nrepresentantes do Conselho e os _____, do Conselho de\nRegulamentação de Radiocomunicações. O Brasil obteve 166\nvotos, de 182 possíveis, tornando-se o _____ país mais votado\npara integrar o Conselho. Primeira vez, a UIT terá uma _____\ncomo secretária geral.\nAssinale a opção que completa corretamente as lacunas do\nfragmento acima.",
+   "alts": [
+    "ONU – 47 – 13 – terceiro – asiática",
+    "IntelSat – 52 – 15 – segundo – americana",
+    "OEA – 45 – 10 – primeiro – russa",
+    "Organização das Nações Unidas – 48 – 12 – segundo – mulher",
+    "Intelsat – 62 – 20 – primeiro – americana"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 82,
+   "enunciado": "O Conselho de Regulamentação das Radiocomunicações (RRB) integra a União Internacional de Telecomunicações e tem várias atribuições, à exceção de uma. Assinale-a.",
+   "enun_raw": "O Conselho de Regulamentação das Radiocomunicações (RRB)\nintegra a União Internacional de Telecomunicações e tem várias\natribuições, à exceção de uma. Assinale-a.",
+   "alts": [
+    "Aprovar o Regulamento Interno, utilizado pelo Gabinete de Radiocomunicações na aplicação das disposições do Regulamento das Radiocomunicações.",
+    "Harmonizar as aplicações do Regulamento de Radiocomunicações entre os estados membros, resolvendo possíveis disputas.",
+    "Prestar assessoria às Conferências Mundiais e Regionais de Radiocomunicações da UIT.",
+    "Aprovar o Regulamento Interno, utilizado pelo Gabinete de Radiocomunicações no registo das atribuições de frequências feitas pelos Estados-Membros.",
+    "Desenvolver as bases técnicas para tomada de decisões nas Conferências Mundiais de Radiocomunicações e desenvolver padrões tecnicos globais, relatórios e manuais sobre assuntos de radiocomunicações."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 83,
+   "enunciado": "O Fundo para o Desenvolvimento Tecnológico das Telecomunicações – Funttel, instituído pela Lei nº 10.052, tem como agentes financeiros",
+   "enun_raw": "O Fundo para o Desenvolvimento Tecnológico das\nTelecomunicações – Funttel, instituído pela Lei nº 10.052, tem\ncomo agentes financeiros",
+   "alts": [
+    "Centro de Pesquisa e Desenvolvimento em Telecomunicações (CPQD) e Banco do Brasil (BB).",
+    "Banco do Brasil (BB) e Caixa Econômica Federal (CEF).",
+    "Centro de Pesquisa e Desenvolvimento em Telecomunicações (CPQD) e Banco Nacional de Desenvolvimento Econômico e Social (BNDES).",
+    "Conselho Nacional das Fundações Estaduais de Amparo à Pesquisa (CONFAP) e Financiadora de Estudos e Projetos (Finep).",
+    "Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e Financiadora de Estudos e Projetos (Finep). SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 23"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 84,
+   "enunciado": "De acordo com a Lei nº 11.652, que autoriza o Poder Executivo a constituir a Empresa Brasil de Comunicação, a EBC",
+   "enun_raw": "De acordo com a Lei nº 11.652, que autoriza o Poder Executivo a\nconstituir a Empresa Brasil de Comunicação, a EBC",
+   "alts": [
+    "será organizada sob a forma de sociedade anônima de capital aberto, representado por ações ordinárias nominativas, das quais pelo menos 60% serão de titularidade da União.",
+    "deve garantir pelo menos 20% de conteúdo regional e de 10% de conteúdo independente em sua programação semanal, em programas a serem veiculados entre às 6h e 24h.",
+    "deverá divulgar anualmente, como parte do balanço da empresa, os nomes dos empregados, dos contratados, dos terceirizados e dos demais prestadores de serviços com que haja contratado nos últimos doze meses.",
+    "poderá veicular publicidade institucional em até 20% de seu tempo total de programação, independentemente do horário de veiculação.",
+    "terá um conselho consultivo composto por 13 membros, brasileiros natos ou naturalizados há mais de 15 anos, com mandato de quatro anos, podem ser reconduzidos por até dois mandatos."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 85,
+   "enunciado": "A Agência Nacional de Telecomunicações (Anatel), em seu ambiente institucional, apresenta cinco grupos de trabalho, a saber: 1. Gaispi 2. GT Ciber 3. GT OpenRAN 4. Gape 5. GT Seg A cada um deles compete, entre outras funções: ( ) auxiliar a Anatel no acompanhamento das ações de combate à fraude nos serviços de telecomunicações afetas à segurança pública ( ) realização de ciclos de avaliação de vulnerabilidades relacionadas à Segurança Cibernética; e o envio à Anatel de informações sobre suas Infraestruturas Críticas de Telecomunicações. ( ) definição dos critérios técnicos, metas e prazos dos projetos que podem contemplar quaisquer infraestruturas, equipamentos e recursos associados à consecução dos objetivos relacionados à conectividade das escolas públicas de ensino básico. ( ) acompanhar a Implantação das soluções para os problemas de interferência na faixa de 3.625 a 3.700 MHz, além de aspectos específicos do Edital do 5G ( ) acompanhar debates internacionais e ações das prestadoras, fabricantes e academia no que se refere à rede de acesso via rádio aberta, inteligente, virtual e interoperável. Assinale a opção que apresenta a correspondência correta, na ordem apresentada.",
+   "enun_raw": "A Agência Nacional de Telecomunicações (Anatel), em seu\nambiente institucional, apresenta cinco grupos de trabalho, a\nsaber:\n1. Gaispi\n2. GT Ciber\n3. GT OpenRAN\n4. Gape\n5. GT Seg\nA cada um deles compete, entre outras funções:\n( ) auxiliar a Anatel no acompanhamento das ações de combate\nà fraude nos serviços de telecomunicações afetas à segurança\npública\n( ) realização de ciclos de avaliação de vulnerabilidades\nrelacionadas à Segurança Cibernética; e o envio à Anatel de\ninformações sobre suas Infraestruturas Críticas de\nTelecomunicações.\n( ) definição dos critérios técnicos, metas e prazos dos projetos\nque podem contemplar quaisquer infraestruturas,\nequipamentos e recursos associados à consecução dos\nobjetivos relacionados à conectividade das escolas públicas\nde ensino básico.\n( ) acompanhar a Implantação das soluções para os problemas\nde interferência na faixa de 3.625 a 3.700 MHz, além de\naspectos específicos do Edital do 5G\n( ) acompanhar debates internacionais e ações das prestadoras,\nfabricantes e academia no que se refere à rede de acesso via\nrádio aberta, inteligente, virtual e interoperável.\nAssinale a opção que apresenta a correspondência correta, na\nordem apresentada.",
+   "alts": [
+    "2 – 5 – 3 – 4 – 1",
+    "5 – 2 – 4 – 1 – 3",
+    "2 – 5 – 3 – 1 – 4",
+    "5 – 4 – 2 – 3 – 1",
+    "1 – 2 – 4 – 5 – 3"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 86,
+   "enunciado": "A Autoridade Nacional de Proteção de Dados Pessoais (ANPD), após a 9ª reunião de seu Comitê de Governança, Riscos e Controles, realizada em maio de 2022, emitiu a versão 2.0 de seu Planejamento Estratégico 2021-2023 no qual",
+   "enun_raw": "A Autoridade Nacional de Proteção de Dados Pessoais (ANPD),\napós a 9ª reunião de seu Comitê de Governança, Riscos e\nControles, realizada em maio de 2022, emitiu a versão 2.0 de seu\nPlanejamento Estratégico 2021-2023 no qual",
+   "alts": [
+    "prevê monitorar anualmente as etapas de revisão da Agenda Regulatória.",
+    "enuncia como missão estabelecer em até três anos ambiente normativo eficaz para a Proteção de Dados Pessoais.",
+    "apoia-se em análises dos comunicados de incidente de segurança para definir futuramente os seus valores.",
+    "transfere a estruturação de ambiente próprio de Tecnologia da Informação e Comunicação da ANPD para o Planejamento Estratégico 2024-2026",
+    "enuncia como visão tornar-se órgão de referência nacional e internacional com relação à Proteção de Dados Pessoais."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 87,
+   "enunciado": "A Lei Geral de Proteção de Dados Pessoais – LGPD, em seu Art. 58 A, incluído pela Lei nº 13.853, de 2019, estabelece que o Conselho Nacional de Proteção de Dados Pessoais e da Privacidade será composto de 23 (vinte e três) representantes, titulares e suplentes. Nele, depois do Poder Executivo Federal, os órgãos que têm a maior representatividade numérica são",
+   "enun_raw": "A Lei Geral de Proteção de Dados Pessoais – LGPD, em seu Art. 58\nA, incluído pela Lei nº 13.853, de 2019, estabelece que o\nConselho Nacional de Proteção de Dados Pessoais e da\nPrivacidade será composto de 23 (vinte e três) representantes,\ntitulares e suplentes.\nNele, depois do Poder Executivo Federal, os órgãos que têm a\nmaior representatividade numérica são",
+   "alts": [
+    "Senado Federal, Câmara dos Deputados e Conselho Nacional do Ministério Público.",
+    "Comitê Gestor da Internet no Brasil, entidades representativas do setor empresarial relacionado à área de tratamento de dados pessoais e Conselho Nacional de Justiça.",
+    "Senado Federal, Comitê Gestor da Internet no Brasil e instituições científicas, tecnológicas e de inovação.",
+    "Confederações sindicais representativas das categorias econômicas do setor produtivo, entidades da sociedade civil com atuação relacionada a proteção de dados pessoais e instituições científicas, tecnológicas e de inovação.",
+    "Entidades representativas do setor laboral, entidades da sociedade civil com atuação relacionada a proteção de dados pessoais e Conselho Nacional do Ministério Público."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 88,
+   "enunciado": "Sobre a história da Internet no Brasil, avalie as afirmativas a seguir. I. Após meses em caráter experimental, a Internet entrou em operação comercial em 1995, sendo criado no mesmo ano, através de Portaria Ministerial, o Comitê Gestor da Internet (CGI) que, entre outras funções, deveria recomendar procedimentos operacionais de gerência de redes. II. A Internet chegou oficialmente ao Brasil em 1994, quando, em caráter experimental, o Laboratório Nacional de Computação Científica (LNCC), sediado no Rio de Janeiro, e criado no mesmo ano, conectou-se de modo pioneiro, via Bitnet, à Universidade de Yale. III. A RNP, Rede Nacional de Ensino e Pesquisa, criada em 1993, foi o primeiro backbone a ligar, dois anos depois, as Fundações de Amparo à Pesquisa de São Paulo (Fapesp) e Rio de Janeiro (Faperj) aos pesquisadores de instituições norteamericanas, iniciando o uso da rede para fins científicos. Está correto o que se afirma em",
+   "enun_raw": "Sobre a história da Internet no Brasil, avalie as afirmativas a\nseguir.\nI. Após meses em caráter experimental, a Internet entrou em\noperação comercial em 1995, sendo criado no mesmo ano,\natravés de Portaria Ministerial, o Comitê Gestor da Internet\n(CGI) que, entre outras funções, deveria recomendar\nprocedimentos operacionais de gerência de redes.\nII. A Internet chegou oficialmente ao Brasil em 1994, quando,\nem caráter experimental, o Laboratório Nacional de\nComputação Científica (LNCC), sediado no Rio de Janeiro, e\ncriado no mesmo ano, conectou-se de modo pioneiro, via\nBitnet, à Universidade de Yale.\nIII. A RNP, Rede Nacional de Ensino e Pesquisa, criada em 1993,\nfoi o primeiro backbone a ligar, dois anos depois, as\nFundações de Amparo à Pesquisa de São Paulo (Fapesp) e Rio\nde Janeiro (Faperj) aos pesquisadores de instituições norte-\namericanas, iniciando o uso da rede para fins científicos.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "II, apenas.",
+    "III, apenas.",
+    "I e III, apenas.",
+    "I, II e III. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 24"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 89,
+   "enunciado": "Em setembro de 2022, o Domínio .br, operado pelo Núcleo de Informação e Coordenação do Ponto BR (NIC.br), ultrapassou 5 milhões de nomes registrados. O funcionamento do .br prevê diversas alternativas para que um nome registrado possa ter semântica embutida. Entre elas, estão",
+   "enun_raw": "Em setembro de 2022, o Domínio .br, operado pelo Núcleo de\nInformação e Coordenação do Ponto BR (NIC.br), ultrapassou 5\nmilhões de nomes registrados. O funcionamento do .br prevê\ndiversas alternativas para que um nome registrado possa ter\nsemântica embutida.\nEntre elas, estão",
+   "alts": [
+    "por DNSSEC obrigatório, como é o caso dos meios de comunicação com os domínios TVsec.br; radiosec.br e infsec.br.",
+    "por tipo de aplicação, sendo o blog.br, destinado aos blogs de textos e o vlog.br, aos de fotos e vídeos desenvolvidos exclusivamente por pessoas jurídicas.",
+    "por geolocalização, mas os registros cidade.br só podem ser usados por pessoas jurídicas.",
+    "por tipo de atividade, sendo o com.br destinado preferencialmente a atividades comerciais desenvolvidas por pessoas físicas ou jurídicas.",
+    "por atividades de profissionais liberais constituídos como pessoa física ou jurídica, a exceção dos especialistas em Tecnologia da Informação (eti.br), que só podem ser pessoa jurídica."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 90,
+   "enunciado": "Sobre o Comitê Gestor da Internet no Brasil, avalie as afirmativas a seguir. I. Os 25 integrantes do Comitê, eleitos a cada dois anos, representam diversos setores da sociedade, sendo a maior parte proveniente de órgãos de governo (13), seguidos pela Sociedade Civil (10) e por dois acadêmicos de notório saber em assuntos de Internet. II. Além de recomendação de procedimentos, normas e padrões técnicos operacionais para a Internet no Brasil, entre as atribuições do Comitê está o estabelecimento de diretrizes para a administração do registro de Nomes de Domínio usando <.br> e de alocação de endereços Internet (IPs); III. O setor empresarial é o único a receber pro-labore para integrar o Comitê e pode indicar apenas representantes dos seguintes setores: bens de informática, provedores de acesso e usuários. Está correto o que se afirma em",
+   "enun_raw": "Sobre o Comitê Gestor da Internet no Brasil, avalie as afirmativas\na seguir.\nI. Os 25 integrantes do Comitê, eleitos a cada dois anos,\nrepresentam diversos setores da sociedade, sendo a maior\nparte proveniente de órgãos de governo (13), seguidos pela\nSociedade Civil (10) e por dois acadêmicos de notório saber\nem assuntos de Internet.\nII. Além de recomendação de procedimentos, normas e padrões\ntécnicos operacionais para a Internet no Brasil, entre as\natribuições do Comitê está o estabelecimento de diretrizes\npara a administração do registro de Nomes de Domínio\nusando <.br> e de alocação de endereços Internet (IPs);\nIII. O setor empresarial é o único a receber pro-labore para\nintegrar o Comitê e pode indicar apenas representantes dos\nseguintes setores: bens de informática, provedores de acesso\ne usuários.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "II, apenas.",
+    "III, apenas.",
+    "I e II, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 91,
+   "enunciado": "A Lei nº 12.965, de 23 de 2014, conhecida como Marco Civil da Internet, estabelece princípios, garantias, direitos e deveres para o uso da Internet no Brasil. De acordo com ela,",
+   "enun_raw": "A Lei nº 12.965, de 23 de 2014, conhecida como Marco Civil da\nInternet, estabelece princípios, garantias, direitos e deveres para\no uso da Internet no Brasil.\nDe acordo com ela,",
+   "alts": [
+    "as empresas provedoras das redes sociais digitais têm responsabilidade civil sobre os danos decorrentes dos conteúdos nelas postados, independentemente de notificação judicial.",
+    "na provisão de conexão à internet, cabe ao administrador de sistema autônomo respectivo o dever de manter os registros de conexão, sob sigilo, em ambiente controlado e de segurança, pelo prazo de 5 (cinco) anos.",
+    "a União, Estados, Distrito Federal e Municípios devem adotar preferencialmente tecnologias, padrões e formatos abertos e livres, além de publicizar dados e informações públicos, de forma aberta e estruturada.",
+    "na provisão gratuita de conexão à internet, bem como na transmissão, comutação ou roteamento, é permitido ao provedor bloquear, monitorar, filtrar ou analisar o conteúdo dos pacotes de dados.",
+    "a discriminação ou degradação do tráfego só poderá ocorrer em benefício de parceiros comerciais dos provedores ou para priorização de serviços de emergência."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 92,
+   "enunciado": "O Comitê Gestor da Internet no Brasil, através da resolução CGI.br/RES/2009/003/, estabeleceu que, entre os Princípios para Governança e Uso da Internet no Brasil,",
+   "enun_raw": "O Comitê Gestor da Internet no Brasil, através da resolução\nCGI.br/RES/2009/003/, estabeleceu que, entre os Princípios para\nGovernança e Uso da Internet no Brasil,",
+   "alts": [
+    "o combate a ilícitos na rede deve atingir prioritariamente os meios de acesso e transporte, preservando a defesa da liberdade, da privacidade e do respeito aos direitos humanos.",
+    "a filtragem ou privilégios de tráfego devem priorizar aspectos políticos, comerciais, religiosos e culturais.",
+    "a Internet deve se basear em padrões abertos que permitam a interoperabilidade e a participação de todos em seu desenvolvimento.",
+    "o acesso à Internet deve ser regulado, privilegiando grupos que promovam a diversidade cultural e defendam uma sociedade inclusiva e não discriminatória.",
+    "a governança da Internet deve ser conduzida de modo transparente, exclusivamente pelos órgãos de governo, que promovam a contínua evolução e ampla difusão de novas tecnologias."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 93,
+   "enunciado": "A fim de “enviar informações verificadas e ajudar consumidores de notícias na internet a trafegar na rede de modo mais seguro”, a plataforma jornalística de investigação de campanhas de desinformação e checagem de fatos Aos Fatos criou uma “robô checadora”, anunciada como “a voz dos projetos de inteligência artificial e automatização de checagem” da plataforma. Identifique corretamente o nome dessa inteligência artificial e em que plataformas/aplicativos atua",
+   "enun_raw": "A fim de “enviar informações verificadas e ajudar consumidores\nde notícias na internet a trafegar na rede de modo mais seguro”,\na plataforma jornalística de investigação de campanhas de\ndesinformação e checagem de fatos Aos Fatos criou uma “robô\nchecadora”, anunciada como “a voz dos projetos de inteligência\nartificial e automatização de checagem” da plataforma.\nIdentifique corretamente o nome dessa inteligência artificial e em\nque plataformas/aplicativos atua",
+   "alts": [
+    "Fátima atua no Twitter, Kwai, Telegram.",
+    "Lupa atua no Messenger, Telegram e TikTok.",
+    "Vaza Falsiane atua no TikTok, Twitter e WhatsApp.",
+    "Falsiane atua no Facebook, Instagram e WhatsApp.",
+    "Fátima atua no Telegram, Messenger e WhatsApp. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 25"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 94,
+   "enunciado": "A Escrituração Contábil Digital (ECD) integra o Sistema Público de Escrituração Digital (SPED) e obriga as empresas a transmitir, em versão digital: I - Livro Diário e seus auxiliares, se houver; II - Livro Razão e seus auxiliares, se houver e III - Livro Balancetes Diários, Balanços e fichas de lançamento comprobatórias dos assentamentos neles transcritos. Estão desobrigados desse envio",
+   "enun_raw": "A Escrituração Contábil Digital (ECD) integra o Sistema Público de\nEscrituração Digital (SPED) e obriga as empresas a transmitir, em\nversão digital: I - Livro Diário e seus auxiliares, se houver; II - Livro\nRazão e seus auxiliares, se houver e III - Livro Balancetes Diários,\nBalanços e fichas de lançamento comprobatórias dos\nassentamentos neles transcritos.\nEstão desobrigados desse envio",
+   "alts": [
+    "órgãos públicos, autarquias, fundações públicas e pessoas jurídicas inativas ou optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), salvo em alguns casos específicos quando determinado pela legislação.",
+    "pessoas jurídicas sujeitas à tributação do Imposto sobre a renda com base no regime de lucro real.",
+    "pessoas jurídicas tributadas com base no regime de lucro presumido, que distribuírem, a título de lucros, sem incidência do Imposto sobre a Renda Retido na Fonte, parcela dos lucros ou dividendos superiores ao valor da base de cálculo do Imposto, diminuída de todos os impostos e contribuições a que estiver sujeita.",
+    "pessoas jurídicas imunes e isentas que, em relação aos fatos ocorridos no ano calendário, tenham sido obrigadas à apresentação da Escrituração Fiscal Digital das Contribuições, nos termos da Instrução Normativa RFB nº 1.252, de 1º de março de 2012.",
+    "Sociedades em Conta de Participação (SCP), como livros auxiliares do sócio ostensivo."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 95,
+   "enunciado": "TV avançada é um termo genérico referente a modelos que ultrapassam os tradicionais os modelos lineares de veiculação da televisão para outros dispositivos e aplicativos. Muitos desses serviços são comunicados por meio de siglas como: 1. OTT 2. CTV 3. SVOD 4. TVOD 5. AVOD Correlacione-os com as opções a seguir: ( ) vídeos que podem ser acessados pelos assinantes de um serviço específico, permitindo visualizações ilimitadas por uma taxa fixa por mês. ( ) qualquer tipo de conteúdo de mídia de streaming veiculado pela Internet. ( ) vídeo sob demanda, que não exige assinatura ou taxa transacional, pois o conteúdo é viabilizado por anúncios. ( ) vídeo consumido, por exemplo, no modelo Pay-per-view, que permite alugá-lo para um uso único ou de forma repetida. ( ) dispositivo que pode ser conectado a uma TV ou Smart TV e para fornecer conteúdo de streaming de vídeo. Assinale a opção que indica a correlação correta, na ordem apresentada.",
+   "enun_raw": "TV avançada é um termo genérico referente a modelos que\nultrapassam os tradicionais os modelos lineares de veiculação da\ntelevisão para outros dispositivos e aplicativos.\nMuitos desses serviços são comunicados por meio de siglas\ncomo:\n1. OTT\n2. CTV\n3. SVOD\n4. TVOD\n5. AVOD\nCorrelacione-os com as opções a seguir:\n( ) vídeos que podem ser acessados pelos assinantes de um\nserviço específico, permitindo visualizações ilimitadas por\numa taxa fixa por mês.\n( ) qualquer tipo de conteúdo de mídia de streaming veiculado\npela Internet.\n( ) vídeo sob demanda, que não exige assinatura ou taxa\ntransacional, pois o conteúdo é viabilizado por anúncios.\n( ) vídeo consumido, por exemplo, no modelo Pay-per-view, que\npermite alugá-lo para um uso único ou de forma repetida.\n( ) dispositivo que pode ser conectado a uma TV ou Smart TV e\npara fornecer conteúdo de streaming de vídeo.\nAssinale a opção que indica a correlação correta, na ordem\napresentada.",
+   "alts": [
+    "3 – 1 – 5 – 4 – 2.",
+    "4 – 2 – 3 – 5 – 1",
+    "3 – 5 – 1 – 2 – 4",
+    "5 – 2 – 1 – 3 – 4",
+    "4 – 3 – 5 – 2 – 1"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 96,
+   "enunciado": "João, Prefeito do Município Alfa, vinha sendo muito contestado por seus críticos em razão dos critérios norteadores da publicidade institucional custeada com recursos públicos. Três atos vinham sendo particularmente contestados. O primeiro ato era a campanha publicitária desenvolvida para estimular as famílias a verificarem se seus filhos tinham problemas auditivos, sendo utilizado, como símbolo, a estilização de uma orelha, que passou a integrar as publicações oficiais e diversos outdoors espalhados pelo Município, sendo que João era conhecido pelo apelido “orelhão”. O segundo ato apontava para a divulgação de informativo no qual eram elencadas todas as obras públicas realizadas no Município Alfa nos três anos anteriores, o que coincidia com o início da gestão de João. O terceiro ato, por sua vez, especificamente relacionado à inauguração de um hospital público, atribuía essa realização a João, não ao Município propriamente dito. À luz da sistemática constitucional vigente, é correto afirmar, em relação aos atos praticados por João, que",
+   "enun_raw": "João, Prefeito do Município Alfa, vinha sendo muito contestado\npor seus críticos em razão dos critérios norteadores da\npublicidade institucional custeada com recursos públicos. Três\natos vinham sendo particularmente contestados. O primeiro ato\nera a campanha publicitária desenvolvida para estimular as\nfamílias a verificarem se seus filhos tinham problemas auditivos,\nsendo utilizado, como símbolo, a estilização de uma orelha, que\npassou a integrar as publicações oficiais e diversos outdoors\nespalhados pelo Município, sendo que João era conhecido pelo\napelido “orelhão”. O segundo ato apontava para a divulgação de\ninformativo no qual eram elencadas todas as obras públicas\nrealizadas no Município Alfa nos três anos anteriores, o que\ncoincidia com o início da gestão de João. O terceiro ato, por sua\nvez, especificamente relacionado à inauguração de um hospital\npúblico, atribuía essa realização a João, não ao Município\npropriamente dito.\nÀ luz da sistemática constitucional vigente, é correto afirmar, em\nrelação aos atos praticados por João, que",
+   "alts": [
+    "todos se mostram compatíveis com a ordem constitucional.",
+    "todos se mostram incompatíveis com a ordem constitucional.",
+    "apenas o segundo ato se mostra compatível com a ordem constitucional.",
+    "apenas o primeiro ato se mostra compatível com a ordem constitucional.",
+    "apenas o segundo e o terceiro ato se mostram compatíveis com a ordem constitucional."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 97,
+   "enunciado": "Inês, pessoa muito popular em seu Estado, decidiu concorrer ao cargo eletivo de Deputada Estadual na eleição que seria realizada no ano seguinte. Por tal razão, juntamente com sua equipe, iniciou a elaboração de sua estratégia de campanha. Após alguns debates, os membros da equipe decidiram: I. iniciar, imediatamente, os pedidos de voto junto aos eleitores na região X; II. exaltar as qualidades pessoais de Inês na região Y, onde tinha pouca penetração; e III. participar de seminários e congressos de natureza intrapartidária para a discussão de políticas públicas. À luz da sistemática legal vigente, é correto afirmar que",
+   "enun_raw": "Inês, pessoa muito popular em seu Estado, decidiu concorrer ao\ncargo eletivo de Deputada Estadual na eleição que seria realizada\nno ano seguinte. Por tal razão, juntamente com sua equipe,\niniciou a elaboração de sua estratégia de campanha.\nApós alguns debates, os membros da equipe decidiram:\nI. iniciar, imediatamente, os pedidos de voto junto aos eleitores\nna região X;\nII. exaltar as qualidades pessoais de Inês na região Y, onde tinha\npouca penetração; e\nIII. participar de seminários e congressos de natureza\nintrapartidária para a discussão de políticas públicas.\nÀ luz da sistemática legal vigente, é correto afirmar que",
+   "alts": [
+    "todas as decisões são lícitas.",
+    "todas as decisões são ilícitas.",
+    "apenas as decisões II e III são lícitas.",
+    "apenas as decisões I e III são lícitas.",
+    "apenas as decisões I e II são lícitas."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 98,
+   "enunciado": "Maria, após muitos anos de pesquisa, concluiu a elaboração do seu tratado sobre substâncias minerais. Ciente de que muitas das reflexões apresentadas na obra eram inéditas na literatura científica, decidiu procurar um advogado para se informar sobre as medidas a serem adotadas para a proteção a seus direitos de autora. Foi corretamente informado a Maria que a referida proteção",
+   "enun_raw": "Maria, após muitos anos de pesquisa, concluiu a elaboração do\nseu tratado sobre substâncias minerais. Ciente de que muitas das\nreflexões apresentadas na obra eram inéditas na literatura\ncientífica, decidiu procurar um advogado para se informar sobre\nas medidas a serem adotadas para a proteção a seus direitos de\nautora.\nFoi corretamente informado a Maria que a referida proteção",
+   "alts": [
+    "independe de registro.",
+    "depende do registro da obra na Biblioteca Nacional.",
+    "somente ocorrerá a partir da publicação do tratado.",
+    "depende do registro da obra no Instituto Nacional de Mineralogia.",
+    "somente ocorrerá se cada texto que integra o tratado for objeto de registro autônomo no Instituto Nacional da Propriedade Intelectual. SENADO FEDERAL - EDITAL 04 (CONSULTOR LEGISLATIVO) FGV Assessoramento Legislativo (Comunicação e Tecnologia da Informação)  Tipo Branca – Página 26"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 99,
+   "enunciado": "O Presidente do Partido Político Alfa solicitou que sua assessoria jurídica analisasse se o instituto civilista da solidariedade teria aplicação no âmbito dos partidos políticos, considerando os atos praticados pelo diretório nacional e pelos diretórios regionais e municipais. A assessoria respondeu corretamente que o instituto da solidariedade",
+   "enun_raw": "O Presidente do Partido Político Alfa solicitou que sua assessoria\njurídica analisasse se o instituto civilista da solidariedade teria\naplicação no âmbito dos partidos políticos, considerando os atos\npraticados pelo diretório nacional e pelos diretórios regionais e\nmunicipais.\nA assessoria respondeu corretamente que o instituto da\nsolidariedade",
+   "alts": [
+    "deve ser parcialmente aplicado no âmbito do partido político, de modo que atos ilícitos praticados por diretório regional ou municipal acarretam a suspensão das cotas do Fundo Partidário do diretório nacional.",
+    "não afasta a necessidade de que a fusão entre dois partidos políticos, promovida pelos respectivos órgãos nacionais, precise ser ratificada pela maioria de dois terços dos diretórios regionais e municipais.",
+    "deve ser integralmente aplicado no âmbito do partido político, considerando o seu caráter nacional, o que torna as divisões internas irrelevantes em relação às consequências externas.",
+    "não permite que sejam penhorados bens dos órgãos superiores dos partidos políticos em razão de dívidas contraídas por órgãos partidários inferiores.",
+    "autoriza que as despesas realizadas no âmbito de diretórios regionais ou municipais sejam cobradas judicialmente dos órgãos superiores do partido político."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 100,
+   "enunciado": "Joana, João e Maria, servidores ocupantes de cargos de provimento efetivo no âmbito do Senado Federal, travaram intenso debate a respeito das espécies e dos requisitos estruturais da assinatura eletrônica, também conhecida como digital. Joana defendia que essa assinatura, em qualquer de suas espécies, estava condicionada à utilização de certificado digital emitido pela ICP-Brasil. João sustentava que a assinatura eletrônica qualificada deve ser admitida em qualquer interação eletrônica com o ente público. Maria, por sua vez, afirmava que é obrigatório o uso de assinatura eletrônica avançada nos atos assinados por chefes de Poder. À luz da sistemática estabelecida pela legislação de regência, é correto afirmar que",
+   "enun_raw": "Joana, João e Maria, servidores ocupantes de cargos de\nprovimento efetivo no âmbito do Senado Federal, travaram\nintenso debate a respeito das espécies e dos requisitos\nestruturais da assinatura eletrônica, também conhecida como\ndigital. Joana defendia que essa assinatura, em qualquer de suas\nespécies, estava condicionada à utilização de certificado digital\nemitido pela ICP-Brasil. João sustentava que a assinatura\neletrônica qualificada deve ser admitida em qualquer interação\neletrônica com o ente público. Maria, por sua vez, afirmava que é\nobrigatório o uso de assinatura eletrônica avançada nos atos\nassinados por chefes de Poder.\nÀ luz da sistemática estabelecida pela legislação de regência, é\ncorreto afirmar que",
+   "alts": [
+    "apenas Joana e Maria estão certas.",
+    "apenas João e Maria estão certos.",
+    "Joana, João e Maria estão certos.",
+    "apenas Joana está certa.",
+    "apenas João está certo."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  }
+ ]
+}

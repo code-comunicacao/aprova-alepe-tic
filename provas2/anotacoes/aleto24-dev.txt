@@ -1,0 +1,24 @@
+# FGV · ALETO 2024 · Analista Legislativo – Desenvolvedor (gerais comuns: ver aleto24-sis)
+41|bd|SQL Server — STRING_AGG|Só I está correta (A). No SQL Server, STRING_AGG exige o separador. GROUP_CONCAT é MySQL (e está grafado errado), e as tabelas temporárias exigem o “#”. IV agrupa também por nome, o que anula a agregação.
+42|bi|Tabela fato — chaves estrangeiras|A tabela fato referencia as dimensões: FK de LivroID para #Livro e de AutorID para #Autor (C). As demais omitem colunas ou apontam a FK para a tabela errada.
+43|engsw|Requisitos funcionais × não funcionais|Cadastro e autenticação = funcional. Desempenho e escalabilidade = não funcional. Acessibilidade = não funcional (A).
+45|seg|Desenvolvimento seguro|Programação segura, revisão por pares e testes específicos (SQL injection, XSS) garantem qualidade e segurança (C). HTTPS, captcha e ofuscação, sozinhos, não bastam.
+46|dev|Portais e portlets|Spring Portlet MVC e Liferay implementam portais com portlets e feeds RSS (C).
+47|aces|eMAG — finalidade|O eMAG busca garantir que informações e serviços digitais do governo sejam acessíveis a todos, inclusive às pessoas com deficiência (C).
+48|dev|Polimorfismo em Java|O laço chama exibirInfo() de cada subclasse (ligação dinâmica): “1984 – livro Físico” e depois “Macunaíma – Livro Digital” (A).
+49|SKIP|Questão com código CSS corrompido e alternativas ambíguas.
+50|devops|npm|Em todas essas ferramentas, as dependências são adicionadas com npm install nome-do-pacote (D).
+51|dev|Fetch API — GET com query string|fetch(`/buscarDono?placa=${placa}`).then(r => r.text()) consulta o doGet da servlet (A). As demais usam POST, corpo em GET ou sintaxe inválida.
+52|arq|SOAP × REST — segurança|I e II estão corretas (B). O WS-Security não vem configurado pelo HTTPS: o TLS protege o transporte, e o WS-Security protege a mensagem.
+53|devops|Spring Boot — migrar Gradle/H2 para Maven/MySQL|Converte-se o build.gradle em pom.xml, troca-se a dependência para o driver MySQL e ajusta-se o application.properties (C).
+54|alg|R — remoção de faixa|O laço desloca os elementos após f e trunca o vetor: remove as posições i a f, o que equivale a v[-c(i:f)] (B).
+55|alg|Recursão em Python|func(4) = [4] + func(3) + [4], resultando em 4 3 2 1 1 2 3 4 (B). Com n = 3, print mostra “3 2 1 1 2 3” sem colchetes.
+56|SKIP|Depende do diagrama de classes.
+57|engsw|UML — estereótipos|Estereótipos (« ») estendem o vocabulário da UML (C). Herança múltipla é ter mais de uma superclasse; a ordem temporal está no diagrama de sequência.
+58|bd|PostgreSQL — catálogos do sistema|pg_attrdef guarda os valores default das colunas, cuja definição fica em pg_attribute (A). pg_database é compartilhado no cluster (uma só cópia).
+59|bd|Visões|As visões materializadas guardam fisicamente o resultado e podem ser atualizadas de forma incremental (E). WITH CHECK OPTION restringe atualizações pela visão.
+60|bd|LEFT JOIN … IS NULL|Para achar produtos sem fornecimento: LEFT JOIN fornecimento WHERE fornecimento.id_fornecedor IS NULL (D). NOT EXISTS também serviria.
+61|SKIP|Os símbolos da álgebra relacional se perderam na extração.
+62|bi|DW — variante no tempo|O DW é orientado a assunto, integrado, não volátil e variante no tempo (dimensão temporal) (B).
+63|bi|ROLAP|O ROLAP guarda os dados em SGBD relacional (esquema estrela) e gera SQL para as análises (C). Cubos pré-calculados são MOLAP.
+64|SKIP|As alternativas (trechos JSP) não foram extraídas.

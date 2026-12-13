@@ -1,0 +1,1211 @@
+{
+ "meta": {
+  "orgao": "ALEAM",
+  "ano": 2025,
+  "banca": "FGV",
+  "cargo": "Analista Legislativo – Programador"
+ },
+ "textos": {},
+ "questoes": [
+  {
+   "num": 1,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Uma marca estrutural de um texto é a presença do paralelismo sintático, ou seja, da repetição de uma mesma construção. Assinale a opção que documenta essa estrutura.",
+   "enun_raw": "Uma marca estrutural de um texto é a presença do paralelismo\nsintático, ou seja, da repetição de uma mesma construção.\nAssinale a opção que documenta essa estrutura.",
+   "alts": [
+    "Há flores em todas as estações, assim como loucuras em todas as idades.(Jouy)",
+    "Eu sou homem na natureza antes de ser da sociedade. (Marquês de Sade)",
+    "Considerai como crescem os lírios do campo; eles não trabalham nem fiam. (Mateus 6, 28)",
+    "Pois a arte pode errar, mas a natureza não falha. (John Dryden)",
+    "Não está provado que a pulga, que vive no camundongo, tema o gato. (Henri Michaux)"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 2,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Um tipo de figura de retórica muito conhecido é a prosopopeia, na qual se atribuem qualidades e características humanas a seres irracionais ou inanimados. Das seguintes frases retiradas de obras de Machado de Assis, identifique a que exemplifica uma prosopopeia.",
+   "enun_raw": "Um tipo de figura de retórica muito conhecido é a prosopopeia, na\nqual se atribuem qualidades e características humanas a seres\nirracionais ou inanimados.\nDas seguintes frases retiradas de obras de Machado de Assis,\nidentifique a que exemplifica uma prosopopeia.",
+   "alts": [
+    "“Tudo neve; chegava a gelar-nos um sol de neve.” (Memórias Póstumas de Brás Cubas)",
+    "“Foi uma cena de delírio; o cachorro pagava as carícias de Rubião, latindo, pulando, beijando-lhe as mãos”. (Quincas Borba)",
+    "“Ninguém o viu em todo esse tempo nos lugares onde ele era mais assíduo. Foram seis dias, não digo de reclusão, mas de completa solidão.” (A Mão e a Luva)",
+    "“Não estava magra; estava transparente.” (Memórias Póstumas de Brás Cubas)",
+    "“Eu não sou propriamente um autor defunto, mas um defunto autor.” (Memórias Póstumas de Brás Cubas)"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 3,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Leia com atenção o texto a seguir, retirado do romance lusitano O Barão de Lavos. “Naquela noite de março, desabrida e húmida, uma grande animação fervilhava alacremente ao fundo da Rua do Salitre. Era em 1867. Frente a frente, as Variedades e o Circo Price alinhavam os seus bicos de gás festeiros, a que as vergastadas do noroeste impunham um tremelilhar inquieto. Quinta feira — noite de cabriolas com sobrescrito à fina sociedade. Enchente certa no Circo. De cada lado do portal da entrada, um semicírculo compacto de gente se agitava, tendo por centro cada um seu postigo de bilheteiro, e ambos por igual colados, premidos sofregamente contra a parede verdoenga do barracão, e arredondando pela rua fora, numa irregularidade gritada e confusa, a toda a largura do macadame.” Sobre a sua tipologia textual, assinale a afirmativa correta.",
+   "enun_raw": "Leia com atenção o texto a seguir, retirado do romance lusitano O\nBarão de Lavos.\n“Naquela noite de março, desabrida e húmida, uma grande\nanimação fervilhava alacremente ao fundo da Rua do Salitre. Era\nem 1867. Frente a frente, as Variedades e o Circo Price alinhavam\nos seus bicos de gás festeiros, a que as vergastadas do noroeste\nimpunham um tremelilhar inquieto. Quinta feira — noite de\ncabriolas com sobrescrito à fina sociedade. Enchente certa no\nCirco. De cada lado do portal da entrada, um semicírculo compacto\nde gente se agitava, tendo por centro cada um seu postigo de\nbilheteiro, e ambos por igual colados, premidos sofregamente\ncontra a parede verdoenga do barracão, e arredondando pela rua\nfora, numa irregularidade gritada e confusa, a toda a largura do\nmacadame.”\nSobre a sua tipologia textual, assinale a afirmativa correta.",
+   "alts": [
+    "Trata-se de um texto narrativo, que mostra as ações de uma noite de enchente num circo.",
+    "Mostra um texto de tipo informativo sobre uma sequência de acontecimentos ocorridos numa noite de março.",
+    "Exemplifica um texto publicitário, divulgando as atividades de uma empresa circense.",
+    "Apresenta um texto descritivo, tendo por foco o cenário de uma noite agitada em função da presença de um circo.",
+    "Compõe-se de frases que, indiretamente, recomendam ao leitor a ida ao circo, exemplificando um texto injuntivo."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 4,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Observe o texto a seguir. “Hoje é fácil iludirmo-nos, crendo ver nas revoluções e lutas do ocidente da Península no decurso dos séculos VIII a XII a anarquia feudal, confundindo esta com a anarquia aristocrática. Não era a hierarquia constituindo uma espécie de famílias militares, de clãs ou tribos artificiais, cujos membros estavam ligados por mútuos direitos e deveres, determinados por um certo modo de fruição de domínio territorial, em que se achava incorporada a soberania com exclusão do poder público. Em vez disto, era o individualismo rebelando-se contra esse poder, contra a unidade, contra o direito. Quando as mãos que retinham o cetro eram frouxas ou inabilmente violentas, as perturbações tornavam-se não só possíveis, mas, até, fáceis. A febre da anarquia podia ser ardente: o que não havia era a anarquia crônica, a anarquia organizada.” (Alexandre Herculano, O Bobo) Assinale a opção que mostra uma informação correta sobre aspectos da coesão nele realizada.",
+   "enun_raw": "Observe o texto a seguir.\n“Hoje é fácil iludirmo-nos, crendo ver nas revoluções e lutas do\nocidente da Península no decurso dos séculos VIII a XII a anarquia\nfeudal, confundindo esta com a anarquia aristocrática. Não era a\nhierarquia constituindo uma espécie de famílias militares, de clãs\nou tribos artificiais, cujos membros estavam ligados por mútuos\ndireitos e deveres, determinados por um certo modo de fruição de\ndomínio territorial, em que se achava incorporada a soberania\ncom exclusão do poder público. Em vez disto, era o individualismo\nrebelando-se contra esse poder, contra a unidade, contra o direito.\nQuando as mãos que retinham o cetro eram frouxas ou\ninabilmente violentas, as perturbações tornavam-se não só\npossíveis, mas, até, fáceis. A febre da anarquia podia ser ardente:\no que não havia era a anarquia crônica, a anarquia organizada.”\n(Alexandre Herculano, O Bobo)\nAssinale a opção que mostra uma informação correta sobre\naspectos da coesão nele realizada.",
+   "alts": [
+    "O pronome demonstrativo “esta” se refere a “anarquia aristocrática”, em exemplo de catáfora.",
+    "O pronome relativo “cujos” tem como referente de coesão o substantivo “membros”.",
+    "O adjetivo “determinados” tem como referente os substantivos “direitos e deveres”.",
+    "O demonstrativo “disto” se refere ao termo “individualismo”, citado a seguir.",
+    "O demonstrativo “esse” se refere a “soberania”."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 5,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Todas as opções a seguir enumeram, respectivamente, um tema textual e uma frase pertinente a ele; todas da autoria de Machado de Assis. Assinale a opção em que a relação tema/frase está inadequada.",
+   "enun_raw": "Todas as opções a seguir enumeram, respectivamente, um tema\ntextual e uma frase pertinente a ele; todas da autoria de Machado\nde Assis.\nAssinale a opção em que a relação tema/frase está inadequada.",
+   "alts": [
+    "Religião – Jesus disse: não se colhem figos dos abrolhos”.(Helena)",
+    "Aparências – “As coisas boas são belas por si mesmas; por isso é comum vermos um rosto feio abrigando um elevado espírito.” (Contos)",
+    "Amizade – “Quem não tem dinheiro não tem amigos.” (Crônicas)",
+    "Ambientalismo – “Cumpre vencer o caminho a todo o custo; no fim há sempre uma tenda para descansar, e uma relva para dormir”. (Crônicas)",
+    "Catolicismo – “Quem esperará que a Igreja reconheça nenhum outro matrimônio, além do católico? (A Semana)"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 6,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Observe o texto abaixo, retirado do livro “Composições Infantis”, da autoria de Millôr Fernandes. “O leão é um animal que há muito tempo não vai ao barbeiro. Senão teria cortado o cabelo e ficaria muito igual à mulher dele. O leão tem a cabeça muito grande que é para não poder fugir da jaula. Agora na jaula quem põe ele lá é o guarda e aí está por que é o rei dos animais. O leão dizem que é feroz, mas deve ser quando a gente não está olhando porque quando a gente está olhando ele fica o tempo todo dormindo e não há jeito de enferocizá-lo e quem fica furioso com isso é o guarda. O leão também papai gosta muito de jogar nele, mas isso só quando sonha com elefante. E aí é que dá cobra.” A observação correta sobre esse segmento textual",
+   "enun_raw": "Observe o texto abaixo, retirado do livro “Composições Infantis”,\nda autoria de Millôr Fernandes.\n“O leão é um animal que há muito tempo não vai ao barbeiro.\nSenão teria cortado o cabelo e ficaria muito igual à mulher dele. O\nleão tem a cabeça muito grande que é para não poder fugir da\njaula. Agora na jaula quem põe ele lá é o guarda e aí está por que\né o rei dos animais. O leão dizem que é feroz, mas deve ser quando\na gente não está olhando porque quando a gente está olhando ele\nfica o tempo todo dormindo e não há jeito de enferocizá-lo e quem\nfica furioso com isso é o guarda. O leão também papai gosta muito\nde jogar nele, mas isso só quando sonha com elefante. E aí é que\ndá cobra.”\nA observação correta sobre esse segmento textual",
+   "alts": [
+    "a linguagem empregada no texto mostra um desprezo geral pela gramática da língua, causando incompreensão.",
+    "a descrição do leão é prejudicada pela limitação de conhecimento do observador.",
+    "a descrição feita do leão concentra seu interesse no aspecto físico do animal.",
+    "o final do texto marca traços de infantilidade em função da falta de coerência.",
+    "o texto traz, indiretamente, um protesto contra o jogo do bicho, por sua ilegalidade."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 7,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Assinale a opção que apresenta uma oração reduzida de infinitivo, com valor concessivo",
+   "enun_raw": "Assinale a opção que apresenta uma oração reduzida de infinitivo,\ncom valor concessivo",
+   "alts": [
+    "Nos outros times, sem sairmos do futebol brasileiro, os técnicos são mais disc retos.",
+    "Por desconhecerem os endereços, não enviam correspondência.",
+    "Agradava-me conversar com o cronista no almoço.",
+    "Vou sair já daqui para fazer as compras.",
+    "O deputado queria a chefia sem ser especialista em Economia."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 8,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "No trecho “daí os pedidos com que nos vemos assaltados os médicos” há uma particularidade de concordância, que é",
+   "enun_raw": "No trecho “daí os pedidos com que nos vemos assaltados os\nmédicos” há uma particularidade de concordância, que é",
+   "alts": [
+    "a silepse de número.",
+    "a silepse de pessoa.",
+    "a silepse de número e pessoa.",
+    "a concordância por atração.",
+    "a silepse de gênero."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 9,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Marque a opção em que se errou no emprego de palavras homônimas ou parônimas, sublinhadas nas frases, retiradas do romance O Mulato, de Aluísio Azevedo.",
+   "enun_raw": "Marque a opção em que se errou no emprego de palavras\nhomônimas ou parônimas, sublinhadas nas frases, retiradas do\nromance O Mulato, de Aluísio Azevedo.",
+   "alts": [
+    "“Raimundo aproximou-se do cadáver e, por mera curiosidade descobriu-lhe o rosto — estava lívido, com os raros dentes à mostra, os olhos mal fechados, mostrando um branco baço, cor de sebo; / “...com uma dorzinha de vergonha assistiam-lhe considerações mais favoráveis ao primo; chegava até a doerse de haver feito um juízo tão mau do pobre rapaz.”",
+    "“Pois olha: se tivesse de assistir ao teu casamento com um cabra, juro-te, por esta luz que está nos alumiando, que te preferia uma boa morte, minha neta! porque serias a primeira que na família sujava o sangue! “ / “Ele quer saber o porquê, e eu dou-lhe a razão com franqueza! Pois bem! Vejam! este homem deixa de fazer uma viagem, que, para me iludir, fingiu que ia fazer, e, depois de andar por aí a esconder-se de todos, falta à sua palavra de honra, e...”",
+    "“Falou do Cais da Sagração, “também não estava concluído”, dos Quartéis, “iam entrar em conserto”, na igreja de Santo Antônio, “nunca chegaram a terminá-la, mas se o conseguissem, seria um belo templo!” / “Os anuns passavam de uma para outra árvore, cortando o silêncio da tarde, com os seus gemidos prolongados e agudíssimos; do fundo tenebroso da floresta vinham de espaço a espaço o gargalhar das raposas e os gritos sensuais dos macacos e saguis. Era já o concerto da noite.”",
+    "“— Qual! apressou-se o fazendeiro a responder. Não estão acostumadas com pessoas de fora...” / “Tratava uma enorme unha no dedo mínimo, com a qual costumava pentear o bigode, feito de longos fios, tingidos e lisos, que lhe velavam a boca.”",
+    "“A um canto da varanda resmungava a criada, cozendo trapos.” / “A criadagem de Manuel e Maria Bárbara, contava, além de Brígida e Benedito, de uma cafuza já idosa, chamada Mônica, que amamentara Ana Rosa e lavava a roupa da casa, e mais de uma preta só para engomar, e outra só para coser quitutes.”"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 10,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Tendo em vista que as palavras a seguir aparecem, propositalmente, sem acento gráfico, assinale o conjunto desses vocábulos que apresenta a mesma classificação quanto à sílaba tônica.",
+   "enun_raw": "Tendo em vista que as palavras a seguir aparecem,\npropositalmente, sem acento gráfico, assinale o conjunto desses\nvocábulos que apresenta a mesma classificação quanto à sílaba\ntônica.",
+   "alts": [
+    "interim / decada / rubrica / alcoolatra",
+    "gratuito / decano / prototipo / crisantemo",
+    "exodo / alcool / epiteto / maquinaria",
+    "novel / sutil / ruim / refem",
+    "alibi / aziago / avaro / climax."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 11,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Numa redação de concurso público, um candidato escreveu o seguinte fragmento textual: “De fato, a televisão é um passatempo prejudicial, pois, além de propiciar distração às pessoas, reduz-lhes o tempo que poderia ser dedicado à família.” Nesse caso, o erro detectado é",
+   "enun_raw": "Numa redação de concurso público, um candidato escreveu o\nseguinte fragmento textual:\n“De fato, a televisão é um passatempo prejudicial, pois, além de\npropiciar distração às pessoas, reduz-lhes o tempo que poderia ser\ndedicado à família.”\nNesse caso, o erro detectado é",
+   "alts": [
+    "a ausência de paralelismo sintático.",
+    "a ambiguidade de termos.",
+    "a incoerência no emprego do conectivo.",
+    "o erro de regência verbal.",
+    "a falta de concisão."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 12,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Entre as seguintes frases, retiradas de obras de Machado de Assis, assinale aquela que não representa um exemplo de pleonasmo semântico.",
+   "enun_raw": "Entre as seguintes frases, retiradas de obras de Machado de Assis,\nassinale aquela que não representa um exemplo de pleonasmo\nsemântico.",
+   "alts": [
+    "“Marcela juntava as joias todas dentro de uma caixinha de ferro, cuja chave ninguém nunca jamais soube onde ficava;” (Memórias Póstumas de Brás Cubas)",
+    "“Os homens, esses ou não sentem ou abafam o que sentem.” (Ressurreição)",
+    "“Então resolvia embarcar imediatamente para cortar a minha vida em duas metades.” (Memórias Póstumas de Brás Cubas)",
+    "“Casos de estudo, incidentes de nada, um livro, um mote, toda a velha papelada saiu cá fora, e rimos juntos.” (Dom Casmurro)",
+    "“Se alguma vez o reconheceste, não foi ontem; ontem cedeste a um mau preconceito contra as madrastas. (Iaiá Garcia)"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 13,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Entre as frases abaixo, retiradas do livro O Mulato, de Aluísio Azevedo, aquela que mostra a expressão “é que” com valor sintático, ou seja, não tendo valor de ênfase, é a seguinte:",
+   "enun_raw": "Entre as frases abaixo, retiradas do livro O Mulato, de Aluísio\nAzevedo, aquela que mostra a expressão “é que” com valor\nsintático, ou seja, não tendo valor de ênfase, é a seguinte:",
+   "alts": [
+    "“— Ah!... volveu terrível o Freitas, é que ela hoje é outra coisa!... Hoje não se compara! — há muito mais luxo, mas muito!”",
+    "“— O que lhe posso afiançar, doutor, é que não há criança que, nessa tarde, não tenha a sua pratinha amarrada na ponta do lenço.”",
+    "“Só depois de cinquenta e seis anos, é que o governador Joaquim de Melo e Póvoas mandou abrir uma boa estrada, a qual vem a ser hoje a nossa pitoresca Rua dos Remédios.”",
+    "“— Meu caro senhor Mundico, hoj’em dia já não se acredita em coisa alguma!... por isso é que os tempos estão como estão — cheios de febres, de bexigas, de tísicas e de paralisias, que nem mesmo os doutores de carta sabem o que aquilo é!”",
+    "“— Credo, minha Nossa Senhora! que inferno não irá por esse mundão de esconjurados! Por isso é que agora está se vendo o que se vê, benza-me Deus!”"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 14,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "“Não, não direi que assisti às alvoradas do romantismo, que também eu fui fazer poesia efetiva no regaço da Itália; não direi coisa nenhuma.” (Memórias Póstumas de Brás Cubas) Nessa frase há um aspecto diferente na estruturação, que é",
+   "enun_raw": "“Não, não direi que assisti às alvoradas do romantismo, que\ntambém eu fui fazer poesia efetiva no regaço da Itália; não direi\ncoisa nenhuma.” (Memórias Póstumas de Brás Cubas)\nNessa frase há um aspecto diferente na estruturação, que é",
+   "alts": [
+    "a falta de coerência, pois o narrador acaba dizendo o que afirma não dizer.",
+    "a repetição desnecessária de termos, o que ocorre com a expressão “não direi”.",
+    "o descaso com a norma gramatical, com erros de pontuação e concordância.",
+    "a ausência de elementos de coesão, tornando as frases desconexas.",
+    "A utilização excessiva de palavras, causando redundâncias."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 15,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Em todas as frases a seguir ocorre uma estratégia de evitar-se a repetição de termos idênticos. Assinale a frase em que a estratégia utilizada é a nominalização do termo anterior.",
+   "enun_raw": "Em todas as frases a seguir ocorre uma estratégia de evitar-se a\nrepetição de termos idênticos.\nAssinale a frase em que a estratégia utilizada é a nominalização do\ntermo anterior.",
+   "alts": [
+    "Diego Souza foi eleito, em 2018, o melhor jogador do campeonato brasileiro; no ano seguinte, Diego se aposentou.",
+    "Trabalhar é considerado um castigo por muitos, mas o trabalho também tem aspectos positivos.",
+    "A Polícia Federal está encarregada de várias investigações, mas certamente outras chegarão à PF.",
+    "A família acabou de comprar uma casa em Mato Grosso, mas a nova casa ainda demora a ficar reformada.",
+    "Todos os candidatos devem apresentar declarações de renda, mas elas demoram a ficar prontas."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 16,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Observe o seguinte fragmento descritivo, retirado do livro A Morte e a Morte de Quincas Berro Dágua, de Jorge Amado. “Quincas era um morto pouco apresentável, cadáver de vagabundo falecido ao azar, sem decência na morte, sem respeito, rindo-se cinicamente, rindo-se da filha, com certeza do genro, do resto da família. (....) Era o cadáver de Quincas Berro Dágua, cachaceiro, debochado e jogador, sem família, sem lar, sem flores e sem rezas.” Nesse caso, a descrição realizada.",
+   "enun_raw": "Observe o seguinte fragmento descritivo, retirado do livro A Morte\ne a Morte de Quincas Berro Dágua, de Jorge Amado.\n“Quincas era um morto pouco apresentável, cadáver de\nvagabundo falecido ao azar, sem decência na morte, sem respeito,\nrindo-se cinicamente, rindo-se da filha, com certeza do genro, do\nresto da família. (....) Era o cadáver de Quincas Berro Dágua,\ncachaceiro, debochado e jogador, sem família, sem lar, sem flores\ne sem rezas.”\nNesse caso, a descrição realizada.",
+   "alts": [
+    "parte de todo o corpo para detalhes mais específicos.",
+    "se limita a aspectos psicológicos do morto.",
+    "traz aspectos sociais opostos à tradição.",
+    "mostra uma oposição antes X depois da morte.",
+    "destaca traços do local que caracterizam o personagem."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 17,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Um dos problemas de estruturação de uma frase é a possível ambiguidade de um termo ou de alguma expressão. Assinale a única frase que não evidencia esse problema.",
+   "enun_raw": "Um dos problemas de estruturação de uma frase é a possível\nambiguidade de um termo ou de alguma expressão.\nAssinale a única frase que não evidencia esse problema.",
+   "alts": [
+    "O empresário falou com o gerente do banco que trabalha na cidade.",
+    "O dono da loja não deixou o empregado sair em seu carro importado.",
+    "Apreciei as fotos de Sebastião.",
+    "Clarice e João casaram-se na semana passada.",
+    "A empregada visitou, no hospital, o filho da patroa."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 18,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Em todos os segmentos abaixo, traduzidos do livro A Mulher na Idade Média, de Margaret Wade, há uma expressão nominal sublinhada, acompanhada de um determinante, que não pode ser adequadamente interpretada por faltarem informações, à exceção de uma. Assinale-a.",
+   "enun_raw": "Em todos os segmentos abaixo, traduzidos do livro A Mulher na\nIdade Média, de Margaret Wade, há uma expressão nominal\nsublinhada, acompanhada de um determinante, que não pode ser\nadequadamente interpretada por faltarem informações, à\nexceção de uma. Assinale-a.",
+   "alts": [
+    "No século IX, o conde Eckhard deixou um par de livros religiosos para uma abadessa, um livro de orações para sua irmã Adana e um livro de ginecologia para sua cunhada. Era perfeitamente lógico que o livro de ginecologia fosse deixado para uma mulher, já que os espantos e os problemas eram competência das mulheres.",
+    "Ao falar das mulheres da Idade Média, e dos seus papéis, é inevitável centralizar o interesse nas que pertenciam às classes mais altas porque eram as mais visíveis e com constância em suas atividades.",
+    ".Outros fatores que dizem respeito à saúde das mulheres, tais como a menopausa, a média dos partos por matrimônio e a frequência de mortes da criança ou da mãe durante o parto são igualmente difíceis de quantificar, dada a ausência de informações.",
+    "O matrimônio da mulher da Idade Média, geralmente realizado bem cedo, significava o domínio total por parte do marido e, na prática, o seu desaparecimento enquanto durasse o enlace.",
+    "De acordo com os documentos disponíveis, as mulheres eram mais visíveis nos centros; entretanto, no âmbito rural, os registros existentes indicam que pode ter havido um predomínio de mulheres, especialmente viúvas."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 19,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Em todos os segmentos textuais a seguir há a presença de um substantivo precedido de artigo definido. Assinale a única opção em que o emprego desse artigo se mostra incorreto.",
+   "enun_raw": "Em todos os segmentos textuais a seguir há a presença de um\nsubstantivo precedido de artigo definido.\nAssinale a única opção em que o emprego desse artigo se mostra\nincorreto.",
+   "alts": [
+    "Um guia turístico nos acompanhou até o museu de arqueologia. Ali pudemos contemplar os tapetes, as joias, as estatuetas, as roupas de uma das mais avançadas civilizações da história da humanidade.",
+    "Um incêndio reduziu a cinzas parte da serra. As árvores ficaram como esqueletos patéticos em direção ao céu.",
+    "Um jornal é uma forma de parcelar a realidade. Assim, a política nacional, a cultura e os espetáculos são somente faces de nossa vida diária.",
+    "Um presente que parece nunca passar da moda é a peça de roupa. Os colares continuam fazendo enorme sucesso entre o público feminino.",
+    "Entrou em uma igreja e esperou. Os fiéis se aglomeravam nos bancos, esperando a chegada do sacerdote."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 20,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Observe a construção sintática destas frases: 1. Sentados sobre bancos, podem fazer uma pausa para comer frutas, jogar uma partida de xadrez ou tocar violão. 2. Sentados sobre bancos, podem fazer uma pausa para comer frutas, jogar uma partida de xadrez, tocar violão. Assinale a opção que indica uma observação apropriada sobre elas.",
+   "enun_raw": "Observe a construção sintática destas frases:\n1. Sentados sobre bancos, podem fazer uma pausa para comer\nfrutas, jogar uma partida de xadrez ou tocar violão.\n2. Sentados sobre bancos, podem fazer uma pausa para comer\nfrutas, jogar uma partida de xadrez, tocar violão.\nAssinale a opção que indica uma observação apropriada sobre\nelas.",
+   "alts": [
+    "A frase 2 mostra uma pontuação incorreta.",
+    "As duas frases significam exatamente a mesma coisa.",
+    "As ações citadas nas frases mostram uma ordem de importância ascendente.",
+    "As ações citadas têm seus agentes claramente identificados.",
+    "A frase 1 mostra um conjunto fechado de ações; a frase 2 mostra um conjunto aberto."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 21,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "A Figura 1 abaixo mostra uma tira retangular ABCD de papel com uma linha tracejada EF onde ela será dobrada. A linha EF faz 63° com o lado AB. A Figura 2 mostra que, após a dobra, o vértice C caiu sobre o segmento AB. O ângulo 𝑥 assinalado na Figura 2 mede",
+   "enun_raw": "A Figura 1 abaixo mostra uma tira retangular ABCD de papel com\numa linha tracejada EF onde ela será dobrada. A linha EF faz 63°\ncom o lado AB. A Figura 2 mostra que, após a dobra, o vértice C\ncaiu sobre o segmento AB.\nO ângulo 𝑥 assinalado na Figura 2 mede",
+   "alts": [
+    "54°.",
+    "56°.",
+    "58°.",
+    "60°.",
+    "63°."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 22,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "4 galinhas e 5 patos comem 1300 g de ração por dia. 5 galinhas e 4 patos comem 1220 g de ração por dia. A quantidade de ração que 2 galinhas e 1 pato comerão, por dia, equivale a",
+   "enun_raw": "4 galinhas e 5 patos comem 1300 g de ração por dia. 5 galinhas e\n4 patos comem 1220 g de ração por dia.\nA quantidade de ração que 2 galinhas e 1 pato comerão, por dia,\nequivale a",
+   "alts": [
+    "350 g.",
+    "360 g.",
+    "370 g.",
+    "380 g.",
+    "390 g."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 23,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "Um grupo é formado por seis pessoas, todas com idades diferentes. Dessas pessoas, três serão sorteadas aleatoriamente. A probabilidade, de que as duas pessoas mais jovens estejam entre as sorteadas, é igual a",
+   "enun_raw": "Um grupo é formado por seis pessoas, todas com idades\ndiferentes. Dessas pessoas, três serão sorteadas aleatoriamente.\nA probabilidade, de que as duas pessoas mais jovens estejam entre\nas sorteadas, é igual a",
+   "alts": [
+    "1/4.",
+    "1/5.",
+    "1/6.",
+    "1/8.",
+    "1/9."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 24,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "A negação de “Nenhum advogado é ingênuo” é:",
+   "enun_raw": "A negação de “Nenhum advogado é ingênuo” é:",
+   "alts": [
+    "Há, pelo menos, um advogado ingênuo.",
+    "Alguns ingênuos são advogados.",
+    "Todos os advogados são ingênuos.",
+    "Todos os ingênuos são advogados.",
+    "Todos os advogados não são ingênuos."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 25,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "A soma de três números naturais diferentes é 2025. Sabe-se que a diferença entre o maior e o menor desses números é menor que 10. O menor valor possível para o menor dos três números é igual a",
+   "enun_raw": "A soma de três números naturais diferentes é 2025. Sabe-se que a\ndiferença entre o maior e o menor desses números é menor que\n10.\nO menor valor possível para o menor dos três números é igual a",
+   "alts": [
+    "666.",
+    "667.",
+    "668.",
+    "669.",
+    "670."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 26,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "Joana gasta 40% do seu salário em moradia. Do que sobra, ela gasta 40% em alimentação. O restante do seu salário ela usa para “outras despesas”. A porcentagem do salário de Joana que ela usa para “outras despesas” é:",
+   "enun_raw": "Joana gasta 40% do seu salário em moradia. Do que sobra, ela\ngasta 40% em alimentação. O restante do seu salário ela usa para\n“outras despesas”.\nA porcentagem do salário de Joana que ela usa para “outras\ndespesas” é:",
+   "alts": [
+    "20%.",
+    "24%.",
+    "30%.",
+    "36%.",
+    "40%."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 27,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "Arquimedes gosta de brincar com a representação de pontos no plano cartesiano. Desta vez, a brincadeira é: começando de um ponto genérico P do plano cartesiano, ele executa repetidamente o seguinte comando: a partir do ponto atual de coordenadas (x, y) deslocar-se para o ponto (2y, x – 1). Arquimedes começou a brincadeira no ponto P(0, 1). Após executar o comando 5 vezes em sequência, o ponto em que Arquimedes chegou é:",
+   "enun_raw": "Arquimedes gosta de brincar com a representação de pontos no\nplano cartesiano. Desta vez, a brincadeira é: começando de um\nponto genérico P do plano cartesiano, ele executa repetidamente\no seguinte comando: a partir do ponto atual de coordenadas (x, y)\ndeslocar-se para o ponto (2y, x – 1).\nArquimedes começou a brincadeira no ponto P(0, 1).\nApós executar o comando 5 vezes em sequência, o ponto em que\nArquimedes chegou é:",
+   "alts": [
+    "(2, −7).",
+    "(2, −6).",
+    "(−6, 1).",
+    "(−7, 2).",
+    "(−6, 2)."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 28,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "Três grandezas positivas X, Y e Z são tais que Y é diretamente proporcional ao quadrado de X e Z é inversamente proporcional a Y. Quando X = 4, tem-se Y = 48 e Z = 2. Quando Z = 8, o valor de X + Y é:",
+   "enun_raw": "Três grandezas positivas X, Y e Z são tais que Y é diretamente\nproporcional ao quadrado de X e Z é inversamente proporcional a\nY.\nQuando X = 4, tem-se Y = 48 e Z = 2.\nQuando Z = 8, o valor de X + Y é:",
+   "alts": [
+    "10.",
+    "12.",
+    "14.",
+    "16.",
+    "18. Figura 2 Figura 1"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 29,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "Uma sequência de números racionais é tal que cada termo de ordem k, a partir do terceiro termo, é a razão entre o termo de ordem k – 1 e o termo de ordem k – 2. Por exemplo, o terceiro termo é a razão entre o segundo e o primeiro termos. Sabe-se que o quinto e o sétimo termos dessa sequência são respectivamente, 3 e 2/3. O terceiro termo dessa sequência é:",
+   "enun_raw": "Uma sequência de números racionais é tal que cada termo de\nordem k, a partir do terceiro termo, é a razão entre o termo de\nordem k – 1 e o termo de ordem k – 2. Por exemplo, o terceiro\ntermo é a razão entre o segundo e o primeiro termos.\nSabe-se que o quinto e o sétimo termos dessa sequência são\nrespectivamente, 3 e 2/3.\nO terceiro termo dessa sequência é:",
+   "alts": [
+    "1/2.",
+    "1/3.",
+    "2/3.",
+    "2.",
+    "3."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 30,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "Considere as 5 letras da sigla ALEAM. O número de maneiras de escrever essas 5 letras em sequência de modo que as letras L e M não fiquem juntas é:",
+   "enun_raw": "Considere as 5 letras da sigla ALEAM.\nO número de maneiras de escrever essas 5 letras em sequência de\nmodo que as letras L e M não fiquem juntas é:",
+   "alts": [
+    "15.",
+    "20.",
+    "24.",
+    "32.",
+    "36."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 31,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "Avalie, com base na Constituição do Estado do Amazonas, se os objetivos prioritários do Estado, entre outros, incluem: I. A garantia de controle pelo cidadão e segmentos da coletividade estadual da legitimidade e legalidade dos atos dos Poderes Públicos e da eficácia dos serviços públicos. II. A garantia dos direitos subjetivos públicos do indivíduo e dos interesses da coletividade. III. A defesa da Floresta Amazônica e o seu aproveitamento racional, respeitada a sua função no ecossistema. IV. O equilíbrio no desenvolvimento da coletividade mediante a regionalização das ações administrativas, respeitada a autonomia municipal. Estão corretas as afirmativas",
+   "enun_raw": "Avalie, com base na Constituição do Estado do Amazonas, se os\nobjetivos prioritários do Estado, entre outros, incluem:\nI. A garantia de controle pelo cidadão e segmentos da\ncoletividade estadual da legitimidade e legalidade dos atos dos\nPoderes Públicos e da eficácia dos serviços públicos.\nII. A garantia dos direitos subjetivos públicos do indivíduo e dos\ninteresses da coletividade.\nIII. A defesa da Floresta Amazônica e o seu aproveitamento\nracional, respeitada a sua função no ecossistema.\nIV. O equilíbrio no desenvolvimento da coletividade mediante a\nregionalização das ações administrativas, respeitada a\nautonomia municipal.\nEstão corretas as afirmativas",
+   "alts": [
+    "I e II, apenas.",
+    "III e IV, apenas.",
+    "I, II e III, apenas.",
+    "II, III e IV, apenas.",
+    "I, II, III e IV."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 32,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "Ana, Branca e Carla discutiam os direitos e garantias individuais e coletivos. A respeito do tema, Ana afirmou que todos têm direito de requerer e obter, no prazo de noventa dias, informações objetivas de seu interesse particular, coletivo ou geral, acerca dos atos e projetos do Estado e dos Municípios. Beatriz, por sua vez, disse que a força policial só poderá intervir para garantir o exercício do direito de reunião e demais liberdades constitucionais, bem como a defesa da ordem pública e do patrimônio público e privado e a segurança pessoal. Já Carla afirmou que é assegurado a todos o direito de petição e de representação aos Poderes Públicos para coibir ilegalidade ou abuso de poder. À luz da Constituição do Estado do Amazonas, assinale a opção correta.",
+   "enun_raw": "Ana, Branca e Carla discutiam os direitos e garantias individuais e\ncoletivos. A respeito do tema, Ana afirmou que todos têm direito\nde requerer e obter, no prazo de noventa dias, informações\nobjetivas de seu interesse particular, coletivo ou geral, acerca dos\natos e projetos do Estado e dos Municípios. Beatriz, por sua vez,\ndisse que a força policial só poderá intervir para garantir o\nexercício do direito de reunião e demais liberdades\nconstitucionais, bem como a defesa da ordem pública e do\npatrimônio público e privado e a segurança pessoal. Já Carla\nafirmou que é assegurado a todos o direito de petição e de\nrepresentação aos Poderes Públicos para coibir ilegalidade ou\nabuso de poder.\nÀ luz da Constituição do Estado do Amazonas, assinale a opção\ncorreta.",
+   "alts": [
+    "As afirmativas de Ana, Beatriz e Carla estão corretas.",
+    "Apenas as afirmativas de Beatriz e Carla estão corretas.",
+    "Apenas as afirmativas de Ana e Beatriz estão corretas.",
+    "Apenas as afirmativas de Ana e Carla estão corretas.",
+    "Apenas a afirmativa de Carla está correta."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 33,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "Avalie, com base na Constituição do Estado do Amazonas, as seguintes afirmativas a respeito do Poder Legislativo e assinale (V) para a verdadeira e (F) para a falsa. ( ) O Poder Legislativo é exercido pela Assembleia Legislativa, composta de representantes do povo, eleitos para mandato de quatro anos, pelo sistema proporcional, mediante sufrágio universal e voto direto e secreto, na forma da legislação federal. ( ) O número de Deputados corresponderá ao triplo da representação do Estado na Câmara Federal e, atingido o número de vinte e quatro, será acrescido de tantos quanto forem os Deputados Federais acima de doze. ( ) Os Deputados são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos. As afirmativas são, respectivamente,",
+   "enun_raw": "Avalie, com base na Constituição do Estado do Amazonas, as\nseguintes afirmativas a respeito do Poder Legislativo e assinale (V)\npara a verdadeira e (F) para a falsa.\n( ) O Poder Legislativo é exercido pela Assembleia Legislativa,\ncomposta de representantes do povo, eleitos para mandato de\nquatro anos, pelo sistema proporcional, mediante sufrágio\nuniversal e voto direto e secreto, na forma da legislação\nfederal.\n( ) O número de Deputados corresponderá ao triplo da\nrepresentação do Estado na Câmara Federal e, atingido o\nnúmero de vinte e quatro, será acrescido de tantos quanto\nforem os Deputados Federais acima de doze.\n( ) Os Deputados são invioláveis, civil e penalmente, por\nquaisquer de suas opiniões, palavras e votos.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – V – V.",
+    "V – V – F.",
+    "V – F – V.",
+    "F – V – V.",
+    "F – F – F."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 34,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "De acordo com o Art. 28 da Constituição do Estado do Amazonas, avalie se são da competência exclusiva da Assembleia Legislativa os seguintes atos: I. Elaborar sua proposta orçamentária, dentro dos limites estabelecidos, conjuntamente com os demais Poderes, na forma da lei de diretrizes orçamentárias. II. Aprovar ou suspender a intervenção nos Municípios. III. Decretar intervenção federal no Estado para garantir livre exercício de suas funções. IV. Sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa e os atos contrários aos princípios de preservação do meio ambiente. Estão corretos os itens",
+   "enun_raw": "De acordo com o Art. 28 da Constituição do Estado do Amazonas,\navalie se são da competência exclusiva da Assembleia Legislativa\nos seguintes atos:\nI. Elaborar sua proposta orçamentária, dentro dos limites\nestabelecidos, conjuntamente com os demais Poderes, na\nforma da lei de diretrizes orçamentárias.\nII. Aprovar ou suspender a intervenção nos Municípios.\nIII. Decretar intervenção federal no Estado para garantir livre\nexercício de suas funções.\nIV. Sustar os atos normativos do Poder Executivo que exorbitem\ndo poder regulamentar ou dos limites de delegação legislativa\ne os atos contrários aos princípios de preservação do meio\nambiente.\nEstão corretos os itens",
+   "alts": [
+    "I e II, apenas.",
+    "III e IV, apenas.",
+    "I, II e IV, apenas.",
+    "II, III e IV, apenas.",
+    "I, II, III e IV."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 35,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "De acordo com a Lei nº 1.762/86 – Estatuto dos Servidores Públicos do Estado do Amazonas, a investidura em cargo de atribuições e responsabilidades compatíveis com a limitação que tenha o funcionário sofrido em sua capacidade física ou mental, apurada por junta médica oficial, é denominada",
+   "enun_raw": "De acordo com a Lei nº 1.762/86 – Estatuto dos Servidores\nPúblicos do Estado do Amazonas, a investidura em cargo de\natribuições e responsabilidades compatíveis com a limitação que\ntenha o funcionário sofrido em sua capacidade física ou mental,\napurada por junta médica oficial, é denominada",
+   "alts": [
+    "aproveitamento.",
+    "reintegração.",
+    "readmissão.",
+    "readaptação.",
+    "transferência."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 36,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "Art. 65 – Avalie, com base na Lei nº 1.762/86 – Estatuto dos Servidores Públicos do Estado do Amazonas, se, nos termos e condições de regulamento, a licença é concedida, entre outros motivos, I. Para tratamento de saúde. II. Por motivo de doença em pessoa da família. III. Para tratamento de interesse particular. IV. Para serviço militar obrigatório. Estão corretos os itens",
+   "enun_raw": "Art. 65 – Avalie, com base na Lei nº 1.762/86 – Estatuto dos\nServidores Públicos do Estado do Amazonas, se, nos termos e\ncondições de regulamento, a licença é concedida, entre outros\nmotivos,\nI. Para tratamento de saúde.\nII. Por motivo de doença em pessoa da família.\nIII. Para tratamento de interesse particular.\nIV. Para serviço militar obrigatório.\nEstão corretos os itens",
+   "alts": [
+    "I e II, apenas.",
+    "III e IV, apenas.",
+    "I, II e IV, apenas.",
+    "II, III e IV, apenas.",
+    "I, II, III e IV."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 37,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "Com base na Resolução Legislativa nº 469/2010 – Institui o Regimento Interno da Assembleia Legislativa do Estado do Amazonas, em seu Art. 14, as afirmativas a seguir a respeito do Bloco Parlamentar estão corretas, à exceção de uma. Assinale-a.",
+   "enun_raw": "Com base na Resolução Legislativa nº 469/2010 – Institui o\nRegimento Interno da Assembleia Legislativa do Estado do\nAmazonas, em seu Art. 14, as afirmativas a seguir a respeito do\nBloco Parlamentar estão corretas, à exceção de uma.\nAssinale-a.",
+   "alts": [
+    "Dois ou mais partidos podem constituir Bloco Parlamentar, sob liderança comum, sem prejuízo à autonomia da representação partidária para indicar seu líder.",
+    "É vedada a formação de Bloco Parlamentar para atuação em caso isolado, sendo exigido o tempo mínimo de três meses de atuação do Bloco para o reconhecimento da legitimidade dos atos praticados em seu nome.",
+    "Dissolvido o Bloco Parlamentar ou modificado o quantitativo da representação que o integrava, é revista a composição das Comissões, para o fim de redistribuir os lugares e cargos, consoante o princípio da proporcionalidade partidária, salvo se houver acordo de liderança em contrário.",
+    "A agremiação que integrava Bloco Parlamentar dissolvido ou a que dele se desvincular, poderá constituir ou integrar outro Bloco na mesma sessão legislativa.",
+    "Cada Partido somente pode integrar um Bloco Parlamentar."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 38,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "Art. 23. Com base no Regimento Interno da Assembleia Legislativa do Estado do Amazonas, avalie se as afirmativas a seguir, a respeito da Comissão da Assembleia Legislativa, são verdadeiras (V) ou falsas (F). ( ) É permanente. ( ) É temporária, designada com prazo determinado para funcionar, extinguindo-se pelo cumprimento de sua finalidade ou pelo decurso de prazo. ( ) A Assembleia Legislativa terá o máximo de 80 (oitenta) assentos em comissões temáticas permanentes, distribuídos entre 16 (dezesseis) comissões. ( ) O número de assentos em cada comissão específica será estipulado por Ato da Mesa Diretora no início de cada biênio da legislatura, atentando-se para o mínimo de 3 (três) assentos e o máximo de 7 (sete). As afirmativas são, respectivamente,",
+   "enun_raw": "Art. 23. Com base no Regimento Interno da Assembleia Legislativa\ndo Estado do Amazonas, avalie se as afirmativas a seguir, a\nrespeito da Comissão da Assembleia Legislativa, são verdadeiras\n(V) ou falsas (F).\n( ) É permanente.\n( ) É temporária, designada com prazo determinado para\nfuncionar, extinguindo-se pelo cumprimento de sua finalidade\nou pelo decurso de prazo.\n( ) A Assembleia Legislativa terá o máximo de 80 (oitenta)\nassentos em comissões temáticas permanentes, distribuídos\nentre 16 (dezesseis) comissões.\n( ) O número de assentos em cada comissão específica será\nestipulado por Ato da Mesa Diretora no início de cada biênio\nda legislatura, atentando-se para o mínimo de 3 (três) assentos\ne o máximo de 7 (sete).\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – V – V– V.",
+    "V – V – F – F.",
+    "V – V – F – V.",
+    "F – V – V – F.",
+    "F – F – F – V."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 39,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "Em relação ao Parecer, avalie, de acordo com o Regimento Interno da Assembleia Legislativa do Estado do Amazonas, as afirmativas a seguir. I. Parecer é o opinativo escrito por um relator e submetido à deliberação de Comissão, devendo concluir pela aprovação ou rejeição de matéria a ela sujeita. II. A proposição resultante de Parecer não se sujeita às regras de votação atinentes a sua natureza. III. O Parecer não pode ser oral nem quando se referir a requerimento ou emenda à redação final. IV. O Parecer é indispensável à instrução dos processos, aplicando-se, em caráter extraordinário, a nomeação de Relator pelo Presidente da Assembleia, nos termos deste Regimento. Estão corretas as afirmativas",
+   "enun_raw": "Em relação ao Parecer, avalie, de acordo com o Regimento Interno\nda Assembleia Legislativa do Estado do Amazonas, as afirmativas a\nseguir.\nI. Parecer é o opinativo escrito por um relator e submetido à\ndeliberação de Comissão, devendo concluir pela aprovação ou\nrejeição de matéria a ela sujeita.\nII. A proposição resultante de Parecer não se sujeita às regras de\nvotação atinentes a sua natureza.\nIII. O Parecer não pode ser oral nem quando se referir a\nrequerimento ou emenda à redação final.\nIV. O Parecer é indispensável à instrução dos processos,\naplicando-se, em caráter extraordinário, a nomeação de\nRelator pelo Presidente da Assembleia, nos termos deste\nRegimento.\nEstão corretas as afirmativas",
+   "alts": [
+    "I e II, apenas.",
+    "I e IV, apenas.",
+    "II, III e IV, apenas.",
+    "I, II e III, apenas.",
+    "I, II, III e IV."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 40,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "De acordo com o Art. 41 do Regimento Interno da Assembleia Legislativa do Estado do Amazonas, a fase dos trabalhos nas Comissões reservada à discussão e à votação de parecer ou de proposição de sua iniciativa é denominada",
+   "enun_raw": "De acordo com o Art. 41 do Regimento Interno da Assembleia\nLegislativa do Estado do Amazonas, a fase dos trabalhos nas\nComissões reservada à discussão e à votação de parecer ou de\nproposição de sua iniciativa é denominada",
+   "alts": [
+    "Expediente.",
+    "Ordem do Dia.",
+    "Votação Plenária.",
+    "Pleno Legislativo.",
+    "Relatoria."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 41,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "A Assembleia Legislativa gera uma enorme quantidade de dados diariamente, incluindo registros de votação, transcrições de sessões e interações nas redes sociais. O volume desses dados é tão grande, e a velocidade de sua geração tão alta, que as ferramentas tradicionais de banco de dados não são suficientes para processá-los e armazená-los. No contexto de Big Data, assinale a característica se refere à imensa quantidade de dados gerados, que ultrapassa a capacidade de processamento de sistemas convencionais.",
+   "enun_raw": "A Assembleia Legislativa gera uma enorme quantidade de dados\ndiariamente, incluindo registros de votação, transcrições de\nsessões e interações nas redes sociais. O volume desses dados é\ntão grande, e a velocidade de sua geração tão alta, que as\nferramentas tradicionais de banco de dados não são suficientes\npara processá-los e armazená-los.\nNo contexto de Big Data, assinale a característica se refere à\nimensa quantidade de dados gerados, que ultrapassa a capacidade\nde processamento de sistemas convencionais.",
+   "alts": [
+    "Volume.",
+    "Velocity.",
+    "Veracity.",
+    "Variety.",
+    "Value."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 42,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O setor de TI da Assembleia planeja desenvolver um sistema que possa prever a probabilidade de aprovação de um Projeto de Lei com base em dados históricos como autores, partidos, tema e resultado final. O sistema deve ser capaz de aprender padrões a partir desses dados sem ser explicitamente programado com regras para cada cenário. O subcampo da Inteligência Artificial que foca no desenvolvimento de algoritmos que permitem aos computadores aprender a partir de dados e fazer previsões ou tomar decisões é",
+   "enun_raw": "O setor de TI da Assembleia planeja desenvolver um sistema que\npossa prever a probabilidade de aprovação de um Projeto de Lei\ncom base em dados históricos como autores, partidos, tema e\nresultado final. O sistema deve ser capaz de aprender padrões a\npartir desses dados sem ser explicitamente programado com\nregras para cada cenário.\nO subcampo da Inteligência Artificial que foca no desenvolvimento\nde algoritmos que permitem aos computadores aprender a partir\nde dados e fazer previsões ou tomar decisões é",
+   "alts": [
+    "Robótica.",
+    "Processamento de Linguagem Natural.",
+    "Lógica Simbólica.",
+    "Machine Learning.",
+    "Visão Computacional."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 43,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O Analista de Sistemas foi solicitado a gerar um relatório que sumarize os dados de acesso ao portal da Assembleia no último trimestre, mostrando o número total de visitantes e as páginas mais acessadas. Este relatório visa apenas entender o que aconteceu no período. O tipo de análise de dados é focado em sumarizar e descrever o que ocorreu historicamente nos dados é a Análise",
+   "enun_raw": "O Analista de Sistemas foi solicitado a gerar um relatório que\nsumarize os dados de acesso ao portal da Assembleia no último\ntrimestre, mostrando o número total de visitantes e as páginas\nmais acessadas. Este relatório visa apenas entender o que\naconteceu no período.\nO tipo de análise de dados é focado em sumarizar e descrever o\nque ocorreu historicamente nos dados é a Análise",
+   "alts": [
+    "Preditiva.",
+    "Prescritiva.",
+    "Descritiva.",
+    "Diagnóstica.",
+    "Evolutiva."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 44,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O Programador está trabalhando na interface do novo sistema de acompanhamento de proposições, onde diversos elementos interativos como tabs e menus dropdown customizados são implementados usando apenas elementos genéricos <div> e <span>. Para garantir que esses componentes sejam operáveis e compreensíveis por usuários de leitores de tela, o uso de marcação semântica é insuficiente. O papel e o principal objetivo do conjunto de atributos do tipo Accessible Rich Internet Applications neste contexto é",
+   "enun_raw": "O Programador está trabalhando na interface do novo sistema de\nacompanhamento de proposições, onde diversos elementos\ninterativos como tabs e menus dropdown customizados são\nimplementados usando apenas elementos genéricos <div> e\n<span>. Para garantir que esses componentes sejam operáveis e\ncompreensíveis por usuários de leitores de tela, o uso de marcação\nsemântica é insuficiente.\nO papel e o principal objetivo do conjunto de atributos do tipo\nAccessible Rich Internet Applications neste contexto é",
+   "alts": [
+    "garantir que a layout da página se adapte corretamente a diferentes tamanhos de tela.",
+    "validar a conformidade do backend com as diretrizes do WCAG 2.1.",
+    "fornecer metadados e semântica adicional a elementos dinâmicos e customizados de interface para tecnologias assistivas.",
+    "bloquear ataques de injeção de script XSS no frontend, utilizando atributos de segurança.",
+    "otimizar a velocidade de carregamento da página, reduzindo a complexidade do Document Object Model"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 45,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O Analista em desenvolvimento está avaliando o sistema de rotulação (labeling system) do portal da Assembleia. Ele percebe que o uso de rótulos muito genéricos, como Documentos Diversos e Recursos, gera ambiguidade e sobrecarga cognitiva, pois o usuário não sabe exatamente o que esperar ao clicar. Além disso, os rótulos internos nos metadados são diferentes dos rótulos visíveis no menu. Assinale em qual dos componentes da Arquitetura da Informação, essa ambiguidade e a falta de coerência entre os rótulos do menu e o conteúdo real estão relacionados.",
+   "enun_raw": "O Analista em desenvolvimento está avaliando o sistema de\nrotulação (labeling system) do portal da Assembleia. Ele percebe\nque o uso de rótulos muito genéricos, como Documentos Diversos\ne Recursos, gera ambiguidade e sobrecarga cognitiva, pois o\nusuário não sabe exatamente o que esperar ao clicar. Além disso,\nos rótulos internos nos metadados são diferentes dos rótulos\nvisíveis no menu.\nAssinale em qual dos componentes da Arquitetura da Informação,\nessa ambiguidade e a falta de coerência entre os rótulos do menu\ne o conteúdo real estão relacionados.",
+   "alts": [
+    "Navigation Systems.",
+    "Searching Systems.",
+    "Labeling Systems.",
+    "Organization Systems.",
+    "Metadata Systems."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 46,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O time de Desenvolvimento está projetando uma nova funcionalidade de Arquivamento Rápido para processos concluídos. No design inicial, o botão de arquivamento está posicionado longe do botão de Concluir Processo e usa o ícone de uma lixeira, que os usuários associam à Exclusão Irreversível. O feedback dos usuários revela confusão e hesitação antes de usar a função. A hesitação e a confusão na interação indicam uma falha no Desenho e Planejamento de Interação. Assinale qual princípio de UX é relacionado a essa falha:",
+   "enun_raw": "O time de Desenvolvimento está projetando uma nova\nfuncionalidade de Arquivamento Rápido para processos\nconcluídos. No design inicial, o botão de arquivamento está\nposicionado longe do botão de Concluir Processo e usa o ícone de\numa lixeira, que os usuários associam à Exclusão Irreversível. O\nfeedback dos usuários revela confusão e hesitação antes de usar a\nfunção. A hesitação e a confusão na interação indicam uma falha\nno Desenho e Planejamento de Interação.\nAssinale qual princípio de UX é relacionado a essa falha:",
+   "alts": [
+    "A falta de feedback imediato do sistema.",
+    "A quebra do Modelo Mental do usuário, devido à incompatibilidade do ícone e da ação esperada.",
+    "A violação do princípio de Usabilidade Heurística de Flexibilidade e Eficiência.",
+    "A inadequação na implementação da Arquitetura da Informação pela Organização Sequencial.",
+    "A ausência de suporte para Web Content Accessibility Guidelines."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 47,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Em portais corporativos legislativos, o módulo de Workflow é crítico para a publicação de Atos Oficiais. O Analista de Sistemas precisa garantir que as regras de negócio sejam implementadas para que um documento nunca possa ser publicado antes de ser revisado por pelo menos dois chefes de setor e validado por um procurador. Em termos de Gestão de Conteúdo e Processos, este requisito é um exemplo clássico de como o workflow impõe",
+   "enun_raw": "Em portais corporativos legislativos, o módulo de Workflow é\ncrítico para a publicação de Atos Oficiais. O Analista de Sistemas\nprecisa garantir que as regras de negócio sejam implementadas\npara que um documento nunca possa ser publicado antes de ser\nrevisado por pelo menos dois chefes de setor e validado por um\nprocurador.\nEm termos de Gestão de Conteúdo e Processos, este requisito é\num exemplo clássico de como o workflow impõe",
+   "alts": [
+    "a segregação de banco de dados entre o conteúdo privado e o público.",
+    "a conformidade com o princípio de Mobile First para o editor de texto.",
+    "o uso exclusivo de HTML semântico para o processo de revisão.",
+    "regras de Negócio e Controles de Segurança/Conformidade no ciclo de vida da informação.",
+    "o uso de Microservices para o backend do portal."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 48,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O Analista de Sistemas está aplicando a Metodologia de Ponto de Função (APF) para estimar o tamanho funcional do novo sistema de Protocolo Eletrônico. Ele identificou um arquivo lógico composto de dados mantidos exclusivamente pelo sistema de Protocolo e referenciados por diversos processos internos. Em APF, este arquivo lógico mantido e acessado internamente, que representa dados persistentes do sistema, é classificado como",
+   "enun_raw": "O Analista de Sistemas está aplicando a Metodologia de Ponto de\nFunção (APF) para estimar o tamanho funcional do novo sistema\nde Protocolo Eletrônico. Ele identificou um arquivo lógico\ncomposto de dados mantidos exclusivamente pelo sistema de\nProtocolo e referenciados por diversos processos internos.\nEm APF, este arquivo lógico mantido e acessado internamente,\nque representa dados persistentes do sistema, é classificado como",
+   "alts": [
+    "External Output – EO.",
+    "External Inquiry – EQ.",
+    "External Input – EI.",
+    "Internal Logical File – ILF.",
+    "External Interface File – EIF."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 49,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "A equipe de desenvolvimento do sistema de votação remota na Assembleia definiu os seguintes requisitos: 1. O sistema deve registrar o voto de cada parlamentar em até 1 segundo. 2. O sistema deve permanecer operacional 99,99% do tempo durante as sessões plenárias. 3. O sistema deve estar em conformidade com a Lei Geral de Proteção de Dados (LGPD). Estes requisitos acima, que descrevem critérios de desempenho, qualidade e restrição, são classificados como:",
+   "enun_raw": "A equipe de desenvolvimento do sistema de votação remota na\nAssembleia definiu os seguintes requisitos:\n1. O sistema deve registrar o voto de cada parlamentar em até 1\nsegundo.\n2. O sistema deve permanecer operacional 99,99% do tempo\ndurante as sessões plenárias.\n3. O sistema deve estar em conformidade com a Lei Geral de\nProteção de Dados (LGPD).\nEstes requisitos acima, que descrevem critérios de desempenho,\nqualidade e restrição, são classificados como:",
+   "alts": [
+    "Requisitos Não-Funcionais.",
+    "Requisitos de Usuário.",
+    "Regras de Negócio.",
+    "Requisitos de Domínio.",
+    "Requisitos Funcionais."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 50,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "No método de Análise de Ponto de Função (APF) simplificado, o Analista calcula a Contagem de Pontos de Função Não Ajustada (UFC). Antes de chegar à Contagem Final de Pontos de Função (FPC), é necessário aplicar o Fator de Ajuste de Valor (VAF). O principal objetivo da aplicação do Fator de Ajuste de Valor (VAF) na Metodologia APF é",
+   "enun_raw": "No método de Análise de Ponto de Função (APF) simplificado, o\nAnalista calcula a Contagem de Pontos de Função Não Ajustada\n(UFC). Antes de chegar à Contagem Final de Pontos de Função\n(FPC), é necessário aplicar o Fator de Ajuste de Valor (VAF).\nO principal objetivo da aplicação do Fator de Ajuste de Valor (VAF)\nna Metodologia APF é",
+   "alts": [
+    "adaptar a contagem de pontos ao framework de desenvolvimento (backend ou frontend).",
+    "ajustar a complexidade da contagem funcional com base nas 14 características de processamento da aplicação.",
+    "transformar a métrica de Pontos de Função em Story Points para uso em metodologias ágeis.",
+    "converter a estimativa de tamanho funcional em esforço (horas/pessoa).",
+    "ponderar a experiência da equipe de desenvolvimento na contagem final."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 51,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Em um projeto de alta concorrência na Assembleia, o Analista de Sistemas precisa coletar requisitos para um novo módulo de apoio legislativo, mas o tempo disponível com os stakeholders é muito limitado. O analista decide utilizar uma técnica de elicitação de requisitos que permite explorar em profundidade as exceções e detalhes dos workflows com o mínimo de pessoas. A técnica de elicitação de requisitos, que envolve a interação direta com stakeholders-chave, e a mais adequada para obter informações detalhadas e em profundidade sobre os processos e regras de negócio é a de",
+   "enun_raw": "Em um projeto de alta concorrência na Assembleia, o Analista de\nSistemas precisa coletar requisitos para um novo módulo de apoio\nlegislativo, mas o tempo disponível com os stakeholders é muito\nlimitado. O analista decide utilizar uma técnica de elicitação de\nrequisitos que permite explorar em profundidade as exceções e\ndetalhes dos workflows com o mínimo de pessoas.\nA técnica de elicitação de requisitos, que envolve a interação\ndireta com stakeholders-chave, e a mais adequada para obter\ninformações detalhadas e em profundidade sobre os processos e\nregras de negócio é a de",
+   "alts": [
+    "Brainstorming.",
+    "Etnografia.",
+    "Prototipação Rápida.",
+    "Entrevistas Estruturadas ou Não-Estruturadas.",
+    "Surveys."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 52,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "A equipe de desenvolvimento ágil está utilizando Story Points para estimar o esforço relativo das funcionalidades do sistema. Em uma sessão de Planning Poker, uma User Story Gerar Relatório de Presença recebe 8 Story Points, enquanto a Story de Atualizar Telefone do Parlamentar recebe 3 Story Points. Os valores de 8 Story Points e 3 Story Points representam",
+   "enun_raw": "A equipe de desenvolvimento ágil está utilizando Story Points para\nestimar o esforço relativo das funcionalidades do sistema. Em uma\nsessão de Planning Poker, uma User Story Gerar Relatório de\nPresença recebe 8 Story Points, enquanto a Story de Atualizar\nTelefone do Parlamentar recebe 3 Story Points.\nOs valores de 8 Story Points e 3 Story Points representam",
+   "alts": [
+    "o tempo exato, em horas, que o item levará para ser concluído.",
+    "o valor de negócio monetário do item para o Product Owner.",
+    "a prioridade absoluta do item na Sprint do projeto.",
+    "o esforço relativo, complexidade e risco percebidos da funcionalidade.",
+    "o número de telas necessárias para implementar a funcionalidade."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 53,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Durante o Processo de Engenharia de Requisitos para o novo sistema de gestão de documentos, o Analista de Sistemas identificou que dois stakeholders importantes têm requisitos conflitantes sobre a funcionalidade de arquivamento. Um exige arquivamento imediato e o outro exige retenção por 90 dias. A fase do Processo de Engenharia de Requisitos é responsável por resolver essas inconsistências e conflitos entre requisitos e stakeholders é",
+   "enun_raw": "Durante o Processo de Engenharia de Requisitos para o novo\nsistema de gestão de documentos, o Analista de Sistemas\nidentificou que dois stakeholders importantes têm requisitos\nconflitantes sobre a funcionalidade de arquivamento. Um exige\narquivamento imediato e o outro exige retenção por 90 dias.\nA fase do Processo de Engenharia de Requisitos é responsável por\nresolver essas inconsistências e conflitos entre requisitos e\nstakeholders é",
+   "alts": [
+    "Elicitação.",
+    "Especificação.",
+    "Análise e Negociação.",
+    "Validação.",
+    "Gerenciamento."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 54,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Em contraste com os Requisitos Não-Funcionais (RNF), os Requisitos Funcionais (RF) são essenciais para a codificação das funcionalidades do sistema. A principal característica que define um RF é",
+   "enun_raw": "Em contraste com os Requisitos Não-Funcionais (RNF), os\nRequisitos Funcionais (RF) são essenciais para a codificação das\nfuncionalidades do sistema.\nA principal característica que define um RF é",
+   "alts": [
+    "a velocidade de carregamento da página em milissegundos.",
+    "o uso de um banco de dados relacional específico.",
+    "a capacidade de descrever o comportamento ou o serviço que o sistema deve fornecer ao usuário.",
+    "a exigência de criptografia de dados com AES-256.",
+    "o tempo máximo de inatividade aceitável por funcionalidade."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 55,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O Analista de Sistemas está configurando a comunicação segura HTTPS para o portal de serviços da Assembleia. Durante a fase de handshake do protocolo TLS (Transport Layer Security) entre o cliente e o servidor, as chaves de sessão são negociadas. O principal mecanismo de segurança garantido pela utilização do Certificado Digital do Servidor (X.509) durante o handshake inicial do TLS.",
+   "enun_raw": "O Analista de Sistemas está configurando a comunicação segura\nHTTPS para o portal de serviços da Assembleia. Durante a fase de\nhandshake do protocolo TLS (Transport Layer Security) entre o\ncliente e o servidor, as chaves de sessão são negociadas.\nO principal mecanismo de segurança garantido pela utilização do\nCertificado Digital do Servidor (X.509) durante o handshake inicial\ndo TLS.",
+   "alts": [
+    "Garantir a Confidencialidade da chave simétrica através de criptografia simétrica.",
+    "Garantir a Autenticidade do Servidor e permitir que o cliente criptografe a chave simétrica negociada.",
+    "Estabelecer o algoritmo de hashing usado para a integridade da comunicação.",
+    "Assegurar a Idempotência das requisições HTTP subjacentes.",
+    "Controlar a autorização do usuário logado através do cookie de sessão."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 56,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Um módulo de relatórios da Assembleia foi projetado de modo que, sempre que um novo formato de relatório é necessário, o código da classe GeradorDeRelatorio precisa ser modificado para incluir a nova lógica de exportação. Assinale o princípio SOLID está sendo violado por esse design, e a técnica ideal de design seria ideal para corrigi-lo",
+   "enun_raw": "Um módulo de relatórios da Assembleia foi projetado de modo\nque, sempre que um novo formato de relatório é necessário, o\ncódigo da classe GeradorDeRelatorio precisa ser modificado\npara incluir a nova lógica de exportação.\nAssinale o princípio SOLID está sendo violado por esse design, e a\ntécnica ideal de design seria ideal para corrigi-lo",
+   "alts": [
+    "Dependency Inversion Principle; Correção: Padrão Adapter.",
+    "Single Responsibility Principle; Correção: Padrão Singleton.",
+    "Open-Closed Principle; Correção: Padrão Strategy ou Decorator.",
+    "Liskov Substitution Principle; Correção: Herança.",
+    "Interface Segregation Principle; Correção: Facade."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 57,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "A Assembleia está avaliando o uso de uma blockchain privada para o registro imutável de seus Atos Oficiais. Uma das características fundamentais que confere segurança a essa tecnologia é a imutabilidade dos registros. Assinale a combinação de mecanismos técnicos que garante a imutabilidade dos dados em uma blockchain após a criação de um bloco",
+   "enun_raw": "A Assembleia está avaliando o uso de uma blockchain privada para\no registro imutável de seus Atos Oficiais. Uma das características\nfundamentais que confere segurança a essa tecnologia é a\nimutabilidade dos registros.\nAssinale a combinação de mecanismos técnicos que garante a\nimutabilidade dos dados em uma blockchain após a criação de um\nbloco",
+   "alts": [
+    "Proof-of-Stake (PoS) e chaves simétricas.",
+    "Criptografia assimétrica (RSA) e Web of Trust.",
+    "Função Hash Criptográfica para encadeamento e Mecanismo de Consenso para validação distribuída.",
+    "Smart Contracts e Gossip Protocol.",
+    "Criptografia de ponta a ponta e Rate Limiting."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 58,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O Analista de Segurança detecta que os web servers da Assembleia ainda suportam as versões antigas do protocolo SSL 3.0 e TLS 1.0/1.1. As versões mais recentes (TLS 1.2 e 1.3) devem ser exigidas. O principal risco de segurança associado à continuação do suporte a versões obsoletas do protocolo SSL/TLS, como o TLS 1.0 ou SSL 3.0 é a(o)",
+   "enun_raw": "O Analista de Segurança detecta que os web servers da Assembleia\nainda suportam as versões antigas do protocolo SSL 3.0 e TLS\n1.0/1.1. As versões mais recentes (TLS 1.2 e 1.3) devem ser\nexigidas.\nO principal risco de segurança associado à continuação do suporte\na versões obsoletas do protocolo SSL/TLS, como o TLS 1.0 ou SSL\n3.0 é a(o)",
+   "alts": [
+    "violação do princípio de Defense in Depth do sistema.",
+    "exposição a vulnerabilidades e ataques conhecidos, como o POODLE e o BEAST.",
+    "aumento da latência de rede e degradação da performance do handshake.",
+    "incompatibilidade com navegadores modernos como Chrome, Firefox.",
+    "violação do princípio de Menor Privilégio (PoLP) na comunicação."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 59,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O Analista de Sistemas precisa projetar um módulo de cálculo de impostos para a Receita Federal onde o algoritmo de cálculo ICMS, ISS e IPI muda frequentemente, dependendo do estado ou do tipo de produto. O código deve ser flexível para aceitar novos algoritmos de cálculo sem modificar a classe principal de checkout. Assinale o Padrão de Projeto Comportamental que deve ser utilizado para definir uma família de algoritmos, encapsular cada um e torná-los intercambiáveis, permitindo que o cliente use o algoritmo de forma transparente.",
+   "enun_raw": "O Analista de Sistemas precisa projetar um módulo de cálculo de\nimpostos para a Receita Federal onde o algoritmo de cálculo ICMS,\nISS e IPI muda frequentemente, dependendo do estado ou do tipo\nde produto. O código deve ser flexível para aceitar novos\nalgoritmos de cálculo sem modificar a classe principal de checkout.\nAssinale o Padrão de Projeto Comportamental que deve ser\nutilizado para definir uma família de algoritmos, encapsular cada\num e torná-los intercambiáveis, permitindo que o cliente use o\nalgoritmo de forma transparente.",
+   "alts": [
+    "Factory Method.",
+    "Singleton.",
+    "Observer.",
+    "Adapter.",
+    "Strategy."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 60,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Apesar das vantagens de imutabilidade e descentralização, as blockchains públicas como Bitcoin ou Ethereum enfrentam desafios significativos de escalabilidade, manifestados pela baixa taxa de transações por segundo (TPS). A principal razão técnica pela qual as blockchains públicas, baseadas em algoritmos de consenso como Proof-of-Work (PoW), têm inerentemente baixa escalabilidade é",
+   "enun_raw": "Apesar das vantagens de imutabilidade e descentralização, as\nblockchains públicas como Bitcoin ou Ethereum enfrentam\ndesafios significativos de escalabilidade, manifestados pela baixa\ntaxa de transações por segundo (TPS).\nA principal razão técnica pela qual as blockchains públicas,\nbaseadas em algoritmos de consenso como Proof-of-Work (PoW),\ntêm inerentemente baixa escalabilidade é",
+   "alts": [
+    "o uso de criptografia simétrica no payload das transações.",
+    "a exigência de que todos os nodes na rede processem, validem e armazenem todas as transações.",
+    "a limitação física do tamanho do bloco.",
+    "a ausência de Smart Contracts na maioria das blockchains de primeira geração.",
+    "o baixo custo computacional para minerar novos blocos (PoW)."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 61,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "A Assembleia Legislativa está avaliando a implementação de RPA para automatizar o workflow de criação de pedidos de diárias, um processo que envolve a interação humana com diversas aplicações legadas e Web Forms. A principal característica que torna um processo de negócio adequado para automação via RPA é que ele seja",
+   "enun_raw": "A Assembleia Legislativa está avaliando a implementação de RPA\npara automatizar o workflow de criação de pedidos de diárias, um\nprocesso que envolve a interação humana com diversas aplicações\nlegadas e Web Forms.\nA principal característica que torna um processo de negócio\nadequado para automação via RPA é que ele seja",
+   "alts": [
+    "não-repetitivo, altamente complexo e baseado em tomada de decisão humana.",
+    "altamente estratégico e exija a criatividade e a inteligência emocional do funcionário.",
+    "regrado, repetitivo, de alto volume e baseado em dados estruturados ou semiestruturados previsíveis.",
+    "exclusivamente baseado em microsserviços e APIs, sem interface gráfica.",
+    "um processo que nunca muda e que não exige manutenção."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 62,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Durante o evento de Sprint Planning do projeto de e-Legislação, o Time de Desenvolvimento estima o esforço dos itens do Product Backlog. O Product Owner (PO) questiona uma estimativa alta, alegando que o requisito é simples. O Time insiste na estimativa devido à alta incerteza técnica de integração com um sistema legado. Assinale qual das seguintes ações deve resolver a incerteza técnica na Sprint Planing, de acordo com as práticas ágeis.",
+   "enun_raw": "Durante o evento de Sprint Planning do projeto de e-Legislação, o\nTime de Desenvolvimento estima o esforço dos itens do Product\nBacklog. O Product Owner (PO) questiona uma estimativa alta,\nalegando que o requisito é simples. O Time insiste na estimativa\ndevido à alta incerteza técnica de integração com um sistema\nlegado.\nAssinale qual das seguintes ações deve resolver a incerteza técnica\nna Sprint Planing, de acordo com as práticas ágeis.",
+   "alts": [
+    "O PO deve simplesmente aceitar a estimativa, pois o Time é auto-organizado.",
+    "O Scrum Master deve redefinir a Meta da Sprint para um objetivo mais fácil.",
+    "O Time deve transformar a incerteza em uma Spike a ser incluída no Sprint Backlog.",
+    "A incerteza deve ser resolvida pelo gerente de projetos após a Sprint.",
+    "O Time deve reduzir a estimativa para forçar o desenvolvimento."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 63,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Após a conclusão de um Sprint que introduziu uma nova funcionalidade no sistema de Protocolo, o Analista de QA deve executar um conjunto de testes que garantam que as funcionalidades já existentes como login, busca de documentos e workflow de aprovação não foram afetadas negativamente pelas novas alterações no código. O tipo de teste automatizado utilizado para alcançar esse objetivo é",
+   "enun_raw": "Após a conclusão de um Sprint que introduziu uma nova\nfuncionalidade no sistema de Protocolo, o Analista de QA deve\nexecutar um conjunto de testes que garantam que as\nfuncionalidades já existentes como login, busca de documentos e\nworkflow de aprovação não foram afetadas negativamente pelas\nnovas alterações no código.\nO tipo de teste automatizado utilizado para alcançar esse objetivo\né",
+   "alts": [
+    "Load Testing.",
+    "Testes de Aceitação do Usuário (UAT).",
+    "Testes de Usabilidade.",
+    "Testes Exploratórios.",
+    "Testes de Regressão."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 64,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Em um teste unitário para o método GerarProtocolo(Doc doc), o Analista de Programação precisa garantir que a lógica de negócio do método funcione corretamente. No entanto, o método GerarProtocolo depende da classe PersistenciaBD, que acessa o banco de dados. O objetivo do uso de objetos Mock ou Stub para substituir a classe PersistenciaBD durante o teste unitário é:",
+   "enun_raw": "Em um teste unitário para o método GerarProtocolo(Doc doc),\no Analista de Programação precisa garantir que a lógica de negócio\ndo método funcione corretamente. No entanto, o método\nGerarProtocolo depende da classe PersistenciaBD, que acessa\no banco de dados.\nO objetivo do uso de objetos Mock ou Stub para substituir a classe\nPersistenciaBD durante o teste unitário é:",
+   "alts": [
+    "Testar a conexão real entre a aplicação e o banco de dados.",
+    "Garantir o Isolamento da unidade de código em teste, eliminando dependências externas e não-determinísticas.",
+    "Medir o tempo de execução da query SQL para identificar gargalos de performance.",
+    "Automatizar o preenchimento de formulários no frontend.",
+    "Validar o contrato da API REST que o sistema consome."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 65,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Em equipes que praticam metodologias ágeis (Scrum/XP), a abordagem de testes é integrada e contínua. Em contraste com os modelos tradicionais, onde os testes eram uma fase separada no final do ciclo, a cultura ágil exige que o teste seja",
+   "enun_raw": "Em equipes que praticam metodologias ágeis (Scrum/XP), a\nabordagem de testes é integrada e contínua.\nEm contraste com os modelos tradicionais, onde os testes eram\numa fase separada no final do ciclo, a cultura ágil exige que o teste\nseja",
+   "alts": [
+    "exclusivamente automatizado e sem envolvimento do usuário final.",
+    "realizado apenas pelo Time de QA, que atua como gatekeeper de qualidade.",
+    "uma atividade contínua e colaborativa, responsabilidade de toda a equipe.",
+    "focado primariamente em Testes de Performance em detrimento de Testes Funcionais.",
+    "totalmente documentado em um Plano de Teste formal antes da codificação."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 66,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "No final do desenvolvimento de uma nova interface para a área de consulta pública do portal, o Analista de Sistemas conduz testes de usabilidade. O principal objetivo de Testes com Usuários em Testes de Usabilidade é de",
+   "enun_raw": "No final do desenvolvimento de uma nova interface para a área de\nconsulta pública do portal, o Analista de Sistemas conduz testes de\nusabilidade.\nO principal objetivo de Testes com Usuários em Testes de\nUsabilidade é de",
+   "alts": [
+    "confirmar que o código JavaScript foi escrito de forma otimizada para ser rápido.",
+    "medir a eficácia, eficiência e satisfação com que usuários específicos podem alcançar objetivos específicos na interface.",
+    "assegurar que 100% dos bytes de dados foram transferidos com sucesso pela rede.",
+    "verificar se as queries SQL geradas pelo sistema são seguras contra injeção.",
+    "validar que o layout está em conformidade com as diretrizes de acessibilidade WCAG."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 67,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O setor de integração da Assembleia Legislativa utiliza documentos XML para a troca de informações estruturadas com órgãos externos. Um Analista de Programação recebe um documento XML que cumpre todas as regras sintáticas fundamentais como: tags aninhadas corretamente, apenas um elemento raiz, fechamento correto de tags, etc., mas que não segue a estrutura definida no dicionário de dados compartilhado. Neste cenário, o documento XML é classificado como:",
+   "enun_raw": "O setor de integração da Assembleia Legislativa utiliza\ndocumentos XML para a troca de informações estruturadas com\nórgãos externos. Um Analista de Programação recebe um\ndocumento XML que cumpre todas as regras sintáticas\nfundamentais como: tags aninhadas corretamente, apenas um\nelemento raiz, fechamento correto de tags, etc., mas que não\nsegue a estrutura definida no dicionário de dados compartilhado.\nNeste cenário, o documento XML é classificado como:",
+   "alts": [
+    "Não-XML, pois a validação é um requisito obrigatório.",
+    "XML Válido, mas não bem-formado.",
+    "XML Bem-Formado, mas não Válido.",
+    "XML Sintaticamente Correto e Semanticamente Válido.",
+    "XML Inconsistente e mal-estruturado."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 68,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O sistema legado da Assembleia gera dados de votação em um formato XML que não pode ser consumido diretamente pelo novo portal de transparência, pois os nomes dos elementos (<ParlamentarID>, <VotoFinal>) são incompatíveis com o backend do portal. O Analista de Programação precisa criar um mecanismo para transformar o documento XML de um esquema para outro. Assinale qual a tecnologia, baseada em XML, é a ferramenta padrão e mais eficiente para realizar a transformação de um documento XML (fonte) em outro documento XML (destino) ou em outro formato estruturado (como HTML)",
+   "enun_raw": "O sistema legado da Assembleia gera dados de votação em um\nformato XML que não pode ser consumido diretamente pelo novo\nportal de transparência, pois os nomes dos elementos\n(<ParlamentarID>, <VotoFinal>) são incompatíveis com o\nbackend do portal. O Analista de Programação precisa criar um\nmecanismo para transformar o documento XML de um esquema\npara outro.\nAssinale qual a tecnologia, baseada em XML, é a ferramenta\npadrão e mais eficiente para realizar a transformação de um\ndocumento XML (fonte) em outro documento XML (destino) ou\nem outro formato estruturado (como HTML)",
+   "alts": [
+    "XPath (XML Path Language).",
+    "SOAP (Simple Object Access Protocol).",
+    "DOM (Document Object Model).",
+    "XSLT (Extensible Stylesheet Language Transformations).",
+    "XML Schema Definition (XSD)."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 69,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Ao realizar uma revisão de código no sistema de protocolo, o Analista de Programação identificou vários trechos de código que repetem a lógica de validação de CPF/CNPJ em diferentes classes. Ele sugere a refatoração para colocar essa lógica em uma classe utilitária única. Assinale qual princípio de desenvolvimento e reuso que a refatoração proposta visa satisfazer.",
+   "enun_raw": "Ao realizar uma revisão de código no sistema de protocolo, o\nAnalista de Programação identificou vários trechos de código que\nrepetem a lógica de validação de CPF/CNPJ em diferentes classes.\nEle sugere a refatoração para colocar essa lógica em uma classe\nutilitária única.\nAssinale qual princípio de desenvolvimento e reuso que a\nrefatoração proposta visa satisfazer.",
+   "alts": [
+    "KISS.",
+    "DRY.",
+    "YAGNI.",
+    "OCP.",
+    "DIP."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 70,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Para um novo módulo de acompanhamento dos processos da Assembleia, há grande incerteza sobre a usabilidade e o design da interface. O Analista alocado no projeto decide construir rapidamente uma simulação da interface, focando na aparência e na navegação. O principal objetivo de utilizar a Prototipação como técnica de Elicitação de Requisitos é:",
+   "enun_raw": "Para um novo módulo de acompanhamento dos processos da\nAssembleia, há grande incerteza sobre a usabilidade e o design da\ninterface. O Analista alocado no projeto decide construir\nrapidamente uma simulação da interface, focando na aparência e\nna navegação.\nO principal objetivo de utilizar a Prototipação como técnica de\nElicitação de Requisitos é:",
+   "alts": [
+    "Gerar o código de produção final do sistema de forma limpa e ágil.",
+    "Obter feedback rápido e concreto do usuário sobre a interface e as interações, reduzindo a ambiguidade dos requisitos de interface.",
+    "Validar a arquitetura de banco de dados e os serviços backend.",
+    "Formalizar o documento de Especificação de Requisitos de Software com a descrição estendida dos requisitos funcionais do sistema.",
+    "Gerar o histórico completo de commits para a auditoria com base nos resultados da simulação."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 71,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O Analista de Sistemas deve garantir a Rastreabilidade dos requisitos do projeto de forma bidirecional. O principal benefício da Rastreabilidade no Gerenciamento do Ciclo de Vida do Software é o de",
+   "enun_raw": "O Analista de Sistemas deve garantir a Rastreabilidade dos\nrequisitos do projeto de forma bidirecional.\nO principal benefício da Rastreabilidade no Gerenciamento do\nCiclo de Vida do Software é o de",
+   "alts": [
+    "reduzir o custo da documentação em 50%.",
+    "aumentar a velocidade de compilação do código.",
+    "permitir avaliar o impacto de uma mudança no requisito sobre os artefatos downstream e vice-versa.",
+    "automatizar a geração de testes de aceitação no pipeline de CI/CD.",
+    "garantir que todos os stakeholders aprovem o Plano de Teste."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 72,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "A área de TI está avaliando a adoção de plataformas Low-Code para agilizar o desenvolvimento de aplicações internas de baixo impacto. A principal desvantagem ou limitação que o Analista de Programação deve considerar ao utilizar plataformas Low-Code para desenvolver um sistema com requisitos de integração complexos ou regras de negócio altamente específicas é",
+   "enun_raw": "A área de TI está avaliando a adoção de plataformas Low-Code\npara agilizar o desenvolvimento de aplicações internas de baixo\nimpacto.\nA principal desvantagem ou limitação que o Analista de\nProgramação deve considerar ao utilizar plataformas Low-Code\npara desenvolver um sistema com requisitos de integração\ncomplexos ou regras de negócio altamente específicas é",
+   "alts": [
+    "a falta de documentação automática e de relatórios de compliance.",
+    "o custo de licença é geralmente zero para aplicações corporativas.",
+    "a dificuldade em acessar ou modificar o código-fonte subjacente, limitando a customização profunda e a extensibilidade.",
+    "a impossibilidade de deploy em ambiente de nuvem pública como AWS e Azure.",
+    "a incompatibilidade inerente com APIs RESTful e Web Services existentes."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 73,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "A equipe de desenvolvimento utiliza a ferramenta SonarQube no pipeline de CI/CD para manter a qualidade do código-fonte. Assinale o principal tipo de análise que o SonarQube realiza no código-fonte, e o seu objetivo primário na cultura de Clean Code",
+   "enun_raw": "A equipe de desenvolvimento utiliza a ferramenta SonarQube no\npipeline de CI/CD para manter a qualidade do código-fonte.\nAssinale o principal tipo de análise que o SonarQube realiza no\ncódigo-fonte, e o seu objetivo primário na cultura de Clean Code",
+   "alts": [
+    "Análise Dinâmica (DAST) para simular ataques e quebrar a segurança interna e externa do sistema.",
+    "Análise Estática (SAST) para identificar code smells, dívida técnica, vulnerabilidades e duplicidade, sem executar o código.",
+    "Testes de Mutação para validar a eficácia dos testes unitários conduzidos pela equipe de desenvolvimento.",
+    "Testes de Performance (Load Testing) para medir a latência da API.",
+    "Análise de Cobertura de Testes Exclusivamente no projeto."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 74,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O novo portal da Assembleia utiliza botões verdes para ações primárias como Aprovar e Enviar em todas as páginas, exceto no módulo de votação, onde o botão Votar é vermelho. Assinale a Heurística de Usabilidade de Nielsen que está sendo violada por essa diferença no uso de cores para ações similares",
+   "enun_raw": "O novo portal da Assembleia utiliza botões verdes para ações\nprimárias como Aprovar e Enviar em todas as páginas, exceto no\nmódulo de votação, onde o botão Votar é vermelho.\nAssinale a Heurística de Usabilidade de Nielsen que está sendo\nviolada por essa diferença no uso de cores para ações similares",
+   "alts": [
+    "Reconhecimento em vez de Recordação.",
+    "Ajuda e Documentação.",
+    "Flexibilidade e Eficiência de Uso.",
+    "Consistência e Padrões.",
+    "Correspondência entre o Sistema e o Mundo Real."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 75,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O Analista de Programação está iniciando a Engenharia de Requisitos para um novo sistema que deve se integrar com o Sistema de Controle Interno (SCI) de outro órgão. Em vez de entrevistar os usuários finais do SCI, o analista foca em levantar e estudar o Manual de Integração de Sistemas, a Especificação da API REST e os contratos de serviço definidos. Assinale a técnica de Elicitação de Requisitos que está sendo utilizada, e qual é sua principal vantagem neste cenário de integração",
+   "enun_raw": "O Analista de Programação está iniciando a Engenharia de\nRequisitos para um novo sistema que deve se integrar com o\nSistema de Controle Interno (SCI) de outro órgão. Em vez de\nentrevistar os usuários finais do SCI, o analista foca em levantar e\nestudar o Manual de Integração de Sistemas, a Especificação da\nAPI REST e os contratos de serviço definidos.\nAssinale a técnica de Elicitação de Requisitos que está sendo\nutilizada, e qual é sua principal vantagem neste cenário de\nintegração",
+   "alts": [
+    "Brainstorming; Geração rápida de soluções técnicas.",
+    "Prototipação Rápida; Clarificação da interface do usuário com base na especificação.",
+    "Observação de Campo; Entendimento do workflow real.",
+    "Análise de Documentos; Obter requisitos de interface e regras de negócio formalmente definidas.",
+    "Entrevista Não-Estruturada; Descoberta de requisitos não documentados."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 76,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O Analista de Programação está realizando a Validação de Requisitos para o sistema de e-Protocolo. Ele decide utilizar a técnica que envolve a leitura do documento de requisitos, linha por linha, por um grupo de stakeholders e especialistas, para encontrar ambigüidades, omissões ou erros. Esta técnica de Validação de Requisitos é conhecida como:",
+   "enun_raw": "O Analista de Programação está realizando a Validação de\nRequisitos para o sistema de e-Protocolo. Ele decide utilizar a\ntécnica que envolve a leitura do documento de requisitos, linha\npor linha, por um grupo de stakeholders e especialistas, para\nencontrar ambigüidades, omissões ou erros.\nEsta técnica de Validação de Requisitos é conhecida como:",
+   "alts": [
+    "Teste de Usabilidade (User Testing).",
+    "Prototipagem Evolutiva.",
+    "Geração de Testes de Aceitação.",
+    "Revisão Formal ou Inspeção (Walkthrough).",
+    "Análise de Risco."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 77,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Um Portal Corporativo, como o portal de transparência da Assembleia, exige um componente robusto para gerenciar notícias, documentos regulamentares e páginas estáticas de forma dinâmica, permitindo que a área de Comunicação atualize o site sem intervenção da Programação. Assinale o componente de software essencial na arquitetura de um Portal Corporativo para gerenciar o ciclo de vida e a publicação de conteúdo não-estruturado como documentos, imagens e textos",
+   "enun_raw": "Um Portal Corporativo, como o portal de transparência da\nAssembleia, exige um componente robusto para gerenciar\nnotícias, documentos regulamentares e páginas estáticas de forma\ndinâmica, permitindo que a área de Comunicação atualize o site\nsem intervenção da Programação.\nAssinale o componente de software essencial na arquitetura de\num Portal Corporativo para gerenciar o ciclo de vida e a publicação\nde conteúdo não-estruturado como documentos, imagens e textos",
+   "alts": [
+    "Enterprise Resource Planning (ERP).",
+    "Customer Relationship Management (CRM).",
+    "Business Intelligence (BI).",
+    "Content Management System (CMS).",
+    "Single Sign-On (SSO)."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 78,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Ao planejar o Portal de Transparência, o Analista de Sistemas percebe que a enorme quantidade de informações como leis, diários, gastos e logs pode sobrecarregar o usuário. É necessário um design que ajude o usuário a navegar, localizar e processar o conteúdo de forma eficaz. Assinale a disciplina de UX fundamental para estruturar o Portal Corporativo, focando na organização, rotulação e esquemas de navegação do vasto volume de informações",
+   "enun_raw": "Ao planejar o Portal de Transparência, o Analista de Sistemas\npercebe que a enorme quantidade de informações como leis,\ndiários, gastos e logs pode sobrecarregar o usuário. É necessário\num design que ajude o usuário a navegar, localizar e processar o\nconteúdo de forma eficaz.\nAssinale a disciplina de UX fundamental para estruturar o Portal\nCorporativo, focando na organização, rotulação e esquemas de\nnavegação do vasto volume de informações",
+   "alts": [
+    "Visual Design.",
+    "Interaction Design.",
+    "Service Design.",
+    "User Research.",
+    "Arquitetura da Informação."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 79,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "A equipe de suporte e manutenção da Assembleia adota o Kanban. O quadro possui o limite de WIP de 2 na coluna Desenvolvimento e 1 na coluna Testes. Se a coluna Testes atingir o limite de 1 tarefa e uma nova tarefa de Desenvolvimento for concluída, assinale a ação que o sistema Kanban impõe à equipe para manter o fluxo contínuo",
+   "enun_raw": "A equipe de suporte e manutenção da Assembleia adota o Kanban.\nO quadro possui o limite de WIP de 2 na coluna Desenvolvimento\ne 1 na coluna Testes.\nSe a coluna Testes atingir o limite de 1 tarefa e uma nova tarefa de\nDesenvolvimento for concluída, assinale a ação que o sistema\nKanban impõe à equipe para manter o fluxo contínuo",
+   "alts": [
+    "O desenvolvedor deve iniciar uma nova tarefa, ignorando o limite da coluna Testes.",
+    "O Product Owner deve aumentar o limite de WIP na coluna Testes para 2.",
+    "O desenvolvedor deve ajudar o profissional responsável pela coluna Testes a finalizar o item atual para liberar capacidade.",
+    "O item concluído em Desenvolvimento deve ser movido para a coluna Concluído diretamente.",
+    "A equipe deve realizar uma reunião de Daily Scrum de 15 minutos para redefinir as prioridades do projeto."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 80,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Ambas as metodologias, Kanban e Scrum, são ágeis e visam a entrega de valor. No entanto, elas utilizam mecanismos diferentes para gerenciar a cadência de trabalho. A principal diferença no mecanismo de controle de fluxo entre o Scrum e o Kanban é que o Scrum",
+   "enun_raw": "Ambas as metodologias, Kanban e Scrum, são ágeis e visam a\nentrega de valor. No entanto, elas utilizam mecanismos diferentes\npara gerenciar a cadência de trabalho.\nA principal diferença no mecanismo de controle de fluxo entre o\nScrum e o Kanban é que o Scrum",
+   "alts": [
+    "é push-based por eventos, enquanto o Kanban é pull-based por limites.",
+    "usa Story Points para estimativa, e o Kanban usa apenas T-shirt Sizes.",
+    "foca na eliminação de desperdício, e o Kanban foca no timeboxing.",
+    "é baseado em time-boxed Sprints, e o Kanban é baseado em fluxo contínuo e limites de WIP.",
+    "não permite mudanças de escopo durante a iteração, enquanto o Kanban exige mudanças diárias."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  }
+ ]
+}

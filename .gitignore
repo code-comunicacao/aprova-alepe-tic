@@ -1,0 +1,14 @@
+# Cadernos, gabaritos e editais de terceiros (PDF e texto extraído) ficam só no computador local
+*.pdf
+provas_ALE-PE/
+provas/*.txt
+provas2/txt/
+editais/*.txt
+# Gerados/temporários
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# imagens de referência locais
+/*.jpg

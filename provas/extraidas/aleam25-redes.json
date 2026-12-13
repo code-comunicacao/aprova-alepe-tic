@@ -1,0 +1,1211 @@
+{
+ "meta": {
+  "orgao": "ALEAM",
+  "ano": 2025,
+  "banca": "FGV",
+  "cargo": "Analista Legislativo – Analista de Redes de Comunicação de Dados"
+ },
+ "textos": {},
+ "questoes": [
+  {
+   "num": 1,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Uma marca estrutural de um texto é a presença do paralelismo sintático, ou seja, da repetição de uma mesma construção. Assinale a opção que documenta essa estrutura.",
+   "enun_raw": "Uma marca estrutural de um texto é a presença do paralelismo\nsintático, ou seja, da repetição de uma mesma construção.\nAssinale a opção que documenta essa estrutura.",
+   "alts": [
+    "Há flores em todas as estações, assim como loucuras em todas as idades.(Jouy)",
+    "Eu sou homem na natureza antes de ser da sociedade. (Marquês de Sade)",
+    "Considerai como crescem os lírios do campo; eles não trabalham nem fiam. (Mateus 6, 28)",
+    "Pois a arte pode errar, mas a natureza não falha. (John Dryden)",
+    "Não está provado que a pulga, que vive no camundongo, tema o gato. (Henri Michaux)"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 2,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Um tipo de figura de retórica muito conhecido é a prosopopeia, na qual se atribuem qualidades e características humanas a seres irracionais ou inanimados. Das seguintes frases retiradas de obras de Machado de Assis, identifique a que exemplifica uma prosopopeia.",
+   "enun_raw": "Um tipo de figura de retórica muito conhecido é a prosopopeia, na\nqual se atribuem qualidades e características humanas a seres\nirracionais ou inanimados.\nDas seguintes frases retiradas de obras de Machado de Assis,\nidentifique a que exemplifica uma prosopopeia.",
+   "alts": [
+    "“Tudo neve; chegava a gelar-nos um sol de neve.” (Memórias Póstumas de Brás Cubas)",
+    "“Foi uma cena de delírio; o cachorro pagava as carícias de Rubião, latindo, pulando, beijando-lhe as mãos”. (Quincas Borba)",
+    "“Ninguém o viu em todo esse tempo nos lugares onde ele era mais assíduo. Foram seis dias, não digo de reclusão, mas de completa solidão.” (A Mão e a Luva)",
+    "“Não estava magra; estava transparente.” (Memórias Póstumas de Brás Cubas)",
+    "“Eu não sou propriamente um autor defunto, mas um defunto autor.” (Memórias Póstumas de Brás Cubas)"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 3,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Leia com atenção o texto a seguir, retirado do romance lusitano O Barão de Lavos. “Naquela noite de março, desabrida e húmida, uma grande animação fervilhava alacremente ao fundo da Rua do Salitre. Era em 1867. Frente a frente, as Variedades e o Circo Price alinhavam os seus bicos de gás festeiros, a que as vergastadas do noroeste impunham um tremelilhar inquieto. Quinta feira — noite de cabriolas com sobrescrito à fina sociedade. Enchente certa no Circo. De cada lado do portal da entrada, um semicírculo compacto de gente se agitava, tendo por centro cada um seu postigo de bilheteiro, e ambos por igual colados, premidos sofregamente contra a parede verdoenga do barracão, e arredondando pela rua fora, numa irregularidade gritada e confusa, a toda a largura do macadame.” Sobre a sua tipologia textual, assinale a afirmativa correta.",
+   "enun_raw": "Leia com atenção o texto a seguir, retirado do romance lusitano O\nBarão de Lavos.\n“Naquela noite de março, desabrida e húmida, uma grande\nanimação fervilhava alacremente ao fundo da Rua do Salitre. Era\nem 1867. Frente a frente, as Variedades e o Circo Price alinhavam\nos seus bicos de gás festeiros, a que as vergastadas do noroeste\nimpunham um tremelilhar inquieto. Quinta feira — noite de\ncabriolas com sobrescrito à fina sociedade. Enchente certa no\nCirco. De cada lado do portal da entrada, um semicírculo compacto\nde gente se agitava, tendo por centro cada um seu postigo de\nbilheteiro, e ambos por igual colados, premidos sofregamente\ncontra a parede verdoenga do barracão, e arredondando pela rua\nfora, numa irregularidade gritada e confusa, a toda a largura do\nmacadame.”\nSobre a sua tipologia textual, assinale a afirmativa correta.",
+   "alts": [
+    "Trata-se de um texto narrativo, que mostra as ações de uma noite de enchente num circo.",
+    "Mostra um texto de tipo informativo sobre uma sequência de acontecimentos ocorridos numa noite de março.",
+    "Exemplifica um texto publicitário, divulgando as atividades de uma empresa circense.",
+    "Apresenta um texto descritivo, tendo por foco o cenário de uma noite agitada em função da presença de um circo.",
+    "Compõe-se de frases que, indiretamente, recomendam ao leitor a ida ao circo, exemplificando um texto injuntivo."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 4,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Observe o texto a seguir. “Hoje é fácil iludirmo-nos, crendo ver nas revoluções e lutas do ocidente da Península no decurso dos séculos VIII a XII a anarquia feudal, confundindo esta com a anarquia aristocrática. Não era a hierarquia constituindo uma espécie de famílias militares, de clãs ou tribos artificiais, cujos membros estavam ligados por mútuos direitos e deveres, determinados por um certo modo de fruição de domínio territorial, em que se achava incorporada a soberania com exclusão do poder público. Em vez disto, era o individualismo rebelando-se contra esse poder, contra a unidade, contra o direito. Quando as mãos que retinham o cetro eram frouxas ou inabilmente violentas, as perturbações tornavam-se não só possíveis, mas, até, fáceis. A febre da anarquia podia ser ardente: o que não havia era a anarquia crônica, a anarquia organizada.” (Alexandre Herculano, O Bobo) Assinale a opção que mostra uma informação correta sobre aspectos da coesão nele realizada.",
+   "enun_raw": "Observe o texto a seguir.\n“Hoje é fácil iludirmo-nos, crendo ver nas revoluções e lutas do\nocidente da Península no decurso dos séculos VIII a XII a anarquia\nfeudal, confundindo esta com a anarquia aristocrática. Não era a\nhierarquia constituindo uma espécie de famílias militares, de clãs\nou tribos artificiais, cujos membros estavam ligados por mútuos\ndireitos e deveres, determinados por um certo modo de fruição de\ndomínio territorial, em que se achava incorporada a soberania\ncom exclusão do poder público. Em vez disto, era o individualismo\nrebelando-se contra esse poder, contra a unidade, contra o direito.\nQuando as mãos que retinham o cetro eram frouxas ou\ninabilmente violentas, as perturbações tornavam-se não só\npossíveis, mas, até, fáceis. A febre da anarquia podia ser ardente:\no que não havia era a anarquia crônica, a anarquia organizada.”\n(Alexandre Herculano, O Bobo)\nAssinale a opção que mostra uma informação correta sobre\naspectos da coesão nele realizada.",
+   "alts": [
+    "O pronome demonstrativo “esta” se refere a “anarquia aristocrática”, em exemplo de catáfora.",
+    "O pronome relativo “cujos” tem como referente de coesão o substantivo “membros”.",
+    "O adjetivo “determinados” tem como referente os substantivos “direitos e deveres”.",
+    "O demonstrativo “disto” se refere ao termo “individualismo”, citado a seguir.",
+    "O demonstrativo “esse” se refere a “soberania”."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 5,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Todas as opções a seguir enumeram, respectivamente, um tema textual e uma frase pertinente a ele; todas da autoria de Machado de Assis. Assinale a opção em que a relação tema/frase está inadequada.",
+   "enun_raw": "Todas as opções a seguir enumeram, respectivamente, um tema\ntextual e uma frase pertinente a ele; todas da autoria de Machado\nde Assis.\nAssinale a opção em que a relação tema/frase está inadequada.",
+   "alts": [
+    "Religião – Jesus disse: não se colhem figos dos abrolhos”.(Helena)",
+    "Aparências – “As coisas boas são belas por si mesmas; por isso é comum vermos um rosto feio abrigando um elevado espírito.” (Contos)",
+    "Amizade – “Quem não tem dinheiro não tem amigos.” (Crônicas)",
+    "Ambientalismo – “Cumpre vencer o caminho a todo o custo; no fim há sempre uma tenda para descansar, e uma relva para dormir”. (Crônicas)",
+    "Catolicismo – “Quem esperará que a Igreja reconheça nenhum outro matrimônio, além do católico? (A Semana)"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 6,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Observe o texto abaixo, retirado do livro “Composições Infantis”, da autoria de Millôr Fernandes. “O leão é um animal que há muito tempo não vai ao barbeiro. Senão teria cortado o cabelo e ficaria muito igual à mulher dele. O leão tem a cabeça muito grande que é para não poder fugir da jaula. Agora na jaula quem põe ele lá é o guarda e aí está por que é o rei dos animais. O leão dizem que é feroz, mas deve ser quando a gente não está olhando porque quando a gente está olhando ele fica o tempo todo dormindo e não há jeito de enferocizá-lo e quem fica furioso com isso é o guarda. O leão também papai gosta muito de jogar nele, mas isso só quando sonha com elefante. E aí é que dá cobra.” A observação correta sobre esse segmento textual",
+   "enun_raw": "Observe o texto abaixo, retirado do livro “Composições Infantis”,\nda autoria de Millôr Fernandes.\n“O leão é um animal que há muito tempo não vai ao barbeiro.\nSenão teria cortado o cabelo e ficaria muito igual à mulher dele. O\nleão tem a cabeça muito grande que é para não poder fugir da\njaula. Agora na jaula quem põe ele lá é o guarda e aí está por que\né o rei dos animais. O leão dizem que é feroz, mas deve ser quando\na gente não está olhando porque quando a gente está olhando ele\nfica o tempo todo dormindo e não há jeito de enferocizá-lo e quem\nfica furioso com isso é o guarda. O leão também papai gosta muito\nde jogar nele, mas isso só quando sonha com elefante. E aí é que\ndá cobra.”\nA observação correta sobre esse segmento textual",
+   "alts": [
+    "a linguagem empregada no texto mostra um desprezo geral pela gramática da língua, causando incompreensão.",
+    "a descrição do leão é prejudicada pela limitação de conhecimento do observador.",
+    "a descrição feita do leão concentra seu interesse no aspecto físico do animal.",
+    "o final do texto marca traços de infantilidade em função da falta de coerência.",
+    "o texto traz, indiretamente, um protesto contra o jogo do bicho, por sua ilegalidade."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 7,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Assinale a opção que apresenta uma oração reduzida de infinitivo, com valor concessivo",
+   "enun_raw": "Assinale a opção que apresenta uma oração reduzida de infinitivo,\ncom valor concessivo",
+   "alts": [
+    "Nos outros times, sem sairmos do futebol brasileiro, os técnicos são mais disc retos.",
+    "Por desconhecerem os endereços, não enviam correspondência.",
+    "Agradava-me conversar com o cronista no almoço.",
+    "Vou sair já daqui para fazer as compras.",
+    "O deputado queria a chefia sem ser especialista em Economia."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 8,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "No trecho “daí os pedidos com que nos vemos assaltados os médicos” há uma particularidade de concordância, que é",
+   "enun_raw": "No trecho “daí os pedidos com que nos vemos assaltados os\nmédicos” há uma particularidade de concordância, que é",
+   "alts": [
+    "a silepse de número.",
+    "a silepse de pessoa.",
+    "a silepse de número e pessoa.",
+    "a concordância por atração.",
+    "a silepse de gênero."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 9,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Marque a opção em que se errou no emprego de palavras homônimas ou parônimas, sublinhadas nas frases, retiradas do romance O Mulato, de Aluísio Azevedo.",
+   "enun_raw": "Marque a opção em que se errou no emprego de palavras\nhomônimas ou parônimas, sublinhadas nas frases, retiradas do\nromance O Mulato, de Aluísio Azevedo.",
+   "alts": [
+    "“Raimundo aproximou-se do cadáver e, por mera curiosidade descobriu-lhe o rosto — estava lívido, com os raros dentes à mostra, os olhos mal fechados, mostrando um branco baço, cor de sebo; / “...com uma dorzinha de vergonha assistiam-lhe considerações mais favoráveis ao primo; chegava até a doerse de haver feito um juízo tão mau do pobre rapaz.”",
+    "“Pois olha: se tivesse de assistir ao teu casamento com um cabra, juro-te, por esta luz que está nos alumiando, que te preferia uma boa morte, minha neta! porque serias a primeira que na família sujava o sangue! “ / “Ele quer saber o porquê, e eu dou-lhe a razão com franqueza! Pois bem! Vejam! este homem deixa de fazer uma viagem, que, para me iludir, fingiu que ia fazer, e, depois de andar por aí a esconder-se de todos, falta à sua palavra de honra, e...”",
+    "“Falou do Cais da Sagração, “também não estava concluído”, dos Quartéis, “iam entrar em conserto”, na igreja de Santo Antônio, “nunca chegaram a terminá-la, mas se o conseguissem, seria um belo templo!” / “Os anuns passavam de uma para outra árvore, cortando o silêncio da tarde, com os seus gemidos prolongados e agudíssimos; do fundo tenebroso da floresta vinham de espaço a espaço o gargalhar das raposas e os gritos sensuais dos macacos e saguis. Era já o concerto da noite.”",
+    "“— Qual! apressou-se o fazendeiro a responder. Não estão acostumadas com pessoas de fora...” / “Tratava uma enorme unha no dedo mínimo, com a qual costumava pentear o bigode, feito de longos fios, tingidos e lisos, que lhe velavam a boca.”",
+    "“A um canto da varanda resmungava a criada, cozendo trapos.” / “A criadagem de Manuel e Maria Bárbara, contava, além de Brígida e Benedito, de uma cafuza já idosa, chamada Mônica, que amamentara Ana Rosa e lavava a roupa da casa, e mais de uma preta só para engomar, e outra só para coser quitutes.”"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 10,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Tendo em vista que as palavras a seguir aparecem, propositalmente, sem acento gráfico, assinale o conjunto desses vocábulos que apresenta a mesma classificação quanto à sílaba tônica.",
+   "enun_raw": "Tendo em vista que as palavras a seguir aparecem,\npropositalmente, sem acento gráfico, assinale o conjunto desses\nvocábulos que apresenta a mesma classificação quanto à sílaba\ntônica.",
+   "alts": [
+    "interim / decada / rubrica / alcoolatra",
+    "gratuito / decano / prototipo / crisantemo",
+    "exodo / alcool / epiteto / maquinaria",
+    "novel / sutil / ruim / refem",
+    "alibi / aziago / avaro / climax."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 11,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Numa redação de concurso público, um candidato escreveu o seguinte fragmento textual: “De fato, a televisão é um passatempo prejudicial, pois, além de propiciar distração às pessoas, reduz-lhes o tempo que poderia ser dedicado à família.” Nesse caso, o erro detectado é",
+   "enun_raw": "Numa redação de concurso público, um candidato escreveu o\nseguinte fragmento textual:\n“De fato, a televisão é um passatempo prejudicial, pois, além de\npropiciar distração às pessoas, reduz-lhes o tempo que poderia ser\ndedicado à família.”\nNesse caso, o erro detectado é",
+   "alts": [
+    "a ausência de paralelismo sintático.",
+    "a ambiguidade de termos.",
+    "a incoerência no emprego do conectivo.",
+    "o erro de regência verbal.",
+    "a falta de concisão."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 12,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Entre as seguintes frases, retiradas de obras de Machado de Assis, assinale aquela que não representa um exemplo de pleonasmo semântico.",
+   "enun_raw": "Entre as seguintes frases, retiradas de obras de Machado de Assis,\nassinale aquela que não representa um exemplo de pleonasmo\nsemântico.",
+   "alts": [
+    "“Marcela juntava as joias todas dentro de uma caixinha de ferro, cuja chave ninguém nunca jamais soube onde ficava;” (Memórias Póstumas de Brás Cubas)",
+    "“Os homens, esses ou não sentem ou abafam o que sentem.” (Ressurreição)",
+    "“Então resolvia embarcar imediatamente para cortar a minha vida em duas metades.” (Memórias Póstumas de Brás Cubas)",
+    "“Casos de estudo, incidentes de nada, um livro, um mote, toda a velha papelada saiu cá fora, e rimos juntos.” (Dom Casmurro)",
+    "“Se alguma vez o reconheceste, não foi ontem; ontem cedeste a um mau preconceito contra as madrastas. (Iaiá Garcia)"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 13,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Entre as frases abaixo, retiradas do livro O Mulato, de Aluísio Azevedo, aquela que mostra a expressão “é que” com valor sintático, ou seja, não tendo valor de ênfase, é a seguinte:",
+   "enun_raw": "Entre as frases abaixo, retiradas do livro O Mulato, de Aluísio\nAzevedo, aquela que mostra a expressão “é que” com valor\nsintático, ou seja, não tendo valor de ênfase, é a seguinte:",
+   "alts": [
+    "“— Ah!... volveu terrível o Freitas, é que ela hoje é outra coisa!... Hoje não se compara! — há muito mais luxo, mas muito!”",
+    "“— O que lhe posso afiançar, doutor, é que não há criança que, nessa tarde, não tenha a sua pratinha amarrada na ponta do lenço.”",
+    "“Só depois de cinquenta e seis anos, é que o governador Joaquim de Melo e Póvoas mandou abrir uma boa estrada, a qual vem a ser hoje a nossa pitoresca Rua dos Remédios.”",
+    "“— Meu caro senhor Mundico, hoj’em dia já não se acredita em coisa alguma!... por isso é que os tempos estão como estão — cheios de febres, de bexigas, de tísicas e de paralisias, que nem mesmo os doutores de carta sabem o que aquilo é!”",
+    "“— Credo, minha Nossa Senhora! que inferno não irá por esse mundão de esconjurados! Por isso é que agora está se vendo o que se vê, benza-me Deus!”"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 14,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "“Não, não direi que assisti às alvoradas do romantismo, que também eu fui fazer poesia efetiva no regaço da Itália; não direi coisa nenhuma.” (Memórias Póstumas de Brás Cubas) Nessa frase há um aspecto diferente na estruturação, que é",
+   "enun_raw": "“Não, não direi que assisti às alvoradas do romantismo, que\ntambém eu fui fazer poesia efetiva no regaço da Itália; não direi\ncoisa nenhuma.” (Memórias Póstumas de Brás Cubas)\nNessa frase há um aspecto diferente na estruturação, que é",
+   "alts": [
+    "a falta de coerência, pois o narrador acaba dizendo o que afirma não dizer.",
+    "a repetição desnecessária de termos, o que ocorre com a expressão “não direi”.",
+    "o descaso com a norma gramatical, com erros de pontuação e concordância.",
+    "a ausência de elementos de coesão, tornando as frases desconexas.",
+    "A utilização excessiva de palavras, causando redundâncias."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 15,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Em todas as frases a seguir ocorre uma estratégia de evitar-se a repetição de termos idênticos. Assinale a frase em que a estratégia utilizada é a nominalização do termo anterior.",
+   "enun_raw": "Em todas as frases a seguir ocorre uma estratégia de evitar-se a\nrepetição de termos idênticos.\nAssinale a frase em que a estratégia utilizada é a nominalização do\ntermo anterior.",
+   "alts": [
+    "Diego Souza foi eleito, em 2018, o melhor jogador do campeonato brasileiro; no ano seguinte, Diego se aposentou.",
+    "Trabalhar é considerado um castigo por muitos, mas o trabalho também tem aspectos positivos.",
+    "A Polícia Federal está encarregada de várias investigações, mas certamente outras chegarão à PF.",
+    "A família acabou de comprar uma casa em Mato Grosso, mas a nova casa ainda demora a ficar reformada.",
+    "Todos os candidatos devem apresentar declarações de renda, mas elas demoram a ficar prontas."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 16,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Observe o seguinte fragmento descritivo, retirado do livro A Morte e a Morte de Quincas Berro Dágua, de Jorge Amado. “Quincas era um morto pouco apresentável, cadáver de vagabundo falecido ao azar, sem decência na morte, sem respeito, rindo-se cinicamente, rindo-se da filha, com certeza do genro, do resto da família. (....) Era o cadáver de Quincas Berro Dágua, cachaceiro, debochado e jogador, sem família, sem lar, sem flores e sem rezas.” Nesse caso, a descrição realizada.",
+   "enun_raw": "Observe o seguinte fragmento descritivo, retirado do livro A Morte\ne a Morte de Quincas Berro Dágua, de Jorge Amado.\n“Quincas era um morto pouco apresentável, cadáver de\nvagabundo falecido ao azar, sem decência na morte, sem respeito,\nrindo-se cinicamente, rindo-se da filha, com certeza do genro, do\nresto da família. (....) Era o cadáver de Quincas Berro Dágua,\ncachaceiro, debochado e jogador, sem família, sem lar, sem flores\ne sem rezas.”\nNesse caso, a descrição realizada.",
+   "alts": [
+    "parte de todo o corpo para detalhes mais específicos.",
+    "se limita a aspectos psicológicos do morto.",
+    "traz aspectos sociais opostos à tradição.",
+    "mostra uma oposição antes X depois da morte.",
+    "destaca traços do local que caracterizam o personagem."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 17,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Um dos problemas de estruturação de uma frase é a possível ambiguidade de um termo ou de alguma expressão. Assinale a única frase que não evidencia esse problema.",
+   "enun_raw": "Um dos problemas de estruturação de uma frase é a possível\nambiguidade de um termo ou de alguma expressão.\nAssinale a única frase que não evidencia esse problema.",
+   "alts": [
+    "O empresário falou com o gerente do banco que trabalha na cidade.",
+    "O dono da loja não deixou o empregado sair em seu carro importado.",
+    "Apreciei as fotos de Sebastião.",
+    "Clarice e João casaram-se na semana passada.",
+    "A empregada visitou, no hospital, o filho da patroa."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 18,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Em todos os segmentos abaixo, traduzidos do livro A Mulher na Idade Média, de Margaret Wade, há uma expressão nominal sublinhada, acompanhada de um determinante, que não pode ser adequadamente interpretada por faltarem informações, à exceção de uma. Assinale-a.",
+   "enun_raw": "Em todos os segmentos abaixo, traduzidos do livro A Mulher na\nIdade Média, de Margaret Wade, há uma expressão nominal\nsublinhada, acompanhada de um determinante, que não pode ser\nadequadamente interpretada por faltarem informações, à\nexceção de uma. Assinale-a.",
+   "alts": [
+    "No século IX, o conde Eckhard deixou um par de livros religiosos para uma abadessa, um livro de orações para sua irmã Adana e um livro de ginecologia para sua cunhada. Era perfeitamente lógico que o livro de ginecologia fosse deixado para uma mulher, já que os espantos e os problemas eram competência das mulheres.",
+    "Ao falar das mulheres da Idade Média, e dos seus papéis, é inevitável centralizar o interesse nas que pertenciam às classes mais altas porque eram as mais visíveis e com constância em suas atividades.",
+    ".Outros fatores que dizem respeito à saúde das mulheres, tais como a menopausa, a média dos partos por matrimônio e a frequência de mortes da criança ou da mãe durante o parto são igualmente difíceis de quantificar, dada a ausência de informações.",
+    "O matrimônio da mulher da Idade Média, geralmente realizado bem cedo, significava o domínio total por parte do marido e, na prática, o seu desaparecimento enquanto durasse o enlace.",
+    "De acordo com os documentos disponíveis, as mulheres eram mais visíveis nos centros; entretanto, no âmbito rural, os registros existentes indicam que pode ter havido um predomínio de mulheres, especialmente viúvas."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 19,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Em todos os segmentos textuais a seguir há a presença de um substantivo precedido de artigo definido. Assinale a única opção em que o emprego desse artigo se mostra incorreto.",
+   "enun_raw": "Em todos os segmentos textuais a seguir há a presença de um\nsubstantivo precedido de artigo definido.\nAssinale a única opção em que o emprego desse artigo se mostra\nincorreto.",
+   "alts": [
+    "Um guia turístico nos acompanhou até o museu de arqueologia. Ali pudemos contemplar os tapetes, as joias, as estatuetas, as roupas de uma das mais avançadas civilizações da história da humanidade.",
+    "Um incêndio reduziu a cinzas parte da serra. As árvores ficaram como esqueletos patéticos em direção ao céu.",
+    "Um jornal é uma forma de parcelar a realidade. Assim, a política nacional, a cultura e os espetáculos são somente faces de nossa vida diária.",
+    "Um presente que parece nunca passar da moda é a peça de roupa. Os colares continuam fazendo enorme sucesso entre o público feminino.",
+    "Entrou em uma igreja e esperou. Os fiéis se aglomeravam nos bancos, esperando a chegada do sacerdote."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 20,
+   "disciplina": "Língua Portuguesa",
+   "enunciado": "Observe a construção sintática destas frases: 1. Sentados sobre bancos, podem fazer uma pausa para comer frutas, jogar uma partida de xadrez ou tocar violão. 2. Sentados sobre bancos, podem fazer uma pausa para comer frutas, jogar uma partida de xadrez, tocar violão. Assinale a opção que indica uma observação apropriada sobre elas.",
+   "enun_raw": "Observe a construção sintática destas frases:\n1. Sentados sobre bancos, podem fazer uma pausa para comer\nfrutas, jogar uma partida de xadrez ou tocar violão.\n2. Sentados sobre bancos, podem fazer uma pausa para comer\nfrutas, jogar uma partida de xadrez, tocar violão.\nAssinale a opção que indica uma observação apropriada sobre\nelas.",
+   "alts": [
+    "A frase 2 mostra uma pontuação incorreta.",
+    "As duas frases significam exatamente a mesma coisa.",
+    "As ações citadas nas frases mostram uma ordem de importância ascendente.",
+    "As ações citadas têm seus agentes claramente identificados.",
+    "A frase 1 mostra um conjunto fechado de ações; a frase 2 mostra um conjunto aberto."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 21,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "A Figura 1 abaixo mostra uma tira retangular ABCD de papel com uma linha tracejada EF onde ela será dobrada. A linha EF faz 63° com o lado AB. A Figura 2 mostra que, após a dobra, o vértice C caiu sobre o segmento AB. O ângulo 𝑥 assinalado na Figura 2 mede",
+   "enun_raw": "A Figura 1 abaixo mostra uma tira retangular ABCD de papel com\numa linha tracejada EF onde ela será dobrada. A linha EF faz 63°\ncom o lado AB. A Figura 2 mostra que, após a dobra, o vértice C\ncaiu sobre o segmento AB.\nO ângulo 𝑥 assinalado na Figura 2 mede",
+   "alts": [
+    "54°.",
+    "56°.",
+    "58°.",
+    "60°.",
+    "63°."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 22,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "4 galinhas e 5 patos comem 1300 g de ração por dia. 5 galinhas e 4 patos comem 1220 g de ração por dia. A quantidade de ração que 2 galinhas e 1 pato comerão, por dia, equivale a",
+   "enun_raw": "4 galinhas e 5 patos comem 1300 g de ração por dia. 5 galinhas e\n4 patos comem 1220 g de ração por dia.\nA quantidade de ração que 2 galinhas e 1 pato comerão, por dia,\nequivale a",
+   "alts": [
+    "350 g.",
+    "360 g.",
+    "370 g.",
+    "380 g.",
+    "390 g."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 23,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "Um grupo é formado por seis pessoas, todas com idades diferentes. Dessas pessoas, três serão sorteadas aleatoriamente. A probabilidade, de que as duas pessoas mais jovens estejam entre as sorteadas, é igual a",
+   "enun_raw": "Um grupo é formado por seis pessoas, todas com idades\ndiferentes. Dessas pessoas, três serão sorteadas aleatoriamente.\nA probabilidade, de que as duas pessoas mais jovens estejam entre\nas sorteadas, é igual a",
+   "alts": [
+    "1/4.",
+    "1/5.",
+    "1/6.",
+    "1/8.",
+    "1/9."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 24,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "A negação de “Nenhum advogado é ingênuo” é:",
+   "enun_raw": "A negação de “Nenhum advogado é ingênuo” é:",
+   "alts": [
+    "Há, pelo menos, um advogado ingênuo.",
+    "Alguns ingênuos são advogados.",
+    "Todos os advogados são ingênuos.",
+    "Todos os ingênuos são advogados.",
+    "Todos os advogados não são ingênuos."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 25,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "A soma de três números naturais diferentes é 2025. Sabe-se que a diferença entre o maior e o menor desses números é menor que 10. O menor valor possível para o menor dos três números é igual a",
+   "enun_raw": "A soma de três números naturais diferentes é 2025. Sabe-se que a\ndiferença entre o maior e o menor desses números é menor que\n10.\nO menor valor possível para o menor dos três números é igual a",
+   "alts": [
+    "666.",
+    "667.",
+    "668.",
+    "669.",
+    "670."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 26,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "Joana gasta 40% do seu salário em moradia. Do que sobra, ela gasta 40% em alimentação. O restante do seu salário ela usa para “outras despesas”. A porcentagem do salário de Joana que ela usa para “outras despesas” é:",
+   "enun_raw": "Joana gasta 40% do seu salário em moradia. Do que sobra, ela\ngasta 40% em alimentação. O restante do seu salário ela usa para\n“outras despesas”.\nA porcentagem do salário de Joana que ela usa para “outras\ndespesas” é:",
+   "alts": [
+    "20%.",
+    "24%.",
+    "30%.",
+    "36%.",
+    "40%."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 27,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "Arquimedes gosta de brincar com a representação de pontos no plano cartesiano. Desta vez, a brincadeira é: começando de um ponto genérico P do plano cartesiano, ele executa repetidamente o seguinte comando: a partir do ponto atual de coordenadas (x, y) deslocar-se para o ponto (2y, x – 1). Arquimedes começou a brincadeira no ponto P(0, 1). Após executar o comando 5 vezes em sequência, o ponto em que Arquimedes chegou é:",
+   "enun_raw": "Arquimedes gosta de brincar com a representação de pontos no\nplano cartesiano. Desta vez, a brincadeira é: começando de um\nponto genérico P do plano cartesiano, ele executa repetidamente\no seguinte comando: a partir do ponto atual de coordenadas (x, y)\ndeslocar-se para o ponto (2y, x – 1).\nArquimedes começou a brincadeira no ponto P(0, 1).\nApós executar o comando 5 vezes em sequência, o ponto em que\nArquimedes chegou é:",
+   "alts": [
+    "(2, −7).",
+    "(2, −6).",
+    "(−6, 1).",
+    "(−7, 2).",
+    "(−6, 2)."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 28,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "Três grandezas positivas X, Y e Z são tais que Y é diretamente proporcional ao quadrado de X e Z é inversamente proporcional a Y. Quando X = 4, tem-se Y = 48 e Z = 2. Quando Z = 8, o valor de X + Y é:",
+   "enun_raw": "Três grandezas positivas X, Y e Z são tais que Y é diretamente\nproporcional ao quadrado de X e Z é inversamente proporcional a\nY.\nQuando X = 4, tem-se Y = 48 e Z = 2.\nQuando Z = 8, o valor de X + Y é:",
+   "alts": [
+    "10.",
+    "12.",
+    "14.",
+    "16.",
+    "18. Figura 2 Figura 1"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 29,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "Uma sequência de números racionais é tal que cada termo de ordem k, a partir do terceiro termo, é a razão entre o termo de ordem k – 1 e o termo de ordem k – 2. Por exemplo, o terceiro termo é a razão entre o segundo e o primeiro termos. Sabe-se que o quinto e o sétimo termos dessa sequência são respectivamente, 3 e 2/3. O terceiro termo dessa sequência é:",
+   "enun_raw": "Uma sequência de números racionais é tal que cada termo de\nordem k, a partir do terceiro termo, é a razão entre o termo de\nordem k – 1 e o termo de ordem k – 2. Por exemplo, o terceiro\ntermo é a razão entre o segundo e o primeiro termos.\nSabe-se que o quinto e o sétimo termos dessa sequência são\nrespectivamente, 3 e 2/3.\nO terceiro termo dessa sequência é:",
+   "alts": [
+    "1/2.",
+    "1/3.",
+    "2/3.",
+    "2.",
+    "3."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 30,
+   "disciplina": "Raciocínio Lógico e Matemático",
+   "enunciado": "Considere as 5 letras da sigla ALEAM. O número de maneiras de escrever essas 5 letras em sequência de modo que as letras L e M não fiquem juntas é:",
+   "enun_raw": "Considere as 5 letras da sigla ALEAM.\nO número de maneiras de escrever essas 5 letras em sequência de\nmodo que as letras L e M não fiquem juntas é:",
+   "alts": [
+    "15.",
+    "20.",
+    "24.",
+    "32.",
+    "36."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 31,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "Avalie, com base na Constituição do Estado do Amazonas, se os objetivos prioritários do Estado, entre outros, incluem: I. A garantia de controle pelo cidadão e segmentos da coletividade estadual da legitimidade e legalidade dos atos dos Poderes Públicos e da eficácia dos serviços públicos. II. A garantia dos direitos subjetivos públicos do indivíduo e dos interesses da coletividade. III. A defesa da Floresta Amazônica e o seu aproveitamento racional, respeitada a sua função no ecossistema. IV. O equilíbrio no desenvolvimento da coletividade mediante a regionalização das ações administrativas, respeitada a autonomia municipal. Estão corretas as afirmativas",
+   "enun_raw": "Avalie, com base na Constituição do Estado do Amazonas, se os\nobjetivos prioritários do Estado, entre outros, incluem:\nI. A garantia de controle pelo cidadão e segmentos da\ncoletividade estadual da legitimidade e legalidade dos atos dos\nPoderes Públicos e da eficácia dos serviços públicos.\nII. A garantia dos direitos subjetivos públicos do indivíduo e dos\ninteresses da coletividade.\nIII. A defesa da Floresta Amazônica e o seu aproveitamento\nracional, respeitada a sua função no ecossistema.\nIV. O equilíbrio no desenvolvimento da coletividade mediante a\nregionalização das ações administrativas, respeitada a\nautonomia municipal.\nEstão corretas as afirmativas",
+   "alts": [
+    "I e II, apenas.",
+    "III e IV, apenas.",
+    "I, II e III, apenas.",
+    "II, III e IV, apenas.",
+    "I, II, III e IV."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 32,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "Ana, Branca e Carla discutiam os direitos e garantias individuais e coletivos. A respeito do tema, Ana afirmou que todos têm direito de requerer e obter, no prazo de noventa dias, informações objetivas de seu interesse particular, coletivo ou geral, acerca dos atos e projetos do Estado e dos Municípios. Beatriz, por sua vez, disse que a força policial só poderá intervir para garantir o exercício do direito de reunião e demais liberdades constitucionais, bem como a defesa da ordem pública e do patrimônio público e privado e a segurança pessoal. Já Carla afirmou que é assegurado a todos o direito de petição e de representação aos Poderes Públicos para coibir ilegalidade ou abuso de poder. À luz da Constituição do Estado do Amazonas, assinale a opção correta.",
+   "enun_raw": "Ana, Branca e Carla discutiam os direitos e garantias individuais e\ncoletivos. A respeito do tema, Ana afirmou que todos têm direito\nde requerer e obter, no prazo de noventa dias, informações\nobjetivas de seu interesse particular, coletivo ou geral, acerca dos\natos e projetos do Estado e dos Municípios. Beatriz, por sua vez,\ndisse que a força policial só poderá intervir para garantir o\nexercício do direito de reunião e demais liberdades\nconstitucionais, bem como a defesa da ordem pública e do\npatrimônio público e privado e a segurança pessoal. Já Carla\nafirmou que é assegurado a todos o direito de petição e de\nrepresentação aos Poderes Públicos para coibir ilegalidade ou\nabuso de poder.\nÀ luz da Constituição do Estado do Amazonas, assinale a opção\ncorreta.",
+   "alts": [
+    "As afirmativas de Ana, Beatriz e Carla estão corretas.",
+    "Apenas as afirmativas de Beatriz e Carla estão corretas.",
+    "Apenas as afirmativas de Ana e Beatriz estão corretas.",
+    "Apenas as afirmativas de Ana e Carla estão corretas.",
+    "Apenas a afirmativa de Carla está correta."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 33,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "Avalie, com base na Constituição do Estado do Amazonas, as seguintes afirmativas a respeito do Poder Legislativo e assinale (V) para a verdadeira e (F) para a falsa. ( ) O Poder Legislativo é exercido pela Assembleia Legislativa, composta de representantes do povo, eleitos para mandato de quatro anos, pelo sistema proporcional, mediante sufrágio universal e voto direto e secreto, na forma da legislação federal. ( ) O número de Deputados corresponderá ao triplo da representação do Estado na Câmara Federal e, atingido o número de vinte e quatro, será acrescido de tantos quanto forem os Deputados Federais acima de doze. ( ) Os Deputados são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos. As afirmativas são, respectivamente,",
+   "enun_raw": "Avalie, com base na Constituição do Estado do Amazonas, as\nseguintes afirmativas a respeito do Poder Legislativo e assinale (V)\npara a verdadeira e (F) para a falsa.\n( ) O Poder Legislativo é exercido pela Assembleia Legislativa,\ncomposta de representantes do povo, eleitos para mandato de\nquatro anos, pelo sistema proporcional, mediante sufrágio\nuniversal e voto direto e secreto, na forma da legislação\nfederal.\n( ) O número de Deputados corresponderá ao triplo da\nrepresentação do Estado na Câmara Federal e, atingido o\nnúmero de vinte e quatro, será acrescido de tantos quanto\nforem os Deputados Federais acima de doze.\n( ) Os Deputados são invioláveis, civil e penalmente, por\nquaisquer de suas opiniões, palavras e votos.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – V – V.",
+    "V – V – F.",
+    "V – F – V.",
+    "F – V – V.",
+    "F – F – F."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 34,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "De acordo com o Art. 28 da Constituição do Estado do Amazonas, avalie se são da competência exclusiva da Assembleia Legislativa os seguintes atos: I. Elaborar sua proposta orçamentária, dentro dos limites estabelecidos, conjuntamente com os demais Poderes, na forma da lei de diretrizes orçamentárias. II. Aprovar ou suspender a intervenção nos Municípios. III. Decretar intervenção federal no Estado para garantir livre exercício de suas funções. IV. Sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa e os atos contrários aos princípios de preservação do meio ambiente. Estão corretos os itens",
+   "enun_raw": "De acordo com o Art. 28 da Constituição do Estado do Amazonas,\navalie se são da competência exclusiva da Assembleia Legislativa\nos seguintes atos:\nI. Elaborar sua proposta orçamentária, dentro dos limites\nestabelecidos, conjuntamente com os demais Poderes, na\nforma da lei de diretrizes orçamentárias.\nII. Aprovar ou suspender a intervenção nos Municípios.\nIII. Decretar intervenção federal no Estado para garantir livre\nexercício de suas funções.\nIV. Sustar os atos normativos do Poder Executivo que exorbitem\ndo poder regulamentar ou dos limites de delegação legislativa\ne os atos contrários aos princípios de preservação do meio\nambiente.\nEstão corretos os itens",
+   "alts": [
+    "I e II, apenas.",
+    "III e IV, apenas.",
+    "I, II e IV, apenas.",
+    "II, III e IV, apenas.",
+    "I, II, III e IV."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 35,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "De acordo com a Lei nº 1.762/86 – Estatuto dos Servidores Públicos do Estado do Amazonas, a investidura em cargo de atribuições e responsabilidades compatíveis com a limitação que tenha o funcionário sofrido em sua capacidade física ou mental, apurada por junta médica oficial, é denominada",
+   "enun_raw": "De acordo com a Lei nº 1.762/86 – Estatuto dos Servidores\nPúblicos do Estado do Amazonas, a investidura em cargo de\natribuições e responsabilidades compatíveis com a limitação que\ntenha o funcionário sofrido em sua capacidade física ou mental,\napurada por junta médica oficial, é denominada",
+   "alts": [
+    "aproveitamento.",
+    "reintegração.",
+    "readmissão.",
+    "readaptação.",
+    "transferência."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 36,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "Art. 65 – Avalie, com base na Lei nº 1.762/86 – Estatuto dos Servidores Públicos do Estado do Amazonas, se, nos termos e condições de regulamento, a licença é concedida, entre outros motivos, I. Para tratamento de saúde. II. Por motivo de doença em pessoa da família. III. Para tratamento de interesse particular. IV. Para serviço militar obrigatório. Estão corretos os itens",
+   "enun_raw": "Art. 65 – Avalie, com base na Lei nº 1.762/86 – Estatuto dos\nServidores Públicos do Estado do Amazonas, se, nos termos e\ncondições de regulamento, a licença é concedida, entre outros\nmotivos,\nI. Para tratamento de saúde.\nII. Por motivo de doença em pessoa da família.\nIII. Para tratamento de interesse particular.\nIV. Para serviço militar obrigatório.\nEstão corretos os itens",
+   "alts": [
+    "I e II, apenas.",
+    "III e IV, apenas.",
+    "I, II e IV, apenas.",
+    "II, III e IV, apenas.",
+    "I, II, III e IV."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 37,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "Com base na Resolução Legislativa nº 469/2010 – Institui o Regimento Interno da Assembleia Legislativa do Estado do Amazonas, em seu Art. 14, as afirmativas a seguir a respeito do Bloco Parlamentar estão corretas, à exceção de uma. Assinale-a.",
+   "enun_raw": "Com base na Resolução Legislativa nº 469/2010 – Institui o\nRegimento Interno da Assembleia Legislativa do Estado do\nAmazonas, em seu Art. 14, as afirmativas a seguir a respeito do\nBloco Parlamentar estão corretas, à exceção de uma.\nAssinale-a.",
+   "alts": [
+    "Dois ou mais partidos podem constituir Bloco Parlamentar, sob liderança comum, sem prejuízo à autonomia da representação partidária para indicar seu líder.",
+    "É vedada a formação de Bloco Parlamentar para atuação em caso isolado, sendo exigido o tempo mínimo de três meses de atuação do Bloco para o reconhecimento da legitimidade dos atos praticados em seu nome.",
+    "Dissolvido o Bloco Parlamentar ou modificado o quantitativo da representação que o integrava, é revista a composição das Comissões, para o fim de redistribuir os lugares e cargos, consoante o princípio da proporcionalidade partidária, salvo se houver acordo de liderança em contrário.",
+    "A agremiação que integrava Bloco Parlamentar dissolvido ou a que dele se desvincular, poderá constituir ou integrar outro Bloco na mesma sessão legislativa.",
+    "Cada Partido somente pode integrar um Bloco Parlamentar."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 38,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "Art. 23. Com base no Regimento Interno da Assembleia Legislativa do Estado do Amazonas, avalie se as afirmativas a seguir, a respeito da Comissão da Assembleia Legislativa, são verdadeiras (V) ou falsas (F). ( ) É permanente. ( ) É temporária, designada com prazo determinado para funcionar, extinguindo-se pelo cumprimento de sua finalidade ou pelo decurso de prazo. ( ) A Assembleia Legislativa terá o máximo de 80 (oitenta) assentos em comissões temáticas permanentes, distribuídos entre 16 (dezesseis) comissões. ( ) O número de assentos em cada comissão específica será estipulado por Ato da Mesa Diretora no início de cada biênio da legislatura, atentando-se para o mínimo de 3 (três) assentos e o máximo de 7 (sete). As afirmativas são, respectivamente,",
+   "enun_raw": "Art. 23. Com base no Regimento Interno da Assembleia Legislativa\ndo Estado do Amazonas, avalie se as afirmativas a seguir, a\nrespeito da Comissão da Assembleia Legislativa, são verdadeiras\n(V) ou falsas (F).\n( ) É permanente.\n( ) É temporária, designada com prazo determinado para\nfuncionar, extinguindo-se pelo cumprimento de sua finalidade\nou pelo decurso de prazo.\n( ) A Assembleia Legislativa terá o máximo de 80 (oitenta)\nassentos em comissões temáticas permanentes, distribuídos\nentre 16 (dezesseis) comissões.\n( ) O número de assentos em cada comissão específica será\nestipulado por Ato da Mesa Diretora no início de cada biênio\nda legislatura, atentando-se para o mínimo de 3 (três) assentos\ne o máximo de 7 (sete).\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – V – V– V.",
+    "V – V – F – F.",
+    "V – V – F – V.",
+    "F – V – V – F.",
+    "F – F – F – V."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 39,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "Em relação ao Parecer, avalie, de acordo com o Regimento Interno da Assembleia Legislativa do Estado do Amazonas, as afirmativas a seguir. I. Parecer é o opinativo escrito por um relator e submetido à deliberação de Comissão, devendo concluir pela aprovação ou rejeição de matéria a ela sujeita. II. A proposição resultante de Parecer não se sujeita às regras de votação atinentes a sua natureza. III. O Parecer não pode ser oral nem quando se referir a requerimento ou emenda à redação final. IV. O Parecer é indispensável à instrução dos processos, aplicando-se, em caráter extraordinário, a nomeação de Relator pelo Presidente da Assembleia, nos termos deste Regimento. Estão corretas as afirmativas",
+   "enun_raw": "Em relação ao Parecer, avalie, de acordo com o Regimento Interno\nda Assembleia Legislativa do Estado do Amazonas, as afirmativas a\nseguir.\nI. Parecer é o opinativo escrito por um relator e submetido à\ndeliberação de Comissão, devendo concluir pela aprovação ou\nrejeição de matéria a ela sujeita.\nII. A proposição resultante de Parecer não se sujeita às regras de\nvotação atinentes a sua natureza.\nIII. O Parecer não pode ser oral nem quando se referir a\nrequerimento ou emenda à redação final.\nIV. O Parecer é indispensável à instrução dos processos,\naplicando-se, em caráter extraordinário, a nomeação de\nRelator pelo Presidente da Assembleia, nos termos deste\nRegimento.\nEstão corretas as afirmativas",
+   "alts": [
+    "I e II, apenas.",
+    "I e IV, apenas.",
+    "II, III e IV, apenas.",
+    "I, II e III, apenas.",
+    "I, II, III e IV."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 40,
+   "disciplina": "Legislação do Estado do Amazonas",
+   "enunciado": "De acordo com o Art. 41 do Regimento Interno da Assembleia Legislativa do Estado do Amazonas, a fase dos trabalhos nas Comissões reservada à discussão e à votação de parecer ou de proposição de sua iniciativa é denominada",
+   "enun_raw": "De acordo com o Art. 41 do Regimento Interno da Assembleia\nLegislativa do Estado do Amazonas, a fase dos trabalhos nas\nComissões reservada à discussão e à votação de parecer ou de\nproposição de sua iniciativa é denominada",
+   "alts": [
+    "Expediente.",
+    "Ordem do Dia.",
+    "Votação Plenária.",
+    "Pleno Legislativo.",
+    "Relatoria."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 41,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "No modelo de referência TCP/IP, as camadas são organizadas de forma hierárquica para facilitar a comunicação entre sistemas. A camada responsável pela segmentação dos dados, controle de fluxo e estabelecimento de conexões fim-a-fim é denominada:",
+   "enun_raw": "No modelo de referência TCP/IP, as camadas são organizadas de\nforma hierárquica para facilitar a comunicação entre sistemas.\nA camada responsável pela segmentação dos dados, controle de\nfluxo e estabelecimento de conexões fim-a-fim é denominada:",
+   "alts": [
+    "Camada de Aplicação.",
+    "Camada de Transporte.",
+    "Camada de Internet.",
+    "Camada de Acesso à Rede.",
+    "Camada de Sessão."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 42,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Em redes Ethernet modernas, o protocolo responsável por mapear endereços IP em endereços MAC dentro de uma rede local, enviando requisições em broadcast para descobrir o endereço físico correspondente ao endereço lógico, é o",
+   "enun_raw": "Em redes Ethernet modernas, o protocolo responsável por mapear\nendereços IP em endereços MAC dentro de uma rede local,\nenviando requisições em broadcast para descobrir o endereço\nfísico correspondente ao endereço lógico, é o",
+   "alts": [
+    "RARP.",
+    "ICMP.",
+    "ARP.",
+    "IGMP.",
+    "DNS."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 43,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Entre os principais Sistemas Gerenciadores de Banco de Dados relacionais utilizados em ambientes corporativos, o Oracle Database utiliza como porta padrão para conexões de clientes o número",
+   "enun_raw": "Entre os principais Sistemas Gerenciadores de Banco de Dados\nrelacionais utilizados em ambientes corporativos, o Oracle\nDatabase utiliza como porta padrão para conexões de clientes o\nnúmero",
+   "alts": [
+    "1433.",
+    "1521.",
+    "3306.",
+    "5432.",
+    "27017."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 44,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Em sistemas de telefonia VoIP, o codec de áudio G.711 utiliza modulação PCM sem compressão, operando a uma taxa de",
+   "enun_raw": "Em sistemas de telefonia VoIP, o codec de áudio G.711 utiliza\nmodulação PCM sem compressão, operando a uma taxa de",
+   "alts": [
+    "8 kbps.",
+    "16 kbps.",
+    "32 kbps.",
+    "64 kbps.",
+    "128 kbps."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 45,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O protocolo de roteamento RIP (Routing Information Protocol) utiliza como métrica principal para seleção de rotas o número de saltos até o destino. O número máximo de saltos suportado pelo RIP para considerar uma rota válida é",
+   "enun_raw": "O protocolo de roteamento RIP (Routing Information Protocol)\nutiliza como métrica principal para seleção de rotas o número de\nsaltos até o destino.\nO número máximo de saltos suportado pelo RIP para considerar\numa rota válida é",
+   "alts": [
+    "10.",
+    "15.",
+    "30.",
+    "100.",
+    "255."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 46,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O protocolo de transporte UDP (User Datagram Protocol) é amplamente utilizado em aplicações de tempo real. A principal característica que diferencia o UDP do TCP é",
+   "enun_raw": "O protocolo de transporte UDP (User Datagram Protocol) é\namplamente utilizado em aplicações de tempo real.\nA principal característica que diferencia o UDP do TCP é",
+   "alts": [
+    "orientação a conexão com three-way handshake.",
+    "incompatibilidade com streaming de vídeo.",
+    "maior lentidão devido aos mecanismos de confiabilidade.",
+    "ausência de orientação a conexão e de garantia de entrega.",
+    "uso de janelas deslizantes para controle de fluxo."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 47,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Em arquiteturas de alta disponibilidade com balanceamento de carga, um endereço IP compartilhado entre múltiplos servidores, não vinculado a uma interface física específica e utilizado para failover automático, é conhecido como",
+   "enun_raw": "Em arquiteturas de alta disponibilidade com balanceamento de\ncarga, um endereço IP compartilhado entre múltiplos servidores,\nnão vinculado a uma interface física específica e utilizado para\nfailover automático, é conhecido como",
+   "alts": [
+    "IP Anycast.",
+    "IP Multicast.",
+    "Virtual IP (VIP).",
+    "Loopback Address.",
+    "Link-local Address."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 48,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Em topologias WAN, a conexão LAN-to-LAN permite interligar redes locais geograficamente distribuídas. A principal característica que diferencia LAN-to-LAN de acesso remoto individual é",
+   "enun_raw": "Em topologias WAN, a conexão LAN-to-LAN permite interligar\nredes locais geograficamente distribuídas.\nA principal característica que diferencia LAN-to-LAN de acesso\nremoto individual é",
+   "alts": [
+    "uso exclusivo de MPLS.",
+    "conectividade permanente entre redes inteiras.",
+    "limitação a duas localidades apenas.",
+    "impossibilidade de usar Internet.",
+    "suporte apenas para tráfego de voz."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 49,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O padrão IEEE 802.11 que opera simultaneamente nas faixas de 2,4 GHz e 5 GHz, introduz tecnologias como MIMO e channel bonding, suportando taxas teóricas de até 600 Mbps, é o",
+   "enun_raw": "O padrão IEEE 802.11 que opera simultaneamente nas faixas de\n2,4 GHz e 5 GHz, introduz tecnologias como MIMO e channel\nbonding, suportando taxas teóricas de até 600 Mbps, é o",
+   "alts": [
+    "IEEE 802.11a.",
+    "IEEE 802.11g.",
+    "IEEE 802.11ac.",
+    "IEEE 802.11n.",
+    "IEEE 802.11ax."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 50,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "No SQL, o conceito que agrupa um conjunto de operações de banco de dados como uma unidade lógica de trabalho, permitindo confirmação (COMMIT) ou reversão (ROLLBACK) completa, é denominado",
+   "enun_raw": "No SQL, o conceito que agrupa um conjunto de operações de\nbanco de dados como uma unidade lógica de trabalho, permitindo\nconfirmação (COMMIT) ou reversão (ROLLBACK) completa, é\ndenominado",
+   "alts": [
+    "View.",
+    "Stored Procedure.",
+    "Transação.",
+    "Trigger.",
+    "Cursor."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 51,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Os sistemas de detecção e prevenção de intrusão desempenham papéis diferentes na segurança de redes. A principal diferença entre IDS e IPS é que o IPS",
+   "enun_raw": "Os sistemas de detecção e prevenção de intrusão desempenham\npapéis diferentes na segurança de redes.\nA principal diferença entre IDS e IPS é que o IPS",
+   "alts": [
+    "monitora apenas tráfego de entrada.",
+    "funciona somente em modo promíscuo.",
+    "gera alertas sem capacidade de intervenção.",
+    "opera inline e pode bloquear tráfego malicioso automaticamente.",
+    "analisa apenas logs de eventos."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 52,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "No sistema DNS, o tipo de registro utilizado especificamente para apontar um nome de domínio para um endereço IPv6 é o:",
+   "enun_raw": "No sistema DNS, o tipo de registro utilizado especificamente para\napontar um nome de domínio para um endereço IPv6 é o:",
+   "alts": [
+    "A",
+    "AAAA",
+    "CNAME",
+    "MX",
+    "PTR"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 53,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Em sistemas de telefonia IP e videoconferência, o protocolo responsável pelo transporte de dados de mídia em tempo real (áudio e vídeo), fornecendo timestamps e números de sequência, é o",
+   "enun_raw": "Em sistemas de telefonia IP e videoconferência, o protocolo\nresponsável pelo transporte de dados de mídia em tempo real\n(áudio e vídeo), fornecendo timestamps e números de sequência,\né o",
+   "alts": [
+    "SIP",
+    "H.323",
+    "RTP",
+    "RTCP",
+    "MGCP"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 54,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Em bancos de dados relacionais, o objeto que agrupa um conjunto de comandos SQL armazenados no servidor, podendo receber parâmetros e ser executado múltiplas vezes, é denominado",
+   "enun_raw": "Em bancos de dados relacionais, o objeto que agrupa um conjunto\nde comandos SQL armazenados no servidor, podendo receber\nparâmetros e ser executado múltiplas vezes, é denominado",
+   "alts": [
+    "View.",
+    "Index.",
+    "Stored Procedure.",
+    "Cursor.",
+    "Schema."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 55,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Entre os meios de transmissão guiados utilizados em infraestruturas de rede, aquele que oferece maior imunidade a interferências eletromagnéticas e capacidade de transmissão a longas distâncias sem amplificação é a",
+   "enun_raw": "Entre os meios de transmissão guiados utilizados em\ninfraestruturas de rede, aquele que oferece maior imunidade a\ninterferências eletromagnéticas e capacidade de transmissão a\nlongas distâncias sem amplificação é a",
+   "alts": [
+    "fibra óptica.",
+    "cabo coaxial.",
+    "par trançado UTP.",
+    "par trançado STP.",
+    "cabo de par trançado Cat6A."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 56,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O protocolo Spanning Tree (STP) é fundamental em topologias de rede com switches redundantes. A função principal do STP em redes comutadas é",
+   "enun_raw": "O protocolo Spanning Tree (STP) é fundamental em topologias de\nrede com switches redundantes.\nA função principal do STP em redes comutadas é",
+   "alts": [
+    "aumentar a largura de banda disponível.",
+    "distribuir carga entre múltiplos caminhos ativos.",
+    "implementar VLANs automaticamente.",
+    "criptografar o tráfego entre switches.",
+    "prevenir loops de camada 2 através do bloqueio de portas redundantes."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 57,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Em sistemas de banco de dados, o mecanismo que executa automaticamente um conjunto de comandos em resposta a eventos específicos (INSERT, UPDATE, DELETE) em uma tabela é denominado",
+   "enun_raw": "Em sistemas de banco de dados, o mecanismo que executa\nautomaticamente um conjunto de comandos em resposta a\neventos específicos (INSERT, UPDATE, DELETE) em uma tabela é\ndenominado",
+   "alts": [
+    "Stored Procedure.",
+    "Index.",
+    "View.",
+    "Constraint.",
+    "Trigger."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 58,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Na suíte de protocolos H.323 para videoconferência, o componente responsável pela negociação de capacidades de mídia e gerenciamento de canais lógicos entre terminais é o",
+   "enun_raw": "Na suíte de protocolos H.323 para videoconferência, o\ncomponente responsável pela negociação de capacidades de\nmídia e gerenciamento de canais lógicos entre terminais é o",
+   "alts": [
+    "H.225",
+    "H.245",
+    "H.261",
+    "H.264",
+    "H.450"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 59,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O protocolo Ethernet utiliza o método CSMA/CD para controle de acesso ao meio em redes half-duplex. A sigla CD (Collision Detection) refere-se ao mecanismo de",
+   "enun_raw": "O protocolo Ethernet utiliza o método CSMA/CD para controle de\nacesso ao meio em redes half-duplex. A sigla CD (Collision\nDetection) refere-se ao mecanismo de",
+   "alts": [
+    "criptografia de dados.",
+    "compressão de frames.",
+    "detecção de colisões durante transmissão.",
+    "duplicação de pacotes.",
+    "controle de erros."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 60,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Em arquiteturas de banco de dados de alta disponibilidade, a característica de um sistema continuar operando normalmente mesmo quando componentes individuais falham, através de redundância e failover automático, é conhecida como:",
+   "enun_raw": "Em arquiteturas de banco de dados de alta disponibilidade, a\ncaracterística de um sistema continuar operando normalmente\nmesmo quando componentes individuais falham, através de\nredundância e failover automático, é conhecida como:",
+   "alts": [
+    "Escalabilidade.",
+    "Disaster Recovery.",
+    "Load Balancing.",
+    "Tolerância a falhas.",
+    "Replicação síncrona."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 61,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Uma empresa de logística recebeu o bloco de endereços 172.30.0.0/18 para estruturar sua rede corporativa. O administrador precisa criar 32 sub-redes de tamanhos iguais para diferentes centros de distribuição. Após realizar o subnetting apropriado, o número de hosts válidos em cada sub-rede será",
+   "enun_raw": "Uma empresa de logística recebeu o bloco de endereços\n172.30.0.0/18 para estruturar sua rede corporativa. O\nadministrador precisa criar 32 sub-redes de tamanhos iguais para\ndiferentes centros de distribuição.\nApós realizar o subnetting apropriado, o número de hosts válidos\nem cada sub-rede será",
+   "alts": [
+    "510.",
+    "1022.",
+    "2046.",
+    "254.",
+    "126."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 62,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Em um ambiente MySQL InnoDB com alta carga transacional OLTP, o DBA está otimizando parâmetros de configuração. Sobre ajustes de performance no MySQL InnoDB, analise as afirmativas: I. O parâmetro innodb_buffer_pool_size deve ser configurado para aproximadamente 70-80% da RAM em servidores dedicados. II. Configurar innodb_flush_log_at_trx_commit=2 oferece bom equilíbrio entre performance e durabilidade, gravando no OS cache a cada commit. III. O tamanho de innodb_log_file_size deve ser suficiente para aproximadamente 1-2 horas de atividade de escrita. Está correto o que se afirma em",
+   "enun_raw": "Em um ambiente MySQL InnoDB com alta carga transacional OLTP,\no DBA está otimizando parâmetros de configuração. Sobre ajustes\nde performance no MySQL InnoDB, analise as afirmativas:\nI. O parâmetro innodb_buffer_pool_size deve ser configurado\npara aproximadamente 70-80% da RAM em servidores\ndedicados.\nII. Configurar innodb_flush_log_at_trx_commit=2 oferece bom\nequilíbrio entre performance e durabilidade, gravando no OS\ncache a cada commit.\nIII. O tamanho de innodb_log_file_size deve ser suficiente para\naproximadamente 1-2 horas de atividade de escrita.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas",
+    "II, apenas",
+    "I e III, apenas",
+    "I, II e III",
+    "II e III, apenas"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 63,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O protocolo RADIUS é amplamente utilizado para autenticação em redes corporativas com IEEE 802.1x. O RADIUS opera utilizando qual combinação de protocolo de transporte e portas padrão",
+   "enun_raw": "O protocolo RADIUS é amplamente utilizado para autenticação em\nredes corporativas com IEEE 802.1x. O RADIUS opera utilizando\nqual combinação de protocolo de transporte e portas padrão",
+   "alts": [
+    "TCP, portas 1812 e 1813.",
+    "UDP, portas 49 e 1812",
+    "TCP, portas 1645 e 1646.",
+    "UDP, portas 1812 e 1813.",
+    "TCP, porta 1814."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 64,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Um hospital está implantando rede wireless para dispositivos médicos em áreas críticas. Sobre os padrões IEEE 802.11ac e 802.11ax, analise: I. O 802.11ax (Wi-Fi 6) utiliza OFDMA para melhor eficiência espectral em ambientes de alta densidade. II. O 802.11ac opera em 2,4 GHz e 5 GHz, enquanto 802.11ax opera em 5 GHz e 6 GHz. III. O 802.11ax implementa Target Wake Time (TWT) para melhor gerenciamento de energia em dispositivos IoT. Está correto o que se afirma em",
+   "enun_raw": "Um hospital está implantando rede wireless para dispositivos\nmédicos em áreas críticas. Sobre os padrões IEEE 802.11ac e\n802.11ax, analise:\nI. O 802.11ax (Wi-Fi 6) utiliza OFDMA para melhor eficiência\nespectral em ambientes de alta densidade.\nII. O 802.11ac opera em 2,4 GHz e 5 GHz, enquanto 802.11ax\nopera em 5 GHz e 6 GHz.\nIII. O 802.11ax implementa Target Wake Time (TWT) para melhor\ngerenciamento de energia em dispositivos IoT.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III.",
+    "II, apenas."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 65,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Sobre o protocolo BGP (Border Gateway Protocol), utilizado para roteamento inter-domínio na Internet, é correto afirmar que o BGP",
+   "enun_raw": "Sobre o protocolo BGP (Border Gateway Protocol), utilizado para\nroteamento inter-domínio na Internet, é correto afirmar que o\nBGP",
+   "alts": [
+    "utiliza UDP porta 179 para estabelecer sessões.",
+    "é classificado como protocolo IGP de estado de enlace.",
+    "estabelece sessões TCP na porta 179 e utiliza algoritmo path vector.",
+    "atualiza tabelas de roteamento automaticamente a cada 30 segundos.",
+    "usa hop count como métrica principal de roteamento."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 66,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Uma rede corporativa implementou SD-WAN para conectar 40 filiais usando múltiplos links (MPLS, Internet e LTE). A principal característica que diferencia SD-WAN de soluções WAN tradicionais é",
+   "enun_raw": "Uma rede corporativa implementou SD-WAN para conectar 40\nfiliais usando múltiplos links (MPLS, Internet e LTE). A principal\ncaracterística que diferencia SD-WAN de soluções WAN\ntradicionais é",
+   "alts": [
+    "dependência exclusiva de links MPLS para garantir QoS.",
+    "limitação a dois links por localidade",
+    "impossibilidade de usar múltiplos transportes simultaneamente.",
+    "ausência de criptografia entre sites remotos.",
+    "roteamento dinâmico baseado em políticas, performance de aplicações e estado dos links"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 67,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "No SQL Server, para resolver problemas de concorrência em ambiente de alta carga transacional, um DBA precisa escolher o nível de isolamento adequado. O nível que permite leitura de dados não confirmados de outras transações, potencialmente causando dirty reads, é:",
+   "enun_raw": "No SQL Server, para resolver problemas de concorrência em\nambiente de alta carga transacional, um DBA precisa escolher o\nnível de isolamento adequado.\nO nível que permite leitura de dados não confirmados de outras\ntransações, potencialmente causando dirty reads, é:",
+   "alts": [
+    "READ UNCOMMITTED.",
+    "READ COMMITTED.",
+    "REPEATABLE READ.",
+    "SERIALIZABLE.",
+    "SNAPSHOT."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 68,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Na autenticação 802.1x implementada em switches gerenciáveis corporativos, os três componentes principais da arquitetura são",
+   "enun_raw": "Na autenticação 802.1x implementada em switches gerenciáveis\ncorporativos, os três componentes principais da arquitetura são",
+   "alts": [
+    "Cliente, Servidor DHCP e Gateway.",
+    "Suplicante, Autenticador e Servidor de Autenticação.",
+    "Host, Switch e Roteador.",
+    "Access Point, Controlador e Firewall.",
+    "Endpoint, Proxy e DNS."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 69,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Um portal de notícias sofreu ataque DDoS utilizando amplificação DNS e NTP. Para mitigar efetivamente ataques de amplificação, a estratégia mais apropriada inclui",
+   "enun_raw": "Um portal de notícias sofreu ataque DDoS utilizando amplificação\nDNS e NTP.\nPara mitigar efetivamente ataques de amplificação, a estratégia\nmais apropriada inclui",
+   "alts": [
+    "desabilitar completamente DNS e NTP na organização.",
+    "utilizar apenas servidores Windows.",
+    "aumentar largura de banda sem outras medidas.",
+    "migrar todos os serviços para IPv6.",
+    "implementar BCP 38, rate limiting em servidores e separar servidores DNS autoritativos dos recursivos."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 70,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Para implementar auditoria detalhada de acesso a dados sensíveis em Oracle Database visando conformidade regulatória, o tipo de auditoria que permite rastrear acessos específicos a linhas baseado em condições detalhadas é",
+   "enun_raw": "Para implementar auditoria detalhada de acesso a dados sensíveis\nem Oracle Database visando conformidade regulatória, o tipo de\nauditoria que permite rastrear acessos específicos a linhas\nbaseado em condições detalhadas é",
+   "alts": [
+    "Standard Database Auditing.",
+    "SYS Auditing.",
+    "Value-Based Auditing.",
+    "Mandatory Auditing.",
+    "Fine-Grained Auditing (FGA)."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 71,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Em redes MPLS, os roteadores internos que comutam pacotes baseados apenas em labels, sem examinar o cabeçalho IP completo, são classificados como",
+   "enun_raw": "Em redes MPLS, os roteadores internos que comutam pacotes\nbaseados apenas em labels, sem examinar o cabeçalho IP\ncompleto, são classificados como",
+   "alts": [
+    "LER (Label Edge Routers).",
+    "PE (Provider Edge Routers).",
+    "LSR (Label Switch Routers).",
+    "CE (Customer Edge Routers).",
+    "ASBR (AS Border Routers)."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 72,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Em sistemas de videoconferência corporativa, o codec H.264 (MPEG-4 AVC) é amplamente adotado porque:",
+   "enun_raw": "Em sistemas de videoconferência corporativa, o codec H.264\n(MPEG-4 AVC) é amplamente adotado porque:",
+   "alts": [
+    "oferece compressão inferior aos codecs anteriores.",
+    "requer menos processamento que H.261.",
+    "proporciona excelente qualidade com eficiência de compressão, tendo amplo suporte.",
+    "opera somente em resoluções de definição padrão.",
+    "não é adequado para transmissões em tempo real."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 73,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Uma instituição financeira possui ambiente SQL Server AlwaysOn com quatro réplicas síncronas. O DBA está configurando estratégia de backup para RPO de 5 minutos e RTO de 10 minutos. Sobre backups em AlwaysOn Availability Groups, analise as seguintes afirmativas: I. Backups completos podem ser executados em réplicas secundárias configuradas para backup, reduzindo carga na primária. II. Backups de log devem ser executados apenas na réplica primária para manter cadeia consistente de LSN. III. O parâmetro BACKUP PRIORITY define preferência de réplicas para backups automáticos. Está correto o que se afirma em",
+   "enun_raw": "Uma instituição financeira possui ambiente SQL Server AlwaysOn\ncom quatro réplicas síncronas. O DBA está configurando estratégia\nde backup para RPO de 5 minutos e RTO de 10 minutos.\nSobre backups em AlwaysOn Availability Groups, analise as\nseguintes afirmativas:\nI. Backups completos podem ser executados em réplicas\nsecundárias configuradas para backup, reduzindo carga na\nprimária.\nII. Backups de log devem ser executados apenas na réplica\nprimária para manter cadeia consistente de LSN.\nIII. O parâmetro BACKUP PRIORITY define preferência de réplicas\npara backups automáticos.\nEstá correto o que se afirma em",
+   "alts": [
+    "I e III, apenas.",
+    "I, apenas.",
+    "II e III, apenas.",
+    "I, II e III.",
+    "III, apenas."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 74,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Um engenheiro está implementando SDN com controlador OpenFlow em datacenter. Sobre o funcionamento de flow tables no OpenFlow, analise as seguintes afirmativas: I. Flow entries contêm match fields, priority, counters, instructions, actions e timeouts. II. Quando pacote não corresponde a entrada (table-miss), a ação pode ser configurada como drop, send to controller ou forward para outra table. III. Flow entries com maior valor de priority são processadas primeiro durante matching. Está correto o que se afirma em",
+   "enun_raw": "Um engenheiro está implementando SDN com controlador\nOpenFlow em datacenter.\nSobre o funcionamento de flow tables no OpenFlow, analise as\nseguintes afirmativas:\nI. Flow entries contêm match fields, priority, counters,\ninstructions, actions e timeouts.\nII. Quando pacote não corresponde a entrada (table-miss), a ação\npode ser configurada como drop, send to controller ou\nforward para outra table.\nIII. Flow entries com maior valor de priority são processadas\nprimeiro durante matching.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, II e III.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I e II, apenas.",
+    "I, apenas."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 75,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Um cluster PostgreSQL de 8TB apresenta degradação de performance com planos de execução subótimos. Para otimizar o planejador de consultas, o conjunto de ações mais apropriado é",
+   "enun_raw": "Um cluster PostgreSQL de 8TB apresenta degradação de\nperformance com planos de execução subótimos. Para otimizar o\nplanejador de consultas, o conjunto de ações mais apropriado é",
+   "alts": [
+    "desabilitar uso de índices globalmente com enable_indexscan=off.",
+    "executar VACUUM FULL diariamente em todas as tabelas durante horário comercial.",
+    "ajustar random_page_cost considerando storage tipo, configurar effective_cache_size, work_mem, aumentar default_statistics_target para colunas críticas e executar ANALYZE regularmente.",
+    "converter tabelas para UNLOGGED desconsiderando durabilidade.",
+    "desabilitar autovacuum e executar VACUUM manualmente mensalmente."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 76,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Um centro de convenções precisa suportar 3.000 usuários simultâneos em área densa usando 802.11ax. Sobre deployment de alta densidade wireless, analise as seguintes afirmativas: I. Desabilitar taxas legacy (1, 2, 5.5, 11 Mbps) aumenta eficiência do airtime. II. Utilizar canais de 160 MHz em 5 GHz maximiza throughput em ambientes densos. III. BSS Coloring reduz interferência co-canal melhorando reuso espacial. Está correto o que se afirma em",
+   "enun_raw": "Um centro de convenções precisa suportar 3.000 usuários\nsimultâneos em área densa usando 802.11ax.\nSobre deployment de alta densidade wireless, analise as seguintes\nafirmativas:\nI. Desabilitar taxas legacy (1, 2, 5.5, 11 Mbps) aumenta eficiência\ndo airtime.\nII. Utilizar canais de 160 MHz em 5 GHz maximiza throughput em\nambientes densos.\nIII. BSS Coloring reduz interferência co-canal melhorando reuso\nespacial.\nEstá correto o que se afirma em",
+   "alts": [
+    "I e III, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I, II e III.",
+    "III, apenas."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 77,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Um WAF (Web Application Firewall) está sendo configurado para proteger aplicações web críticas. Sobre a implementação e limitações de WAF, é correto afirmar que o WAF.",
+   "enun_raw": "Um WAF (Web Application Firewall) está sendo configurado para\nproteger aplicações web críticas. Sobre a implementação e\nlimitações de WAF, é correto afirmar que o WAF.",
+   "alts": [
+    "elimina necessidade de validação de entrada no código.",
+    "opera na camada 7, protegendo contra-ataques de aplicação, mas não substitui práticas de desenvolvimento seguro.",
+    "deve operar em modo de bloqueio imediatamente sem período de aprendizado.",
+    "protege somente contra-ataques DDoS volumétricos de camadas 3 e 4.",
+    "não consegue distinguir tráfego legítimo de malicioso."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 78,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Uma plataforma de e-commerce possui Oracle RAC com cinco nós. Sobre Oracle RAC e mecanismo de Cache Fusion, analise as seguintes afirmativas: I. Cache Fusion permite transferência de blocos de dados diretamente entre instâncias via interconnect, sem gravação em disco. II. Global Cache Service (GCS) coordena acesso aos blocos compartilhados entre instâncias. III. Em falha de nó, Global Enqueue Service (GES) reconfigura locks entre nós sobreviventes. Está correto o que se afirma em",
+   "enun_raw": "Uma plataforma de e-commerce possui Oracle RAC com cinco nós.\nSobre Oracle RAC e mecanismo de Cache Fusion, analise as\nseguintes afirmativas:\nI. Cache Fusion permite transferência de blocos de dados\ndiretamente entre instâncias via interconnect, sem gravação\nem disco.\nII. Global Cache Service (GCS) coordena acesso aos blocos\ncompartilhados entre instâncias.\nIII. Em falha de nó, Global Enqueue Service (GES) reconfigura locks\nentre nós sobreviventes.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, II e III.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I e III, apenas.",
+    "II, apenas."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 79,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Uma organização está planejando IPv6 usando prefixo global 2001:db8:cafe::/48. Considerando melhores práticas de endereçamento IPv6, a estratégia mais adequada para segmentos de rede é",
+   "enun_raw": "Uma organização está planejando IPv6 usando prefixo global\n2001:db8:cafe::/48. Considerando melhores práticas de\nendereçamento IPv6, a estratégia mais adequada para segmentos\nde rede é",
+   "alts": [
+    "alocar /128 para cada host maximizando conservação.",
+    "evitar SLAAC usando apenas DHCPv6 stateful.",
+    "utilizar apenas endereços link-local para comunicação interna.",
+    "alocar /96 economizando espaço e mantendo compatibilidade com IPv4.",
+    "alocar /64 por segmento, permitindo SLAAC e simplificando operações."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 80,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Um ambiente MySQL tem replicação master-multi-slave com 6 réplicas. O slave de relatórios apresenta lag de 5 horas durante processamento batch. Para resolver lag de replicação sustentavelmente, a abordagem mais eficaz é",
+   "enun_raw": "Um ambiente MySQL tem replicação master-multi-slave com 6\nréplicas.\nO slave de relatórios apresenta lag de 5 horas durante\nprocessamento batch. Para resolver lag de replicação\nsustentavelmente, a abordagem mais eficaz é",
+   "alts": [
+    "desabilitar binary logging no master para reduzir overhead.",
+    "implementar parallel replication ajustando slave_parallel_workers, otimizar queries pesadas no slave e considerar semi-sync para escritas críticas.",
+    "remover todos os índices das tabelas replicadas.",
+    "configurar replicação apenas para tabelas pequenas.",
+    "aumentar apenas innodb_buffer_pool_size."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  }
+ ]
+}

@@ -1,0 +1,711 @@
+{
+ "meta": {
+  "orgao": "Câmara de Olímpia",
+  "ano": 2022,
+  "banca": "VUNESP",
+  "cargo": "Analista de Sistemas",
+  "ti": true,
+  "nalts": 5
+ },
+ "textos": {
+  "T1": "Para responder às questões de números 03 e 04, considere\na seguinte passagem do texto:\nDuzentos e cinquenta anos depois da invenção de\nKempelen, a tecnologia de reprodução da voz humana\navançou tanto que, agora, é quase impossível para um\nleigo diferenciar um discurso real, feito por uma pes-\nsoa de carne, osso e cordas vocais, de outro criado em\ncomputador.",
+  "T2": "Leia o texto, para responder às questões de números 12 a 14.\nNas últimas semanas, o cenário no TikTok mudou. Entre\ndancinhas, piadas, dicas de moda e receitas improváveis, es-\ntão tiros, tanques e bombas. Com forte apelo visual, aura de\nconsumo instantâneo e algoritmo de recomendações afiado, o\napp chinês de vídeos curtos virou uma das mais importantes\nfontes de imagens da guerra na Ucrânia. Em uma batalha tra-\nvada também no meio digital, a plataforma passou a moldar\ne a influenciar o conflito de maneira tão veloz quanto zapear\npelo aplicativo.\nEm 24 de fevereiro, quando o país foi invadido, perfis de\ncidadãos nativos transmitiram ao vivo o ataque. Fileiras de tan-\nques, colunas de fumaça e explosões se infiltraram na platafor-\nma – e as visualizações pularam para os milhões com o cres-\ncimento da apreensão global. Inevitavelmente, as imagens se\nespalharam por outras redes sociais, com ângulos exclusivos\nque nenhum veículo de mídia do mundo pode oferecer.\nCom a ascensão do TikTok, os recursos como texto e\nfotos perdem o protagonismo para os vídeos curtos feitos ra-\npidamente com o celular. O poder da imagem durante uma\nguerra sempre foi decisivo para a mobilização popular: de\ncorpos de soldados americanos no Vietnã a até as explosões\ncaptadas pela CNN na Guerra do Golfo.\nNo TikTok, a comoção acontece também porque os víde-\nos revelam a rotina de cidadãos tentando viver em meio ao\nconflito. É uma janela para lembrar que, por trás da decisão\nde líderes políticos, existem pessoas normais – a identificação\nentre quem vê os vídeos e quem produz os vídeos é imediata.\n(Bruna Arimathea, Bruno Romani, Guilherme Guerra, TikTok molda\na narrativa da guerra na Ucrânia. O Estado de S.Paulo, 06-03-22. Adaptado)\nPara responder a esta questão, considere os trechos\ndestacados nas seguintes passagens.\n... o app chinês de vídeos curtos virou uma das mais im-\nportantes fontes de imagens da guerra na Ucrânia.\nas visualizações pularam para os milhões com o cresci-\nmento da apreensão global.\na identificação entre quem vê os vídeos e quem produz\nos vídeos é imediata.\n\n6\nCOLI2101/003-AnalistaSistemas Confidencial até o momento da aplicação."
+ },
+ "questoes": [
+  {
+   "num": 1,
+   "enunciado": "É correto afirmar que o texto apresenta ao leitor",
+   "enun_raw": "É correto afirmar que o texto apresenta ao leitor",
+   "alts": [
+    "opiniões, apoiando sem restrições o uso da tecnologia na recriação da realidade virtual.",
+    "opiniões, empregando argumentos consistentes para desautorizar o uso da tecnologia para fins filantrópicos.",
+    "informações, citando fatos históricos que demonstram o insucesso no emprego da tecnologia em todos os tempos.",
+    "informações e alerta para o uso inadequado de uma tecnologia que tem aplicações para beneficiar pessoas.",
+    "opiniões, sugerindo sanções ao emprego da nova tecnologia para a produção de factoides na esfera política."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 2,
+   "enunciado": "Um recurso utilizado pelo autor como argumento para demonstrar o potencial do mercado de vozes sintéticas é a referência",
+   "enun_raw": "Um recurso utilizado pelo autor como argumento para\ndemonstrar o potencial do mercado de vozes sintéticas\né a referência",
+   "alts": [
+    "ao invento inovador de Kempelen.",
+    "a dados de instituto de pesquisa.",
+    "a plataformas virtuais conhecidas.",
+    "a dados do século XVIII.",
+    "à cura do ator Val Kilmer."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 3,
+   "enunciado": "A relação de sentido expressa pelo trecho em destaque, em relação ao trecho precedente, é de",
+   "enun_raw": "A relação de sentido expressa pelo trecho em destaque,\nem relação ao trecho precedente, é de",
+   "alts": [
+    "condição.",
+    "modo.",
+    "concessão.",
+    "proporção.",
+    "consequência. 4 COLI2101/003-AnalistaSistemas Confidencial até o momento da aplicação. 08. Assinale a alternativa caracterizada pelo emprego de palavras em sentido figurado. (A) É uma área que inclui assistentes virtuais como Siri e Alexa, sistemas de atendimento virtual de bancos ... (B) O cineasta Jordan Peele, do aclamado Corra!, criou um vídeo do ex-presidente Barack Obama usando a tecnologia deepfake ... (C) Desde o fim do século XVIII, o ser humano tenta usar a tecnologia para replicar a voz. (D) No vale-tudo da arena política, as vozes sintéticas podem causar enormes estragos. (E) “Estamos entrando em uma era em que nossos inimigos podem fazer com que qualquer um pareça dizer qualquer coisa”..."
+   ],
+   "texto": "T1",
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 4,
+   "enunciado": "O trecho – Duzentos e cinquenta anos depois da invenção de Kempelen... – está reescrito de acordo com a norma-padrão de concordância em:",
+   "enun_raw": "O trecho – Duzentos e cinquenta anos depois da inven-\nção de Kempelen... – está reescrito de acordo com a\nnorma-padrão de concordância em:",
+   "alts": [
+    "Já faz duzentos e cinquenta anos desde a invenção de Kempelen...",
+    "Passado já duzentos e cinquenta anos da invenção de Kempelen...",
+    "Já fazem duzentos e cinquenta anos desde a invenção de Kempelen...",
+    "Já se passou duzentos e cinquenta anos da invenção de Kempelen...",
+    "Já fazem mais de duzentos e cinquenta anos desde a invenção de Kempelen..."
+   ],
+   "texto": "T1",
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 5,
+   "enunciado": "Assinale a alternativa que substitui, de acordo com a norma-padrão e respectivamente, os trechos destacados no primeiro e no terceiro parágrafo do texto: • \u0007 O exemplo mais antigo de que se tem notícia... • \u0007 “Estamos entrando em uma era em que nossos inimigos podem fazer com que qualquer um pareça dizer qualquer coisa”.",
+   "enun_raw": "Assinale a alternativa que substitui, de acordo com a nor-\nma-padrão e respectivamente, os trechos destacados no\nprimeiro e no terceiro parágrafo do texto:\n•  \u0007\nO exemplo mais antigo de que se tem notícia...\n•  \u0007\n“Estamos entrando em uma era em que nossos inimi-\ngos podem fazer com que qualquer um pareça dizer\nqualquer coisa”.",
+   "alts": [
+    "do qual se conhece ... onde",
+    "que se sabe ... aonde",
+    "de que se sabe ... na qual",
+    "o qual se sabe... a qual",
+    "o qual se conhece ... onde"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 6,
+   "enunciado": "O trecho destacado na passagem “O sistema, embora primitivo, era capaz de emitir alguns fonemas e até palavras simples...” está reescrito com seu sentido preservado em:",
+   "enun_raw": "O trecho destacado na passagem “O sistema, embora\nprimitivo, era capaz de emitir alguns fonemas e até pa-\nlavras simples...” está reescrito com seu sentido preser-\nvado em:",
+   "alts": [
+    "desde que original",
+    "mesmo instintivo",
+    "apesar de rudimentar",
+    "portanto tosco",
+    "porque primário"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 7,
+   "enunciado": "O efeito de sentido do emprego do travessão na passagem “O notável desenvolvimento de vozes sintéticas deu origem, por sinal, a um mercado bilionário – e perigoso.” é",
+   "enun_raw": "O efeito de sentido do emprego do travessão na passa-\ngem “O notável desenvolvimento de vozes sintéticas deu\norigem, por sinal, a um mercado bilionário – e perigoso.” é",
+   "alts": [
+    "contradizer a informação objetiva que o antecede.",
+    "corroborar a informação subjetiva que o antecede.",
+    "minimizar o impacto da informação que ele introduz.",
+    "destacar a importância da afirmação que ele introduz.",
+    "sintetizar a informação objetiva que o antecede. 5 COLI2101/003-AnalistaSistemas"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 8,
+   "erro": "alternativas",
+   "bruto": "Desde o fim do século XVIII, o ser humano tenta usar a tecnologia para replicar a voz. O exemplo mais antigo de que se tem notícia é o dispositivo criado por Wolfgang von Kempelen, oficial da corte austríaca e inventor amador. A máquina falante de Kempelen, como ficou conhecida, usava um fole, tubos, pedaços de madeira e uma caixa de ressonância para replicar a emissão vocal a partir da circulação",
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 9,
+   "enunciado": "No contexto dado, a última fala da tira expressa,",
+   "enun_raw": "No contexto dado, a última fala da tira expressa,",
+   "alts": [
+    "explicitamente, o interesse em responder à pergunta do interlocutor sem deixar dúvidas sobre o presente.",
+    "por meio de uma afirmação categórica, uma resposta objetiva em relação à pergunta incoerente do interlocutor.",
+    "implicitamente, uma visão promissora que consiste em afirmar valores que não se perdem com o passar do tempo.",
+    "tanto implícita quanto explicitamente, um juízo de valor positivo em relação à junção dos tempos presente e futuro.",
+    "por meio do jogo de palavras, uma perspectiva crítica ao associar o futuro a um retrocesso."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 10,
+   "enunciado": "A palavra “presente” está empregada, nas falas do segundo e do terceiro quadrinhos, com sentido, respectivamente, de",
+   "enun_raw": "A palavra “presente” está empregada, nas falas do se-\ngundo e do terceiro quadrinhos, com sentido, respecti-\nvamente, de",
+   "alts": [
+    "lembrança e flagrante.",
+    "momento certo e existente.",
+    "momento atual e manifesto.",
+    "dádiva e frequente.",
+    "período de tempo e referente."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 11,
+   "enunciado": "A relação de sentido de antonímia que há entre os termos “passado” e “futuro” verifica-se também entre",
+   "enun_raw": "A relação de sentido de antonímia que há entre os termos\n“passado” e “futuro” verifica-se também entre",
+   "alts": [
+    "rejeição e reversão.",
+    "frouxidão e coragem.",
+    "presencial e ocorrencial.",
+    "replicar e refutar.",
+    "abastecer e prover."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 12,
+   "enunciado": "Assinale a alternativa que substitui, correta e respectivamente, os trechos destacados, de acordo com a norma- -padrão de regência.",
+   "enun_raw": "Assinale a alternativa que substitui, correta e respectiva-\nmente, os trechos destacados, de acordo com a norma-\n-padrão de regência.",
+   "alts": [
+    "converteu-se em ... elevaram-se aos ... assiste aos",
+    "transformou-se em ... saltaram dos ... assiste os",
+    "converteu-se com ... elevaram-se até ... olha para os",
+    "transformou-se até ... saltaram nos ... aprecia aos",
+    "transformou-se em ... passaram dos ... aprecia nos"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 13,
+   "enunciado": "A alternativa que apresenta, nos colchetes, substituição do trecho destacado empregando os pronomes de acordo com a norma-padrão é:",
+   "enun_raw": "A alternativa que apresenta, nos colchetes, substituição\ndo trecho destacado empregando os pronomes de acordo\ncom a norma-padrão é:",
+   "alts": [
+    "... a plataforma passou a moldar e a influenciar o conflito... [influenciar-lhe]",
+    "...os vídeos revelam a rotina de cidadãos ... [lhe revelam]",
+    "... perfis de cidadãos ucranianos transmitiram ao vivo o ataque... [transmitiram-no ao vivo]",
+    "... os recursos como texto e fotos perdem o protagonismo para os vídeos curtos... [perdem-o]",
+    "... a identificação entre quem vê os vídeos e quem produz os vídeos é imediata. [produz eles]"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 14,
+   "enunciado": "Assinale a alternativa que reescreve o trecho destacado na passagem “as imagens se espalharam por outras redes sociais” de acordo com a norma-padrão do emprego do sinal de crase.",
+   "enun_raw": "Assinale a alternativa que reescreve o trecho destacado\nna passagem “as imagens se espalharam por outras\nredes sociais” de acordo com a norma-padrão do em-\nprego do sinal de crase.",
+   "alts": [
+    "chegaram àquelas outras redes sociais",
+    "chegaram à outras redes sociais",
+    "chegaram à atingir outras redes sociais",
+    "chegaram à todas as outras redes sociais",
+    "chegaram à muitas redes sociais"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 15,
+   "enunciado": "Assinale a alternativa que preenche, na sequência, as lacunas do texto a seguir, de acordo com a norma-padrão de concordância e colocação pronominal. as condições que envolvem o conflito, não descartar questões de soberania, as quais na discussão de soluções o mais conciliadoras.",
+   "enun_raw": "Assinale a alternativa que preenche, na sequência, as la-\ncunas do texto a seguir, de acordo com a norma-padrão\nde concordância e colocação pronominal.\n       as condições que envolvem o conflito, não\n       descartar questões de soberania, as quais\n       na discussão de soluções o mais\n       conciliadoras.",
+   "alts": [
+    "Dado ... se poderia ... apresentam-se ... possíveis",
+    "Dadas ... poderia-se ... se apresentam ... possível",
+    "Dadas ... poderiam-se ... apresenta-se ... possíveis",
+    "Dado ...se poderiam ... se apresenta ... possível",
+    "Dadas ... se poderiam ... se apresentam ... possível"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 16,
+   "enunciado": "A sequência: 1, 4, 16, 8, 11, 44, 22, 25, 100, 50, 53, ... foi criada com um padrão e é ilimitada. Nessa sequência o vigésimo quinto termo é o número 1786. A diferença entre o vigésimo sexto termo e o vigésimo segundo termo dessa sequência é igual a",
+   "enun_raw": "A sequência: 1, 4, 16, 8, 11, 44, 22, 25, 100, 50, 53, ... foi\ncriada com um padrão e é ilimitada. Nessa sequência o\nvigésimo quinto termo é o número 1786. A diferença en-\ntre o vigésimo sexto termo e o vigésimo segundo termo\ndessa sequência é igual a",
+   "alts": [
+    "789",
+    "819",
+    "837",
+    "899",
+    "913"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 17,
+   "enunciado": "“Se eu como abacaxi, então não como melão, ou se eu como cocada, então como abóbora”. A negação lógica dessa afirmação é",
+   "enun_raw": "“Se eu como abacaxi, então não como melão, ou se eu\ncomo cocada, então como abóbora”. A negação lógica\ndessa afirmação é",
+   "alts": [
+    "Se eu não como abacaxi, então como melão, ou se eu não como cocada, então não como abóbora.",
+    "Eu como abacaxi e como melão, e eu como cocada e não como abóbora.",
+    "Se eu não como melão, então como abacaxi, ou se eu como abóbora, então como cocada.",
+    "Eu não como abacaxi ou como melão, ou eu não como cocada ou não como abóbora.",
+    "Eu como abacaxi e não como melão, e eu não como cocada e não como abóbora."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 18,
+   "enunciado": "Em um diagrama de 4 conjuntos, há ao todo 11 re­ giões disjuntas, sendo que 2 delas não possuem elemento algum. São 4 regiões que apresentam elementos de um único conjunto e, em cada uma dessas 4 regiões, há 5 elementos. São 3 regiões com elementos que pertencem a dois, e apenas dois, conjuntos e em cada uma dessas 3 re­ giões há 7 elementos. Há 2 regiões que apresentam elementos de 3, e apenas 3, conjuntos e em cada uma dessas 2 regiões há 9 elementos. Com essa distribuição de elementos, a diferença entre o maior número possível de elementos em um único conjunto e o menor número possível de elementos em outro único conjunto é",
+   "enun_raw": "Em um diagrama de 4 conjuntos, há ao todo 11 re­\ngiões\ndisjuntas, sendo que 2 delas não possuem elemento al-\ngum.\nSão 4 regiões que apresentam elementos de um único\nconjunto e, em cada uma dessas 4 regiões, há 5 ele-\nmentos. São 3 regiões com elementos que pertencem a\ndois, e apenas dois, conjuntos e em cada uma dessas\n3 re­\ngiões há 7 elementos. Há 2 regiões que apresentam\nelementos de 3, e apenas 3, conjuntos e em cada uma\ndessas 2 regiões há 9 elementos. Com essa distribuição\nde elementos, a diferença entre o maior número possível\nde elementos em um único conjunto e o menor número\npossível de elementos em outro único conjunto é",
+   "alts": [
+    "21.",
+    "22.",
+    "23.",
+    "24.",
+    "25. 7 COLI2101/003-AnalistaSistemas"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 19,
+   "enunciado": "Em relação às plataformas Alfa, Beta, Gama, Delta e Ômega, sabe-se que: I. Alfa é cara ou Beta é eficiente. Esta afirmação é VERDADEIRA. II. Gama não resolve ou Delta é acessível. Esta afirmação é VERDADEIRA. III. Ômega está indisponível ou Beta é eficiente. Esta afirmação é FALSA. IV. Delta é acessível e Alfa é cara. Esta afirmação é FALSA. A partir das afirmações sobre as plataformas e seus respectivos valores lógicos, é verdadeiro que",
+   "enun_raw": "Em relação às plataformas Alfa, Beta, Gama, Delta e\nÔmega, sabe-se que:\nI. Alfa é cara ou Beta é eficiente. Esta afirmação é\nVERDADEIRA.\nII. Gama não resolve ou Delta é acessível. Esta afirma-\nção é VERDADEIRA.\nIII. Ômega está indisponível ou Beta é eficiente. Esta\nafirmação é FALSA.\nIV. Delta é acessível e Alfa é cara. Esta afirmação é\nFALSA.\nA partir das afirmações sobre as plataformas e seus res-\npectivos valores lógicos, é verdadeiro que",
+   "alts": [
+    "se Gama não resolve, então Ômega está indis­ ponível.",
+    "Alfa é cara e Delta é acessível.",
+    "Beta é eficiente e Gama não resolve.",
+    "se Ômega está indisponível, então Beta é eficiente.",
+    "Delta é acessível ou Alfa não é cara."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 20,
+   "enunciado": "Considere a afirmação: “Se Paula é capacitada e não é relapsa, então Paula será contratada”. Uma afirmação equivalente a esta é",
+   "enun_raw": "Considere a afirmação: “Se Paula é capacitada e não é\nrelapsa, então Paula será contratada”. Uma afirmação\nequivalente a esta é",
+   "alts": [
+    "Se Paula não for contratada, então Paula não é capacitada ou é relapsa.",
+    "Paula é capacitada e não é relapsa e Paula não será contratada.",
+    "Se Paula for contratada, então Paula é capacitada e não é relapsa.",
+    "Paula será contratada e Paula é capacitada e não é relapsa.",
+    "Se Paula não é capacitada ou é relapsa, então Paula não será contratada."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 21,
+   "enunciado": "Considerando as disposições da Lei Orgânica do Município da Estância Turística de Olímpia sobre processo legislativo, assinale a alternativa correta.",
+   "enun_raw": "Considerando as disposições da Lei Orgânica do Muni-\ncípio da Estância Turística de Olímpia sobre processo\nlegislativo, assinale a alternativa correta.",
+   "alts": [
+    "O Prefeito poderá solicitar urgência para a tramitação de projetos de sua iniciativa, os quais deverão ser votados no prazo de sessenta dias.",
+    "Dependerá do voto favorável da maioria absoluta da Câmara a criação de plano de carreira e de concessão de título de cidadão honorário ou benemérito.",
+    "O projeto de resolução é aquele que regula matéria de competência municipal, de acordo com as definições da Constituição Federal, de iniciativa da Câmara Municipal.",
+    "A Lei Orgânica do Município poderá ser emendada mediante iniciativa popular assinada por, no mínimo, cinco por cento dos eleitores residentes no M­unicípio.",
+    "Compete privativamente à Câmara Municipal a iniciativa de projeto de lei sobre diretrizes orçamentárias."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 22,
+   "enunciado": "Determinada autoridade teve ciência de irregularidades praticadas por um servidor público. Considerando as disposições da Lei Complementar nº 1/1993, do Município da Estância Turística de Olímpia, assinale a alternativa que melhor se aplica ao caso hipotético.",
+   "enun_raw": "Determinada autoridade teve ciência de irregularidades\npraticadas por um servidor público. Considerando as dis-\nposições da Lei Complementar nº 1/1993, do Município\nda Estância Turística de Olímpia, assinale a alternativa\nque melhor se aplica ao caso hipotético.",
+   "alts": [
+    "A autoridade é obrigada a promover a apuração dos fatos e a responsabilidade do servidor, mediante sindicância ou processo administrativo disciplinar, sendo assegurados ao servidor o contraditório e a ampla defesa.",
+    "A autoridade poderá, cautelarmente, determinar a suspensão preventiva do servidor.",
+    "A instauração de processo administrativo é obrigatória, qualquer que seja a penalidade atribuída à falta cometida.",
+    "Sindicância e processo administrativo e disciplinar são sinônimos, de acordo com a referida legislação.",
+    "A sindicância, por conta de sua natureza inquisitória, comporta o inafastável direito constitucional ao contraditório. 8 COLI2101/003-AnalistaSistemas Confidencial até o momento da aplicação."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 23,
+   "enunciado": "A respeito do regime dos servidores públicos do Município da Estância Turística de Olímpia, disposto na Lei Complementar no 1/1993, assinale a alternativa correta.",
+   "enun_raw": "A respeito do regime dos servidores públicos do Muni-\ncípio da Estância Turística de Olímpia, disposto na Lei\nComplementar no 1/1993, assinale a alternativa correta.",
+   "alts": [
+    "O estágio probatório é o período de dois anos de exercício do servidor a partir de sua posse em caráter efetivo.",
+    "Reversão é o retorno do servidor após ser constatado que não mais subsistem os motivos que lhe afastaram do serviço público, em razão de sindicância.",
+    "O servidor terá direito ao acúmulo de férias.",
+    "A readaptação é a passagem do servidor de um para outro cargo, de mesma denominação, atribuições e vencimentos, pertencente a órgão de lotação distinta.",
+    "Reintegração é o reingresso no serviço público municipal de servidor demitido, com ressarcimento dos pre­ juízos, em virtude de decisão judicial."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 24,
+   "enunciado": "Determinado servidor da Câmara Municipal da Estância Turística de Olímpia, que já possuía título de mestre, concluiu recentemente curso de doutorado em área do c­ onhecimento ligada à de seu cargo público. Considerando as disposições da Lei Complementar no 3/2021, é correto afirmar que o referido servidor possui direito ao adicional de escolaridade",
+   "enun_raw": "Determinado servidor da Câmara Municipal da Estân-\ncia Turística de Olímpia, que já possuía título de mestre,\nconcluiu recentemente curso de doutorado em área do\nc­\nonhecimento ligada à de seu cargo público. Conside-\nrando as disposições da Lei Complementar no 3/2021, é\ncorreto afirmar que o referido servidor possui direito ao\nadicional de escolaridade",
+   "alts": [
+    "no percentual de 25% sobre o salário base, cumulando-se com o adicional já percebido quando concluiu o mestrado.",
+    "no percentual de 20% sobre o salário base, cumulando-se com o adicional já percebido quando concluiu o mestrado.",
+    "no percentual de 25% sobre o salário base, que não é concedido de forma acumulativa.",
+    "no percentual de 27,5% sobre o salário base, que não é concedido de forma acumulativa.",
+    "no percentual de 30% sobre o salário base, desde que exista compatibilidade entre a titulação apresentada e as atribuições de seu cargo público e que a titulação seja oriunda de universidade pública."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 25,
+   "enunciado": "A respeito do sistema de avaliação de desempenho do servidor, previsto pela Lei Complementar no 3/2021, é correto afirmar que",
+   "enun_raw": "A respeito do sistema de avaliação de desempenho do\nservidor, previsto pela Lei Complementar no 3/2021, é\ncorreto afirmar que",
+   "alts": [
+    "é utilizado para fins de avaliação do servidor, sem repercussão sobre a evolução funcional.",
+    "a avaliação é realizada pelo superior hierárquico, com anuência do presidente da Câmara Municipal.",
+    "serão avaliados aqueles que tenham, no mínimo, seis meses de serviços consecutivos na Câmara Municipal, no decorrer do período avaliado.",
+    "é utilizado para fins de avaliação durante o estágio probatório.",
+    "é utilizado para fins de avaliação do servidor, cuja estabilidade pode ser afastada em razão de seu desempenho."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 26,
+   "enunciado": "Considerando o contexto de Sistemas Operacionais de computadores, o conceito de thread",
+   "enun_raw": "Considerando o contexto de Sistemas Operacionais de\ncomputadores, o conceito de thread",
+   "alts": [
+    "apresenta como uma vantagem a melhoria da velocidade dos processos, embora os threads são mais difíceis de serem criados e destruídos do que os processos.",
+    "considera que um processo pode conter apenas um thread que compartilha os recursos desse processo.",
+    "é aderente às aplicações da atualidade, que executam muitas atividades ao mesmo tempo, e que podem ser executadas sequencialmente quando se utilizam threads, eliminando o paralelismo e o custo de processamento associado.",
+    "favorece a melhoria do desempenho, pois, quando uma aplicação processa muitas informações de entrada/saída, o uso de threads acelera a execução dessa aplicação.",
+    "foi introduzido para reduzir o tempo gasto na criação, eliminação e troca de contexto de processos nas aplicações sequenciais, apesar de utilizar mais recursos do sistema do que quando não se utilizam threads."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 27,
+   "enunciado": "No gerenciamento de memória de sistemas operacionais, tem-se o conceito de memória virtual, que considera que cada programa tem o seu próprio espaço de endereçamento, o qual é dividido em blocos chamados de páginas,",
+   "enun_raw": "No gerenciamento de memória de sistemas operacio-\nnais, tem-se o conceito de memória virtual, que consi-\ndera que cada programa tem o seu próprio espaço de\nendereçamento, o qual é dividido em blocos chamados\nde páginas,",
+   "alts": [
+    "e quando um programa referencia uma parte do espaço de endereçamento que está na memória física, ocorrerá um erro e a execução do programa será abortada.",
+    "mas a memória virtual funcionará bem apenas em sistemas que não utilizam multiprogramação.",
+    "o que impossibilita que uma aplicação possa utilizar mais memória do que a que existe fisicamente.",
+    "que apresenta como efeito colateral possibilitar que um processo utilize um endereço de memória que não lhe pertença.",
+    "que são mapeadas na memória física, mas nem todas precisam estar na memória física ao mesmo tempo para se executar o programa. 9 COLI2101/003-AnalistaSistemas"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 28,
+   "enunciado": "No sistema operacional Linux, os comandos que têm a finalidade de (i) alterar a senha de um usuário, (ii) alterar o usuário dono de um arquivo e (iii) copiar arquivos, respectivamente, são:",
+   "enun_raw": "No sistema operacional Linux, os comandos que têm a\nfinalidade de (i) alterar a senha de um usuário, (ii) alterar\no usuário dono de um arquivo e (iii) copiar arquivos,\nrespectivamente, são:",
+   "alts": [
+    "pwd, chown e cp.",
+    "pwd, chown e copy.",
+    "pwd, chattr e cp.",
+    "passwd, chmod e copy.",
+    "passwd, chown e cp."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 29,
+   "enunciado": "Em um computador com o sistema operacional Linux, foi encontrado um arquivo chamado arq em um certo diretório. Nesse diretório, executou-se, com sucesso, o seguinte comando: ln arq arq2 É correto afirmar que arq2 é",
+   "enun_raw": "Em um computador com o sistema operacional Linux,\nfoi encontrado um arquivo chamado arq em um certo\ndiretório. Nesse diretório, executou-se, com sucesso, o\nseguinte comando:\nln arq arq2\nÉ correto afirmar que arq2 é",
+   "alts": [
+    "um hard link para arq.",
+    "um soft link para arq.",
+    "uma cópia de arq.",
+    "o subdiretório para onde arq foi movido.",
+    "o grupo que passou a ser dono de arq."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 30,
+   "enunciado": "A respeito dos termos “virtualização” e “nuvem”, assinale a alternativa correta.",
+   "enun_raw": "A respeito dos termos “virtualização” e “nuvem”, assinale\na alternativa correta.",
+   "alts": [
+    "A infraestrutura da nuvem é composta por vários elementos e utiliza tecnologias de virtualização para seu funcionamento.",
+    "Tratam-se de nomes diferentes para o mesmo conceito.",
+    "Nuvem é a denominação do software utilizado para executar máquinas virtuais em um hardware físico.",
+    "Nuvem é uma infraestrutura de uso público disponível na Internet, enquanto a virtualização ocorre dentro de redes locais.",
+    "Nuvem é o ambiente que possibilita a virtualização, não sendo possível executar máquinas virtuais fora dela."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 31,
+   "enunciado": "No VMware vSphere 6, o tamanho padrão da partição de rascunho (scratch) no ESXi 6.x é igual a:",
+   "enun_raw": "No VMware vSphere 6, o tamanho padrão da partição de\nrascunho (scratch) no ESXi 6.x é igual a:",
+   "alts": [
+    "544MB",
+    "600MB",
+    "4GB",
+    "8GB",
+    "16GB"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 32,
+   "enunciado": "Uma empresa efetua backup de um conjunto de arquivos diariamente, mas a cada dia da semana realiza um tipo diferente de backup. Cada backup recebe um nome (B1, B2, etc.), indicados a seguir juntamente com o tipo correspondente a cada dia da semana: Segunda-feira: backup completo (B1). Terça-feira: backup incremental (B2). Quarta-feira: backup incremental (B3). Quinta-feira: backup diferencial (B4). Sexta-feira: backup incremental (B5). Sábado: backup incremental (B6). Um incidente ocorreu entre sexta e sábado, após a realização do backup rotineiro de sexta-feira. Para recuperar a versão mais recente de seus arquivos, a empresa precisa dispor, no mínimo, do(s) seguinte(s) backup(s):",
+   "enun_raw": "Uma empresa efetua backup de um conjunto de arquivos\ndiariamente, mas a cada dia da semana realiza um tipo\ndiferente de backup. Cada backup recebe um nome\n(B1, B2, etc.), indicados a seguir juntamente com o tipo\ncorrespondente a cada dia da semana:\nSegunda-feira: backup completo (B1).\nTerça-feira: backup incremental (B2).\nQuarta-feira: backup incremental (B3).\nQuinta-feira: backup diferencial (B4).\nSexta-feira: backup incremental (B5).\nSábado: backup incremental (B6).\nUm incidente ocorreu entre sexta e sábado, após a reali-\nzação do backup rotineiro de sexta-feira. Para recuperar\na versão mais recente de seus arquivos, a empresa\nprecisa dispor, no mínimo, do(s) seguinte(s) backup(s):",
+   "alts": [
+    "B1.",
+    "B1 e B5.",
+    "B1, B4 e B5.",
+    "B1, B2, B3 e B5.",
+    "B1, B2, B3, B4 e B5."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 33,
+   "enunciado": "Em um sistema de armazenamento de dados baseado em RAID nível 0, no caso da ocorrência de falha geral e irrecuperável em um dos discos, é correto afirmar que (considere que há dados úteis armazenados nesse disco, ou seja, o disco não está vazio)",
+   "enun_raw": "Em um sistema de armazenamento de dados baseado\nem RAID nível 0, no caso da ocorrência de falha geral\ne irrecuperável em um dos discos, é correto afirmar que\n(considere que há dados úteis armazenados nesse disco,\nou seja, o disco não está vazio)",
+   "alts": [
+    "não há perda de dados, pois existe redundância de todos os blocos do disco que falhou em outro disco.",
+    "há perda de dados, pois o nível RAID 0 não provê redundância.",
+    "não se pode afirmar se há perda de dados ou não, pois depende do disco no qual a falha ocorreu.",
+    "não há perda efetiva de dados, pois os dados perdidos com a falha podem ser recuperados com ajuda do disco dedicado ao armazenamento de paridades.",
+    "não há perda efetiva de dados, pois os dados perdidos com a falha podem ser recuperados com ajuda das paridades armazenadas de forma distribuída nos discos restantes."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 34,
+   "enunciado": "Dispositivos de armazenamento de dados do tipo NAS (Network Attached Storage)",
+   "enun_raw": "Dispositivos de armazenamento de dados do tipo NAS\n(Network Attached Storage)",
+   "alts": [
+    "requerem uma infraestrutura SAN (Storage Area Network) com tecnologia Fibre Channel.",
+    "oferecem flexibilidade no armazenamento em rede, mas não podem ser configurados com arranjos do tipo RAID.",
+    "podem ter, no máximo, 2 portas para conexão a redes locais (LANs).",
+    "podem suportar os protocolos CIFS e NFS.",
+    "conectam-se por USB a um servidor, sendo este o meio de disponibilizar armazenamento de arquivos para a rede. 10 COLI2101/003-AnalistaSistemas Confidencial até o momento da aplicação."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 35,
+   "enunciado": "O suporte ao protocolo IPSec é de uso",
+   "enun_raw": "O suporte ao protocolo IPSec é de uso",
+   "alts": [
+    "opcional no IPv4, mas obrigatório no IPv6.",
+    "opcional no IPv4 e no IPv6, para qualquer dispositivo.",
+    "opcional no IPv4 e no IPv6 apenas para dispositivos móveis, como smartphones.",
+    "obrigatório no IPv4 e no IPv6.",
+    "obrigatório no IPv4, mas opcional no IPv6."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 36,
+   "enunciado": "Em relação aos principais cabos utilizados atualmente em cabeamento estruturado, tem-se o de categoria",
+   "enun_raw": "Em relação aos principais cabos utilizados atualmente\nem cabeamento estruturado, tem-se o de categoria",
+   "alts": [
+    "CAT5E, que possui 4 pares de fios trançados com blindagem.",
+    "CAT6, que possui uma grossura maior quando comparado ao cabo CAT5E, pois ele incorpora uma estrutura de plástico em forma de “X” para separar os pares de fios.",
+    "CAT6, cujos pares de fios são enrolados com menos voltas por centímetro do que os cabos da CAT5E.",
+    "CAT6A, que é uma atualização da CAT6, permitindo atingir taxas de transmissão de até 1 Gbps a 250 MHz.",
+    "CAT6A, que é sensivelmente mais fino que o CAT6, o que aumenta a sua flexibilidade e torna mais fácil a sua instalação."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 37,
+   "enunciado": "Avaliando-se os padrões 802.11b, 802.11g e 802.11n, tem-se que o padrão",
+   "enun_raw": "Avaliando-se os padrões 802.11b, 802.11g e 802.11n,\ntem-se que o padrão",
+   "alts": [
+    "802.11g opera na faixa de frequência de 2,4 GHz, enquanto que o 802.11n opera nas faixas de 2,4 GHz e/ou 5 GHz.",
+    "802.11b utiliza o método de transmissão MIMO-OFDM.",
+    "802.11b alcança uma taxa de transmissão de até 54 Mbps.",
+    "802.11g alcança uma taxa de transmissão de até 450 Mbps.",
+    "802.11n alcança uma taxa de transmissão de até 10 Gbps."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 38,
+   "enunciado": "No protocolo SNMP, as requisições do tipo GetNextRequest e GetBulkRequest são enviadas nas seguintes direções, respectivamente:",
+   "enun_raw": "No protocolo SNMP, as requisições do tipo GetNextRequest\ne GetBulkRequest são enviadas nas seguintes direções,\nrespectivamente:",
+   "alts": [
+    "gerente para agente; agente para gerente.",
+    "gerente para agente; gerente para agente.",
+    "gerente para gerente; agente para agente.",
+    "agente para agente; gerente para gerente.",
+    "agente para gerente; gerente para agente."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 39,
+   "enunciado": "Uma certa transmissão de dados via Internet foi monitorada em nível da camada de rede e observou-se que foram transmitidos 320.000.000 bytes em 4 minutos, mas 25% desses dados não são considerados úteis do ponto de vista da camada de aplicação, correspondendo a dados de cabeçalhos de protocolos, retransmissões, etc. O goodput medido nesses 4 minutos é de:",
+   "enun_raw": "Uma certa transmissão de dados via Internet foi moni-\ntorada em nível da camada de rede e observou-se que\nforam transmitidos 320.000.000 bytes em 4 minutos, mas\n25% desses dados não são considerados úteis do ponto\nde vista da camada de aplicação, correspondendo a\ndados de cabeçalhos de protocolos, retransmissões, etc.\nO goodput medido nesses 4 minutos é de:",
+   "alts": [
+    "1.000.000 bps.",
+    "1.333.333 bps.",
+    "6.000.000 bps.",
+    "8.000.000 bps.",
+    "60.000.000 bps."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 40,
+   "enunciado": "Em aplicações de streaming de áudio na Internet que utilizam o protocolo UDP na camada de transporte, uma alta taxa de perda de pacotes na rede pode causar o seguinte efeito:",
+   "enun_raw": "Em aplicações de streaming de áudio na Internet que\nutilizam o protocolo UDP na camada de transporte, uma\nalta taxa de perda de pacotes na rede pode causar o\nseguinte efeito:",
+   "alts": [
+    "atraso na reprodução do áudio no receptor, sem perda de conteúdo.",
+    "quedas ou interrupções momentâneas no áudio reproduzido no receptor.",
+    "redução do volume do áudio reproduzido no receptor.",
+    "fechamento abrupto do aplicativo que efetua a reprodução do áudio no receptor, já que este perde o sincronismo.",
+    "reprodução de trechos de áudios referentes a outras transmissões no receptor, não destinadas a ele, mas captadas por engano pelo aplicativo de reprodução."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 41,
+   "enunciado": "A respeito da autenticação de usuários por dois fatores em aplicações ou websites, é correto afirmar que",
+   "enun_raw": "A respeito da autenticação de usuários por dois fatores\nem aplicações ou websites, é correto afirmar que",
+   "alts": [
+    "necessita de um token físico (que pode ser um smartphone) de posse do usuário para a geração de uma senha ou código de uso único.",
+    "consiste na utilização de senhas fortes, contendo letras maiúsculas, minúsculas, números e símbolos.",
+    "pode ser utilizada com a verificação de características biométricas do usuário, sendo a voz uma possibilidade.",
+    "não pode ser usada em um sistema corporativo que funciona apenas na rede local da empresa, aplicando-se a sistemas acessíveis via Internet.",
+    "enquanto a autenticação de único fator pode ser burlada, a autenticação de dois fatores garante que é o usuário legítimo que está se autenticando. 11 COLI2101/003-AnalistaSistemas"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 42,
+   "enunciado": "Dentre as funções de hash a seguir, assinale aquela que pertence à família de funções conhecida como SHA-2.",
+   "enun_raw": "Dentre as funções de hash a seguir, assinale aquela que\npertence à família de funções conhecida como SHA-2.",
+   "alts": [
+    "MD5.",
+    "SHA-0.",
+    "SHA-1.",
+    "SHA-384.",
+    "RIPEMD-160."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 43,
+   "enunciado": "Analise as seguintes situações relacionadas à segurança de rede de computadores que ocorrem com frequência: a: \u0007 O usuário recebeu respostas de e-mails que ele nunca enviou. b: \u0007 O usuário recebeu e-mails aparentemente enviados por ele mesmo, sem que ele tenha feito isto. c: \u0007 O usuário recebeu um e-mail do administrador do serviço de e-mail que ele utiliza, solicitando informações pessoais e ameaçando bloquear a sua conta caso ele não as envie. d: \u0007 O usuário recebeu um e-mail supostamente de alguém conhecido, solicitando que ele clique em um link ou execute um arquivo anexo. Em relação a essas situações, é correto afirmar que",
+   "enun_raw": "Analise as seguintes situações relacionadas à segurança\nde rede de computadores que ocorrem com frequência:\na: \u0007\nO usuário recebeu respostas de e-mails que ele nunca\nenviou.\nb: \u0007\nO usuário recebeu e-mails aparentemente enviados\npor ele mesmo, sem que ele tenha feito isto.\nc: \u0007\nO usuário recebeu um e-mail do administrador do ser-\nviço de e-mail que ele utiliza, solicitando informações\npessoais e ameaçando bloquear a sua conta caso ele\nnão as envie.\nd: \u0007\nO usuário recebeu um e-mail supostamente de alguém\nconhecido, solicitando que ele clique em um link ou\nexecute um arquivo anexo.\nEm relação a essas situações, é correto afirmar que",
+   "alts": [
+    "as situações a e b são compatíveis com a técnica conhecida como vírus de macro, enquanto que as situações c e d são compatíveis com a técnica conhecida como spoofing.",
+    "as situações a, b e c são compatíveis com a técnica conhecida como worm, enquanto que a situação d é compatível com a técnica conhecida como cavalo de troia.",
+    "as situações a, c e d são compatíveis com a técnica conhecida como spoofing, enquanto que a situação b é compatível com a técnica conhecida como worm.",
+    "todas as situações são compatíveis com a técnica conhecida como spoofing.",
+    "todas as situações são compatíveis com a técnica conhecida como worm."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 44,
+   "enunciado": "Um tipo de código malicioso, que consiste em um conjunto de programas e técnicas que permite esconder e assegurar a presença de um invasor ou de outro código malicioso em um computador comprometido, é denominado",
+   "enun_raw": "Um tipo de código malicioso, que consiste em um conjunto\nde programas e técnicas que permite esconder e assegu-\nrar a presença de um invasor ou de outro código malicioso\nem um computador comprometido, é denominado",
+   "alts": [
+    "Backdoor.",
+    "Keylogger.",
+    "Rootkit.",
+    "Spyware.",
+    "Worm."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 45,
+   "enunciado": "A segurança da informação compreende diversos aspectos ou objetivos, todos relevantes para a manutenção desse tipo de segurança. Portanto, considerando tais aspectos ligados à segurança da informação, é correto afirmar que o aspecto",
+   "enun_raw": "A segurança da informação compreende diversos aspec-\ntos ou objetivos, todos relevantes para a manutenção\ndesse tipo de segurança. Portanto, considerando tais\naspectos ligados à segurança da informação, é correto\nafirmar que o aspecto",
+   "alts": [
+    "confidencialidade visa a utilização de mecanismos que não tornem as informações indisponíveis.",
+    "integridade visa estabelecer mecanismos que protejam os dados contra acessos indevidos por parte de pessoas ou sistemas.",
+    "disponibilidade visa a utilização de mecanismos que protejam os dados de modificações indevidas.",
+    "disponibilidade visa a criação de mecanismos de registro de histórico de acessos.",
+    "confidencialidade visa proteger as informações contra tentativas de acessos feitas por pessoas ou sistemas não autorizadas."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 46,
+   "enunciado": "O acompanhamento de projetos em uma organização pode ser feito por meio da gerência de portfólios, que possui como característica",
+   "enun_raw": "O acompanhamento de projetos em uma organização\npode ser feito por meio da gerência de portfólios, que\npossui como característica",
+   "alts": [
+    "selecionar o melhor ajuste entre programas e projetos de forma a cumprir os objetivos estratégicos da organização.",
+    "não divulgar a priorização ou alocação de recursos físicos ou conceituais entre os projetos.",
+    "não cuidar da alocação das equipes e dos recursos físicos entre programas e projetos.",
+    "realizar um gerenciamento distribuído dos portfólios, não considerando sua integração na organização.",
+    "alocar cada recurso físico ou conceitual da empresa com exclusividade a apenas um dos projetos ou programas, considerando a sua vigência integral."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 47,
+   "enunciado": "O processo Gerenciamento de Mudança da publicação Transição de Serviço do ITIL v.3 define três tipos ou categorias de mudanças, a saber, mudança",
+   "enun_raw": "O processo Gerenciamento de Mudança da publicação\nTransição de Serviço do ITIL v.3 define três tipos ou cate-\ngorias de mudanças, a saber, mudança",
+   "alts": [
+    "parcial, semiparcial e completa.",
+    "inicial, intermediária e final.",
+    "preliminar, intermediária e permanente.",
+    "incremental, aditiva e completa.",
+    "padrão, normal e emergencial."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 48,
+   "enunciado": "Considerando a área de conhecimento Gerenciamento do Escopo do Projeto do PMBOK 5a edição, é correto afirmar que",
+   "enun_raw": "Considerando a área de conhecimento Gerenciamento\ndo Escopo do Projeto do PMBOK 5a edição, é correto\nafirmar que",
+   "alts": [
+    "uma das entradas do processo Validar o Escopo é constituída pelos Fatores Ambientais da Empresa.",
+    "uma das saídas do processo Planejar o Gerenciamento do Escopo é o Plano de Gerenciamento dos Requisitos.",
+    "uma das ferramentas do processo Controlar o Escopo são as chamadas Oficinas Facilitadas.",
+    "uma das saídas do processo Coletar os Requisitos é a Linha de Base do Escopo.",
+    "uma das ferramentas do processo Criar a Estrutura Analítica de Projeto é a Inspeção."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 49,
+   "enunciado": "Considere a seguinte representação de um modelo hierárquico de dados: Pessoa Uniforme Veste I II Nome Tipo De acordo com essa figura, os itens indicados como I e II representam, respectivamente, registro",
+   "enun_raw": "Considere a seguinte representação de um modelo hierár-\nquico de dados:\nPessoa\nUniforme\nVeste\nI\nII\nNome\nTipo\nDe acordo com essa figura, os itens indicados como I e II\nrepresentam, respectivamente, registro",
+   "alts": [
+    "principal e registro secundário.",
+    "inicial e registro final.",
+    "proprietário e registro membro.",
+    "principal e registro auxiliar.",
+    "total e registro parcial."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 50,
+   "enunciado": "Considerando os sistemas gerenciadores de bancos de dados, a maioria deles contém um módulo denominado otimizador, cuja função principal é",
+   "enun_raw": "Considerando os sistemas gerenciadores de bancos de\ndados, a maioria deles contém um módulo denominado\notimizador, cuja função principal é",
+   "alts": [
+    "implementar mecanismos de segurança dos dados contidos no banco de dados.",
+    "realizar a conexão mais eficiente com a rede de comunicação de dados.",
+    "duplicar o conteúdo dos dados a serem utilizados em uma consulta.",
+    "determinar a forma mais adequada para que os dados do banco de dados ocupem menos espaço de armazenamento permanente.",
+    "determinar o(s) modo(s) mais eficiente(s) para que o sistema gerenciador execute a consulta solicitada pelo usuário."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  }
+ ]
+}

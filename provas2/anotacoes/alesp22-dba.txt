@@ -1,0 +1,26 @@
+# VUNESP · ALESP 2022 · Analista Legislativo – Administração de Banco de Dados (gerais comuns: ver alesp22-infra)
+36|bd|Metadados — dicionário de dados|Os metadados descrevem as estruturas do banco (tabelas, colunas, restrições) no catálogo (E).
+37|bd|Junção com tabela associativa|Junta-se Aluno, Disciplina e Cursa: A.ID = C.ID AND D.Codigo = C.Codigo (C).
+38|bd|UPDATE|UPDATE Roupas SET Qtdade = Qtdade * 1.25 WHERE Codigo > 200 (B).
+39|bd|ACID — durabilidade|Os efeitos de transações confirmadas persistem mesmo após falhas (A).
+40|bd|Estados da transação|No estado parcialmente compromissado, a última operação já executou, mas o resultado ainda pode estar só na memória principal (D).
+41|bi|ETL — extração|A extração obtém os dados das fontes para a transformação (E).
+42|redes|NAT|O servidor vê o IP público da interface WAN do roteador NAT: 191.13.153.217 (E). O IP interno pode ser de qualquer faixa privada.
+43|redes|WAN × LAN|A escalabilidade para sites distantes com muitos computadores caracteriza a WAN, em contraste com a LAN (C).
+44|redes|OSI — camada de sessão|A sessão oferece sincronização (pontos de verificação) para retomar transmissões longas após falha (A).
+45|redes|SMTP|O daemon SMTP escuta a porta 25 e aceita conexões (E). O servidor fala primeiro (220), o protocolo é ASCII e há relatório de erro de entrega.
+46|redes|IPv6 — anycast|O anycast entrega a um (o mais próximo) de um grupo de interfaces: um-para-um-de-muitos (D).
+47|so|Samba|O Samba implementa SMB/CIFS no Linux (B).
+48|so|Shebang|#!/bin/sh indica o Bourne Shell (sh) (E). bash é o Bourne-Again Shell.
+49|so|Bash — case|“1” não casa com o padrão “01” (comparação de texto), então cai no curinga * e imprime “asterisco” (A).
+50|so|NAS × SAN|Um NAS pode usar uma SAN como armazenamento de fundo (gateway NAS), mas não necessariamente (C).
+51|so|Virtualização de armazenamento|Ela abstrai e unifica armazenamentos heterogêneos, o que facilita o gerenciamento e a alocação (D).
+52|redes|Balanceamento de carga — overhead|O balanceamento consome mais recursos no total, por causa dos controles extras (gestão dos nós) (B).
+53|seg|ISO 27002 — segurança em RH|Termos de confidencialidade antes do acesso fazem parte da segurança em recursos humanos (C).
+54|seg|Classificação da informação|Do mais ao menos restritivo: secreta, confidencial, interna, pública (E).
+55|engsw|Modelos prescritivos|O cascata é um modelo prescritivo (Pressman) (D). O espiral é evolucionário, e o XP é ágil.
+56|alg|Pilha — LIFO|Inserção (push) e remoção (pop) ocorrem pela mesma extremidade, o topo (B).
+57|alg|Teste de mesa|i = 1: d = −5, logo c = 5. i = 2: d = 0, logo c = 0. i = 3: d = 5 > 0, logo a = 4 e b = 6. Por fim, d = 5 + 4 + 6 = 15 (E).
+58|alg|Laços aninhados|5 × 4 × 3 = 60 incrementos: 22 + 60 = 82 (A).
+59|dev|JSP — diretivas|As diretivas são page, include e taglib (C).
+60|dev|SpEL — literais|Na SpEL, strings literais ficam entre aspas simples (E).

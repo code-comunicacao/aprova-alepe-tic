@@ -1,0 +1,61 @@
+# FGV · ALETO 2024 · Técnico em Design Gráfico (gerais e informática; específicas fora de TIC)
+1|port|Precisão vocabular|O estudioso observa com razão que moedas trazem estampadas as efígies (imagens) das pessoas, não as próprias pessoas (B). “Sob a égide” está correto.
+2|port|Interpretação|Nietzsche valoriza pensar ao ar livre, em ambientes solitários, como fonte de pensamentos valiosos (E). “Onde” se refere a montes e mar, não a quaisquer locais ao ar livre.
+3|port|Relações lógicas|Em (C), o segundo segmento explica o primeiro: toda reza é, no fundo, por um milagre. Em (A) não há oposição; em (D), “se” é condição; em (E), há oposição/inversão.
+4|SKIP|Depende de termo sublinhado no caderno.
+5|port|Polissemia|Em (E), “o último” é o último dia da vida e “um dia” é um dia qualquer: as palavras não têm o mesmo sentido. Nas demais, o termo repetido conserva o significado.
+6|port|Equivalência semântica|“Não abriu” (manteve fechado) não equivale a “fechou” (ação de fechar o que estava aberto) (D). As demais substituições são adequadas.
+7|port|Locução adjetiva × adjetivo|“Sem solução” = insolúveis (C). “Sem autoria declarada” seria anônimas; “sem água”, secos; “sem nexo”, desconexas é aceitável, mas a banca deu (C); “sem visão”, sem visibilidade, não invisível.
+8|port|Concordância nominal — predicativo do objeto|Em (B) deveria ser “qualificou de antidemocráticos aqueles atos”: o predicativo concorda com o objeto.
+9|port|Colocação pronominal|Pronome interrogativo (quem) atrai o pronome: “Quem me dirá...?”. A mesóclise em (E) é incorreta.
+10|port|Ortografia — es × ex|Escusar e espontâneo são escritos com S (B).
+11|rlm|Combinatória — somas|7 + 11 = 18 (D). As somas podem ser pares ou ímpares (5 + 14 = 19), a maior é 25 e a menor é 12.
+12|rlm|Proporção|2A = 5V, então A = 2,5V. P = 3A = 7,5V, e 2P = 15V (E).
+13|rlm|Porcentagem|N = 13,4 ÷ 0,2 = 67, e 90% de 67 = 60,3 (B).
+14|rlm|Parentesco|Marcelo e Luiz são irmãos, e Pedro é filho de Luiz. Logo, Pedro é sobrinho de Marcelo (D).
+15|rlm|Sequências|Nas posições pares, os termos são 12, 11, 10, ..., ou seja, o termo de posição 2k vale 13 − k. Ele fica negativo quando k = 14, na posição 28 (A).
+16|rlm|Operações com dinheiro|Troco = 5 + 4 + 4,50 + 0,75 = 14,25. O lanche custou 20 − 14,25 = 5,75 (B).
+17|rlm|Calendário — dias úteis|Contando três dias úteis para trás a partir de sexta, chega-se a terça. Três dias úteis antes de terça é a quinta da semana anterior (D).
+18|SKIP|Depende da figura da placa.
+19|so|Painel de Controle do Windows|“Configurações de Registro Avançadas” não existe no Painel de Controle: o registro é editado pelo regedit (E).
+20|so|Windows — atalhos|Win+R abre Executar (E). Win+E abre o Explorador, Win+I as Configurações, Win+L bloqueia a tela.
+21|SKIP|Depende das figuras das portas de vídeo.
+22|so|Word — tabelas|Só I está correta (A). A estrutura pode ser alterada depois (inserir ou excluir linhas e colunas), e a tabela pode ficar em qualquer parte do documento.
+23|so|Excel — formatação condicional|Os 10% maiores podem ser destacados com uma regra por fórmula com PERCENTIL (ex.: =B2>=PERCENTIL($B$2:$B$100;0,9)) (A). Também há a regra pronta “10% principais”.
+24|redes|Falha do DHCP|Sem o DHCP, as estações não renovam o IP e assumem APIPA (169.254.x.x): perdem gateway e Internet, mas ainda se falam na LAN (C).
+25|seg|DDoS|A incorreta é (B): DDoS ataca a disponibilidade do serviço, não compromete os dados. Botnets, inclusive de IoT (Mirai), são usadas.
+26|devops|Nuvem — elasticidade|Elasticidade é provisionar e liberar recursos dinamicamente conforme a demanda (A). (C) é multilocação.
+27|legest|Tocantins — bonecas Karajá|As bonecas Ritxoko são patrimônio cultural brasileiro, registradas pelo IPHAN em 2012 (C).
+28|legest|Tocantins — biomas|A transição é entre a floresta ombrófila (Amazônia) e a savana (Cerrado) (A).
+29|legest|MATOPIBA|I e II estão corretas (D). III exagera: o MATOPIBA não concentra 90% da soja nacional, e sua expansão pressiona o Cerrado.
+30|legest|Tocantins — ocupação colonial|A bandeira de Bartolomeu Bueno da Silva (filho) achou ouro no rio Vermelho e fundou o Arraial de Sant’Anna (B).
+31|SKIP|Especialidade fora de TIC (Design Gráfico).
+32|SKIP|Especialidade fora de TIC (Design Gráfico).
+33|SKIP|Especialidade fora de TIC (Design Gráfico).
+34|SKIP|Especialidade fora de TIC (Design Gráfico).
+35|SKIP|Especialidade fora de TIC (Design Gráfico).
+36|SKIP|Especialidade fora de TIC (Design Gráfico).
+37|SKIP|Especialidade fora de TIC (Design Gráfico).
+38|SKIP|Especialidade fora de TIC (Design Gráfico).
+39|SKIP|Especialidade fora de TIC (Design Gráfico).
+40|SKIP|Especialidade fora de TIC (Design Gráfico).
+41|SKIP|Especialidade fora de TIC (Design Gráfico).
+42|SKIP|Especialidade fora de TIC (Design Gráfico).
+43|SKIP|Especialidade fora de TIC (Design Gráfico).
+44|SKIP|Especialidade fora de TIC (Design Gráfico).
+45|SKIP|Especialidade fora de TIC (Design Gráfico).
+46|SKIP|Especialidade fora de TIC (Design Gráfico).
+47|SKIP|Especialidade fora de TIC (Design Gráfico).
+48|SKIP|Especialidade fora de TIC (Design Gráfico).
+49|SKIP|Especialidade fora de TIC (Design Gráfico).
+50|SKIP|Especialidade fora de TIC (Design Gráfico).
+51|SKIP|Especialidade fora de TIC (Design Gráfico).
+52|SKIP|Especialidade fora de TIC (Design Gráfico).
+53|SKIP|Especialidade fora de TIC (Design Gráfico).
+54|SKIP|Especialidade fora de TIC (Design Gráfico).
+55|SKIP|Especialidade fora de TIC (Design Gráfico).
+56|SKIP|Especialidade fora de TIC (Design Gráfico).
+57|SKIP|Especialidade fora de TIC (Design Gráfico).
+58|SKIP|Especialidade fora de TIC (Design Gráfico).
+59|SKIP|Especialidade fora de TIC (Design Gráfico).
+60|SKIP|Especialidade fora de TIC (Design Gráfico).

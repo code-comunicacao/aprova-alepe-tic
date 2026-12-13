@@ -1,0 +1,853 @@
+{
+ "meta": {
+  "orgao": "ALEAM",
+  "ano": 2025,
+  "banca": "FGV",
+  "cargo": "Agente Legislativo – Técnico de Apoio ao Usuário",
+  "ti": true,
+  "nalts": 5
+ },
+ "textos": {},
+ "questoes": [
+  {
+   "num": 1,
+   "enunciado": "Entre as figuras de linguagem há a sinestesia, uma forma de expressão em que vários sentidos se misturam, carregando uma experiência sensorial. Dito isso, dentre as frases a seguir, retiradas de obras de Machado de Assis, aquela que contém sinestesia.",
+   "enun_raw": "Entre as figuras de linguagem há a sinestesia, uma forma de\nexpressão em que vários sentidos se misturam, carregando uma\nexperiência sensorial.\nDito isso, dentre as frases a seguir, retiradas de obras de Machado\nde Assis, aquela que contém sinestesia.",
+   "alts": [
+    "“Eu não sou propriamente um autor defunto, mas um defunto autor.” (Memórias Póstumas de Brás Cubas)",
+    "“Com os braços no meu pescoço, calada, respirando muito, Virgília deixou-se ficar a olhar para mim, com os seus grandes e belos olhos, que davam uma sensação singular de luz úmida.” (Memórias Póstumas de Brás Cubas)",
+    "“Havia já dois anos que não nos víamos, e eu vi-a agora, não qual era, mas qual fora.” (Memórias Póstumas de Brás Cubas)",
+    "“Não estava magra, estava transparente.”(Memórias Póstumas de Brás Cubas)",
+    "“Pádua começou a falar da administração interina com desvanecimento e orgulho.” (Esaú e Jacó)"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 2,
+   "enunciado": "Leia com atenção o segmento textual abaixo, da autoria de A. Gomes da Costa, publicado em Na Ponta da Língua, vol. 4, p. 2: “O Senador Júlio Campos apresentou recentemente um projeto de lei na Câmara Alta que estabelece alguns mecanismos para diminuir o uso de palavras e expressões estrangeiras em letreiros, produtos, folhetos e painéis. O objetivo da medida é coibir o uso excessivo de estrangeirismos e evitar que nalguns segmentos, sobretudo naqueles relacionados com o consumo e a publicidade, os textos acabem por iludir a freguesia, virar uma mixórdia linguística e enfeitar o vernáculo com cortinas e adereços de mau gosto.” Assinale a opção que, segundo o autor, representa o prejuízo trazido pelo uso excessivo de estrangeirismos.",
+   "enun_raw": "Leia com atenção o segmento textual abaixo, da autoria de A.\nGomes da Costa, publicado em Na Ponta da Língua, vol. 4, p. 2:\n“O Senador Júlio Campos apresentou recentemente um projeto de\nlei na Câmara Alta que estabelece alguns mecanismos para\ndiminuir o uso de palavras e expressões estrangeiras em letreiros,\nprodutos, folhetos e painéis.\nO objetivo da medida é coibir o uso excessivo de estrangeirismos\ne evitar que nalguns segmentos, sobretudo naqueles relacionados\ncom o consumo e a publicidade, os textos acabem por iludir a\nfreguesia, virar uma mixórdia linguística e enfeitar o vernáculo\ncom cortinas e adereços de mau gosto.”\nAssinale a opção que, segundo o autor, representa o prejuízo\ntrazido pelo uso excessivo de estrangeirismos.",
+   "alts": [
+    "A maior possibilidade de ludibriar os leitores de textos publicitários.",
+    "A dificuldade de aprendizado de palavras estrangeiras por não seguirem os modelos de língua portuguesa.",
+    "O prejuízo trazido pelo uso de palavras estrangeiras, que causam o abandono de palavras portuguesas.",
+    "Trazer vocábulos e expressões de mau gosto para as nossas obras literárias.",
+    "Provocar o desprezo pela língua portuguesa, em função das novidades trazidas por uma língua diferente."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 3,
+   "enunciado": "Leia com atenção a seguinte frase: “Todos os abaixo assinados, que protestavam pelo descuido da Prefeitura em ralação ao asfaltamento da rua, eram pessoas de boa conduta.” A estrutura morfossintática pertinente sobre a composição dessa frase é a seguinte:",
+   "enun_raw": "Leia com atenção a seguinte frase:\n“Todos os abaixo assinados, que protestavam pelo descuido da\nPrefeitura em ralação ao asfaltamento da rua, eram pessoas de\nboa conduta.”\nA estrutura morfossintática pertinente sobre a composição dessa\nfrase é a seguinte:",
+   "alts": [
+    "o termo “abaixo assinado” deveria ser grafado com hífen (abaixo-assinado) por tratar-se de um substantivo composto.",
+    "no termo “abaixo assinado”, a palavra “abaixo” desempenha a função de adjunto adverbial de lugar.",
+    "o termo “abaixo assinados” se refere ao conjunto de documentos que manifestavam o desagrado dos moradores.",
+    "no termo “abaixo assinados”, o advérbio “abaixo” determina o substantivo “assinados”.",
+    "os vocábulos “abaixo assinados” e “abaixo-assinados” são sinônimos por se referirem à mesma realidade."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 4,
+   "enunciado": "Leia com atenção o texto abaixo, retirado de um livro francês sobre argumentação: “Trata-se, antes de mais nada, de convencer um outro, isto é, de fazê-lo mudar de opinião, ou, pelo menos, de tentar fazer isso. Pode-se mesmo dizer que essa troca de opinião constitui o único sinal patente da eficácia de uma argumentação.” (Bernard Meyer, Maîtriser l’argumentation) Assinale a afirmação correta a respeito desse fragmento textual.",
+   "enun_raw": "Leia com atenção o texto abaixo, retirado de um livro francês sobre\nargumentação:\n“Trata-se, antes de mais nada, de convencer um outro, isto é, de\nfazê-lo mudar de opinião, ou, pelo menos, de tentar fazer isso.\nPode-se mesmo dizer que essa troca de opinião constitui o único\nsinal patente da eficácia de uma argumentação.” (Bernard Meyer,\nMaîtriser l’argumentation)\nAssinale a afirmação correta a respeito desse fragmento textual.",
+   "alts": [
+    "A argumentação de resume à tentativa de convencer alguém sobre um determinado ponto de vista.",
+    "Aquele que muda de opinião, assumindo a posição do interlocutor, é vítima de armadilhas da linguagem empregada.",
+    "A troca de opinião comprova a eficiência das estratégias empregadas no convencimento.",
+    "Toda argumentação produz uma mudança de opinião no público-alvo.",
+    "A finalidade argumentativa é a de tornar a opinião alheia uma certeza."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 5,
+   "enunciado": "Há diversos níveis de linguagem, que são os diferentes registros que a língua pode assumir, a depender da situação comunicativa e do contexto. Assim, assinale a frase que exemplifica a linguagem coloquial.",
+   "enun_raw": "Há diversos níveis de linguagem, que são os diferentes registros\nque a língua pode assumir, a depender da situação comunicativa e\ndo contexto.\nAssim, assinale a frase que exemplifica a linguagem coloquial.",
+   "alts": [
+    "Nem a inteligência nem o juízo são criadores.",
+    "Eu não procuro conhecer as perguntas; procuro compreender as respostas.",
+    "Não tem segredo sobre a Terra que dure muito tempo.",
+    "Você só consegue explicar aquilo que entendeu.",
+    "A língua mais silenciosa pode ser a amiga mais verdadeira."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 6,
+   "enunciado": "No desejo de ensinar a seus filhos o valor da organização no trabalho, um pai diz: “Vejam só o que fazem as formigas: são muito pequenas, mas fazem muitas coisas graças à sua união e organização. Cada uma sabe o que deve fazer para o bem de todas.”. Nesse caso, a argumentação do pai se apoia",
+   "enun_raw": "No desejo de ensinar a seus filhos o valor da organização no\ntrabalho, um pai diz: “Vejam só o que fazem as formigas: são muito\npequenas, mas fazem muitas coisas graças à sua união e\norganização. Cada uma sabe o que deve fazer para o bem de\ntodas.”.\nNesse caso, a argumentação do pai se apoia",
+   "alts": [
+    "no princípio de autoridade.",
+    "na analogia de situações.",
+    "no apelo ao bom-senso.",
+    "no recurso a valores religiosos.",
+    "nas diferenças entre animais racionais e irracionais. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS FGV CONHECIMENTO"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 7,
+   "enunciado": "Observe o seguinte texto: “À medida que a tecnologia avança, algumas carreiras ganham mais destaque por sua importância estratégica e pela sua crescente demanda no mercado. Em 2025, profissões ligadas à análise de dados, cibersegurança e inteligência artificial se destacam, oferecendo oportunidades excepcionais para quem busca crescer e se especializar nesses ramos.” (Blog Portal pós, 15/10/2025) Sobre os termos que estabelecem coesão nesse pequeno texto, é correto afirmar que",
+   "enun_raw": "Observe o seguinte texto:\n“À medida que a tecnologia avança, algumas carreiras ganham\nmais destaque por sua importância estratégica e pela sua\ncrescente demanda no mercado. Em 2025, profissões ligadas à\nanálise de dados, cibersegurança e inteligência artificial se\ndestacam, oferecendo oportunidades excepcionais para quem\nbusca crescer e se especializar nesses ramos.” (Blog Portal pós,\n15/10/2025)\nSobre os termos que estabelecem coesão nesse pequeno texto, é\ncorreto afirmar que",
+   "alts": [
+    "“algumas carreiras” se prende por coesão a “tecnologia”.",
+    "as duas ocorrências de “sua” mostram o mesmo referente.",
+    "“profissões” se liga, por coesão, a “mercado”.",
+    "“nesses ramos” se refere a “carreiras”.",
+    "“oportunidades” tem como referente “demanda”."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 8,
+   "enunciado": "No tocante ao emprego da vírgula, assinale a frase que apresenta erro.",
+   "enun_raw": "No tocante ao emprego da vírgula, assinale a frase que apresenta\nerro.",
+   "alts": [
+    "No momento de voltar à pista, o corredor mostrava visíveis sinais de esgotamento.",
+    "Se não derrotar o Palmeiras, o Flamengo está fora da disputa pelo título.",
+    "O ministro concordou em declarar seu voto, mas mostrou-se constrangido ao fazer a declaração.",
+    "Alguns operários não seguiram a ordem de greve, outros porém, sim.",
+    "Senhor Diretor, não esqueça de cumprir sua promessa de aumento de salário."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 9,
+   "enunciado": "A frase, retirada de obras das literaturas brasileira e portuguesa, em que a palavra combate está empregado em sentido figurado, é a seguinte:",
+   "enun_raw": "A frase, retirada de obras das literaturas brasileira e portuguesa,\nem que a palavra combate está empregado em sentido figurado, é\na seguinte:",
+   "alts": [
+    "“Afonso VI alongara os olhos pelas províncias do império, buscando um homem temido nos combates e assaz enérgico para que a fronte lhe não vergasse sob o peso da férrea coroa da Espanha cristã.” (Alexandre Herculano, Eurico, o Presbítero)",
+    "“O tédio e o cansaço não tardariam a separar aquela companhia lustrosa que parecia esquecer, nos braços do deleite, que tudo ao redor dela, no castelo e no burgo, anunciava as tristezas da guerra e os riscos dos combates.” .” (Alexandre Herculano, Eurico, o Presbítero)",
+    "“Não conhece os horrores da seca e os combates cruentos com a terra árida e exsicada.” (Euclides da Cunha, Os Sertões)",
+    "“- A cavalo! A cavalo! - bradou a uma voz toda a lustrosa companhia do Lidador; e o tinido dos guantes ferrados, batendo na cobertura de malha dos ginetes, soou uníssono, quando todos os cavaleiros cavalgaram de um pulo; e os ginetes rincharam de prazer, como aspirando os combates.” (Alexandre Herculano, A Morte do Lidador)",
+    "“...e D. Teresa que, observando o combate de um outeiro onde estava assentado o pavilhão real, tremera a princípio pela sorte do filho, conheceu enfim que negro para ela e para o Conde devia ser este dia fatal.” (Alexandre Herculano, O Bobo)"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 10,
+   "enunciado": "A preposição de, como outras preposições, mostra diferentes valores semânticos; a opção abaixo em que o valor semântico citado apresenta um exemplo adequado, em frase do romance Dom Casmurro, de Machado de Assis, é:",
+   "enun_raw": "A preposição de, como outras preposições, mostra diferentes\nvalores semânticos; a opção abaixo em que o valor semântico\ncitado apresenta um exemplo adequado, em frase do romance\nDom Casmurro, de Machado de Assis, é:",
+   "alts": [
+    "“A verdade não saiu, ficou em casa, no coração de Capitu, cochilando o seu arrependimento.” / origem",
+    "“Podia ser um simples descargo de consciência, uma cerimônia, como as rezas de obrigação, sem devoção, que se dizem de tropel;” / modo",
+    "“Uma noite destas, vindo da cidade para o Engenho Novo, encontrei no trem da Central um rapaz aqui do bairro, que eu conheço de vista e de chapéu.” / assunto",
+    "“A gravata de cetim preto, com um arco de aço por dentro, imobilizava-lhe o pescoço; era então moda.” / natureza, condição",
+    "“Cumprimentou-me, sentou-se ao pé de mim, falou da Lua e dos ministros, e acabou recitando-me versos.” / causa ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS FGV CONHECIMENTO"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 11,
+   "enunciado": "Considere o conjunto {2, 4, 6, 8, 10, 12} e o seguinte procedimento, composto de 3 etapas em sequência: • Escolha 3 números diferentes desse conjunto; • Some 2 quaisquer desses 3 números; • Multiplique a soma obtida pelo 3º número. O menor resultado possível de ser obtido com esse procedimento é igual a",
+   "enun_raw": "Considere o conjunto {2, 4, 6, 8, 10, 12} e o seguinte procedimento,\ncomposto de 3 etapas em sequência:\n• Escolha 3 números diferentes desse conjunto;\n• Some 2 quaisquer desses 3 números;\n• Multiplique a soma obtida pelo 3º número.\nO menor resultado possível de ser obtido com esse procedimento\né igual a",
+   "alts": [
+    "18.",
+    "20.",
+    "24.",
+    "32.",
+    "36."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 12,
+   "enunciado": "Em 2025, os organizadores de um evento chamado Limpeza das Praias reuniu 400 colaboradores. Os organizadores esperam que em 2026, 2027 e 2028 o número de colaboradores cresça 50% a cada ano em relação ao ano anterior. Em 2028, o número de colaboradores esperado pelos organizadores será igual a",
+   "enun_raw": "Em 2025, os organizadores de um evento chamado Limpeza das\nPraias reuniu 400 colaboradores. Os organizadores esperam que\nem 2026, 2027 e 2028 o número de colaboradores cresça 50% a\ncada ano em relação ao ano anterior.\nEm 2028, o número de colaboradores esperado pelos\norganizadores será igual a",
+   "alts": [
+    "1000.",
+    "1200.",
+    "1250.",
+    "1300.",
+    "1350."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 13,
+   "enunciado": "Cinco pessoas, com nomes diferentes, formam uma fila de forma aleatória. A probabilidade de que, do primeiro ao quinto da fila, os nomes estejam em ordem alfabética é igual a",
+   "enun_raw": "Cinco pessoas, com nomes diferentes, formam uma fila de forma\naleatória.\nA probabilidade de que, do primeiro ao quinto da fila, os nomes\nestejam em ordem alfabética é igual a",
+   "alts": [
+    "1/2.",
+    "1/5.",
+    "1/25.",
+    "1/120.",
+    "1/150."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 14,
+   "enunciado": "Em cada um dos 64 quadradinhos de um tabuleiro de xadrez é colocado um dos 64 primeiros números ímpares (1, 3, 5, 7, ...). Os 8 primeiros números ímpares são colocados em ordem na primeira linha, os 8 seguintes em ordem na segunda linha e assim por diante. A soma dos 4 números que ficaram nos 4 cantos do tabuleiro equivale a",
+   "enun_raw": "Em cada um dos 64 quadradinhos de um tabuleiro de xadrez é\ncolocado um dos 64 primeiros números ímpares (1, 3, 5, 7, ...).\nOs 8 primeiros números ímpares são colocados em ordem na\nprimeira linha, os 8 seguintes em ordem na segunda linha e assim\npor diante.\nA soma dos 4 números que ficaram nos 4 cantos do tabuleiro\nequivale a",
+   "alts": [
+    "252.",
+    "254.",
+    "256.",
+    "258.",
+    "260."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 15,
+   "enunciado": "Considere o conjunto {17, 27, 36, 48, 64, 75}. O número de subconjuntos com 3 elementos diferentes do conjunto dado tais que a soma dos 3 elementos seja par é:",
+   "enun_raw": "Considere o conjunto {17, 27, 36, 48, 64, 75}.\nO número de subconjuntos com 3 elementos diferentes do\nconjunto dado tais que a soma dos 3 elementos seja par é:",
+   "alts": [
+    "6.",
+    "8.",
+    "9.",
+    "10.",
+    "18. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS FGV CONHECIMENTO"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 16,
+   "enunciado": "Um usuário precisa inserir uma tabela do MS Excel 365 (BR) em um documento do MS Word 365 (BR), mantendo uma conexão dinâmica (vinculação) entre os arquivos, de modo que as alterações realizadas feitas no arquivo de origem (.XLSX) sejam refletidas automaticamente no documento de destino (.DOCX) quando este for aberto. Para realizar essa tarefa de forma correta, o usuário deve",
+   "enun_raw": "Um usuário precisa inserir uma tabela do MS Excel 365 (BR) em um\ndocumento do MS Word 365 (BR), mantendo uma conexão\ndinâmica (vinculação) entre os arquivos, de modo que as\nalterações realizadas feitas no arquivo de origem (.XLSX) sejam\nrefletidas automaticamente no documento de destino (.DOCX)\nquando este for aberto.\nPara realizar essa tarefa de forma correta, o usuário deve",
+   "alts": [
+    "copiar a tabela no Excel e, no Word, usar o comando “Colar Especial”, selecionando a opção “Objeto da Planilha do Microsoft Excel” e marcar a caixa de seleção “Colar Link”.",
+    "copiar a tabela no Excel e, no Word, usar o comando “Colar” padrão (Ctrl+V), pois o Windows reconhece automaticamente a origem e cria um link dinâmico.",
+    "copiar a tabela no Excel e, no Word, usar o comando “Colar Especial”, selecionando a opção “Texto Formatação RTF”, que preserva a formatação e o vínculo.",
+    "salvar a planilha do Excel como um arquivo de imagem (PNG) e inserir essa imagem no Word, configurando a atualização automática de objetos vinculados.",
+    "inserir um objeto do Excel no Word usando a guia “Inserir” > “Objeto” > “Criar Novo” para criar uma nova planilha em branco dentro do documento do Word."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 17,
+   "enunciado": "Com relação às funcionalidades do MS Excel 365 (BR), avalie as afirmativas a seguir. I. A função =SOMA(A1:A10) irá resultar em um erro #VALOR! se o intervalo A1:A10 contiver quaisquer células com texto. II. A aplicação de um Filtro Automático a um intervalo de dados permite ocultar linhas que não atendam aos critérios especificados, sem excluí-las. III. A proteção de uma planilha (Proteger Planilha) e a proteção da pasta de trabalho (Proteger Estrutura da Pasta) são ações distintas, sendo a primeira voltada para restringir a edição de células e a segunda para impedir a inserção, exclusão ou renomeação de planilhas. Está correto o que se afirma em",
+   "enun_raw": "Com relação às funcionalidades do MS Excel 365 (BR), avalie as\nafirmativas a seguir.\nI. A função =SOMA(A1:A10) irá resultar em um erro #VALOR! se\no intervalo A1:A10 contiver quaisquer células com texto.\nII. A aplicação de um Filtro Automático a um intervalo de dados\npermite ocultar linhas que não atendam aos critérios\nespecificados, sem excluí-las.\nIII. A proteção de uma planilha (Proteger Planilha) e a proteção da\npasta de trabalho (Proteger Estrutura da Pasta) são ações\ndistintas, sendo a primeira voltada para restringir a edição de\ncélulas e a segunda para impedir a inserção, exclusão ou\nrenomeação de planilhas.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 18,
+   "enunciado": "Sobre os conceitos de segurança na Internet, avalie as afirmativas a seguir. I. Tokens de segurança, que podem ser dispositivos físicos ou aplicativos, geram senhas de uso único (OTP) e constituem um fator de autenticação de posse. II. Senhas consideradas fortes são caracterizadas, obrigatoriamente, pela inclusão de caracteres especiais (ex: @, #, $) e pela impossibilidade de serem compostas por palavras encontradas em dicionários. III. A criptografia garante a confidencialidade dos dados, transformando-os em um formato ilegível para quem não possui a chave de descriptografia. Está correto o que se afirma em",
+   "enun_raw": "Sobre os conceitos de segurança na Internet, avalie as afirmativas\na seguir.\nI. Tokens de segurança, que podem ser dispositivos físicos ou\naplicativos, geram senhas de uso único (OTP) e constituem um\nfator de autenticação de posse.\nII. Senhas consideradas fortes são caracterizadas,\nobrigatoriamente, pela inclusão de caracteres especiais (ex:\n@, #, $) e pela impossibilidade de serem compostas por\npalavras encontradas em dicionários.\nIII. A criptografia garante a confidencialidade dos dados,\ntransformando-os em um formato ilegível para quem não\npossui a chave de descriptografia.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 19,
+   "enunciado": "Um analista legislativo está finalizando a minuta de um projeto de lei no MS Word 365 (BR). Ele precisa enviar o documento para um parecer jurídico, permitindo que o jurista sugira alterações, mas sem que este possa aceitar ou rejeitar as revisões automaticamente, nem modificar o texto original diretamente. Além disso, o documento final deve ser protegido contra a remoção acidental do controle de alterações. Assim, a sequência de ações mais adequada para atender a essa necessidade é habilitar",
+   "enun_raw": "Um analista legislativo está finalizando a minuta de um projeto de\nlei no MS Word 365 (BR). Ele precisa enviar o documento para um\nparecer jurídico, permitindo que o jurista sugira alterações, mas\nsem que este possa aceitar ou rejeitar as revisões\nautomaticamente, nem modificar o texto original diretamente.\nAlém disso, o documento final deve ser protegido contra a\nremoção acidental do controle de alterações.\nAssim, a sequência de ações mais adequada para atender a essa\nnecessidade é habilitar",
+   "alts": [
+    "“Controlar Alterações” na guia Revisão e, em seguida, em “Restringir Edição”, marcar a opção “Aplicar apenas este tipo de edição no documento” e selecionar “Marcações”.",
+    "“Controlar Alterações” na guia Revisão e, em seguida, em “Restringir Edição”, marcar a opção “Aplicar apenas este tipo de edição no documento”, selecionar “Comentários” e, após, “Sim, Aplicar a Proteção”.",
+    "“Controlar Alterações” na guia Revisão e, em seguida, em “Restringir Formatação e Edição”, marcar a opção “Controlar Alterações” e definir uma senha.",
+    "“Controlar Alterações” na guia Revisão e, em seguida, salvar o documento no formato PDF, que impede a edição do conteúdo.",
+    "“Controlar Alterações” na guia Revisão e compartilhar o documento via e-mail, solicitando que o destinatário use a função “Comparar Documentos”. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS FGV CONHECIMENTO"
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 20,
+   "enunciado": "Um servidor público da ALE-AM, está organizando o acervo digital de uma comissão parlamentar. Ele precisa selecionar os formatos de arquivo mais adequados para diferentes finalidades. Considerando as características técnicas de cada padrão, avalie os tipos de formato de arquivos que o servidor deve organizar. • Documento oficial que deve ser distribuído internamente e externamente, mantendo formatação idêntica em qualquer dispositivo, sem permitir alterações não autorizadas. • Planilha de custos que requer fórmulas complexas, formatação condicional e possibilidade de edição colaborativa em tempo real. • Imagem do brasão institucional para uso no site oficial, necessitando de fundo transparente e alta definição em diferentes tamanhos. • Gravação audiovisual de uma sessão solene que será armazenada e transmitida online, equilibrando qualidade visual e tamanho de arquivo. • Arquivo de áudio de uma entrevista para arquivamento permanente, onde a qualidade original deve ser preservada integralmente. Os tipos de arquivos apresentados são corretamente identificados, respectivamente, pelas seguintes extensões:",
+   "enun_raw": "Um servidor público da ALE-AM, está organizando o acervo digital\nde uma comissão parlamentar. Ele precisa selecionar os formatos\nde arquivo mais adequados para diferentes finalidades.\nConsiderando as características técnicas de cada padrão, avalie os\ntipos de formato de arquivos que o servidor deve organizar.\n• Documento oficial que deve ser distribuído internamente e\nexternamente, mantendo formatação idêntica em qualquer\ndispositivo, sem permitir alterações não autorizadas.\n• Planilha de custos que requer fórmulas complexas, formatação\ncondicional e possibilidade de edição colaborativa em tempo\nreal.\n• Imagem do brasão institucional para uso no site oficial,\nnecessitando de fundo transparente e alta definição em\ndiferentes tamanhos.\n• Gravação audiovisual de uma sessão solene que será\narmazenada e transmitida online, equilibrando qualidade\nvisual e tamanho de arquivo.\n• Arquivo de áudio de uma entrevista para arquivamento\npermanente, onde a qualidade original deve ser preservada\nintegralmente.\nOs tipos de arquivos apresentados são corretamente identificados,\nrespectivamente, pelas seguintes extensões:",
+   "alts": [
+    "DOCX, XLSX, JPEG, MP4 e WAV.",
+    "PDF, XLSX, PNG, MP4 e FLAC.",
+    "PDF, CSV, GIF, AVI e MP3.",
+    "TXT, XLSX, BMP, MOV e WMA.",
+    "PDF, ODS, SVG, WMV e AAC. História e Geografia do Amazonas"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 21,
+   "enunciado": "Leia o trecho a seguir. Os etnoarqueólogos buscam criar uma parceria com as populações locais atuais para responder a problemas da história antiga. Para a sua investigação, o pesquisador coletou dados através de entrevistas com anciões de aldeias amazônicas que reproduzem práticas muito parecidas com as das antigas populações da região, como o uso de terra preta de índio. As semelhanças entre terras pretas antigas e modernas vão dos locais em que são usadas em relação às habitações até a composição química. Adaptado de Conterno, Ivan. “Adubo pré-histórico foi planejado por indígenas da Amazônia no passado”, Jornal da USP, 11/10/2023. Com base na leitura do trecho, assinale a afirmativa que descreve corretamente a terra preta de índio.",
+   "enun_raw": "Leia o trecho a seguir.\nOs etnoarqueólogos buscam criar uma parceria com as populações\nlocais atuais para responder a problemas da história antiga. Para\na sua investigação, o pesquisador coletou dados através de\nentrevistas com anciões de aldeias amazônicas que reproduzem\npráticas muito parecidas com as das antigas populações da região,\ncomo o uso de terra preta de índio. As semelhanças entre terras\npretas antigas e modernas vão dos locais em que são usadas em\nrelação às habitações até a composição química.\nAdaptado de Conterno, Ivan. “Adubo pré-histórico foi planejado por\nindígenas da Amazônia no passado”,\nJornal da USP, 11/10/2023.\nCom base na leitura do trecho, assinale a afirmativa que descreve\ncorretamente a terra preta de índio.",
+   "alts": [
+    "Solo com camadas escuras na parte superficial, formadas por mudanças químicas causadas pela ação humana, mas sem vestígios de objetos ou materiais.",
+    "Solo modificado pela ação humana, rico em nutrientes e muito fértil, usado em agricultura intensiva e no manejo do solo.",
+    "Solo danificado pela intensa presença humana, formado pelo acúmulo de restos orgânicos e da carbonização promovida pelo uso do fogo.",
+    "Solo formado por sedimentos de rios, que guarda registros de flora arqueológica típica de várzeas, criado por processos naturais característico da região.",
+    "Solo arenoso, típico da floresta amazônica, caracterizado por alta acidez e baixa fertilidade, que apresenta alguns vestígios arqueológicos."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 22,
+   "enunciado": "Assinale a afirmativa que apresenta corretamente uma consequência da criação da província do Amazonas em 1850.",
+   "enun_raw": "Assinale a afirmativa que apresenta corretamente uma\nconsequência da criação da província do Amazonas em 1850.",
+   "alts": [
+    "Estabeleceu sua total autonomia política perante o Estado brasileiro, fortalecendo o desenvolvimento econômico da região produtora e exportadora de madeira.",
+    "Submeteu o Alto Amazonas ao controle direto do governo imperial, extinguindo as autoridades provinciais e concentrando a administração no poder imperial.",
+    "Desmembrou parte da Província do Grão-Pará, tornando a administração mais eficiente e impulsionando a produção de borracha.",
+    "Eliminou as obrigações fiscais da Província do Amazonas, fazendo com que suas arrecadações permanecessem vinculadas ao Grão-Pará.",
+    "Redefiniu as fronteiras amazônicas, criando novos limites e extensões para a Província do Amazonas em relação à antiga Comarca do Rio Negro. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS FGV CONHECIMENTO"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 23,
+   "enunciado": "O estado do Amazonas apresenta uma rica diversidade de patrimônios históricos, artísticos e culturais que refletem sua formação plural. Manaus se destaca com construções emblemáticas que coexistem com manifestações culturais contemporâneas, como festas e eventos artísticos. Essa multiplicidade de heranças faz do Amazonas um espaço de encontro entre natureza, história e cultura, essencial para compreender a trajetória e a riqueza cultural da região amazônica. Assinale a afirmativa que apresenta corretamente um patrimônio tombado do Amazonas.",
+   "enun_raw": "O estado do Amazonas apresenta uma rica diversidade de\npatrimônios históricos, artísticos e culturais que refletem sua\nformação plural. Manaus se destaca com construções\nemblemáticas que coexistem com manifestações culturais\ncontemporâneas, como festas e eventos artísticos. Essa\nmultiplicidade de heranças faz do Amazonas um espaço de\nencontro entre natureza, história e cultura, essencial para\ncompreender a trajetória e a riqueza cultural da região amazônica.\nAssinale a afirmativa que apresenta corretamente um patrimônio\ntombado do Amazonas.",
+   "alts": [
+    "Cerimônia da Kamélia – patrimônio imaterial protegido por representar o encerramento das festividades de carnaval na capital do estado.",
+    "Biblioteca Pública do Estado – patrimônio intelectual, protegido por manter sua estrutura e acervo atuais desde a sua fundação, símbolo da tradição acadêmica regional.",
+    "Mercado Municipal Adolpho Lisboa – patrimônio arquitetônico, protegido por ser um dos principais exemplares de arquitetura em ferro do mundo.",
+    "Palácio Rio Negro – patrimônio material, protegido por ser uma construção histórica tipicamente brasileira que exemplifica técnicas de engenharia tradicional do país.",
+    "Teatro Amazonas – patrimônio histórico, protegido por representar um período de declínio econômico da região, que simbolizou otimismo durante momentos de crise."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 24,
+   "enunciado": "O Amazonas registrou um crescimento populacional significativo desde 2010. Segundo a Estimativa da População Residente do IBGE de julho de 2024, o estado conta agora com aproximadamente 4,28 milhões de habitantes, representando um acréscimo de cerca de 340 mil em relação ao Censo de 2022. Com base nos dados relativos ao crescimento populacional do estado, é correto afirmar que esse processo",
+   "enun_raw": "O Amazonas registrou um crescimento populacional significativo\ndesde 2010. Segundo a Estimativa da População Residente do IBGE\nde julho de 2024, o estado conta agora com aproximadamente\n4,28 milhões de habitantes, representando um acréscimo de cerca\nde 340 mil em relação ao Censo de 2022.\nCom base nos dados relativos ao crescimento populacional do\nestado, é correto afirmar que esse processo",
+   "alts": [
+    "decorre da migração interna motivada pela oferta de empregos e pela expansão urbana da capital, que atrai população de outras regiões do país.",
+    "está diretamente relacionado à intensa imigração internacional, especialmente de países asiáticos, que impulsiona o setor industrial da região amazônica.",
+    "é resultado da consolidada infraestrutura de transporte rodoviário, que estimula o fluxo migratório permanente para o interior do estado.",
+    "deve-se principalmente ao êxodo rural resultante da mecanização agrícola em larga escala, dominante na economia estadual, que favorece o crescimento das cidades.",
+    "resulta do elevado índice de natalidade nas áreas urbanas e do declínio das comunidades tradicionais, o que representa um processo de urbanização completo no território estadual."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 25,
+   "enunciado": "Analise as afirmativas a seguir sobre as mesorregiões do Amazonas, assinale (V) para as verdadeiras e (F) para as falsas. ( ) A Mesorregião Norte do Amazonas caracteriza-se por atividades extrativistas e significativa presença de comunidades indígenas, que mantém práticas de subsistência. ( ) A Mesorregião Centro Amazonense apresenta alta densidade populacional e concentração de núcleos urbanos e processo de industrialização. ( ) A Mesorregião Sul Amazonense é marcada por extensas áreas de floresta, baixo adensamento populacional e predominância de atividades agrícolas e pecuárias. A sequência correta, segundo a ordem apresentada, é:",
+   "enun_raw": "Analise as afirmativas a seguir sobre as mesorregiões do\nAmazonas, assinale (V) para as verdadeiras e (F) para as falsas.\n( ) A Mesorregião Norte do Amazonas caracteriza-se por\natividades extrativistas e significativa presença de\ncomunidades indígenas, que mantém práticas de subsistência.\n( ) A Mesorregião Centro Amazonense apresenta alta densidade\npopulacional e concentração de núcleos urbanos e processo\nde industrialização.\n( ) A Mesorregião Sul Amazonense é marcada por extensas áreas\nde floresta, baixo adensamento populacional e predominância\nde atividades agrícolas e pecuárias.\nA sequência correta, segundo a ordem apresentada, é:",
+   "alts": [
+    "V – V – F.",
+    "V – F – V.",
+    "F – F – V.",
+    "F – V – F.",
+    "V – V – V. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS FGV CONHECIMENTO"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 26,
+   "enunciado": "Em relação ao ato da transferência, de acordo com a Lei nº 1.762/86 – Estatuto dos Servidores Públicos do Estado do Amazonas, avalie se as afirmativas a seguir estão corretas: I. Transferência é o ato pelo qual o funcionário estável passa de um cargo para outro, de quadro diverso, ambos de provimento efetivo. II. A transferência ocorrerá a pedido do funcionário ou \"exofficio\", atendidos, sempre, a conveniência do serviço e os requisitos necessários ao provimento do cargo. III. A transferência será feita para cargo de mesmo padrão de vencimento ou de igual remuneração, ressalvados os casos de transferência a pedido, quando o vencimento ou a remuneração poderá ser inferior. Está correto o que se afirma em",
+   "enun_raw": "Em relação ao ato da transferência, de acordo com a Lei nº\n1.762/86 – Estatuto dos Servidores Públicos do Estado do\nAmazonas, avalie se as afirmativas a seguir estão corretas:\nI. Transferência é o ato pelo qual o funcionário estável passa de\num cargo para outro, de quadro diverso, ambos de provimento\nefetivo.\nII. A transferência ocorrerá a pedido do funcionário ou \"ex-\nofficio\", atendidos, sempre, a conveniência do serviço e os\nrequisitos necessários ao provimento do cargo.\nIII. A transferência será feita para cargo de mesmo padrão de\nvencimento ou de igual remuneração, ressalvados os casos de\ntransferência a pedido, quando o vencimento ou a\nremuneração poderá ser inferior.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 27,
+   "enunciado": "De acordo com o Art. 250 da Lei nº 1.762/86 – Estatuto dos Servidores Públicos do Estado do Amazonas, ao funcionário são proibidas, entre outras, as seguintes ações, à exceção de uma. Assinale-a.",
+   "enun_raw": "De acordo com o Art. 250 da Lei nº 1.762/86 – Estatuto dos\nServidores Públicos do Estado do Amazonas, ao funcionário são\nproibidas, entre outras, as seguintes ações, à exceção de uma.\nAssinale-a.",
+   "alts": [
+    "Referir-se de modo depreciativo ou desrespeitoso em informação, parecer ou despacho, às autoridades e a atos da Administração Pública, sendo vedado, ainda, criticá-los do ponto de vista doutrinário ou da organização do serviço em trabalho assinado.",
+    "Pleitear, como procurador ou intermediário junto às repartições públicas, salvo quando se tratar de percepção de vencimentos e proventos do cônjuge, companheiro ou parente consanguíneo ou afim, até segundo grau",
+    "Empregar materiais e bens do Estado em serviço particular ou, sem autorização superior, retirar objetos de órgãos oficiais.",
+    "Promover manifestações de apreço ou desapreço, mesmo para obsequiar superiores hierárquicos, e fazer circular ou subscrever lista de donativos na repartição.",
+    "Cometer a pessoa estranha à repartição, fora dos casos previstos em lei, o desempenho de encargos de sua competência ou de seus subordinados."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 28,
+   "enunciado": "De acordo com o Art. 36 da Resolução Legislativa nº 469/2010 – Regimento Interno da Assembleia Legislativa do Estado do Amazonas, o opinativo escrito por um relator e submetido à deliberação de Comissão, devendo concluir pela aprovação ou rejeição de matéria a ela sujeita é denominado",
+   "enun_raw": "De acordo com o Art. 36 da Resolução Legislativa nº 469/2010 –\nRegimento Interno da Assembleia Legislativa do Estado do\nAmazonas, o opinativo escrito por um relator e submetido à\ndeliberação de Comissão, devendo concluir pela aprovação ou\nrejeição de matéria a ela sujeita é denominado",
+   "alts": [
+    "relatório.",
+    "parecer.",
+    "proposição.",
+    "recomendação.",
+    "decreto."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 29,
+   "enunciado": "De acordo com o Art. 50 da Resolução Legislativa nº 469/2010 – Regimento Interno da Assembleia Legislativa do Estado do Amazonas, avalie se as Comissões Temporárias são: I. especiais. II. de inquérito. III. de representação externa. IV. representativa. Estão corretos os itens",
+   "enun_raw": "De acordo com o Art. 50 da Resolução Legislativa nº 469/2010 –\nRegimento Interno da Assembleia Legislativa do Estado do\nAmazonas, avalie se as Comissões Temporárias são:\nI. especiais.\nII. de inquérito.\nIII. de representação externa.\nIV. representativa.\nEstão corretos os itens",
+   "alts": [
+    "I e III, apenas.",
+    "II e IV, apenas.",
+    "I, II e III, apenas.",
+    "II, III e IV, apenas.",
+    "I, II, III e IV."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 30,
+   "enunciado": "Com base na Resolução Legislativa nº 469/2010 –Regimento Interno da Assembleia Legislativa do Estado do Amazonas, avalie se as seguintes afirmativas a respeito das Lideranças Partidárias, do Colégio de Líderes e dos Blocos Parlamentares são verdadeiras (V) ou falsas (F). ( ) Os Deputados são agrupados por partidos, blocos ou bancadas, cabendo-lhes escolher um líder, que funciona como porta-voz ou interlocutor perante os órgãos da Assembleia. ( ) Cada grupamento parlamentar poderá ter até dois vicelíderes, conforme o número de Deputados, os quais terão os mesmos direitos, vantagens e prerrogativas do líder, salvo quanto ao Chefe de Gabinete de Liderança. ( ) As escolhas e alterações dos grupos e das respectivas lideranças são comunicadas imediatamente à Mesa, devendo ocorrer a primeira indicação, logo após o início da sessão legislativa. Não havendo indicação, o Presidente pode declarar líder provisório o Deputado mais idoso da representação ( ) O chefe do Poder Executivo pode designar o Líder do Governo, e até dois Vice-Líderes, dentre os Deputados que representem a bancada da situação na Assembleia. As afirmativas são, respectivamente,",
+   "enun_raw": "Com base na Resolução Legislativa nº 469/2010 –Regimento\nInterno da Assembleia Legislativa do Estado do Amazonas, avalie\nse as seguintes afirmativas a respeito das Lideranças Partidárias,\ndo Colégio de Líderes e dos Blocos Parlamentares são verdadeiras\n(V) ou falsas (F).\n( ) Os Deputados são agrupados por partidos, blocos ou\nbancadas, cabendo-lhes escolher um líder, que funciona como\nporta-voz ou interlocutor perante os órgãos da Assembleia.\n( ) Cada grupamento parlamentar poderá ter até dois vice-\nlíderes, conforme o número de Deputados, os quais terão os\nmesmos direitos, vantagens e prerrogativas do líder, salvo\nquanto ao Chefe de Gabinete de Liderança.\n( ) As escolhas e alterações dos grupos e das respectivas\nlideranças são comunicadas imediatamente à Mesa, devendo\nocorrer a primeira indicação, logo após o início da sessão\nlegislativa. Não havendo indicação, o Presidente pode declarar\nlíder provisório o Deputado mais idoso da representação\n( ) O chefe do Poder Executivo pode designar o Líder do Governo,\ne até dois Vice-Líderes, dentre os Deputados que representem\na bancada da situação na Assembleia.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – V – V – V.",
+    "V – V – V – F.",
+    "V – V – F – V.",
+    "V – F – V – V.",
+    "F – V – V – V. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS FGV CONHECIMENTO"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 31,
+   "enunciado": "Durante a instalação do Windows 10, um técnico precisa configurar a partição do sistema de forma que o sistema possa inicializar corretamente em computadores com firmware UEFI. Nesse caso, o tipo de partição que deve ser utilizada é",
+   "enun_raw": "Durante a instalação do Windows 10, um técnico precisa\nconfigurar a partição do sistema de forma que o sistema possa\ninicializar corretamente em computadores com firmware UEFI.\nNesse caso, o tipo de partição que deve ser utilizada é",
+   "alts": [
+    "MBR (Master Boot Record).",
+    "GPT (GUID Partition Table).",
+    "NTFS.",
+    "FAT32.",
+    "EXT4."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 32,
+   "enunciado": "Em uma rede local, um computador recebeu o IP 192.168.1.25/26. Assinale a opção que indica o intervalo de endereços IP válidos disponíveis para dispositivos nessa sub-rede.",
+   "enun_raw": "Em uma rede local, um computador recebeu o IP 192.168.1.25/26.\nAssinale a opção que indica o intervalo de endereços IP válidos\ndisponíveis para dispositivos nessa sub-rede.",
+   "alts": [
+    "192.168.1.0 – 192.168.1.63",
+    "192.168.1.25 – 192.168.1.63",
+    "192.168.1.1 – 192.168.1.64",
+    "192.168.1.0 – 192.168.1.62",
+    "192.168.1.1 – 192.168.1.62"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 33,
+   "enunciado": "Durante a configuração manual de um equipamento ligado à rede, um técnico informa o endereço IP e máscara corretamente, mas esquece de configurar o gateway padrão. Assinale o efeito mais provável causado por esse esquecimento:",
+   "enun_raw": "Durante a configuração manual de um equipamento ligado à rede,\num técnico informa o endereço IP e máscara corretamente, mas\nesquece de configurar o gateway padrão.\nAssinale o efeito mais provável causado por esse esquecimento:",
+   "alts": [
+    "O equipamento não conseguirá acessar outros dispositivos da rede local.",
+    "O DNS não funcionará.",
+    "O DHCP deixará de atribuir IPs.",
+    "O equipamento não conseguirá acessar a Internet ou outras redes fora da sub-rede local.",
+    "O equipamento ficará sem endereço IP."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 34,
+   "enunciado": "Considere um computador com instalação Linux. Em um diretório neste computador, o comando chmod 750 arquivo.sh foi aplicado. Esse comando define",
+   "enun_raw": "Considere um computador com instalação Linux. Em um diretório\nneste computador, o comando chmod 750 arquivo.sh foi aplicado.\nEsse comando define",
+   "alts": [
+    "permissões: proprietário lê, grava e executa; grupo lê e executa; outros não tem nenhuma permissão.",
+    "permissões: proprietário e grupo têm todas as permissões; outros têm leitura.",
+    "que todos têm permissão de execução; somente proprietário tem permissão de gravar.",
+    "apenas permissão de grupo executa; outros têm permissão de leitura.",
+    "permissão para nenhum usuário poder executar."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 35,
+   "enunciado": "Um usuário relata que em seu computador a impressora de rede não está disponível. O técnico verifica que o IP da impressora foi alterado. Assinale a ação correta para resolver essa situação.",
+   "enun_raw": "Um usuário relata que em seu computador a impressora de rede\nnão está disponível. O técnico verifica que o IP da impressora foi\nalterado.\nAssinale a ação correta para resolver essa situação.",
+   "alts": [
+    "Reinstalar o driver da impressora.",
+    "Atualizar o endereço IP nas configurações da impressora no computador.",
+    "Reiniciar o spooler de impressão.",
+    "Desconectar e reconectar o cabo USB.",
+    "Compartilhar a impressora via Bluetooth."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 36,
+   "enunciado": "Considere um suporte computacional a sistemas coorporativos de uma empresa. Durante o registro de um chamado no sistema de tickets, o técnico deve priorizar o seguinte:",
+   "enun_raw": "Considere um suporte computacional a sistemas coorporativos de\numa empresa.\nDurante o registro de um chamado no sistema de tickets, o técnico\ndeve priorizar o seguinte:",
+   "alts": [
+    "descrever detalhadamente a causa do problema antes do atendimento.",
+    "atribuir uma solução provisória sem registro.",
+    "preencher o chamado apenas após a resolução.",
+    "registrar sintomas, contexto e impacto antes de tentar diagnosticar a causa.",
+    "esperar a confirmação da chefia do usuário antes de abrir o ticket."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 37,
+   "enunciado": "Após solicitação do usuário de uma empresa sobre a ocorrência de um incidente, o técnico de segundo nível identifica que a causa provável é uma falha na infraestrutura de banco de dados hospedado em nuvem, mantido por um provedor externo. Assinale o próximo passo adequado.",
+   "enun_raw": "Após solicitação do usuário de uma empresa sobre a ocorrência de\num incidente, o técnico de segundo nível identifica que a causa\nprovável é uma falha na infraestrutura de banco de dados\nhospedado em nuvem, mantido por um provedor externo.\nAssinale o próximo passo adequado.",
+   "alts": [
+    "Corrigir diretamente o banco via console local.",
+    "Solicitar ao usuário final que abra chamado com o provedor.",
+    "Alterar o registro DNS para outro servidor.",
+    "Escalonar para o responsável pelo contrato do provedor, anexando logs e evidências técnicas.",
+    "Reinstalar os softwares instalados no computador do usuário."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 38,
+   "enunciado": "Dentre as opções a seguir, assinale qual é a melhor prática para o backup local de arquivos críticos de um usuário.",
+   "enun_raw": "Dentre as opções a seguir, assinale qual é a melhor prática para o\nbackup local de arquivos críticos de um usuário.",
+   "alts": [
+    "Salvar em uma pasta diferente no mesmo disco.",
+    "Copiar para um pendrive e deixá-lo conectado.",
+    "Fazer cópia periódica em dispositivo externo, desconectandoo após o backup.",
+    "Copiar para a lixeira e preservar seu conteúdo.",
+    "Confiar apenas na Restauração do Sistema do Windows. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS FGV CONHECIMENTO"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 39,
+   "enunciado": "Um técnico define uma política de backup em que será feito um backup completo aos domingos, e nos demais dias backups incrementais. Durante auditoria de rotina, o gestor de TI questiona o técnico sobre a diferença prática dessa política para outra que utilizasse backups diferenciais diários. Assinale a explicação tecnicamente correta.",
+   "enun_raw": "Um técnico define uma política de backup em que será feito um\nbackup completo aos domingos, e nos demais dias backups\nincrementais. Durante auditoria de rotina, o gestor de TI questiona\no técnico sobre a diferença prática dessa política para outra que\nutilizasse backups diferenciais diários.\nAssinale a explicação tecnicamente correta.",
+   "alts": [
+    "Ambos os métodos fazem cópia apenas dos arquivos alterados desde o último backup completo.",
+    "O diferencial é mais lento para restaurar.",
+    "O incremental é mais lento para restaurar porque copia todos os arquivos alterados desde o primeiro backup completo.",
+    "O diferencial requer menos espaço que o incremental, pois mantém várias versões intermediárias.",
+    "O backup incremental copia apenas o que mudou desde o último backup, seja completo ou incremental anterior. O backup diferencial copia tudo o que mudou desde o último backup completo."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 40,
+   "enunciado": "Uma auditoria interna constatou que, durante atendimentos remotos, técnicos de suporte conseguiam acessar pastas pessoais de usuários, sem registro no sistema de tickets. De acordo com boas práticas de segurança e governança, a ação corretiva mais adequada seria",
+   "enun_raw": "Uma auditoria interna constatou que, durante atendimentos\nremotos, técnicos de suporte conseguiam acessar pastas pessoais\nde usuários, sem registro no sistema de tickets.\nDe acordo com boas práticas de segurança e governança, a ação\ncorretiva mais adequada seria",
+   "alts": [
+    "solicitar aos usuários que monitorem o acesso e reportem abusos.",
+    "implementar registro automático de sessões remotas e restringir o acesso a diretórios pessoais.",
+    "substituir o software de acesso remoto por outro gratuito.",
+    "proibir o uso de ferramentas de acesso remoto.",
+    "aumentar a quantidade de técnicos para reduzir a necessidade de acesso remoto."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 41,
+   "enunciado": "Após vários incidentes de mesma natureza em um sistema legado, o gestor identifica que os técnicos resolvem o problema rapidamente, mas sem registrar os procedimentos. Assinale como isso impacta o processo de atendimento, de acordo com as boas práticas de suporte.",
+   "enun_raw": "Após vários incidentes de mesma natureza em um sistema legado,\no gestor identifica que os técnicos resolvem o problema\nrapidamente, mas sem registrar os procedimentos.\nAssinale como isso impacta o processo de atendimento, de acordo\ncom as boas práticas de suporte.",
+   "alts": [
+    "Impede a criação de base de conhecimento e dificulta a redução de reincidências.",
+    "Não afeta o processo, desde que o usuário fique satisfeito.",
+    "Reduz a burocracia no atendimento, agilizando o suporte.",
+    "Melhora a produtividade, já que o tempo de resposta é mais rápido.",
+    "Permite maior autonomia aos técnicos experientes."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 42,
+   "enunciado": "Um usuário relata que não consegue acessar a internet, embora o ícone de rede mostre “Conectado”. O técnico de suporte executa o comando ping 127.0.0.1 e obtém resposta positiva, mas o ping para o gateway padrão falha. Com base nisso, o problema mais provável está",
+   "enun_raw": "Um usuário relata que não consegue acessar a internet, embora o\nícone de rede mostre “Conectado”. O técnico de suporte executa\no comando ping 127.0.0.1 e obtém resposta positiva, mas o ping\npara o gateway padrão falha.\nCom base nisso, o problema mais provável está",
+   "alts": [
+    "na placa-mãe do equipamento.",
+    "no servidor DNS corporativo.",
+    "no roteamento entre o computador e o gateway.",
+    "no provedor de internet.",
+    "no adaptador de rede físico do computador."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 43,
+   "enunciado": "Após reclamações de lentidão e redirecionamentos de página em um computador, o técnico identifica processos desconhecidos executando scripts em segundo plano e conexões suspeitas via porta 8080. A ação mais apropriada e imediata é",
+   "enun_raw": "Após reclamações de lentidão e redirecionamentos de página em\num computador, o técnico identifica processos desconhecidos\nexecutando scripts em segundo plano e conexões suspeitas via\nporta 8080.\nA ação mais apropriada e imediata é",
+   "alts": [
+    "reinstalar o sistema operacional sem investigação.",
+    "atualizar o navegador e limpar cookies.",
+    "encerrar os processos e deletar os arquivos suspeitos manualmente.",
+    "restaurar o sistema para um ponto anterior.",
+    "isolar a máquina da rede e executar ferramentas de varredura antimalware atualizadas."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 44,
+   "enunciado": "Um técnico suspeita que um disco exibe erros de leitura e corrupção de metadados no sistema NTFS. O comando apropriado para análise e correção é",
+   "enun_raw": "Um técnico suspeita que um disco exibe erros de leitura e\ncorrupção de metadados no sistema NTFS.\nO comando apropriado para análise e correção é",
+   "alts": [
+    "diskpart clean all",
+    "defrag /v",
+    "chkdsk /f /r",
+    "format /q",
+    "sfc /scannow"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 45,
+   "enunciado": "Um computador apresenta lentidão extrema logo após o logon. Ao verificar o Gerenciador de Tarefas, o técnico identifica dezenas de programas iniciando automaticamente. A ação mais adequada é",
+   "enun_raw": "Um computador apresenta lentidão extrema logo após o logon. Ao\nverificar o Gerenciador de Tarefas, o técnico identifica dezenas de\nprogramas iniciando automaticamente.\nA ação mais adequada é",
+   "alts": [
+    "utilizar o utilitário msconfig para desabilitar programas não essenciais.",
+    "reinstalar todos os programas de inicialização.",
+    "alterar a prioridade do processador no BIOS.",
+    "executar chkdsk para verificar o disco.",
+    "restaurar o sistema para um ponto anterior."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 46,
+   "enunciado": "Durante um incidente, o técnico é instruído a restringir o acesso de todos os usuários a uma base de dados até que a integridade seja verificada. Assinale qual princípio da segurança da informação é priorizado por essa decisão.",
+   "enun_raw": "Durante um incidente, o técnico é instruído a restringir o acesso\nde todos os usuários a uma base de dados até que a integridade\nseja verificada.\nAssinale qual princípio da segurança da informação é priorizado\npor essa decisão.",
+   "alts": [
+    "Autenticidade.",
+    "Disponibilidade.",
+    "Integridade.",
+    "Confidencialidade.",
+    "Arbitrariedade."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 47,
+   "enunciado": "Um notebook corporativo contendo dados pessoais criptografados foi furtado. O gestor de segurança avalia que o risco de vazamento é mínimo. Essa avaliação é justificada porque",
+   "enun_raw": "Um notebook corporativo contendo dados pessoais criptografados\nfoi furtado. O gestor de segurança avalia que o risco de vazamento\né mínimo.\nEssa avaliação é justificada porque",
+   "alts": [
+    "o firewall bloqueia conexões externas.",
+    "a criptografia protege os dados mesmo que o equipamento seja fisicamente acessado.",
+    "o rastreamento por GPS impede acesso aos arquivos.",
+    "a senha de login do Windows impede acesso a disco.",
+    "o notebook possuía antivírus atualizado. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS FGV CONHECIMENTO"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 48,
+   "enunciado": "Uma empresa coleta dados de clientes para envio de notificações promocionais por e-mail. Segundo a Lei Geral de Proteção de Dados (Lei 13.709/2018), assinale a base legal mais adequada para esse tratamento.",
+   "enun_raw": "Uma empresa coleta dados de clientes para envio de notificações\npromocionais por e-mail.\nSegundo a Lei Geral de Proteção de Dados (Lei 13.709/2018),\nassinale a base legal mais adequada para esse tratamento.",
+   "alts": [
+    "Cumprimento de obrigação legal.",
+    "Execução de contrato.",
+    "Proteção da vida do titular.",
+    "Consentimento do titular.",
+    "Legítimo interesse da autoridade pública."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 49,
+   "enunciado": "Um antivírus corporativo detecta comportamento suspeito em um processo sem assinatura digital, que tenta alterar chaves de registro do sistema. Nenhum vírus conhecido foi identificado. Assinale o tipo de detecção envolvido nesse procedimento.",
+   "enun_raw": "Um antivírus corporativo detecta comportamento suspeito em um\nprocesso sem assinatura digital, que tenta alterar chaves de\nregistro do sistema. Nenhum vírus conhecido foi identificado.\nAssinale o tipo de detecção envolvido nesse procedimento.",
+   "alts": [
+    "Quarentena manual.",
+    "Análise baseada em hash MD5.",
+    "Varredura de integridade de arquivos.",
+    "Assinatura estática.",
+    "Análise heurística comportamental."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 50,
+   "enunciado": "Um executivo recebe um e-mail de um “fornecedor” contendo uma fatura com dados reais e instruções para transferência. O domínio do remetente é quase idêntico ao oficial, alterando apenas uma letra. A técnica de ataque utilizada foi:",
+   "enun_raw": "Um executivo recebe um e-mail de um “fornecedor” contendo\numa fatura com dados reais e instruções para transferência. O\ndomínio do remetente é quase idêntico ao oficial, alterando\napenas uma letra.\nA técnica de ataque utilizada foi:",
+   "alts": [
+    "Pharming.",
+    "Keylogger remoto.",
+    "Spear phishing com spoofing de domínio.",
+    "Man-in-the-Middle.",
+    "Phishing genérico."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 51,
+   "enunciado": "Um sistema que exige senha e envio de código via aplicativo autenticador. Qual categoria de fatores de autenticação está sendo utilizada neste caso?",
+   "enun_raw": "Um sistema que exige senha e envio de código via aplicativo\nautenticador.\nQual categoria de fatores de autenticação está sendo utilizada\nneste caso?",
+   "alts": [
+    "Um fator “algo que você sabe” e outro “algo que você tem”.",
+    "Um fator do tipo “algo que você é” e outro “algo que você sabe”.",
+    "Dois fatores do tipo “algo que você tem”.",
+    "Ambos “algo que você é”.",
+    "Apenas “algo que você sabe”."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 52,
+   "enunciado": "Um funcionário utiliza a mesma senha em múltiplos sistemas corporativos. Após um vazamento de credenciais em um site externo, ocorre acesso indevido à conta de e-mail corporativo. Essa vulnerabilidade é um exemplo de:",
+   "enun_raw": "Um funcionário utiliza a mesma senha em múltiplos sistemas\ncorporativos. Após um vazamento de credenciais em um site\nexterno, ocorre acesso indevido à conta de e-mail corporativo.\nEssa vulnerabilidade é um exemplo de:",
+   "alts": [
+    "Ataque de “credential stuffing”.",
+    "Ataque de engenharia reversa.",
+    "Ataque de força bruta.",
+    "Invasão por ransomware.",
+    "Escalada de privilégios."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 53,
+   "enunciado": "Um usuário da rede Windows pertence ao grupo “Marketing” (com permissão de leitura) e ao grupo “Gestão” (com permissão de leitura e gravação) para uma mesma pasta compartilhada. O acesso efetivo desse usuário a essa pasta será",
+   "enun_raw": "Um usuário da rede Windows pertence ao grupo “Marketing”\n(com permissão de leitura) e ao grupo “Gestão” (com permissão\nde leitura e gravação) para uma mesma pasta compartilhada.\nO acesso efetivo desse usuário a essa pasta será",
+   "alts": [
+    "negado, pois há conflito de permissões.",
+    "limitado à leitura, pois heranças anulam permissões superiores.",
+    "total (controle total), já que pertence a múltiplos grupos.",
+    "de leitura e gravação, pois a permissão mais permissiva prevalece.",
+    "apenas de leitura, pois é o primeiro grupo criado."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 54,
+   "enunciado": "Ao desativar uma conta de colaborador desligado de uma empresa, o técnico deve seguir boas práticas de segurança. Assinale qual das ações abaixo é a mais apropriada.",
+   "enun_raw": "Ao desativar uma conta de colaborador desligado de uma\nempresa, o técnico deve seguir boas práticas de segurança.\nAssinale qual das ações abaixo é a mais apropriada.",
+   "alts": [
+    "Criar um novo grupo genérico para reaproveitar a conta.",
+    "Alterar apenas a senha.",
+    "Manter a conta ativa para acesso eventual.",
+    "Excluir imediatamente a conta e seus dados.",
+    "Desabilitar a conta, transferir a propriedade dos arquivos e registrar a auditoria antes da exclusão."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 55,
+   "enunciado": "Em servidores críticos, as atualizações de segurança não podem ser aplicadas automaticamente. Assinale qual dos procedimentos abaixo segue as melhores práticas de gestão de patches.",
+   "enun_raw": "Em servidores críticos, as atualizações de segurança não podem\nser aplicadas automaticamente.\nAssinale qual dos procedimentos abaixo segue as melhores\npráticas de gestão de patches.",
+   "alts": [
+    "Aplicar todas as atualizações imediatamente após o lançamento.",
+    "Adiar indefinidamente as atualizações para evitar falhas.",
+    "Testar as atualizações em ambiente de homologação e agendar janelas controladas de aplicação.",
+    "Desativar o Windows Update permanentemente.",
+    "Aplicar apenas updates de recursos (feature updates)."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 56,
+   "enunciado": "Em um sistema Linux, um administrador deseja permitir que o usuário maria tenha, além da permissão de leitura, a permissão de escrita ao arquivo teste.txt, sem alterar o grupo ou dono. Assinale o comando a ser utilizado.",
+   "enun_raw": "Em um sistema Linux, um administrador deseja permitir que o\nusuário maria tenha, além da permissão de leitura, a permissão de\nescrita ao arquivo teste.txt, sem alterar o grupo ou dono.\nAssinale o comando a ser utilizado.",
+   "alts": [
+    "setfacl -m u:maria:rw teste.txt",
+    "chown maria teste.txt",
+    "chmod +w maria teste.txt",
+    "chgrp maria teste.txt",
+    "usermod -aG maria teste.txt"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 57,
+   "enunciado": "Em um ambiente corporativo, usuários relatam lentidão ao usar o Google Sheets via navegador Chrome, embora outros sites e pacotes do Google funcionem normalmente. O técnico deve primeiro verificar",
+   "enun_raw": "Em um ambiente corporativo, usuários relatam lentidão ao usar o\nGoogle Sheets via navegador Chrome, embora outros sites e\npacotes do Google funcionem normalmente.\nO técnico deve primeiro verificar",
+   "alts": [
+    "a velocidade do disco rígido.",
+    "se há uso excessivo de extensões e cache do navegador.",
+    "a resolução de tela do monitor.",
+    "a atualização do driver de vídeo.",
+    "a versão do antivírus local. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS FGV CONHECIMENTO"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 58,
+   "enunciado": "Um documento do LibreOffice Writer é aberto no Microsoft Word e apresenta desalinhamento de tabelas. Assinale a prática que ajuda a minimizar esse tipo de problema.",
+   "enun_raw": "Um documento do LibreOffice Writer é aberto no Microsoft Word\ne apresenta desalinhamento de tabelas.\nAssinale a prática que ajuda a minimizar esse tipo de problema.",
+   "alts": [
+    "Enviar sempre os arquivos em formato .odt.",
+    "Copiar e colar o conteúdo em texto puro.",
+    "Exportar o documento como PDF.",
+    "Alterar o idioma padrão do LibreOffice Writer.",
+    "Salvar/exportar os documentos no formato .docx antes do compartilhamento."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 59,
+   "enunciado": "Durante o atendimento a diversos usuários de um sistema ERP acessado via navegador, o técnico recebe relatos de lentidão e mensagens de “tempo de resposta excedido” em determinados horários. A análise inicial mostra que a rede local e o servidor web estão operando normalmente. Os relatos são inconsistentes: alguns usuários percebem a falha apenas em navegadores específicos, outros relatam que o problema ocorre em diferentes setores da empresa. Para seguir um método estruturado de diagnóstico, assinale qual deve ser o próximo passo mais adequado do técnico.",
+   "enun_raw": "Durante o atendimento a diversos usuários de um sistema ERP\nacessado via navegador, o técnico recebe relatos de lentidão e\nmensagens de “tempo de resposta excedido” em determinados\nhorários. A análise inicial mostra que a rede local e o servidor web\nestão operando normalmente. Os relatos são inconsistentes:\nalguns usuários percebem a falha apenas em navegadores\nespecíficos, outros relatam que o problema ocorre em diferentes\nsetores da empresa.\nPara seguir um método estruturado de diagnóstico, assinale qual\ndeve ser o próximo passo mais adequado do técnico.",
+   "alts": [
+    "Solicitar ao administrador do banco de dados que reinicie o servidor.",
+    "Reinstalar o ERP nos navegadores afetados.",
+    "Solicitar aos usuários que limpem o histórico e o cache.",
+    "Coletar registros de acesso, horários de lentidão e navegador utilizado por cada usuário para correlacionar padrões.",
+    "Atualizar o servidor de DNS."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 60,
+   "enunciado": "Um usuário configura sua conta de e-mail no Outlook utilizando POP3 e percebe que, ao acessar o webmail, as mensagens lidas continuam marcadas como “não lidas”. Assinale a razão dessa ocorrência.",
+   "enun_raw": "Um usuário configura sua conta de e-mail no Outlook utilizando\nPOP3 e percebe que, ao acessar o webmail, as mensagens lidas\ncontinuam marcadas como “não lidas”.\nAssinale a razão dessa ocorrência.",
+   "alts": [
+    "O Outlook não é compatível com o POP3.",
+    "O protocolo POP3 baixa cópias das mensagens localmente e não sincroniza alterações com o servidor.",
+    "O servidor SMTP está configurado como somente leitura.",
+    "O POP3 está com criptografia desativada.",
+    "O filtro de spam do cliente impede a atualização das mensagens."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  }
+ ]
+}

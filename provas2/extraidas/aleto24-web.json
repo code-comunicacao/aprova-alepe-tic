@@ -1,0 +1,1038 @@
+{
+ "meta": {
+  "orgao": "ALETO",
+  "ano": 2024,
+  "banca": "FGV",
+  "cargo": "Analista Legislativo – Web Designer",
+  "ti": true,
+  "nalts": 5
+ },
+ "textos": {},
+ "questoes": [
+  {
+   "num": 1,
+   "enunciado": "Observe o seguinte texto: Quando entrei no terrível vagão, ele estava ocupado por duas pessoas. Uma, dobrada, coberta, dormia profundamente. A coberta superior estava manchada, de fundo amarelado, como pele de leopardo. Vendem-se muitas mantas assim nas lojas de artigos de viagens, mas pude notar logo depois que se tratava realmente da pele de um animal selvagem; do mesmo modo, o boné da pessoa adormecida me pareceu ser de feltro branco bastante delicado. O outro viajante, uma aparência simpática, parecia ter passado dos trinta anos e mostrava-se como figura insignificante que passa confortavelmente as noites em estradas de ferro. Nesse fragmento textual, para criar sinais de história realista e verdadeira, o narrador apela para a seguinte estratégia:",
+   "enun_raw": "Observe o seguinte texto:\nQuando entrei no terrível vagão, ele estava ocupado por duas\npessoas. Uma, dobrada, coberta, dormia profundamente.\nA coberta superior estava manchada, de fundo amarelado, como\npele de leopardo. Vendem-se muitas mantas assim nas lojas de\nartigos de viagens, mas pude notar logo depois que se tratava\nrealmente da pele de um animal selvagem; do mesmo modo, o\nboné da pessoa adormecida me pareceu ser de feltro branco\nbastante delicado. O outro viajante, uma aparência simpática,\nparecia ter passado dos trinta anos e mostrava-se como figura\ninsignificante que passa confortavelmente as noites em estradas\nde ferro.\nNesse fragmento textual, para criar sinais de história realista e\nverdadeira, o narrador apela para a seguinte estratégia:",
+   "alts": [
+    "seleciona uma situação banal da qual não precisa fornecer muitos detalhes, exatamente por sua banalidade.",
+    "fornece algumas marcas caracterizadoras dos dois personagens presentes no texto, destacando sua banalidade.",
+    "indica traços descritivos do ambiente, mostrando-o como se nada houvesse nele de excepcional.",
+    "mostra detalhes variados e bastante pitorescos dos objetos descritos.",
+    "dá ao leitor informações sobre personagens e ambiente, mostrando-os como bastante conhecidos do narrador."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 2,
+   "enunciado": "Assinale a frase que mostra a palavra mais numa classe gramatical diferente das demais.",
+   "enun_raw": "Assinale a frase que mostra a palavra mais numa classe\ngramatical diferente das demais.",
+   "alts": [
+    "O mercado está prisioneiro de mais um círculo vicioso: piora porque piorou e porque piorou, piora.",
+    "Os ingleses conquistaram o mundo porque não aguentavam mais a própria cozinha.",
+    "Quanto mais vejo o estrangeiro, mais amo a minha pátria.",
+    "Não é mais possível aprender tudo de cor. Um homem instruído não é mais o homem que sabe muitas coisas; é o homem que sabe onde buscar informações.",
+    "Muda-se mais facilmente de religião do que de café"
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 3,
+   "enunciado": "As frases a seguir mostram termos ligados pela conjunção OU. Assinale a frase em que essa conjunção mantém o valor de alternativa (e não de adição).",
+   "enun_raw": "As frases a seguir mostram termos ligados pela conjunção OU.\nAssinale a frase em que essa conjunção mantém o valor de\nalternativa (e não de adição).",
+   "alts": [
+    "João ou Pedro deve ser eleito presidente da empresa.",
+    "A alegria ou a tristeza fazem parte da vida.",
+    "Inglês ou francês são idiomas falados pelos turistas",
+    "Os clientes leem livros ou revistas enquanto esperam.",
+    "Vasco ou Flamengo são times de longa tradição."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 4,
+   "enunciado": "Um guitarrista americano produziu o seguinte pensamento: O crítico de rock é alguém que não sabe escrever, entrevistando gente que não sabe falar, para gente que não sabe ler. Sobre a estruturação ou a significação desse pequeno texto, assinale a afirmativa incorreta.",
+   "enun_raw": "Um guitarrista americano produziu o seguinte pensamento:\nO crítico de rock é alguém que não sabe escrever, entrevistando\ngente que não sabe falar, para gente que não sabe ler.\nSobre a estruturação ou a significação desse pequeno texto,\nassinale a afirmativa incorreta.",
+   "alts": [
+    "O termo “de rock” funciona como complemento nominal do termo anterior.",
+    "Todos os elementos da cadeia comunicativa citados no texto são marcados pela ignorância.",
+    "O pensamento acima revela um preconceito fortíssimo contra os amantes de rock.",
+    "A opinião expressa no texto pode advir da experiência pessoal do autor, já que se trata de um guitarrista.",
+    "A injustiça desse texto provém de ser uma opinião fundamentada em uma autoridade duvidosa."
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 5,
+   "enunciado": "John Steinbeck, prêmio Nobel, declarou o seguinte: O homem é o único animal que bebe sem ter sede, come sem ter fome e fala sem ter nada a dizer. Em relação ao significado e à estruturação desse pequeno texto, assinale a afirmativa incorreta.",
+   "enun_raw": "John Steinbeck, prêmio Nobel, declarou o seguinte:\nO homem é o único animal que bebe sem ter sede, come sem ter\nfome e fala sem ter nada a dizer.\nEm relação ao significado e à estruturação desse pequeno texto,\nassinale a afirmativa incorreta.",
+   "alts": [
+    "A frase ficaria mais enfática se invertêssemos a posição do termo inicial: O único animal que bebe sem ter sede, come sem ter fome e fala sem ter nada a dizer é o homem.",
+    "A inversão de alguns segmentos do texto em nada modificaria o sentido da frase: O homem é o único animal que come sem ter fome, bebe sem ter sede e fala sem ter nada a dizer.",
+    "Os segmentos finais do texto mostram preocupação com rigoroso paralelismo sintático.",
+    "Segundo a opinião do autor do texto, a marca principal do homem é a irracionalidade.",
+    "Nem todas as ações citadas como marcas humanas estão presentes, por oposição, nos outros animais."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 6,
+   "enunciado": "Assinale a frase que não expressa uma noção de tempo abstrato.",
+   "enun_raw": "Assinale a frase que não expressa uma noção de tempo abstrato.",
+   "alts": [
+    "Nas asas do tempo, a tristeza voa.",
+    "Quem mata o tempo não é assassino, é suicida.",
+    "O tempo perdido não se encontra nunca mais.",
+    "O tempo é o melhor professor. Infelizmente, ele mata todos os seus estudantes",
+    "O tempo gasto na viagem foi de duas horas."
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 7,
+   "enunciado": "Assinale a frase em que a utilização do acento grave indicativo da crase é realizada de forma errada.",
+   "enun_raw": "Assinale a frase em que a utilização do acento grave indicativo da\ncrase é realizada de forma errada.",
+   "alts": [
+    "Jamais alguém se arrependeu de ter-se acostumado à madrugar e à ter-se casado jovem.",
+    "Tempo é o suspiro de adeus do sol à terra.",
+    "Saio todos os dias às cinco horas e não permito que o meu trabalho interfira no meu jogo de tênis.",
+    "O momento de extrair uma lição da história está sempre à mão para os sábios.",
+    "Quando assumi, quatro anos atrás, estávamos à beira do precipício. ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS FGV CONHECIMENTO"
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 8,
+   "enunciado": "Os adjetivos podem representar estados, qualidades, características e relações. Assinale a frase que mostra um tipo de adjetivo diferente dos demais.",
+   "enun_raw": "Os adjetivos podem representar estados, qualidades,\ncaracterísticas e relações.\nAssinale a frase que mostra um tipo de adjetivo diferente dos\ndemais.",
+   "alts": [
+    "Nunca houve criança tão amável que a própria mãe não ficasse satisfeita ao conseguir adormecê-la.",
+    "Nada mais perversamente cruel que uma adorável criança.",
+    "Mesmo estando doentes, as crianças não ficam caladas.",
+    "Quando as crianças estão quietas é porque fizeram alguma coisa errada.",
+    "As tangerinas verdes não amadurecem fora do pé."
+   ],
+   "gabarito": "*",
+   "anulada": true,
+   "dup": true
+  },
+  {
+   "num": 9,
+   "enunciado": "Assinale a frase em que o adjetivo sublinhado mostra uma função sintática diferente das demais.",
+   "enun_raw": "Assinale a frase em que o adjetivo sublinhado mostra uma função\nsintática diferente das demais.",
+   "alts": [
+    "Por fora bela viola, por dentro pão bolorento.",
+    "Tiradentes, heroico, tentou organizar uma revolução.",
+    "Um rosto bonito altera-se depressa.",
+    "Eu não podia acreditar que existem múmias tão lindas.",
+    "Um homem belo é um homem insignificante."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 10,
+   "enunciado": "Assinale a opção que mostra uma impropriedade léxica, ou seja, um emprego inadequado da expressão “cerca de”.",
+   "enun_raw": "Assinale a opção que mostra uma impropriedade léxica, ou seja,\num emprego inadequado da expressão “cerca de”.",
+   "alts": [
+    "Havia cerca de três dúzias de convidados no final da festa.",
+    "Chegaram cerca de 100 cartas no mesmo dia.",
+    "Cerca de 18 lojas fecharam as portas mais cedo.",
+    "Os cantores receberam cerca de uma centena de convites.",
+    "A plantação produziu cerca de uma tonelada de legumes."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 11,
+   "enunciado": "Muitas palavras portuguesas mostram o prefixo A- sem qualquer valor semântico, sendo equivalentes ao mesmo vocábulo sem esse prefixo. Assinale a palavra a seguir que exemplifica esse A protético.",
+   "enun_raw": "Muitas palavras portuguesas mostram o prefixo A- sem qualquer\nvalor semântico, sendo equivalentes ao mesmo vocábulo sem\nesse prefixo.\nAssinale a palavra a seguir que exemplifica esse A protético.",
+   "alts": [
+    "amostrar",
+    "abraçar",
+    "atenuar",
+    "aguardar",
+    "aparar"
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 12,
+   "enunciado": "Observe o seguinte texto: A felicidade depende da habilidade que tenhamos naquelas atividades que consideramos importantes: somente se lhes damos um real valor aos pequenos detalhes cotidianos, poderemos ter instantes felizes. A felicidade absoluta não existe, e já que só podemos acessar os pequenos detalhes daquilo que nos interessa, devemos contentar-nos com isso. Por isso, a infelicidade é um sinal claro de nossa incompetência na arte de viver. Sobre a estrutura e a significação desse texto, assinale a afirmativa inadequada.",
+   "enun_raw": "Observe o seguinte texto:\nA felicidade depende da habilidade que tenhamos naquelas\natividades que consideramos importantes: somente se lhes damos\num real valor aos pequenos detalhes cotidianos, poderemos ter\ninstantes felizes. A felicidade absoluta não existe, e já que só\npodemos acessar os pequenos detalhes daquilo que nos interessa,\ndevemos contentar-nos com isso. Por isso, a infelicidade é um\nsinal claro de nossa incompetência na arte de viver.\nSobre a estrutura e a significação desse texto, assinale a\nafirmativa inadequada.",
+   "alts": [
+    "O tema do texto gira em torno do que consiste a felicidade e o que viria a ser o seu oposto.",
+    "A afirmação de que “A felicidade absoluta não existe” é de cunho pessoal do autor do texto, representando uma opinião.",
+    "O raciocínio utilizado na estruturação argumentativa é do tipo dedutivo.",
+    "O conector “Por isso” mostra a preocupação com o caráter lógico da argumentação.",
+    "A tese do texto é a de que a infelicidade é fruto de nossa incompetência na arte de viver."
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 13,
+   "enunciado": "Certo programa de rádio tem 1 hora e 55 minutos de duração. A partir do momento em que o programa é iniciado, há blocos temáticos de 7 minutos intercalados por blocos de propagandas de 2 minutos. Em todos os blocos de propaganda, ouve-se o comercial do restaurante R, que sempre dura 18 segundos. Se o programa começa e termina com um bloco temático, então, o tempo total do programa dedicado ao anúncio do restaurante R é",
+   "enun_raw": "Certo programa de rádio tem 1 hora e 55 minutos de duração.\nA partir do momento em que o programa é iniciado, há blocos\ntemáticos de 7 minutos intercalados por blocos de propagandas\nde 2 minutos.\nEm todos os blocos de propaganda, ouve-se o comercial do\nrestaurante R, que sempre dura 18 segundos.\nSe o programa começa e termina com um bloco temático,\nentão, o tempo total do programa dedicado ao anúncio do\nrestaurante R é",
+   "alts": [
+    "3 minutos e 54 segundos.",
+    "3 minutos e 36 segundos.",
+    "3 minutos e 18 segundos.",
+    "3 minutos.",
+    "2 minutos e 48 segundos."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 14,
+   "enunciado": "A linha de produção de certa fábrica produz 1100 latas de sardinhas a cada hora. Certo dia, por um defeito de calibragem do sistema, entre 13h e 14h, o volume de produção foi reduzido em 30% durante exatos 12 minutos. A quantidade de latas de sardinhas produzidas no intervalo supracitado foi",
+   "enun_raw": "A linha de produção de certa fábrica produz 1100 latas de\nsardinhas a cada hora. Certo dia, por um defeito de calibragem\ndo sistema, entre 13h e 14h, o volume de produção foi reduzido\nem 30% durante exatos 12 minutos.\nA quantidade de latas de sardinhas produzidas no intervalo\nsupracitado foi",
+   "alts": [
+    "946.",
+    "964.",
+    "1022.",
+    "1034.",
+    "1046."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 15,
+   "enunciado": "Marcelo está parado de frente para uma das paredes de uma sala quadrada. Nesta posição, ele está a 1m e 20cm da parede que se encontra à sua direita e a 1m e 70cm da parede que está às suas costas. Ele, então, se desloca paralelamente às paredes da sala sendo 40cm para a frente e 80cm para a direita. Nessa nova posição, ele passou a distar 1m e 90cm da parede que antes estava à sua esquerda. Desprezando-se as dimensões de Marcelo, a sua atual distância à parede que, antes dos movimentos, estava à sua frente, é",
+   "enun_raw": "Marcelo está parado de frente para uma das paredes de uma sala\nquadrada. Nesta posição, ele está a 1m e 20cm da parede que se\nencontra à sua direita e a 1m e 70cm da parede que está às suas\ncostas.\nEle, então, se desloca paralelamente às paredes da sala sendo\n40cm para a frente e 80cm para a direita. Nessa nova posição, ele\npassou a distar 1m e 90cm da parede que antes estava à sua\nesquerda.\nDesprezando-se as dimensões de Marcelo, a sua atual distância à\nparede que, antes dos movimentos, estava à sua frente, é",
+   "alts": [
+    "20cm.",
+    "30cm.",
+    "40cm.",
+    "50cm.",
+    "60cm. ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS FGV CONHECIMENTO"
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 16,
+   "enunciado": "Um dado é dito comum quando tem a forma de um cubo e suas 6 faces são numeradas de 1 a 6, de tal forma que a soma dos números estampados em faces opostas, quaisquer que sejam elas, sempre somam 7. Quando um dado comum é lançado, diz-se que o resultado do lançamento é o número estampado na face voltada para cima. Um dado foi lançado 3 vezes seguidas. Se o produto dos resultados obtidos nos lançamentos vale 75, a soma desses resultados é igual a",
+   "enun_raw": "Um dado é dito comum quando tem a forma de um cubo e suas\n6 faces são numeradas de 1 a 6, de tal forma que a soma dos\nnúmeros estampados em faces opostas, quaisquer que sejam\nelas, sempre somam 7.\nQuando um dado comum é lançado, diz-se que o resultado do\nlançamento é o número estampado na face voltada para cima.\nUm dado foi lançado 3 vezes seguidas. Se o produto dos\nresultados obtidos nos lançamentos vale 75, a soma desses\nresultados é igual a",
+   "alts": [
+    "12.",
+    "13.",
+    "14.",
+    "15.",
+    "16."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 17,
+   "enunciado": "Em certo ano, o dia 1º de agosto cai em um domingo. Logo, o dia 1º de novembro cairá em",
+   "enun_raw": "Em certo ano, o dia 1º de agosto cai em um domingo. Logo, o dia\n1º de novembro cairá em",
+   "alts": [
+    "um sábado.",
+    "um domingo.",
+    "uma segunda-feira.",
+    "uma quarta-feira.",
+    "uma sexta-feira."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 18,
+   "enunciado": "Considere a seguinte proposição condicional: Se todos os alunos da Escola Aristarco gostam de matemática, então, ao menos um deles ganha medalha na Olimpíada Nacional de Matemática. Se essa proposição é verdadeira, é correto afirmar que",
+   "enun_raw": "Considere a seguinte proposição condicional:\nSe todos os alunos da Escola Aristarco gostam de matemática,\nentão, ao menos um deles ganha medalha na Olimpíada Nacional\nde Matemática.\nSe essa proposição é verdadeira, é correto afirmar que",
+   "alts": [
+    "se nenhum dos alunos da Escola Aristarco gosta de Matemática, então nenhum deles ganha medalha na Olimpíada Nacional de Matemática.",
+    "se todos os alunos da Escola Aristarco ganham medalha na Olimpíada Nacional de Matemática, então, todos esses alunos gostam de Matemática.",
+    "se algum aluno da Escola Aristarco ganha medalha na Olimpíada Nacional de Matemática, então todos esses alunos gostam de Matemática.",
+    "se nenhum aluno da Escola Aristarco ganha medalha na Olimpíada Nacional de Matemática, então nenhum desses alunos gosta de Matemática.",
+    "se nenhum aluno da Escola Aristarco ganha medalha na Olimpíada Nacional de Matemática, então algum desses alunos não gosta de Matemática."
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 19,
+   "enunciado": "Em uma caixa, há muitas canetas esferográficas. Classificadas conforme a cor, elas podem ser azuis, vermelhas ou pretas. Classificadas quanto à espessura da esfera, elas podem ser de ponta fina ou de ponta grossa. Metade das canetas vermelhas tem a ponta grossa. A quantidade total de canetas pretas é igual à quantidade total de canetas vermelhas. Entre as canetas de ponta grossa, a quantidade de azuis é igual à de pretas. A quantidade de canetas azuis com ponta fina é o dobro da quantidade de canetas pretas de ponta grossa. Se, nessa caixa, 18 são azuis e 20 têm ponta grossa, então a quantidade total de canetas na caixa é",
+   "enun_raw": "Em uma caixa, há muitas canetas esferográficas. Classificadas\nconforme a cor, elas podem ser azuis, vermelhas ou pretas.\nClassificadas quanto à espessura da esfera, elas podem ser de\nponta fina ou de ponta grossa.\nMetade das canetas vermelhas tem a ponta grossa. A quantidade\ntotal de canetas pretas é igual à quantidade total de canetas\nvermelhas. Entre as canetas de ponta grossa, a quantidade de\nazuis é igual à de pretas. A quantidade de canetas azuis com\nponta fina é o dobro da quantidade de canetas pretas de ponta\ngrossa.\nSe, nessa caixa, 18 são azuis e 20 têm ponta grossa, então a\nquantidade total de canetas na caixa é",
+   "alts": [
+    "30.",
+    "40.",
+    "48.",
+    "50.",
+    "52."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 20,
+   "enunciado": "Tucídides possuía uma dívida e, em vez de quitá-la, pagou apenas 20% do seu valor, deixando o restante para ser quitado em data futura, com acréscimo de 12% a título de juros sobre o saldo devedor. No ato de quitação, Tucídides pagou R$2.329,60. Logo, o valor original da dívida é o resultado da seguinte expressão:",
+   "enun_raw": "Tucídides possuía uma dívida e, em vez de quitá-la, pagou apenas\n20% do seu valor, deixando o restante para ser quitado em data\nfutura, com acréscimo de 12% a título de juros sobre o saldo\ndevedor.\nNo ato de quitação, Tucídides pagou R$2.329,60. Logo, o valor\noriginal da dívida é o resultado da seguinte expressão:",
+   "alts": [
+    "2.329,60 x 0,88 – 20",
+    "2.329,60 0,88 x 1,20",
+    "2.329,60 1,12 x 1,20",
+    "2.329,60 1,12×1,20",
+    "2.329,60 1,12×0,8"
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 21,
+   "enunciado": "As filhas de Nepomuceno têm 5 e 9 anos de idade. Ele dividirá R$420,00 entre elas de forma inversamente proporcional às suas idades. Logo",
+   "enun_raw": "As filhas de Nepomuceno têm 5 e 9 anos de idade. Ele dividirá\nR$420,00 entre elas de forma inversamente proporcional às suas\nidades.\nLogo",
+   "alts": [
+    "a mais nova receberá R$120,00 a mais que a mais velha.",
+    "a mais nova receberá R$150,00 a mais que a mais velha.",
+    "a mais nova receberá R$270,00 a mais que a mais velha.",
+    "a mais velha receberá R$120,00 a mais que a mais nova.",
+    "a mais velha receberá R$150,00 a mais que a mais nova."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 22,
+   "enunciado": "A negação da proposição: Se 𝑦 ≠ 0, então 𝑥 > 2 e 𝑥 ≤ 5 é dada por",
+   "enun_raw": "A negação da proposição:\nSe 𝑦 ≠ 0, então 𝑥 > 2 e 𝑥 ≤ 5\né dada por",
+   "alts": [
+    "Se 𝑦 = 0, então 𝑥 > 2 e 𝑥 ≤ 5",
+    "Se 𝑦 = 0, então 𝑥 < 2 ou 𝑥 ≥ 5",
+    "𝑦 = 0 e 𝑥 ≤ 2 ou 𝑥 > 5",
+    "𝑦 ≠ 0 e 𝑥 ≤ 2 ou 𝑥 > 5",
+    "𝑦 ≠ 0 e 𝑥 ≤ 2 e 𝑥 > 5 ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS FGV CONHECIMENTO"
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 23,
+   "enunciado": "De acordo com o censo demográfico de 2022 (IBGE), mais da metade da população brasileira (51,13%) é feminina, e elas representam, segundo o Tribunal Superior Eleitoral, 53% do eleitorado. No entanto, elas ocupam, hoje, menos de 15% dos cargos eletivos. A respeito da baixa participação das mulheres na política, assinale a afirmativa que apresenta um dispositivo existente na legislação brasileira para alterar esse cenário.",
+   "enun_raw": "De acordo com o censo demográfico de 2022 (IBGE), mais da\nmetade da população brasileira (51,13%) é feminina, e elas\nrepresentam, segundo o Tribunal Superior Eleitoral, 53% do\neleitorado. No entanto, elas ocupam, hoje, menos de 15% dos\ncargos eletivos.\nA respeito da baixa participação das mulheres na política, assinale\na afirmativa que apresenta um dispositivo existente na legislação\nbrasileira para alterar esse cenário.",
+   "alts": [
+    "Reserva de pelo menos 50% dos recursos do Fundo Especial de Financiamento de Campanha, o Fundo Eleitoral, para financiar candidaturas femininas.",
+    "Suspensão dos direitos eleitorais aos partidos em caso de não observância do percentual de pelo menos 30% de candidatas mulheres em cada ciclo eleitoral",
+    "Reserva de assentos, em ambas as casas legislativas, para mulheres, com preferência para as representantes de povos originários.",
+    "Cota de gênero, que obriga cada partido ou coligação a preencher o mínimo de 30% e o máximo de 70% de candidaturas de cada sexo.",
+    "Repasse de até 30% dos recursos dos Fundos Partidário para custear o tempo da propaganda eleitoral gratuita de candidatas em rádio e televisão."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 24,
+   "enunciado": "A França se tornou o primeiro país do mundo a incluir na Constituição a liberdade de a mulher abortar. A mudança na Carta Magna foi aprovada em uma sessão conjunta das duas Casas legislativas, a Assembleia Nacional e o Senado, e será promulgada pelo presidente Emmanuel Macron ainda em março de 2024. Adaptado de https://www1.folha.uol.com.br/mundo/2024/03/ Diferentemente da França, a legislação brasileira",
+   "enun_raw": "A França se tornou o primeiro país do mundo a incluir na\nConstituição a liberdade de a mulher abortar. A mudança na\nCarta Magna foi aprovada em uma sessão conjunta das duas\nCasas legislativas, a Assembleia Nacional e o Senado, e será\npromulgada pelo presidente Emmanuel Macron ainda em março\nde 2024.\nAdaptado de https://www1.folha.uol.com.br/mundo/2024/03/\nDiferentemente da França, a legislação brasileira",
+   "alts": [
+    "equipara o aborto ao infanticídio.",
+    "considera o aborto uma prática ilegal em todas as situações.",
+    "descriminaliza a interrupção da gravidez em caso de deficiência da gestante.",
+    "estabelece um limite temporal para interromper a gravidez, desde que respaldada por laudo médico.",
+    "autoriza a interrupção de gestação em caso de não haver outro meio de salvar a vida da gestante."
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 25,
+   "enunciado": "Desde os anos 2000, o interior do Brasil ultrapassou o litoral na incidência de dengue. A região costeira que vai de Santos, em São Paulo, até Belém, no Pará, apresentava tipicamente maior proporção de casos de dengue em comparação com sua população. Entretanto, recentemente, o oeste do Paraná, o oeste de Santa Catarina o oeste de São Paulo, o interior de Minas Gerais, uma parte do Tocantins, o Goiás e o Mato Grosso do Sul viram a transmissão da doença aumentar e muitas de suas cidades foram obrigadas a decretar emergência. Adaptado de https://www.estadao.com.br A respeito dos fatores relacionados ao aumento e à interiorização dos casos de dengue no Brasil, analise as afirmativas a seguir. I. A maior frequência de períodos com temperaturas acima da média, inclusive com ondas de calor no período invernal em todo território, tem reforçado o padrão sazonal da doença. II. A expansão urbana desvinculada de melhoras nos serviços sanitários tem propiciado a formação de ilhas de calor e, portanto, uma alta na incidência da dengue. III. O desmatamento do cerrado, convertido em pasto, por exemplo, tem contribuído para aumentar a temperatura média e o número de casos da doença no interior do Brasil. Está correto o que se afirma em",
+   "enun_raw": "Desde os anos 2000, o interior do Brasil ultrapassou o litoral na\nincidência de dengue. A região costeira que vai de Santos, em São\nPaulo, até Belém, no Pará, apresentava tipicamente maior\nproporção de casos de dengue em comparação com sua\npopulação. Entretanto, recentemente, o oeste do Paraná, o oeste\nde Santa Catarina o oeste de São Paulo, o interior de Minas\nGerais, uma parte do Tocantins, o Goiás e o Mato Grosso do Sul\nviram a transmissão da doença aumentar e muitas de suas\ncidades foram obrigadas a decretar emergência.\nAdaptado de https://www.estadao.com.br\nA respeito dos fatores relacionados ao aumento e à interiorização\ndos casos de dengue no Brasil, analise as afirmativas a seguir.\nI. A maior frequência de períodos com temperaturas acima da\nmédia, inclusive com ondas de calor no período invernal em\ntodo território, tem reforçado o padrão sazonal da doença.\nII. A expansão urbana desvinculada de melhoras nos serviços\nsanitários tem propiciado a formação de ilhas de calor e,\nportanto, uma alta na incidência da dengue.\nIII. O desmatamento do cerrado, convertido em pasto, por\nexemplo, tem contribuído para aumentar a temperatura\nmédia e o número de casos da doença no interior do Brasil.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 26,
+   "enunciado": "As afirmativas a seguir descrevem corretamente o desempenho da economia brasileira em 2023, à exceção de uma. Assinale-a.",
+   "enun_raw": "As afirmativas a seguir descrevem corretamente o desempenho\nda economia brasileira em 2023, à exceção de uma. Assinale-a.",
+   "alts": [
+    "A expansão econômica ampliou a geração de empregos informais, em um contexto recessivo e de flexibilização das leis trabalhistas.",
+    "O dinamismo da economia foi marcado pelo aumento de exportações, no setor agrícola, e da demanda, no setor de serviços, em função da alta no consumo das famílias.",
+    "A alta progressiva nas cotações internacionais de commodities acelerou o ritmo das exportações, mesmo em um cenário cambial desfavorável para os exportadores.",
+    "A retração do Brasil no mercado regional e internacional ocorreu em função da maior competitividade dos produtos agrícolas argentinos e pela retomada da economia chinesa.",
+    "A persistência do alto nível da inflação foi ocasionada pela alta da cesta básica, sobretudo dos alimentos, cujas safras foram afetadas pelas condições climáticas adversas. ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS FGV CONHECIMENTO"
+   ],
+   "gabarito": "*",
+   "anulada": true,
+   "dup": true
+  },
+  {
+   "num": 27,
+   "enunciado": "Em 2024, o Tribunal Superior Eleitoral (TSE) aprovou uma resolução para regulamentar o uso da inteligência artificial (IA) durante as eleições municipais a serem realizadas em outubro. A norma proíbe manipulações de conteúdo falso para criar ou substituir imagem ou voz de candidato com objetivo de prejudicar ou favorecer candidaturas. Também foi aprovada a restrição do uso de chatbots humanizados e avatares para intermediar a comunicação das campanhas com pessoas reais nas redes sociais. Adaptado de https://agenciabrasil.ebc.com.br/ A resolução sobre IA objetiva",
+   "enun_raw": "Em 2024, o Tribunal Superior Eleitoral (TSE) aprovou uma\nresolução para regulamentar o uso da inteligência artificial (IA)\ndurante as eleições municipais a serem realizadas em outubro. A\nnorma proíbe manipulações de conteúdo falso para criar ou\nsubstituir imagem ou voz de candidato com objetivo de prejudicar\nou favorecer candidaturas. Também foi aprovada a restrição do\nuso de chatbots humanizados e avatares para intermediar a\ncomunicação das campanhas com pessoas reais nas redes sociais.\nAdaptado de https://agenciabrasil.ebc.com.br/\nA resolução sobre IA objetiva",
+   "alts": [
+    "coibir a produção e circulação de deepfakes.",
+    "restringir o uso de ferramentas de IA simbólica.",
+    "retomar a veiculação de propagandas eleitorais em mídias tradicionais, como rádio e televisão.",
+    "proibir o uso de ferramentas de coleta e seleção em bases de dados com fins eleitorais.",
+    "limitar o uso de assistente virtual programado por AI para divulgação do programa partidário."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 28,
+   "enunciado": "Assinale a afirmativa que descreve corretamente um aspecto do panorama global da economia em 2023.",
+   "enun_raw": "Assinale a afirmativa que descreve corretamente um aspecto do\npanorama global da economia em 2023.",
+   "alts": [
+    "Nos Estados Unidos, a economia foi alavancada pela adoção de uma política de ampliação do crédito e baixa da taxa de juros.",
+    "Na China, o PIB cresceu acima do esperado, em um cenário marcado pela retomada econômica pós pandemia, inclusive no setor imobiliário.",
+    "Na Zona do Euro, a alta dos preços da energia pesou nas despesas familiares e no setor industrial, confirmando a manutenção de um quadro de crise.",
+    "Na Rússia, o PIB decresceu, em função do impacto prolongado da guerra com a Ucrânia e dos embargos à venda de petróleo e gás russos.",
+    "Na América do Sul, foi mantido um caminho geral de crescimento, apoiado por investimentos externos e pela intensificação de políticas estatistas."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 29,
+   "enunciado": "Um supercomputador consiste em milhares de pequenos computadores chamados nós. Cada nó é equipado com sua própria memória e com vários processadores. Atuando em conjunto, eles são capazes de realizar cálculos extremamente complexos em elevada velocidade. Hoje, o maior supercomputador da América Latina é o Pégaso, da Petrobras, com 678 TB de memória RAM e mais de 233 mil núcleos. Adaptado de https://revistapesquisa.fapesp.br A respeito do poder computacional de alto desempenho dos supercomputadores, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) Essas máquinas são instrumentos valiosos de pesquisa e de suporte a setores da economia como defesa, energia e saúde, permitindo a resolução de problemas complexos em menor tempo. ( ) Esses equipamentos permitem realizar tarefas que exigem altíssimos níveis de processamento, como simulações da formação do universo ou modelagem molecular para novos fármacos. ( ) Esses aparelhos trabalham em alta velocidade de processamento pelo somatório de diversos núcleos, o que potencializa a velocidades do processador, medidas em gigahertz (GHz). As afirmativas são, respectivamente,",
+   "enun_raw": "Um supercomputador consiste em milhares de pequenos\ncomputadores chamados nós. Cada nó é equipado com sua\nprópria memória e com vários processadores. Atuando em\nconjunto, eles são capazes de realizar cálculos extremamente\ncomplexos em elevada velocidade. Hoje, o maior\nsupercomputador da América Latina é o Pégaso, da Petrobras,\ncom 678 TB de memória RAM e mais de 233 mil núcleos.\nAdaptado de https://revistapesquisa.fapesp.br\nA respeito do poder computacional de alto desempenho dos\nsupercomputadores, analise as afirmativas a seguir e assinale\n(V) para a verdadeira e (F) para a falsa.\n( ) Essas máquinas são instrumentos valiosos de pesquisa e de\nsuporte a setores da economia como defesa, energia e saúde,\npermitindo a resolução de problemas complexos em menor\ntempo.\n( ) Esses equipamentos permitem realizar tarefas que exigem\naltíssimos níveis de processamento, como simulações da\nformação do universo ou modelagem molecular para novos\nfármacos.\n( ) Esses aparelhos trabalham em alta velocidade de\nprocessamento pelo somatório de diversos núcleos, o que\npotencializa a velocidades do processador, medidas em\ngigahertz (GHz).\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – V – F.",
+    "V – F – V.",
+    "F – V – F.",
+    "F – V – V.",
+    "V – V – V."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 30,
+   "enunciado": "No início do ano corrente, a Petrobras anunciou ter alcançado em 2023 o segundo maior valor de lucro líquido de sua história. Mesmo assim, suas ações caíram no mercado financeiro, em função da disputa sobre os dividendos. A respeito dos resultados financeiros da Petrobrás nos últimos anos e da política de distribuição de dividendos da empresa, assinale a afirmativa correta.",
+   "enun_raw": "No início do ano corrente, a Petrobras anunciou ter alcançado em\n2023 o segundo maior valor de lucro líquido de sua história.\nMesmo assim, suas ações caíram no mercado financeiro, em\nfunção da disputa sobre os dividendos.\nA respeito dos resultados financeiros da Petrobrás nos últimos\nanos e da política de distribuição de dividendos da empresa,\nassinale a afirmativa correta.",
+   "alts": [
+    "A Petrobras é uma empresa estatal de economia mista que monopoliza a indústria petroleira no Brasil.",
+    "A Petrobras é uma estatal administrada diretamente por órgãos governamentais que controlam o valor das suas ações.",
+    "A Petrobras direciona parte dos dividendos para investidores privados, e outra parte para o governo federal, que controla a empresa via Tesouro e BNDES.",
+    "A Petrobras, sob o Governo Bolsonaro, reduziu o pagamento de dividendos a acionistas privados para reinvesti-los em energia renovável.",
+    "A Petrobras, no atual governo, vendeu ativos e distribuiu o lucro e os valores recordes de dividendos entre seus acionistas para financiar projetos do BNDES. ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS FGV CONHECIMENTO"
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 31,
+   "enunciado": "Dados da última década mostram que, em relação aos Estados, o Pará é o que apresenta o maior número de registros de resgastes de trabalho análogo à escravidão, com 9.853, seguido por Mato Grosso (4.302); Tocantins (2.896); São Paulo (1.529) e Rio de Janeiro (1.653), em 2017. Adaptado de https://www.jota.info/justica/em-14-anos-434-mil-foram-resgatadosde-trabalho-escravo-30102017 A respeito da definição moderna de escravidão, analise as afirmativas a seguir. I. Em Tocantins, a maior incidência de escravidão moderna ocorre na zona rural, associada a atividades agropecuárias e ao extrativismo mineral, como nas carvoarias, por exemplo. II. A Organização Internacional do Trabalho determina a condição de escravidão por uma série de componentes, como o trabalho forçado análogo ao de escravo e o casamento forçado. III. Pessoas obrigadas a trabalhar por dívida ou por ameaça, sem direitos trabalhistas garantidos estão em situação de escravidão, uma vez que lhes é impedida a liberdade de ir e vir. Está correto o que se afirma em",
+   "enun_raw": "Dados da última década mostram que, em relação aos Estados, o\nPará é o que apresenta o maior número de registros de resgastes\nde trabalho análogo à escravidão, com 9.853, seguido por Mato\nGrosso (4.302); Tocantins (2.896); São Paulo (1.529) e Rio de\nJaneiro (1.653), em 2017.\nAdaptado de https://www.jota.info/justica/em-14-anos-434-mil-foram-resgatados-\nde-trabalho-escravo-30102017\nA respeito da definição moderna de escravidão, analise as\nafirmativas a seguir.\nI. Em Tocantins, a maior incidência de escravidão moderna\nocorre na zona rural, associada a atividades agropecuárias e\nao extrativismo mineral, como nas carvoarias, por exemplo.\nII. A Organização Internacional do Trabalho determina a\ncondição de escravidão por uma série de componentes, como\no trabalho forçado análogo ao de escravo e o casamento\nforçado.\nIII. Pessoas obrigadas a trabalhar por dívida ou por ameaça, sem\ndireitos trabalhistas garantidos estão em situação de\nescravidão, uma vez que lhes é impedida a liberdade de ir e\nvir.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 32,
+   "enunciado": "Energia gerada por recursos naturais renováveis que, no Brasil, provém da lenha, carvão vegetal, carvão mineral, bagaço de cana e outros resíduos combustíveis. Essa energia é a matéria orgânica vegetal ou animal usada como fonte de energia limpa e sustentável. O trecho descreve o seguinte componente importante do desenvolvimento sustentável:",
+   "enun_raw": "Energia gerada por recursos naturais renováveis que, no Brasil,\nprovém da lenha, carvão vegetal, carvão mineral, bagaço de cana\ne outros resíduos combustíveis. Essa energia é a matéria orgânica\nvegetal ou animal usada como fonte de energia limpa e\nsustentável.\nO trecho descreve o seguinte componente importante do\ndesenvolvimento sustentável:",
+   "alts": [
+    "compostagem.",
+    "biodiversidade.",
+    "créditos de carbono.",
+    "ciclo de vida.",
+    "biomassa. História e Geografia do Estado de Tocantins"
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 33,
+   "enunciado": "Leia a descrição de uma classe de vegetação presente no estado do Tocantins, a seguir. Esta vegetação, também conhecida como floresta pluvial tropical, é caracterizada por árvores de porte elevado, além de trepadeiras lenhosas e epífitas (bromélias e orquídeas, por exemplo) em abundância, o que a diferencia de outras classes de formação vegetal. Sua característica ecológica principal é estar presente em ambientes de chuvas abundantes, como na parte noroeste do Estado, onde as temperaturas médias são de 25oC e os elevados índices de precipitação estão bem distribuídos ao longo do ano. Adaptado de Luís Antônio G. C. Silva. Biomas presentes no Estado do Tocantins. Brasília: Câmara dos Deputados, 2007, p. 4. O trecho caracteriza a região conhecida como Floresta",
+   "enun_raw": "Leia a descrição de uma classe de vegetação presente no estado\ndo Tocantins, a seguir.\nEsta vegetação, também conhecida como floresta pluvial tropical,\né caracterizada por árvores de porte elevado, além de trepadeiras\nlenhosas e epífitas (bromélias e orquídeas, por exemplo) em\nabundância, o que a diferencia de outras classes de formação\nvegetal. Sua característica ecológica principal é estar presente em\nambientes de chuvas abundantes, como na parte noroeste do\nEstado, onde as temperaturas médias são de 25oC e os elevados\níndices de precipitação estão bem distribuídos ao longo do ano.\nAdaptado de Luís Antônio G. C. Silva. Biomas presentes no Estado do Tocantins.\nBrasília: Câmara dos Deputados, 2007, p. 4.\nO trecho caracteriza a região conhecida como Floresta",
+   "alts": [
+    "Estacional Semidecidual.",
+    "Tropical Subcaducifólia.",
+    "de Mata Atlântica.",
+    "Ombrófila Densa.",
+    "Temperada Decidual."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 34,
+   "enunciado": "Comparando dados dos censos do IBGE, pode-se elaborar um retrato da evolução demográfica da população residente no Estado de Tocantins. O grupo na faixa etária de 0 a 14 representava 41,7% da população em 1991, 28,8% em 2010, e passou para 24% em 2022. A população acima de 65 anos era de 3,8% em 1991 e 5,8% em 2010, e ficou em 8,6% em 2022. O censo de 2022 mostrou ainda que a faixa etária de 15 a 29 anos representa 15% da população e que 41% da população é composta por pessoas de 30 a 59 anos. Com base no trecho, assinale a opção que apresenta a dinâmica populacional do Tocantins entre 1991 e 2022.",
+   "enun_raw": "Comparando dados dos censos do IBGE, pode-se elaborar um\nretrato da evolução demográfica da população residente\nno Estado de Tocantins. O grupo na faixa etária de 0 a 14\nrepresentava 41,7% da população em 1991, 28,8% em 2010, e\npassou para 24% em 2022. A população acima de 65 anos era de\n3,8% em 1991 e 5,8% em 2010, e ficou em 8,6% em 2022.\nO censo de 2022 mostrou ainda que a faixa etária de 15 a 29 anos\nrepresenta 15% da população e que 41% da população é\ncomposta por pessoas de 30 a 59 anos.\nCom base no trecho, assinale a opção que apresenta a dinâmica\npopulacional do Tocantins entre 1991 e 2022.",
+   "alts": [
+    "Expansão da base da pirâmide etária.",
+    "Diminuição da taxa de fecundidade.",
+    "Estreitamento do topo da pirâmide.",
+    "Aumento da idade mediana.",
+    "Redução do índice de envelhecimento. ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS FGV CONHECIMENTO"
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 35,
+   "enunciado": "Foram inegáveis os desdobramentos socioeconômicos sobre o antigo Norte Goiano fruto da construção da rodovia BR-153, a partir do final da década de 1950. O novo urbanismo da Belém- Brasília trouxe enorme impacto no que se refere ao conjunto de cidades que existiam às margens do rio Tocantins, aos fluxos migratórios e às atividades econômicas da região. Adaptado de AQUINO, N. Tocantins: cidades e urbanismo em três modelos históricos. In: III Encontro da ANPPAS. Brasília, 2006, p. 8. As afirmativas a seguir descrevem corretamente impactos da rodovia BR-153 no processo de territorialização do Tocantins, à exceção de uma. Assinale-a.",
+   "enun_raw": "Foram inegáveis os desdobramentos socioeconômicos sobre o\nantigo Norte Goiano fruto da construção da rodovia BR-153, a\npartir do final da década de 1950. O novo urbanismo da Belém-\nBrasília trouxe enorme impacto no que se refere ao conjunto de\ncidades que existiam às margens do rio Tocantins, aos fluxos\nmigratórios e às atividades econômicas da região.\nAdaptado de AQUINO, N. Tocantins: cidades e urbanismo em três modelos\nhistóricos. In: III Encontro da ANPPAS. Brasília, 2006, p. 8.\nAs afirmativas a seguir descrevem corretamente impactos da\nrodovia BR-153 no processo de territorialização do Tocantins,\nà exceção de uma. Assinale-a.",
+   "alts": [
+    "A rodovia foi construída no governo Kubitscheck, em um contexto desenvolvimentista que considerava a expansão rodoviária como um meio para integrar econômica e territorialmente as regiões do país, inclusive o norte goiano que, então, vivia uma situação de abandono.",
+    "A rodovia Belém-Brasília teve grande importância para a urbanização do atual Tocantins, o que é exemplificado pela quantidade de novas cidades criadas após a sua construção, como Araguaína, Gurupi, Paraíso do Tocantins, Colinas do Tocantins e Guaraí.",
+    "A construção da BR-153 alavancou também os municípios ribeirinhos, pois a navegação fluvial foi intensificada para abastecer as obras em curso, o que transformou esses municípios em satélites econômicos da nova malha urbana instalada ao longo da rodovia.",
+    "Após a abertura da rodovia, as principais áreas que receberam fluxos migratórios foram a Microrregião de Gurupi – Gurupi e a Microrregião de Porto Nacional – Palmas, para onde se dirigiram pessoas interessadas em trabalhar na construção civil, nos serviços e no comércio, entre outros.",
+    "A BR-153 permitiu interligar o norte de Goiás, atual Estado do Tocantins, a outras localidades do país, facilitando o escoamento da produção e o acesso a produtos para a região, promovendo o fluxo de mercadorias e serviços."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 36,
+   "enunciado": "O Memorial Coluna Prestes (2001) é uma obra do arquiteto Oscar Niemeyer localizada na Praça dos Girassóis, no centro de Palmas (TO). Fonte: https://central.to.gov.br/image/146145?f=1 A respeito da relação entre essa obra e a constituição de uma memória histórica para o Estado do Tocantins, analise as afirmativas a seguir. I. O monumento refere-se à Coluna Prestes, que percorreu o Brasil para divulgar seu programa revolucionário entre 1924 e 1927, tendo passado pelo Norte do então Estado de Goiás (atual Tocantins) durante seu percurso. II. A obra foi realizada em concreto e apresenta curvas sinuosas, características próprias do Barroco das cidades mineradoras, estabelecendo visualmente uma continuidade entre o Barroco do passado das cidades mineradoras e o presente do Tocantins. III. A construção do memorial permite inserir simbolicamente a história do Tocantins nos grandes processos da história republicana nacional, e homenagear o Tenente Antônio de Siqueira Campos, cujo sobrenome é homônimo ao do exgovernador do Estado. Está correto o que se afirma em",
+   "enun_raw": "O Memorial Coluna Prestes (2001) é uma obra do arquiteto Oscar\nNiemeyer localizada na Praça dos Girassóis, no centro de Palmas\n(TO).\nFonte: https://central.to.gov.br/image/146145?f=1\nA respeito da relação entre essa obra e a constituição de uma\nmemória histórica para o Estado do Tocantins, analise as\nafirmativas a seguir.\nI. O monumento refere-se à Coluna Prestes, que percorreu o\nBrasil para divulgar seu programa revolucionário entre 1924 e\n1927, tendo passado pelo Norte do então Estado de Goiás\n(atual Tocantins) durante seu percurso.\nII. A obra foi realizada em concreto e apresenta curvas sinuosas,\ncaracterísticas próprias do Barroco das cidades mineradoras,\nestabelecendo visualmente uma continuidade entre o\nBarroco do passado das cidades mineradoras e o presente do\nTocantins.\nIII. A construção do memorial permite inserir simbolicamente a\nhistória do Tocantins nos grandes processos da história\nrepublicana nacional, e homenagear o Tenente Antônio de\nSiqueira Campos, cujo sobrenome é homônimo ao do ex-\ngovernador do Estado.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III. ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS FGV CONHECIMENTO"
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 37,
+   "enunciado": "Até 1988, o território que hoje corresponde ao Estado do Tocantins pertencia ao antigo norte de Goiás e à Região Centro- Oeste, tendo como capital política a cidade de Goiânia. Com a emancipação política, da noite para o dia, as pessoas amanheceram tocantinenses, mas sem referências culturais que as representassem como tais. A respeito da projeção simbólica do novo Estado e de sua nova capital, assinale a opção que interpreta corretamente o processo de construção e atribuição de uma identidade ao Tocantins.",
+   "enun_raw": "Até 1988, o território que hoje corresponde ao Estado do\nTocantins pertencia ao antigo norte de Goiás e à Região Centro-\nOeste, tendo como capital política a cidade de Goiânia. Com a\nemancipação política, da noite para o dia, as pessoas\namanheceram tocantinenses, mas sem referências culturais que\nas representassem como tais.\nA respeito da projeção simbólica do novo Estado e de sua nova\ncapital, assinale a opção que interpreta corretamente o processo\nde construção e atribuição de uma identidade ao Tocantins.",
+   "alts": [
+    "Desde o primeiro mandato do governador Siqueira Campos, os símbolos oficiais do Tocantins continuaram sendo o brasão de armas, a bandeira, o selo estadual e a canção “Hino ao Tocantins”, de Liberato Costa Póvoa e Abiezer Alves da Rocha.",
+    "O girassol foi reconhecido oficialmente como símbolo da natureza do Estado, por ser uma planta nativa dos cerrados tocantinenses e estar associada à prosperidade e à esperança.",
+    "A Praça dos Girassóis, centro cívico de Palmas, foi concebida para receber edifícios esteticamente associados à cultura do Tocantins, como o Palácio do Araguaia, cujos pórticos remetem ao capim dourado, símbolo da tradição do artesanato de alta qualidade da região.",
+    "A monumentalidade da Praça dos Girassóis é enfatizada pelo seu pavimento, que contém figuras simbólicas como o mapa do Tocantins, a rosa dos ventos, o brasão de armas e a Praça Krahô.",
+    "O meio ambiente também foi utilizado para fortalecer o sentimento identitário, inserindo o girassol, a fava-de-bolota, a arara-canindé e a granada como símbolos da natureza do Tocantins, desde a promulgação da Constituição Estadual em 1989."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 38,
+   "enunciado": "A respeito da matriz energética do Estado e dos investimentos em biocombustíveis, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) O Estado tem condições de clima e solo desfavoráveis para o plantio de matérias-primas usadas na fabricação de biocombustíveis, mas a expansão do modal logístico (Ferrovia Norte-Sul) permitirá o acesso à soja do planalto goiano. ( ) O Tocantins conta com duas usinas de biodiesel em funcionamento, utilizando o pinhão-manso, a soja, a mamona e outras oleaginosas como matéria-prima. ( ) O Estado tem alto potencial de geração de energia solar, pela elevada irradiação solar e pelas políticas públicas voltadas para produção de energia limpa e renovável, como a Política Estadual de Incentivo à Geração e ao Uso da Energia Solar (Pró-Solar) As afirmativas são, respectivamente,",
+   "enun_raw": "A respeito da matriz energética do Estado e dos investimentos\nem biocombustíveis, analise as afirmativas a seguir e assinale\n(V) para a verdadeira e (F) para a falsa.\n( ) O Estado tem condições de clima e solo desfavoráveis para o\nplantio de matérias-primas usadas na fabricação de\nbiocombustíveis, mas a expansão do modal logístico (Ferrovia\nNorte-Sul) permitirá o acesso à soja do planalto goiano.\n( ) O Tocantins conta com duas usinas de biodiesel em\nfuncionamento, utilizando o pinhão-manso, a soja, a mamona\ne outras oleaginosas como matéria-prima.\n( ) O Estado tem alto potencial de geração de energia solar, pela\nelevada irradiação solar e pelas políticas públicas voltadas\npara produção de energia limpa e renovável, como a Política\nEstadual de Incentivo à Geração e ao Uso da Energia Solar\n(Pró-Solar)\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – F – V.",
+    "F – V – V.",
+    "F – F – V.",
+    "V – V – F.",
+    "V – V – V."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 39,
+   "enunciado": "As belas paisagens como serras, cachoeiras, praias e até mesmo dunas, fazem do Tocantins um paraíso de paisagens naturais, atraindo turistas de várias regiões para conhecer o mais novo Estado brasileiro. A potencialidade para o ecoturismo e a preocupação em conservar a biodiversidade e recursos naturais nele contidos fez com que o Governo do Estado, criasse e implementasse as Unidades de Conservação Ambiental (UC). Adaptado de https://www.to.gov.br/secom/ A respeito das Unidades de Conservação (UC) do Tocantins, assinale a afirmativa correta.",
+   "enun_raw": "As belas paisagens como serras, cachoeiras, praias e até mesmo\ndunas, fazem do Tocantins um paraíso de paisagens naturais,\natraindo turistas de várias regiões para conhecer o mais novo\nEstado brasileiro. A potencialidade para o ecoturismo e a\npreocupação em conservar a biodiversidade e recursos naturais\nnele contidos fez com que o Governo do Estado, criasse e\nimplementasse as Unidades de Conservação Ambiental (UC).\nAdaptado de https://www.to.gov.br/secom/\nA respeito das Unidades de Conservação (UC) do Tocantins,\nassinale a afirmativa correta.",
+   "alts": [
+    "São espaços territoriais legalmente instituídos pelo poder público e podem ser de proteção integral federal, como no caso dos Parques Cantão, Jalapão e Lajeado.",
+    "As UCs federais estão subordinadas ao Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), como no caso do Monumento Natural das Árvores Fossilizadas.",
+    "As Ucs estaduais estão subordinadas ao Instituto Natureza do Tocantins (Naturatins), que supervisiona o Parque do Araguaia e o das Nascentes do rio Parnaíba.",
+    "As Ucs de uso sustentável são compostas exclusivamente por áreas públicas, sendo permitida sua utilização apenas para o ecoturismo, pesquisa e educação ambiental.",
+    "As UCs municipais estão subordinadas às secretarias de meio ambiente, como no caso do Monumento Natural dos Cânions e Corredeiras do Rio Sono e do Parque Ecológico Roberto Guedes Pereira."
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 40,
+   "enunciado": "O Estado do Tocantins possui diversas comunidades quilombolas certificadas e outras com processo formalizado para regularização fundiária de seus territórios. A definição de comunidade quilombola é dada pelo Art. 2º do Decreto nº 4.887/2003: Consideram-se remanescentes das comunidades dos quilombos, para os fins deste Decreto, os grupos étnico-raciais, segundo critérios de auto-atribuição, com trajetória histórica própria, dotados de relações territoriais específicas, com presunção de ancestralidade negra relacionada com a resistência à opressão histórica sofrida. A respeito dos órgãos e processos envolvidos na identificação e regularização de territórios quilombolas no Estado do Tocantins, assinale a afirmativa correta.",
+   "enun_raw": "O Estado do Tocantins possui diversas comunidades quilombolas\ncertificadas e outras com processo formalizado para\nregularização fundiária de seus territórios. A definição de\ncomunidade quilombola é dada pelo Art. 2º do Decreto\nnº 4.887/2003:\nConsideram-se remanescentes das comunidades dos quilombos,\npara os fins deste Decreto, os grupos étnico-raciais, segundo\ncritérios de auto-atribuição, com trajetória histórica própria,\ndotados de relações territoriais específicas, com presunção de\nancestralidade negra relacionada com a resistência à opressão\nhistórica sofrida.\nA respeito dos órgãos e processos envolvidos na identificação e\nregularização de territórios quilombolas no Estado do Tocantins,\nassinale a afirmativa correta.",
+   "alts": [
+    "O acesso dessas comunidades às políticas públicas de educação, saúde, moradia e regularização fundiária depende de o Estado emitir uma certidão de identificação de comunidade quilombola, mediante Fundação Palmares.",
+    "Os critérios para reconhecimento de um grupo enquanto remanescente de quilombo depende da comprovação de sua ancestralidade, seu parentesco e da preservação viva de religiosidades autenticamente africanas.",
+    "A Coordenação Nacional de Articulação de Comunidades Negras Rurais Quilombolas (CONAQ) luta pela incorporação constitucional do direito à autodefinição dos remanescentes de quilombos.",
+    "A certificação quilombola é realizada pela Fundação Cultural Palmares, que avalia com visitas técnicas a autenticidade do legado quilombola pretendido e, caso o aprove, emite a certidão de comunidade quilombola e a inscreve em um cadastro geral.",
+    "O acesso às terras ocupadas pelos remanescentes das comunidades dos quilombos é garantido por sua delimitação e titulação, a cargo da autoridade municipal em que a mesma se localiza. ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS FGV CONHECIMENTO"
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 41,
+   "enunciado": "Nos projetos de design é essencial entender quem serão os usuários finais e quais são suas necessidades, habilidades e expectativas. Isso tornará o projeto mais intuitivo e amigável. Uma das formas de se coletar essas informações é por meio do briefing. A respeito do briefing, assinale a afirmativa incorreta.",
+   "enun_raw": "Nos projetos de design é essencial entender quem serão os\nusuários finais e quais são suas necessidades, habilidades e\nexpectativas. Isso tornará o projeto mais intuitivo e amigável.\nUma das formas de se coletar essas informações é por meio do\nbriefing.\nA respeito do briefing, assinale a afirmativa incorreta.",
+   "alts": [
+    "O briefing serve como um guia para os profissionais envolvidos, ajudando a alinhar expectativas e garantir que o trabalho seja concluído de acordo com as necessidades e objetivos do cliente ou equipe responsável pelo projeto.",
+    "O briefing é um documento jurídico e deve ser levado à cartório para reconhecimento das assinaturas de todas as partes envolvidas.",
+    "No contexto empresarial e criativo, refere-se a uma reunião ou documento no qual são compartilhadas diretrizes, metas e informações importantes para orientar um projeto específico",
+    "A palavra briefing tem origem no inglês e é derivada do verbo to brief, que significa informar ou instruir de maneira concisa",
+    "É importante incluir todas as partes interessadas relevantes na discussão do briefing. A falta de envolvimento pode levar a lacunas nas expectativas."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 42,
+   "enunciado": "Sobre a produção de um aplicativo ou site, leia o fragmento de texto a seguir. Se o gerente de projetos está preocupado com verba e prazo, o desenvolvedor está preocupado com as limitações técnicas de determinada linguagem e o cliente está preocupado com os objetivos de negócios da marca e o _____ é o profissional que entra na equação para assumir o papel de advogar pelos interesses do usuário. Assinale a opção que completa corretamente a lacuna do fragmento acima.",
+   "enun_raw": "Sobre a produção de um aplicativo ou site, leia o fragmento de\ntexto a seguir.\nSe o gerente de projetos está preocupado com verba e prazo, o\ndesenvolvedor está preocupado com as limitações técnicas de\ndeterminada linguagem e o cliente está preocupado com os\nobjetivos de negócios da marca e o _____ é o profissional que\nentra na equação para assumir o papel de advogar pelos\ninteresses do usuário.\nAssinale a opção que completa corretamente a lacuna do\nfragmento acima.",
+   "alts": [
+    "analista de Business Inteligence (BI)",
+    "especialista SEO/SEM",
+    "instrutor de TI",
+    "engenheiro de Artificial Intelligence (AI)",
+    "UX designer"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 43,
+   "enunciado": "O design universal tem como objetivo eliminar barreiras e garantir que o maior número possível de pessoas possa interagir de forma eficaz e confortável com o design. A esse respeito, relacione o conceito ao respectivo significado. 1. Equidade de Uso 2. Simples e Intuitivo 3. Tolerância ao Erro 4. Esforço Físico Mínimo 5. Informação Perceptível ( ) As informações essenciais devem ser apresentadas de maneira clara e acessível, independentemente das condições ambientais ou das capacidades sensoriais do usuário. ( ) O design deve ser fácil de entender, independentemente da experiência do usuário, conhecimento, habilidades linguísticas ou nível de concentração. ( ) O design deve minimizar os riscos e as consequências adversas de ações acidentais ou não intencionais. ( ) O design deve ser útil e acessível para pessoas com diferentes habilidades. ( ) A interação com o design deve exigir um esforço físico mínimo e ser confortável para pessoas com diferentes habilidades físicas. Assinale a opção que indica a relação correta, na ordem apresentada.",
+   "enun_raw": "O design universal tem como objetivo eliminar barreiras e\ngarantir que o maior número possível de pessoas possa interagir\nde forma eficaz e confortável com o design.\nA esse respeito, relacione o conceito ao respectivo significado.\n1. Equidade de Uso\n2. Simples e Intuitivo\n3. Tolerância ao Erro\n4. Esforço Físico Mínimo\n5. Informação Perceptível\n( ) As informações essenciais devem ser apresentadas de\nmaneira clara e acessível, independentemente das condições\nambientais ou das capacidades sensoriais do usuário.\n( ) O design deve ser fácil de entender, independentemente da\nexperiência do usuário, conhecimento, habilidades\nlinguísticas ou nível de concentração.\n( ) O design deve minimizar os riscos e as consequências\nadversas de ações acidentais ou não intencionais.\n( ) O design deve ser útil e acessível para pessoas com diferentes\nhabilidades.\n( ) A interação com o design deve exigir um esforço físico\nmínimo e ser confortável para pessoas com diferentes\nhabilidades físicas.\nAssinale a opção que indica a relação correta, na ordem\napresentada.",
+   "alts": [
+    "4 – 2 – 1 – 3 – 5.",
+    "3 – 1 – 2 – 5 – 4.",
+    "5 – 3 – 4 – 2 – 1.",
+    "5 – 2 – 3 – 1 – 4.",
+    "2 – 1 – 5 – 3 – 4."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 44,
+   "enunciado": "Com relação aos conceitos de acessibilidade, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a alternativa falsa. ( ) A acessibilidade beneficia a todos, proporcionando uma experiência de usuário mais inclusiva e eficaz. ( ) A acessibilidade refere-se à prática de garantir que websites, aplicativos e outros recursos online sejam sempre gratuitos. ( ) Acessibilidade envolve garantir que os websites sejam compatíveis com tecnologias assistivas, como leitores de tela, teclados especiais e outros dispositivos que auxiliam pessoas com deficiência. ( ) Garantir um bom contraste entre texto e fundo não é um critério importante de acessibilidade, porque devemos sempre priorizar a estética. As afirmativas são, respectivamente,",
+   "enun_raw": "Com relação aos conceitos de acessibilidade, analise as\nafirmativas a seguir e assinale (V) para a verdadeira e (F) para a\nalternativa falsa.\n( ) A acessibilidade beneficia a todos, proporcionando uma\nexperiência de usuário mais inclusiva e eficaz.\n( ) A acessibilidade refere-se à prática de garantir que websites,\naplicativos e outros recursos online sejam sempre gratuitos.\n( ) Acessibilidade envolve garantir que os websites sejam\ncompatíveis com tecnologias assistivas, como leitores de tela,\nteclados especiais e outros dispositivos que auxiliam pessoas\ncom deficiência.\n( ) Garantir um bom contraste entre texto e fundo não é um\ncritério importante de acessibilidade, porque devemos\nsempre priorizar a estética.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – F – V – F.",
+    "V – V – V – F.",
+    "F – F – V – F.",
+    "V – F – F – F.",
+    "F – V – F – V. ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS FGV CONHECIMENTO"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 45,
+   "enunciado": "Ao navegar em um site podemos nos deparar com problemas de usabilidade. As opções a seguir apresentam problemas de usabilidade, à exceção de uma. Assinale-a.",
+   "enun_raw": "Ao navegar em um site podemos nos deparar com problemas de\nusabilidade.\nAs opções a seguir apresentam problemas de usabilidade,\nà exceção de uma. Assinale-a.",
+   "alts": [
+    "Facilidade de aprendizado: o quão fácil é para os usuários completarem tarefas básicas a primeira vez que utilizam a interface.",
+    "Eficiência de uso: uma vez que os usuários aprenderam a utilizar a interface, quão rápido eles conseguem realizar as tarefas.",
+    "Velocidade de conexão com a internet: restrições ou condições que afetam a velocidade, confiabilidade ou disponibilidade da conexão de um usuário à internet.",
+    "Facilidade de memorização: quando os usuários retornam à interface depois de um período sem usar, conseguem utilizar de novo com facilidade.",
+    "Erros: quantos erros os usuários cometem, quão graves são esses erros e qual a dificuldade para corrigi-los."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 46,
+   "enunciado": "A hierarquia de informações é um princípio fundamental no design. Sobre os elementos que contribuem para a criação de hierarquia de informações, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) Textos ou imagens maiores podem indicar destaque ou prioridade. ( ) O uso de cores específicas para títulos, subtítulos ou elementos-chave não interfere na hierarquia visual. ( ) Elementos colocados em posições estratégicas na composição podem indicar sua importância. ( ) Títulos sempre tem o mesmo peso visual que o restante das informações.",
+   "enun_raw": "A hierarquia de informações é um princípio fundamental no\ndesign. Sobre os elementos que contribuem para a criação de\nhierarquia de informações, analise as afirmativas a seguir e\nassinale (V) para a verdadeira e (F) para a falsa.\n( ) Textos ou imagens maiores podem indicar destaque ou\nprioridade.\n( ) O uso de cores específicas para títulos, subtítulos ou\nelementos-chave não interfere na hierarquia visual.\n( ) Elementos colocados em posições estratégicas na\ncomposição podem indicar sua importância.\n( ) Títulos sempre tem o mesmo peso visual que o restante das\ninformações.",
+   "alts": [
+    "V – F – V – V.",
+    "F – V – V – F.",
+    "V – F – F – F.",
+    "V – V – V – F.",
+    "V – F – V – F."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 47,
+   "enunciado": "A Psicologia da Gestalt é uma abordagem psicológica que se concentra na compreensão da percepção e cognição humanas e é muito utilizada no design. Relacione os exemplos listados a seguir aos respectivos princípios. 1. 2. 3. 4. 5. 6. ( ) Princípio da similaridade ( ) Princípio do fechamento ( ) Princípio da figura-fundo ( ) Princípio da continuidade ( ) Princípio da região comum ( ) Princípio do ponto focal Assinale a opção que apresenta a relação correta, na ordem apresentada.",
+   "enun_raw": "A Psicologia da Gestalt é uma abordagem psicológica que se\nconcentra na compreensão da percepção e cognição humanas e é\nmuito utilizada no design.\nRelacione os exemplos listados a seguir aos respectivos\nprincípios.\n1.\n2.\n3.\n4.\n5.\n6.\n( ) Princípio da similaridade\n( ) Princípio do fechamento\n( ) Princípio da figura-fundo\n( ) Princípio da continuidade\n( ) Princípio da região comum\n( ) Princípio do ponto focal\nAssinale a opção que apresenta a relação correta, na ordem\napresentada.",
+   "alts": [
+    "4 – 3 – 6 – 2 – 5 – 1",
+    "4 – 6 – 3 – 5 – 1 – 2",
+    "4 – 3 – 6 – 2 – 1 – 5",
+    "1 – 2 – 6 – 3 – 5 – 4",
+    "2 – 4 – 1 – 6 – 5 – 3 ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS FGV CONHECIMENTO"
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 48,
+   "enunciado": "A Teoria Psicológica das Cores explora a maneira como as cores afetam as emoções, comportamentos e percepções humanas. Assinale cor que é associada à paixão, energia, urgência, mas também pode representar perigo.",
+   "enun_raw": "A Teoria Psicológica das Cores explora a maneira como as cores\nafetam as emoções, comportamentos e percepções humanas.\nAssinale cor que é associada à paixão, energia, urgência, mas\ntambém pode representar perigo.",
+   "alts": [
+    "Amarelo",
+    "Azul",
+    "Vermelho",
+    "Roxo",
+    "Verde"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 49,
+   "enunciado": "Relacione as fontes tipográficas listadas a seguir às respectivas características estilísticas. 1. Com serifa 2. Script 3. Fantasia 4. Sem serifa ( ) Não possuem traços decorativos na sua forma. Elas tendem a ter uma aparência mais moderna, limpa e informal. Exemplos incluem Arial, Helvetica e Calibri. ( ) Imitam a aparência da escrita à mão ou de caligrafia. Elas podem ser elegantes e fluídas, adicionando um toque de personalidade ao design. Exemplos incluem Brush Script, Edwardian Script e Pacífico. ( ) Têm pequenos traços decorativos no final das hastes principais das letras. Elas são frequentemente associadas a uma aparência mais tradicional e formal. Exemplos incluem Times New Roman, Georgia e Garamond. ( ) São altamente estilizadas e muitas vezes temáticas. Elas podem variar significativamente em termos de design e são frequentemente usadas para efeitos especiais ou destaque. Exemplos incluem Comic Sans, Papyrus e Jokerman. Assinale a opção que indica a relação correta, na ordem apresentada.",
+   "enun_raw": "Relacione as fontes tipográficas listadas a seguir às respectivas\ncaracterísticas estilísticas.\n1. Com serifa\n2. Script\n3. Fantasia\n4. Sem serifa\n( ) Não possuem traços decorativos na sua forma. Elas tendem a\nter uma aparência mais moderna, limpa e informal. Exemplos\nincluem Arial, Helvetica e Calibri.\n( ) Imitam a aparência da escrita à mão ou de caligrafia. Elas\npodem ser elegantes e fluídas, adicionando um toque de\npersonalidade ao design. Exemplos incluem Brush Script,\nEdwardian Script e Pacífico.\n( ) Têm pequenos traços decorativos no final das hastes\nprincipais das letras. Elas são frequentemente associadas a\numa aparência mais tradicional e formal. Exemplos incluem\nTimes New Roman, Georgia e Garamond.\n( ) São altamente estilizadas e muitas vezes temáticas. Elas\npodem variar significativamente em termos de design e são\nfrequentemente usadas para efeitos especiais ou destaque.\nExemplos incluem Comic Sans, Papyrus e Jokerman.\nAssinale a opção que indica a relação correta, na ordem\napresentada.",
+   "alts": [
+    "1 – 2 – 3 – 4",
+    "2 – 1 – 3 – 4",
+    "4 – 3 – 1 – 2",
+    "3 – 4 – 2 – 1",
+    "4 – 2 – 1 – 3"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 50,
+   "enunciado": "A diagramação editorial e publicitária são duas abordagens distintas de design utilizadas em contextos diferentes, embora ambas envolvam a organização visual de elementos. A esse respeito, analise as explicações a seguir. I. O principal objetivo da diagramação editorial é facilitar a leitura e compreensão de conteúdo em publicações como livros, revistas, jornais e outros materiais informativos. II. Na diagramação publicitária, a ênfase está na comunicação persuasiva e no impacto visual. III. A diagramação publicitária lida com materiais mais curtos e focados, como anúncios, cartazes e folhetos. Está correto o que se afirma em",
+   "enun_raw": "A diagramação editorial e publicitária são duas abordagens\ndistintas de design utilizadas em contextos diferentes, embora\nambas envolvam a organização visual de elementos.\nA esse respeito, analise as explicações a seguir.\nI. O principal objetivo da diagramação editorial é facilitar a\nleitura e compreensão de conteúdo em publicações como\nlivros, revistas, jornais e outros materiais informativos.\nII. Na diagramação publicitária, a ênfase está na comunicação\npersuasiva e no impacto visual.\nIII. A diagramação publicitária lida com materiais mais curtos e\nfocados, como anúncios, cartazes e folhetos.\nEstá correto o que se afirma em",
+   "alts": [
+    "I e III, apenas.",
+    "I, II e III.",
+    "II e III, apenas.",
+    "I e II, apenas.",
+    "I, apenas."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 51,
+   "enunciado": "A respeito de grids, que desempenham um papel fundamental nos projeto de design e na web, analise as afirmativas a seguir. I. O uso de grids promove consistência visual em um design porque elementos alinhados e distribuídos de maneira uniforme criam uma aparência coesa e profissional. II. Na web, grids facilitam a adaptação do layout, permitindo que o design responda de forma eficaz a diferentes resoluções. III. Uma estrutura baseada em grid dificulta a atualização de conteúdo. Se o layout é organizado em uma grade, é difícil adicionar, remover ou modificar elementos sem comprometer a integridade visual. IV. Na criação de interfaces web, o uso de sistemas de grid pode dificultar o desenvolvimento, pois fornece uma estrutura engessada que os desenvolvedores não gostam. Está correto o que se afirma em",
+   "enun_raw": "A respeito de grids, que desempenham um papel fundamental\nnos projeto de design e na web, analise as afirmativas a seguir.\nI. O uso de grids promove consistência visual em um design\nporque elementos alinhados e distribuídos de maneira\nuniforme criam uma aparência coesa e profissional.\nII. Na web, grids facilitam a adaptação do layout, permitindo\nque o design responda de forma eficaz a diferentes\nresoluções.\nIII. Uma estrutura baseada em grid dificulta a atualização de\nconteúdo. Se o layout é organizado em uma grade, é difícil\nadicionar, remover ou modificar elementos sem\ncomprometer a integridade visual.\nIV. Na criação de interfaces web, o uso de sistemas de grid pode\ndificultar o desenvolvimento, pois fornece uma estrutura\nengessada que os desenvolvedores não gostam.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "I e II.",
+    "III, apenas.",
+    "III e IV.",
+    "II, apenas."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 52,
+   "enunciado": "Chamamos de manipulação de imagem toda a alteração feita na imagem real fotografada. Assinale a opção que indica o software mais usado para executar essa tarefa.",
+   "enun_raw": "Chamamos de manipulação de imagem toda a alteração feita na\nimagem real fotografada. Assinale a opção que indica o software\nmais usado para executar essa tarefa.",
+   "alts": [
+    "After Effects",
+    "Illustrator",
+    "Canvas",
+    "Corel Draw",
+    "Photoshop"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 53,
+   "enunciado": "A linguagem publicitária é projetada para ser persuasiva, envolvente e impactante, buscando capturar a atenção do consumidor e influenciar suas decisões. Uma das ferramentas mais utilizadas na web é o Call to Action, também conhecido como CTA. Assinale a opção que não se enquadra como um Call to Action.",
+   "enun_raw": "A linguagem publicitária é projetada para ser persuasiva,\nenvolvente e impactante, buscando capturar a atenção do\nconsumidor e influenciar suas decisões. Uma das ferramentas\nmais utilizadas na web é o Call to Action, também conhecido\ncomo CTA.\nAssinale a opção que não se enquadra como um Call to Action.",
+   "alts": [
+    "Assistir um vídeo.",
+    "Inscrições em newsletter.",
+    "A legenda de uma foto.",
+    "Participar de um evento.",
+    "Gerar tráfego para outro artigo no blog. ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS FGV CONHECIMENTO"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 54,
+   "enunciado": "A semiótica busca compreender como os sinais e símbolos são utilizados para criar e comunicar significados, influenciando a interpretação e a compreensão do mundo ao nosso redor. O design e a web estão impregnados desses símbolos em forma de ícones. A esse respeito, relacione os ícones listados a seguir aos respectivos significados. 1. ( ) Busca, pesquisa e investigação. ( ) Configurações, opções e ajustes. ( ) Energia, velocidade e eletricidade. ( ) Leitura, conhecimento e educação. ( ) Segurança, privacidade e proteção. 2. 3. 4. 5. Assinale a opção que indica a relação correta, na ordem apresentada.",
+   "enun_raw": "A semiótica busca compreender como os sinais e símbolos são\nutilizados para criar e comunicar significados, influenciando a\ninterpretação e a compreensão do mundo ao nosso redor.\nO design e a web estão impregnados desses símbolos em forma\nde ícones.\nA esse respeito, relacione os ícones listados a seguir aos\nrespectivos significados.\n1.\n( ) Busca, pesquisa e investigação.\n( ) Configurações, opções e ajustes.\n( ) Energia, velocidade e eletricidade.\n( ) Leitura, conhecimento e educação.\n( ) Segurança, privacidade e proteção.\n2.\n3.\n4.\n5.\nAssinale a opção que indica a relação correta, na ordem\napresentada.",
+   "alts": [
+    "3 – 2 – 4 – 5 – 1.",
+    "4 – 3 – 1 – 2 – 5.",
+    "3 – 4 – 2 – 5 – 1.",
+    "1 – 4 – 3 – 2 – 5.",
+    "2 – 4 – 5 – 3 – 1."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 55,
+   "enunciado": "A respeito da síntese na comunicação, assinale a afirmativa correta.",
+   "enun_raw": "A respeito da síntese na comunicação, assinale a afirmativa\ncorreta.",
+   "alts": [
+    "São regras e estruturas que governam a formação de frases ou expressões em uma língua. É um aspecto essencial da gramática em qualquer idioma, e o seu entendimento é crucial para construir sentenças coerentes e significativas.",
+    "É um sinal gráfico usado na escrita para isolar ou destacar uma parte do texto, muitas vezes uma explicação, observação ou informação adicional.",
+    "É a habilidade de condensar informações complexas, destacando os pontos essenciais de forma clara e concisa.",
+    "É uma língua visual-espacial, na qual a comunicação é realizada principalmente por meio de gestos, expressões faciais e movimentos corporais.",
+    "É um gênero que expressa sentimentos e pensamentos íntimos e exploram emoções pessoais, estados de espírito e experiências subjetivas."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 56,
+   "enunciado": "Ao criar uma logomarca, é importante levar em conta diversos fatores para garantir que ela seja eficaz e represente adequadamente a essência da marca. É também muito importante que mesmo que a logomarca principal seja colorida, exista uma versão monocromática da imagem. Assinale a razão que não tem relação com a necessidade de ter uma opção monocromática da logomarca.",
+   "enun_raw": "Ao criar uma logomarca, é importante levar em conta diversos\nfatores para garantir que ela seja eficaz e represente\nadequadamente a essência da marca. É também muito\nimportante que mesmo que a logomarca principal seja colorida,\nexista uma versão monocromática da imagem.\nAssinale a razão que não tem relação com a necessidade de ter\numa opção monocromática da logomarca.",
+   "alts": [
+    "Versatilidade de aplicação.",
+    "Simplicidade da forma.",
+    "Acessibilidade.",
+    "Adaptação a fundos diferentes.",
+    "Economia de impressão."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 57,
+   "enunciado": "No projeto de uma logomarca, é importante que sempre exista a versão dela em arquivo vetorial. A esse respeito, analise as afirmativas a seguir. I. A logomarca vetorial pode ser ajustada conforme necessário sem perda de qualidade. II. O formato vetorial permite que partes da logomarca sejam transparentes, facilitando sua integração em diferentes fundos sem a necessidade de um contorno branco ou de outra cor de fundo. III. Logomarcas vetoriais não podem ser exportadas para diferentes formatos de arquivo e isso faz com que ela esteja protegida de eventuais interferências. Está correto o que se afirma em",
+   "enun_raw": "No projeto de uma logomarca, é importante que sempre exista a\nversão dela em arquivo vetorial.\nA esse respeito, analise as afirmativas a seguir.\nI. A logomarca vetorial pode ser ajustada conforme necessário\nsem perda de qualidade.\nII. O formato vetorial permite que partes da logomarca sejam\ntransparentes, facilitando sua integração em diferentes\nfundos sem a necessidade de um contorno branco ou de\noutra cor de fundo.\nIII. Logomarcas vetoriais não podem ser exportadas para\ndiferentes formatos de arquivo e isso faz com que ela esteja\nprotegida de eventuais interferências.\nEstá correto o que se afirma em",
+   "alts": [
+    "I e II, apenas.",
+    "II, apenas.",
+    "II e III, apenas.",
+    "I, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 58,
+   "enunciado": "A Adobe é uma empresa multinacional de software conhecida por desenvolver uma ampla gama de aplicativos e ferramentas criativas. Relacione os softwares listados a seguir as respectivas finalidades. 1. Photoshop 2. InDesign 3. Illustrator 4. After Effects 5. XD 6. Premiere ( ) Editoração e diagramação ( ) Animação (motion design) ( ) UX/UI design ( ) Edição de vídeos ( ) Fotografia ( ) Ilustração vetorial Assinale a opção que indica a relação correta, na ordem apresentada.",
+   "enun_raw": "A Adobe é uma empresa multinacional de software conhecida\npor desenvolver uma ampla gama de aplicativos e ferramentas\ncriativas.\nRelacione os softwares listados a seguir as respectivas\nfinalidades.\n1. Photoshop\n2. InDesign\n3. Illustrator\n4. After Effects\n5. XD\n6. Premiere\n( ) Editoração e diagramação\n( ) Animação (motion design)\n( ) UX/UI design\n( ) Edição de vídeos\n( ) Fotografia\n( ) Ilustração vetorial\nAssinale a opção que indica a relação correta, na ordem\napresentada.",
+   "alts": [
+    "5 – 4 – 2 – 6 – 1 – 3.",
+    "1 – 6 – 3 – 4 – 2 – 5.",
+    "2 – 5 – 6 – 1 – 3 – 4.",
+    "4 – 2 – 5 – 6 – 1 – 3.",
+    "2 – 4 – 5 – 6 – 1 – 3. ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS FGV CONHECIMENTO"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 59,
+   "enunciado": "No dia a dia de quem trabalha com sites, aplicativos e redes sociais, a manipulação de imagens raster pode ser uma função importante. Há alguns pontos de atenção ao se trabalhar com essas imagens. A esse respeito, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) A resolução é um fator crucial nas imagens raster. Quanto maior a resolução, mais detalhes a imagem pode conter, mas também resulta em arquivos maiores. Baixa resolução pode levar a imagens pixeladas, especialmente quando ampliadas. ( ) Os formatos de arquivo mais comuns para imagens raster incluem JPEG, PNG, GIF, TIFF e BMP. Cada formato tem suas características específicas, como compressão, suporte a transparência e qualidade de imagem. ( ) Imagens raster podem ter tamanhos de arquivo consideráveis, especialmente em alta resolução, mas isso nunca afeta o armazenamento, o carregamento em páginas da web e a transferência de arquivos. ( ) A maioria das fotografias digitais é representada como imagens raster. Câmeras digitais capturam a luz como pixels, e essas imagens podem ser editadas posteriormente em softwares especializados. As afirmativas são, respectivamente,",
+   "enun_raw": "No dia a dia de quem trabalha com sites, aplicativos e redes\nsociais, a manipulação de imagens raster pode ser uma função\nimportante. Há alguns pontos de atenção ao se trabalhar com\nessas imagens.\nA esse respeito, analise as afirmativas a seguir e assinale (V) para\na verdadeira e (F) para a falsa.\n( ) A resolução é um fator crucial nas imagens raster. Quanto\nmaior a resolução, mais detalhes a imagem pode conter, mas\ntambém resulta em arquivos maiores. Baixa resolução pode\nlevar a imagens pixeladas, especialmente quando ampliadas.\n( ) Os formatos de arquivo mais comuns para imagens raster\nincluem JPEG, PNG, GIF, TIFF e BMP. Cada formato tem suas\ncaracterísticas específicas, como compressão, suporte a\ntransparência e qualidade de imagem.\n( ) Imagens raster podem ter tamanhos de arquivo\nconsideráveis, especialmente em alta resolução, mas isso\nnunca afeta o armazenamento, o carregamento em páginas\nda web e a transferência de arquivos.\n( ) A maioria das fotografias digitais é representada como\nimagens raster. Câmeras digitais capturam a luz como pixels,\ne essas imagens podem ser editadas posteriormente em\nsoftwares especializados.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "F – V – F – V.",
+    "V – V – V – V.",
+    "V – F – F – V.",
+    "V – V – F – V.",
+    "F – V – F – V."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 60,
+   "enunciado": "Sobre os conceitos básicos de programação web, relacione os nomes listados a seguir às respectivas definições. 1. HTML 2. CSS 3. JavaScript 4. PHP ( ) Linguagem de programação de alto nível, interpretada e orientada a objetos, amplamente utilizada no desenvolvimento web. Ela é executada no navegador do usuário, permitindo a criação de páginas web dinâmicas e interativas. ( ) É uma linguagem de programação de código aberto amplamente utilizada para o desenvolvimento de aplicações web. Originalmente projetada para criar páginas web dinâmicas. Ele permite a criação de páginas web interativas e dinâmicas, onde o conteúdo pode ser gerado a partir de interações do usuário, dados de bancos de dados, ou outras fontes. ( ) No desenvolvimento web ele separa a estrutura do conteúdo da sua apresentação visual e permite que você controle o layout, cores, fontes e outros aspectos visuais de uma página web. ( ) É uma linguagem fundamental no desenvolvimento web. Ela é usada para criar e estruturar o conteúdo de uma página na internet e utiliza marcações (tags) para definir elementos dentro de um documento, indicando como esses elementos devem ser exibidos ou funcionar no navegador. Assinale a opção que indica a relação correta, na ordem apresentada.",
+   "enun_raw": "Sobre os conceitos básicos de programação web, relacione os\nnomes listados a seguir às respectivas definições.\n1. HTML\n2. CSS\n3. JavaScript\n4. PHP\n( ) Linguagem de programação de alto nível, interpretada e\norientada a objetos, amplamente utilizada no\ndesenvolvimento web. Ela é executada no navegador do\nusuário, permitindo a criação de páginas web dinâmicas e\ninterativas.\n( ) É uma linguagem de programação de código aberto\namplamente utilizada para o desenvolvimento de aplicações\nweb. Originalmente projetada para criar páginas web\ndinâmicas. Ele permite a criação de páginas web interativas e\ndinâmicas, onde o conteúdo pode ser gerado a partir de\ninterações do usuário, dados de bancos de dados, ou outras\nfontes.\n( ) No desenvolvimento web ele separa a estrutura do conteúdo\nda sua apresentação visual e permite que você controle o\nlayout, cores, fontes e outros aspectos visuais de uma página\nweb.\n( ) É uma linguagem fundamental no desenvolvimento web. Ela\né usada para criar e estruturar o conteúdo de uma página na\ninternet e utiliza marcações (tags) para definir elementos\ndentro de um documento, indicando como esses elementos\ndevem ser exibidos ou funcionar no navegador.\nAssinale a opção que indica a relação correta, na ordem\napresentada.",
+   "alts": [
+    "3 – 4 – 2 – 1.",
+    "1 – 2 – 4 – 3.",
+    "3 – 4 – 2 – 1.",
+    "1 – 4 – 2 – 3.",
+    "2 – 4 – 1 – 3."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 61,
+   "enunciado": "Em um projeto de site ou aplicativo é fundamental criar uma boa experiência do usuário. Assinale a opções que indica a característica que aponta para um projeto que está atento às questões de UX design.",
+   "enun_raw": "Em um projeto de site ou aplicativo é fundamental criar uma boa\nexperiência do usuário.\nAssinale a opções que indica a característica que aponta para um\nprojeto que está atento às questões de UX design.",
+   "alts": [
+    "Uso excessivo de cores vibrantes para atrair a atenção.",
+    "Textos longos e explicativos para garantir que os usuários entendam todas as características.",
+    "Adição de muitas funcionalidades para oferecer mais opções.",
+    "Design intuitivo e fácil de usar, focado nas necessidades do usuário.",
+    "Utilização de muitos elementos visuais complexos para impressionar."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 62,
+   "enunciado": "Em uma página web, a finalidade das alternativas textuais em elementos não textuais é",
+   "enun_raw": "Em uma página web, a finalidade das alternativas textuais em\nelementos não textuais é",
+   "alts": [
+    "reduzir o tempo de carregamento da página.",
+    "facilitar a impressão de imagens.",
+    "otimizar o desempenho do servidor.",
+    "fornecer descrições para tornar o conteúdo acessível.",
+    "personalizar o layout da página. ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS FGV CONHECIMENTO"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 63,
+   "enunciado": "Existem diferentes modelos de representação de cores que podem ser usados em contextos específicos como: impressão, exibição digital e design web. A esse respeito, relacione os modelos de cores listados a seguir às respectivas definições. 1. CMYK (Ciano, Magenta, Amarelo, Preto) 2. RGB (Red, Green, Blue) 3. Hexadecimal (Hex) 4. Pantone ( ) É uma coleção de cores padronizadas usadas na indústria de impressão. Cada cor é identificada por um número e pode ser reproduzida consistentemente em diferentes mídias. ( ) É ideal para dispositivos que emitem luz, como monitores, porque representa a forma como os dispositivos eletrônicos exibem cores através da emissão de luz. ( ) Utilizado principalmente na impressão gráfica, como em revistas, cartazes, embalagens etc. ( ) Usado principalmente na web, é uma representação numérica de cores no formato de seis dígitos alfanuméricos. Assinale a opção que indica a relação correta, na ordem apresentada.",
+   "enun_raw": "Existem diferentes modelos de representação de cores que\npodem ser usados em contextos específicos como: impressão,\nexibição digital e design web.\nA esse respeito, relacione os modelos de cores listados a seguir às\nrespectivas definições.\n1. CMYK (Ciano, Magenta, Amarelo, Preto)\n2. RGB (Red, Green, Blue)\n3. Hexadecimal (Hex)\n4. Pantone\n( ) É uma coleção de cores padronizadas usadas na indústria de\nimpressão. Cada cor é identificada por um número e pode ser\nreproduzida consistentemente em diferentes mídias.\n( ) É ideal para dispositivos que emitem luz, como monitores,\nporque representa a forma como os dispositivos eletrônicos\nexibem cores através da emissão de luz.\n( ) Utilizado principalmente na impressão gráfica, como em\nrevistas, cartazes, embalagens etc.\n( ) Usado principalmente na web, é uma representação\nnumérica de cores no formato de seis dígitos alfanuméricos.\nAssinale a opção que indica a relação correta, na ordem\napresentada.",
+   "alts": [
+    "4 – 2 – 1 – 3.",
+    "1 – 2 – 4 – 3.",
+    "3 – 4 – 2 – 1.",
+    "4 – 1 – 2 – 3.",
+    "3 – 2 – 1 – 4."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 64,
+   "enunciado": "Escolher a fonte certa para um projeto é uma decisão crucial, pois a tipografia desempenha um papel significativo em uma comunicação. Estão listados a seguir alguns cuidados que você deve ter ao escolher uma fonte para o seu projeto, mas atenção porque um deles não está correto. Assinale-o.",
+   "enun_raw": "Escolher a fonte certa para um projeto é uma decisão crucial,\npois a tipografia desempenha um papel significativo em uma\ncomunicação.\nEstão listados a seguir alguns cuidados que você deve ter ao\nescolher uma fonte para o seu projeto, mas atenção porque um\ndeles não está correto. Assinale-o.",
+   "alts": [
+    "Usar fontes legíveis em diferentes tamanhos e dispositivos.",
+    "Salvar as fontes baixadas no seu computador porque isso a torna sua propriedade e, assim, não será necessário pagar pelo licenciamento.",
+    "Verificar se a fonte escolhida é suportada em diferentes navegadores e dispositivos para garantir uma experiência consistente para os usuários.",
+    "Certificar-se de que a fonte seja responsiva e se adapte bem a diferentes tamanhos de tela, garantindo uma boa legibilidade em dispositivos móveis.",
+    "Certificar-se de que a fonte atenda aos padrões de acessibilidade, como contraste suficiente e capacidade de ser lida por leitores de tela."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 65,
+   "enunciado": "Relacione o tipo de produto digital ao conceito que melhor o define. 1. Site 2. Aplicativo 3. E-mail marketing 4. Posts para redes sociais ( ) É um programa feito para realizar tarefas específicas em dispositivos como computadores, smartphones ou tablets. Eles variam de simples (como jogos) a complexos (como redes sociais) e podem ser baixados e instalados a partir de lojas de aplicativos online. ( ) Estratégia de marketing digital cujo objetivo é estabelecer uma comunicação direta com cada destinatário de correio eletrônico para cumprir determinados objetivos. ( ) Conteúdo criado e publicado em alguma plataforma da internet. Essa publicação pode ter o formato de imagem, vídeo, texto, áudio ou todos eles juntos. ( ) Conjunto de páginas na internet, armazenadas em um servidor, acessíveis por meio de um navegador. Pode conter informações, imagens, vídeos e servir a diversos propósitos, como fornecer informações, serviços online ou promover produtos. Assinale a opção que indica a relação correta, na ordem apresentada:",
+   "enun_raw": "Relacione o tipo de produto digital ao conceito que melhor o\ndefine.\n1. Site\n2. Aplicativo\n3. E-mail marketing\n4. Posts para redes sociais\n( ) É um programa feito para realizar tarefas específicas em\ndispositivos como computadores, smartphones ou tablets.\nEles variam de simples (como jogos) a complexos (como\nredes sociais) e podem ser baixados e instalados a partir de\nlojas de aplicativos online.\n( ) Estratégia de marketing digital cujo objetivo é estabelecer\numa comunicação direta com cada destinatário de correio\neletrônico para cumprir determinados objetivos.\n( ) Conteúdo criado e publicado em alguma plataforma da\ninternet. Essa publicação pode ter o formato de imagem,\nvídeo, texto, áudio ou todos eles juntos.\n( ) Conjunto de páginas na internet, armazenadas em um\nservidor, acessíveis por meio de um navegador. Pode conter\ninformações, imagens, vídeos e servir a diversos propósitos,\ncomo fornecer informações, serviços online ou promover\nprodutos.\nAssinale a opção que indica a relação correta, na ordem\napresentada:",
+   "alts": [
+    "2 – 3 – 4 – 1.",
+    "3 – 4 – 1 – 2.",
+    "1 – 2 – 4 – 3.",
+    "2 – 1 – 4 – 3.",
+    "1 – 3 – 2 – 4."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 66,
+   "enunciado": "Nos termos da Constituição do Estado do Tocantins, constitui objeto de lei complementar a seguinte matéria:",
+   "enun_raw": "Nos termos da Constituição do Estado do Tocantins, constitui\nobjeto de lei complementar a seguinte matéria:",
+   "alts": [
+    "os prazos de prescrição para ilícitos praticados por qualquer agente, servidor ou não, que causem prejuízos ao erário.",
+    "os limites de idade, a estabilidade e outras condições de transferência do servidor militar para a inatividade.",
+    "os casos de contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público.",
+    "as regras para cálculo de proventos de aposentadoria e pensão por morte.",
+    "os requisitos e as restrições ao ocupante de cargo ou emprego da administração direta e indireta que possibilite o acesso a informações privilegiadas. ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS FGV CONHECIMENTO"
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 67,
+   "enunciado": "Considerando o exercício da função legislativa por parte da Assembleia Legislativa de Tocantins, nos termos de seu Regimento Interno, é correto afirmar que",
+   "enun_raw": "Considerando o exercício da função legislativa por parte da\nAssembleia Legislativa de Tocantins, nos termos de seu\nRegimento Interno, é correto afirmar que",
+   "alts": [
+    "projetos de lei delegada podem se destinar a regular as matérias de exclusiva competência do Poder Executivo, com a sanção do Governador do Estado.",
+    "projetos de resolução podem se destinar a regular, com eficácia de lei ordinária, matéria de competência privativa da Assembleia Legislativa.",
+    "projetos de lei complementar visam regular matéria infraconstitucional.",
+    "projetos de lei têm por objetivo regular matérias de competência do Poder Legislativo, sem a sanção do Governador do Estado.",
+    "projetos de decreto legislativo destinam-se à delegação de competência, na forma estabelecida na Constituição Estadual."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 68,
+   "enunciado": "Aline, servidora pública estadual, revelou segredo do qual se apropriou em razão do cargo que ocupa. A Administração Pública, ao tomar conhecimento do fato, instaurou procedimento administrativo disciplinar a fim de apurar a conduta e garantir à servidora os princípios da ampla defesa e do contraditório. À luz do Estatuto dos Servidores Públicos Civis do Estado do Tocantins, caso punida, Aline poderá ser sancionada com",
+   "enun_raw": "Aline, servidora pública estadual, revelou segredo do qual se\napropriou em razão do cargo que ocupa. A Administração\nPública, ao tomar conhecimento do fato, instaurou procedimento\nadministrativo disciplinar a fim de apurar a conduta e garantir à\nservidora os princípios da ampla defesa e do contraditório.\nÀ luz do Estatuto dos Servidores Públicos Civis do Estado do\nTocantins, caso punida, Aline poderá ser sancionada com",
+   "alts": [
+    "advertência.",
+    "suspensão.",
+    "prestação de serviço.",
+    "multa.",
+    "demissão."
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 69,
+   "enunciado": "Ana, servidora pública efetiva e estável, ocupante de cargo de nível superior, objetivando inteirar-se sobre os requisitos para a progressão na carreira, consultou a Lei nº 4.208/2023, que trata sobre o plano de cargos, carreiras e remuneração dos Servidores da Assembleia de Tocantins. Assim, para fazer jus à progressão, Ana terá que",
+   "enun_raw": "Ana, servidora pública efetiva e estável, ocupante de cargo de\nnível superior, objetivando inteirar-se sobre os requisitos para a\nprogressão na carreira, consultou a Lei nº 4.208/2023, que trata\nsobre o plano de cargos, carreiras e remuneração dos Servidores\nda Assembleia de Tocantins.\nAssim, para fazer jus à progressão, Ana terá que",
+   "alts": [
+    "possuir no máximo três faltas injustificadas por exercício referente ao período avaliado.",
+    "obter conceito igual ou superior a 70% (setenta por cento) dos pontos possíveis em todos os procedimentos de sua Avaliação.",
+    "concluir curso de pós-graduação lato sensu com duração mínima de 360 (trezentos e sessenta) horas.",
+    "cumprir trinta meses de efetivo exercício na classe em que se encontra.",
+    "concluir cursos de aperfeiçoamento em sua área de atuação que tenha, no mínimo, 80 (oitenta) horas de duração."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 70,
+   "enunciado": "Antônio foi nomeado para o cargo de Controlador Interno da Assembleia Legislativa de Tocantins. À luz da Lei nº 4.209/2023, que dispõe sobre a estrutura administrativa da Aleto, durante o exercício da função, Antônio será competente para:",
+   "enun_raw": "Antônio foi nomeado para o cargo de Controlador Interno da\nAssembleia Legislativa de Tocantins.\nÀ luz da Lei nº 4.209/2023, que dispõe sobre a estrutura\nadministrativa da Aleto, durante o exercício da função, Antônio\nserá competente para:",
+   "alts": [
+    "opinar, conclusivamente, em processos de direitos, deveres e obrigações dos servidores do Poder Legislativo.",
+    "constituir Comissão Permanente de Licitação.",
+    "examinar a observância das normas de licitações.",
+    "apresentar à Mesa Diretora o balancete mensal e, no início de cada exercício, o balancete geral das contas da Assembleia Legislativa, relativo ao exercício anterior.",
+    "planejar, coordenar, orientar, controlar e dirigir as atividades administrativas, orçamentárias, financeiras, de comunicação social, de tecnologia de informação e de apoio legislativo da Assembleia Legislativa."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+# FUMARC · ALMG 2023 · Analista de Sistemas – Área I: Desenvolvimento de Sistemas (caderno 204, gabarito após recursos; 4 alternativas)
+1|SKIP|Depende do texto de apoio (não extraído).
+2|SKIP|Depende do texto de apoio (não extraído).
+3|port|Pronomes relativos — “onde” e “cujo”|A exceção é (A): “onde” pode, sim, ser trocado por “em que” ou “no qual” quando se refere a lugar. As demais estão corretas.
+4|port|Sinonímia contextual|“Êxtase” diante do sagrado = deslumbramento, enlevo (B).
+5|port|Marcas de oralidade|“E lá vamos nós outra vez” imita a fala espontânea (expressão coloquial) (B).
+6|port|Tempos verbais — pretérito imperfeito|“Celebrávamos” e “tinha” estão no pretérito imperfeito do indicativo (C). “Conduziria” é futuro do pretérito, “pegou” é perfeito, “manteve” é perfeito.
+7|port|Regência de lembrar|Lembrar-se de algo (pronominal + de) = lembrar algo (transitivo direto): as reescritas 2 e 3 estão corretas (C). “Lembro das pessoas” (sem pronome, com “de”) e “não me lembro o que” fogem à norma.
+8|port|Vírgula — oração adverbial deslocada|Em (B), “Na primeira delas” é adjunto adverbial (não oração), e as demais vírgulas separam termos. Nas outras, a vírgula marca oração subordinada adverbial anteposta.
+9|rlm|MDC|O maior cubo tem aresta mdc(18, 30, 48) = 6. São 3 × 5 × 8 = 120 cubos (B).
+10|rlm|Calendário|Da 1ª à 100ª reunião são 99 × 4 = 396 dias, e 396 mod 7 = 4. Sábado + 4 = quarta (A).
+11|rlm|Torneiras — vazões|1/15 + 1/30 = 1/10 do tanque por minuto: 10 min (B).
+12|rlm|Escala — área|1 km² = 10¹⁰ cm². Em escala 1:1000, a área se divide por 10⁶: 10⁴ cm² (C).
+13|SKIP|Enunciado truncado na extração.
+14|SKIP|Depende da figura.
+15|SKIP|A tabela de dados se perdeu na extração.
+16|rlm|Probabilidade binomial|C(6,2)/2⁶ = 15/64 (D).
+17|SKIP|Língua inglesa.
+18|SKIP|Língua inglesa.
+19|SKIP|Língua inglesa.
+20|SKIP|Língua inglesa.
+21|SKIP|Língua inglesa.
+23|SKIP|Língua inglesa.
+24|SKIP|Língua inglesa.
+25|const|Direito à saúde|A saúde é direito universal e gratuito (SUS), com competência comum e solidária dos três entes (arts. 23, II, e 196) (B).
+26|const|Soberania|A soberania é elemento constitutivo do Estado (com povo e território) (B).
+27|const|Finalidade da Constituição|No Estado de Direito, a Constituição limita o poder e protege direitos e garantias fundamentais (D).
+29|const|Sistema de governo|O Brasil adota o presidencialismo (D).
+30|const|Direito de reunião|A manifestação pacífica é liberdade fundamental. O Estado não pode impedi-la nem exigir autorização, apenas aviso prévio (art. 5º, XVI) (A).
+31|const|Representação política|A representação se baseia no direito de sufrágio (voto direto, secreto, universal e periódico) (A).
+32|const|Federação|Os entes federados devem obedecer às normas constitucionais de observância obrigatória (simetria) (B). Não há direito de secessão.
+33|SKIP|Depende do esquema relacional apresentado em figura.
+34|bd|DELETE com subconsulta|Apagam-se as pautas cuja coluna reuniao está entre os códigos das reuniões com assunto 'X' (D).|+Esquema da prova (resumo): TIPO_REUNIAO(codigo, nometipo); REUNIAO(codigo, assunto, tiporeuniao → TIPO_REUNIAO); PAUTAS(numeropauta, descricaopauta, reuniao → REUNIAO).
+35|bd|NOT EXISTS|Reuniões sem pautas: NOT EXISTS (SELECT 1 FROM PAUTAS WHERE reuniao = codigo) (C). A opção (D) compara codigo com SELECT * (várias colunas).|+Esquema da prova (resumo): TIPO_REUNIAO(codigo, nometipo); REUNIAO(codigo, assunto, tiporeuniao → TIPO_REUNIAO); PAUTAS(numeropauta, descricaopauta, reuniao → REUNIAO).
+36|bd|LEFT JOIN em cadeia com COUNT|Para manter todos os tipos e reuniões sem pautas: LEFT JOIN de TIPO_REUNIAO para REUNIAO (pela FK tiporeuniao) e de REUNIAO para PAUTAS, com COUNT(p.numeropauta) e GROUP BY (A).|+Esquema da prova (resumo): TIPO_REUNIAO(codigo, nometipo); REUNIAO(codigo, assunto, tiporeuniao → TIPO_REUNIAO); PAUTAS(numeropauta, descricaopauta, reuniao → REUNIAO).
+37|alg|Listas, pilhas e filas|I e II estão corretas (A). Na fila, insere-se em um extremo e retira-se no outro (FIFO).
+39|lgpd|LGPD — definições|II e III estão corretas (C). I descreve a pseudonimização: a anonimização não admite reversão “pelo uso de informação adicional”.
+40|gov|ITIL v3 — gestão de eventos|Os eventos são classificados como informativos, de alerta (aviso) e de exceção (A).
+41|devops|Integração contínua|I e III estão corretas (B). Sommerville observa que a CI é difícil em sistemas muito grandes, cujo build e teste demoram.
+42|engsw|Verificação × validação|Verificação: requisitos especificados, “produto da maneira certa”, função específica. Validação: expectativas do cliente, “produto certo”. Sequência 1, 2, 2, 1, 1 (C).
+43|engsw|Etapas de teste (Pressman)|Integração = arquitetura e interfaces; validação = requisitos; sistema = combinação com os demais elementos; unidade = cada componente (2, 3, 4, 1) (A).
+44|engsw|Teste de regressão|Reexecutar um subconjunto de testes para detectar efeitos colaterais de mudanças é teste de regressão (D).
+45|dev|JavaScript — innerHTML|A opção (A) tem o botão com onclick que altera o innerHTML do parágrafo de id demo, que existe na página. Em (B) falta o <p id="demo">.
+46|dev|CSS inline|O atributo style="width:300px;height:150px;" reproduz as dimensões (D).
+47|dev|JSON|Todas estão corretas (D).
+48|dev|jQuery — seletores|Só I está correta (A). “.teste” seleciona a classe, e “#teste” seleciona o id: II e III estão trocadas.
+49|dev|Cookies HTTP|I e II estão corretas (A). A diretiva que restringe ao HTTPS é Secure. HttpOnly impede o acesso via JavaScript, e “HttpsOnly” não existe.
+50|dev|XHTML|II e III estão corretas (C). O XHTML diferencia maiúsculas de minúsculas (as tags são em minúsculas).
+51|dev|DOM — métodos|A exceção é (C): getElementsByTagName retorna uma HTMLCollection viva. A lista estática por seletores CSS é querySelectorAll.
+52|dev|Node.js|I e II estão corretas (A). O Node é escrito em C/C++ sobre o V8, não em Java.
+53|dev|Android — componentes|I e III estão corretas (B). II descreve o Broadcast Receiver; o ContentProvider compartilha dados entre apps.
+54|arq|REST — POST|POST cria um novo recurso (C). PUT substitui (ou cria em URI conhecida), e PATCH altera parcialmente.
+55|engsw|SMART|I e II estão corretas (A). O A de SMART é atingível (Achievable), não “automatizável”.
+56|agil|Histórias de usuário — 3 Cs|Cartão, Conversa e Confirmação: I e III estão corretas (C). “Criação” não faz parte.
+57|agil|Manifesto ágil|Software em funcionamento > documentação; responder a mudanças > plano; indivíduos > processos; colaboração > contratos (II, IV, I, III) (B).
+58|engsw|Etnografia|O analista imerge no ambiente e observa o trabalho cotidiano (C).
+59|engsw|Elementos de um padrão de projeto|Nome, problema, solução e consequências (GoF): I, II e III estão corretas (D).
+60|agil|Retrospectiva da sprint|A retrospectiva avalia pessoas, interações, processos e ferramentas para melhorar (C). A revisão inspeciona o incremento.

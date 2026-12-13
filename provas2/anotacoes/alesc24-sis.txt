@@ -1,0 +1,79 @@
+# FGV · ALESC 2024 · Analista Legislativo – Analista de Sistemas
+1|port|Interpretação|O autor sustenta que mesmo ideias complexas podem ter sua essência enunciada de forma simples (B).
+2|port|Interpretação|Para Gudin, “civilização” é a cultura clássica europeia, a ser assimilada (A).
+3|port|Tese|A tese é a constatação de que o ensino superior é péssimo. O segundo período propõe a prioridade da educação (D).
+4|port|Redundância semântica|“Hoje” já está contido em “em todos os tempos”: “e também hoje” é um reforço semanticamente redundante (B).
+5|port|Coesão — pronome relativo|“Em que” retoma “a época”, não “Natal” (E).
+6|port|Ambiguidade — referente|As duas ocorrências de “o” (“o conhecem e o amam”) não têm antecedente expresso (C).
+7|port|Tipologia — descrição|A definição do fax (“máquina que permite...”) caracteriza o objeto: é texto descritivo (E).
+8|port|Argumento ad populum|“Todo mundo sabe que...” apela à opinião da maioria (C).
+9|port|Texto injuntivo|“Feche a boca” usa o imperativo, com instrução ou conselho: é texto injuntivo (D).
+10|port|Tipologia — Vidas Secas|O parágrafo narra o percurso dos retirantes com inserções descritivas da paisagem (A).
+11|port|Finalidade textual|O texto sobre a CIN informa dados e números (C).
+12|port|Publicidade — incorreta|O texto não intimida: menciona a tampa como vantagem (impede vazamentos). Por isso (C) é a incorreta.
+13|port|Reescrita|Não há mudança de voz passiva para ativa: “se dizer” e “se ficar” são formas impessoais (índice de indeterminação), não voz passiva (B).
+14|port|Regência|“Os enfermos acusam os médicos”: acusar é transitivo direto, então “aos médicos” está errado (D).
+15|port|Vírgula — elipse|Na elipse do verbo é obrigatória a vírgula: “mas ela, videntes” (E).
+16|port|Ordem direta|Sujeito + verbo + complementos sem inversões: “Deus manda a comida...” (A).
+17|port|Discurso indireto|“Sairei” → “sairia”, “daqui” → “daquele lugar”, “amanhã de manhã” → “no dia seguinte, pela manhã” (A).
+18|port|Registro formal × informal|(B) segue a norma culta. As demais têm “a gente”, “tem” por haver, próclise inicial e “disse me disse”.
+19|port|Função metalinguística|(C) define o que é “comida saudável”: linguagem que explica o próprio código (C).
+20|port|Redação oficial|(D) é correta, clara e concisa. (C) erra a regência (“preveniu-o de”), (B) tem pontuação inadequada e (A) e (E) são prolixas ou repetitivas.
+21|rlm|Frações e proporção|A + 2A/3 + 5A/9 = 20A/9 = 1400, então A = 630, B = 420 e C = 350. O menor é 350 (C).
+22|rlm|Combinatória|6 × 5 (presidente e vice) × C(4,2) (secretários) = 30 × 6 = 180 (D).
+23|SKIP|Depende da figura.
+24|rlm|Conjuntos|Latas com bolinhas = 7 + 5 − 3 = 9. Vazias = 15 − 9 = 6 (D).
+25|rlm|Média|Com a média caindo 2 kg, o total cai 24 kg. O caixote retirado pesava 17 + 24 = 41 kg (E).
+26|rlm|Ordenação — ultrapassagens|VWXYZ → VXWYZ → VXZWY → ZVXWY → ZWVXY. Só W termina na posição de largada (2ª) (B).
+27|rlm|Sequência periódica|6, 3, 7, 5, 1, 3, 7, ...: a partir do 2º termo o ciclo é 3, 7, 5, 1. (2024 − 2) mod 4 = 2, ou seja, o 3º do ciclo: 5 (C).
+28|rlm|Média e mediana|Se X ≤ 10, a mediana é 10 e a média 11, então X = 5. Se X ≥ 13, a mediana é 13 e a média 14, então X = 20. A soma é 25 (D).
+29|rlm|Equivalência — condicional|p → q ≡ ~p ∨ q: (X > 6 ou Y ≤ 4) ou X − Y ≤ 2 (D).
+30|rlm|Regra de três|12 h fazem 30%, então 16 h fazem 40% (E).
+31|rlm|Idades|Bia = b, Ana = b + 6, pai = 4b. Onze anos depois: 6b + 6 + 33 = 99, logo b = 10. Ana faz 16 + 11 = 27 (D).
+32|rlm|Operações inversas|2(2N − 5) − 5 = 93, então N = 27, e a soma dos algarismos é 9 (E).
+33|rlm|Probabilidade|3 × 7 ÷ C(10,2) = 21/45 = 7/15 (E).
+34|rlm|Conversão de tempo|25 × 30 = 750 min = 12 h 30 min (C).
+35|rlm|Contrapositiva|p → ~q ≡ q → ~p: “Se fico sozinho, então não tenho namorada” (B).
+36|legest|Regimento ALESC — prioridade|Matéria em prioridade entra na Ordem do Dia logo após as matérias em regime de urgência (C).
+37|legest|Regimento ALESC — subemendas|Segundo a banca, a subemenda aditiva de João é compatível com o Regimento (C).
+38|legest|Espécies normativas — resolução|A resolução regula matéria privativa da Assembleia, com eficácia de lei ordinária (A).
+39|legest|Regimento ALESC — arquivamento ao fim da legislatura|A proposição é arquivada e pode ser desarquivada a requerimento da maioria da comissão em que tramitava (E).
+40|legest|Regimento ALESC — indicação|Sugerir medidas a outro Poder se faz por indicação, encaminhada à Mesa e transmitida ao destinatário (D).
+41|engsw|Diagramas UML|Implantação = distribuição física; classes = estrutura estática; casos de uso = visão do usuário; comunicação = antigo “colaboração” (2-3-1-4) (C).
+42|engsw|UML — diagrama de atividades|Etapas de um processo (a receita do bolo) são modeladas com o diagrama de atividades (D).
+43|agil|Time Scrum|Um Scrum Master, um Product Owner e os Developers (D).
+44|agil|Kanban|V, V, F (E). A agenda Kanban é de sustentabilidade, orientação a serviço e sobrevivência; colaboração não faz parte.
+45|agil|Kanban — princípios|Os seis princípios dividem-se em gestão de mudança e entrega de serviço (B).
+47|devops|Subversion|Para a banca, svn diff exibe as mudanças do arquivo (D). Atenção: o histórico de commits em si é svn log.
+48|devops|Git — merge|Só II está correta (B): o fast-forward apenas avança o ponteiro. “Simplex” e “full-duplex” não são tipos de merge (o merge real é de três vias).
+49|so|Windows — bitsadmin|bitsadmin cria, baixa e envia jobs BITS e monitora o progresso (B).
+50|so|SSSD com AD|F, F, V (D). Não existe “winbshield” (é winbind), e ad_domains é opção do sssd.conf, não “parâmetro /etc/...”. Usuários de domínios confiáveis exigem nome totalmente qualificado.
+51|redes|Topologias|I e III estão corretas (E). II descreve uma topologia hierárquica/distribuída, não o barramento.
+52|bd|Teorema CAP|Consistência, disponibilidade (Availability) e tolerância a partições (A).
+53|seg|NAC|Todas são falsas (E). NAC é Network Access Control (não “Network Control Access”), e a vinculação a IaaS, PaaS e SaaS é inventada.
+54|devops|Kubernetes — volumes efêmeros|Volumes efêmeros (emptyDir, configMap etc.) vivem enquanto o pod existir (D).
+55|redes|MPLS — seleção de rota|Só I está correta (A). Salto a salto: cada nó escolhe independentemente. Roteamento explícito: rota definida na origem, útil para engenharia de tráfego. II e III invertem os conceitos.
+56|bd|PL/SQL — SQLCODE e SQLERRM|As funções de erro são SQLCODE (código) e SQLERRM (mensagem) (B).
+57|bd|Controle de transação|COMMIT, ROLLBACK e SAVEPOINT (E).
+58|seg|Tríade CID|F, F, V (D). Os vértices são confidencialidade, integridade e disponibilidade, não “completude”.
+59|seg|Phishing|Mensagens que pedem para “confirmar a conta” e capturam dados são phishing (D).
+60|lgpd|LGPD — conceitos|Só III está correta (C). I define dado pessoal sensível; em II, o titular é a pessoa natural, nunca a empresa.
+61|engsw|Orientação a objetos — pilares|O gabarito oficial é (D) (classe, objeto, atributo e método). Atenção: a literatura costuma citar abstração, encapsulamento, herança e polimorfismo.
+62|engsw|SWEBOK v3|Todas estão corretas (A).
+63|engsw|Tipos de teste|V, V, F (C). Testes de integração com BD devem garantir o estado antes e depois da execução, e não são “independentes e determinísticos” como os unitários.
+64|gov|Gestão de projetos|Todas estão corretas (E).
+65|gov|PMBOK — características do projeto|Segundo a banca, finalidade específica e uso de recursos (C). Atenção: a definição do PMBOK é “esforço temporário para criar produto, serviço ou resultado único”; (B) trocou “temporário” por “único”.
+66|arq|Clean Architecture|Para Robert Martin, o objetivo da arquitetura é minimizar os recursos humanos necessários para construir e manter o sistema (D). As dependências apontam para dentro (o core).
+67|gov|ITIL 4|I e II estão corretas (B). São quatro dimensões, não cinco.
+68|agil|TDD — ciclo|Teste que falha (red) → código mínimo (green) → refatoração (D).
+69|dev|Design responsivo|V, F, V (D). É uma única versão da página, adaptada por media queries.
+70|dev|HTML5 semântico|<nav> = navegação, <article> = conteúdo autônomo, <header> = cabeçalho, <aside> = conteúdo complementar (4-1-3-2) (C).
+71|alg|Regex — quantificador +|“+” é quantificador: o item anterior ocorre uma ou mais vezes (C). “*” é zero ou mais, e “?” é opcional.
+72|arq|MVC|I e III estão corretas (C). Não há restrição de uma só View.
+73|arq|SOAP × REST|SOAP é um protocolo rígido (XML, WSDL, WS-*). REST é um estilo de diretrizes flexíveis (A).
+74|so|Memória em virtualização|F, V, V (B). Não há “tamanho default mínimo padronizado pelo SO” para cada VM.
+75|so|Instalação em massa e imagem de disco|I e III estão corretas (C). II erra ao dizer “dispositivo de visualização”: é imagem de dispositivo de armazenamento.
+77|so|Sistemas de arquivos|Só I está correta (A). XFS é do Linux, e ReFS é da Microsoft: as descrições estão trocadas.
+78|devops|Modelos de serviço — SaaS|SaaS = software pronto, hospedado na nuvem (C). (A) descreve PaaS e (B) descreve IaaS.
+79|so|RAID|O RAID distribui os dados para permitir acesso paralelo aos discos, melhorando a E/S (D). (C) descreve NAS.
+80|seg|ISO/IEC 27017|F, V, V (C). A norma orienta provedores e clientes de nuvem, e acrescenta orientação a 37 controles da 27002 mais 7 novos.

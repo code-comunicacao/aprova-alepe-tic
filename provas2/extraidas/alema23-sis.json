@@ -1,0 +1,853 @@
+{
+ "meta": {
+  "orgao": "ALEMA",
+  "ano": 2023,
+  "banca": "FGV",
+  "cargo": "Técnico de Gestão Administrativa – Analista de Sistemas",
+  "ti": true,
+  "nalts": 5
+ },
+ "textos": {},
+ "questoes": [
+  {
+   "num": 1,
+   "enunciado": "Em todas as opções abaixo há uma frase, da qual foi retirada uma informação implícita (uma inferência). Assinale a opção em que a inferência apontada está adequada à frase.",
+   "enun_raw": "Em todas as opções abaixo há uma frase, da qual foi retirada uma\ninformação implícita (uma inferência).\nAssinale a opção em que a inferência apontada está adequada à\nfrase.",
+   "alts": [
+    "Quando se é velho, é preciso ser mais ativo do que quando jovem / os velhos trabalham mais que os jovens, por isso precisam de energia.",
+    "Uma criança mimada nunca ama sua mãe / é indispensável saber educar os filhos.",
+    "Nunca faças hoje o que podes deixar para amanhã / a pressa é amiga da perfeição.",
+    "Em toda iniciativa, pensa bem aonde queres chegar / em toda atividade, a disciplina financeira é indispensável.",
+    "Morrer gloriosamente é melhor do que salvar-se / a disciplina militar ajuda bastante na trajetória da vida."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 2,
+   "enunciado": "Observe o texto a seguir. “Dvorak aproximou-se da entrada da caverna e procurou observar o seu interior. Havia alguns restos de fogueiras e ossos de animais espalhados. Nas paredes, alguns desenhos ininteligíveis, em cores pálidas. O teto mostrava alguns buracos por onde penetrava a luz do sol. Dvorak aprofundou-se na gruta e notou que ela era muito mais funda do que aparentava. Certamente o grupo que conduzia poderia proteger-se ali, já que havia uma só entrada e algumas saídas poderiam ser arranjadas”. Sobre os diferentes gêneros textuais presentes nesse segmento, é correto afirmar que",
+   "enun_raw": "Observe o texto a seguir.\n“Dvorak aproximou-se da entrada da caverna e procurou observar\no seu interior. Havia alguns restos de fogueiras e ossos de animais\nespalhados. Nas paredes, alguns desenhos ininteligíveis, em cores\npálidas. O teto mostrava alguns buracos por onde penetrava a luz\ndo sol. Dvorak aprofundou-se na gruta e notou que ela era muito\nmais funda do que aparentava. Certamente o grupo que conduzia\npoderia proteger-se ali, já que havia uma só entrada e algumas\nsaídas poderiam ser arranjadas”.\nSobre os diferentes gêneros textuais presentes nesse segmento, é\ncorreto afirmar que",
+   "alts": [
+    "os segmentos do texto mostram estruturação narrativa, com sua básica evolução cronológica.",
+    "o texto é integralmente descritivo, tendo por objeto os aspectos visuais do interior da caverna.",
+    "o texto, após um início narrativo, desvia para a estruturação descritiva, terminando com uma reflexão do personagem.",
+    "o texto, de caráter dissertativo-expositivo, tenta mostrar as dificuldades de encontrar-se um lugar seguro para morar, na época pré-histórica.",
+    "o segmento final do texto mostra que sua finalidade é argumentativa."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 3,
+   "enunciado": "Assinale a opção que exemplifica um gênero textual diferente dos demais.",
+   "enun_raw": "Assinale a opção que exemplifica um gênero textual diferente dos\ndemais.",
+   "alts": [
+    "A ciência comete suicídio quando adota um credo.",
+    "Não é possível que exista uma moral científica; mas também não é possível que haja uma ciência imoral.",
+    "Conhecer é um ato. A ciência pertence, portanto, ao âmbito da moral.",
+    "Não devemos acreditar em tudo que nos contam.",
+    "Não há nenhum mal no átomo, apenas na alma dos homens."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 4,
+   "enunciado": "Há frases interrogativas que são na verdade afirmações, pois a resposta já está contida implicitamente na pergunta, como no seguinte caso:",
+   "enun_raw": "Há frases interrogativas que são na verdade afirmações, pois a\nresposta já está contida implicitamente na pergunta, como no\nseguinte caso:",
+   "alts": [
+    "Onde você acha que eu moro?",
+    "Pode-me mostrar tua carteira, por favor?",
+    "Gostaria de comer sobremesa?",
+    "Quem pode dizer que dessa água eu não beberei?",
+    "Onde está o meu celular?"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 5,
+   "enunciado": "Assinale a frase em que a preposição para tem valor semântico diferente do das demais frases.",
+   "enun_raw": "Assinale a frase em que a preposição para tem valor semântico\ndiferente do das demais frases.",
+   "alts": [
+    "Eu gosto do trabalho. Ele me fascina. Posso sentar e olhar para ele por horas.",
+    "Os turistas caminharam para a catedral da cidade, famosa por suas pinturas.",
+    "Para o ministro, a luta contra as injustiças sociais deve ser o principal do programa presidencial.",
+    "A solução para resolver os problemas da pesquisa era ir para a biblioteca.",
+    "Um casal deve caminhar sempre para a mesma meta."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 6,
+   "enunciado": "Observe o início de uma descrição, em que alguns artigos estão destacados. “Um casal dirigia-se a um restaurante do centro da cidade para comemorar 20 anos de casados; o restaurante estava repleto, mas havia ainda algumas mesas disponíveis; logo que se sentaram numa delas, um garçom aproximou-se e entregou-lhes o cardápio”. Sobre um desses artigos, assinale a afirmativa correta.",
+   "enun_raw": "Observe o início de uma descrição, em que alguns artigos estão\ndestacados.\n“Um casal dirigia-se a um restaurante do centro da cidade para\ncomemorar 20 anos de casados; o restaurante estava repleto, mas\nhavia ainda algumas mesas disponíveis; logo que se sentaram\nnuma delas, um garçom aproximou-se e entregou-lhes o\ncardápio”.\nSobre um desses artigos, assinale a afirmativa correta.",
+   "alts": [
+    "“Um casal” mostra o artigo indefinido para indicar nenhuma importância narrativa.",
+    "o termo “o restaurante” mostra o artigo definido por já haver sido citado anteriormente.",
+    "o elemento “um restaurante” mostra o artigo indefinido para mostrar que se trata de um restaurante qualquer, sem sofisticação.",
+    "“um garçom” mostra um emprego inadequado do artigo indefinido.",
+    "“o cardápio” traz um artigo definido por ser um elemento inesperado na situação narrada."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 7,
+   "enunciado": "Assinale a frase que é expressa sem qualquer redundância, ou seja, emprego desnecessário de palavras.",
+   "enun_raw": "Assinale a frase que é expressa sem qualquer redundância, ou seja,\nemprego desnecessário de palavras.",
+   "alts": [
+    "Existe um só sucesso: ser capaz de viver a sua vida do seu próprio jeito.",
+    "A loja fora montada com esforço e sua primeira inauguração se daria brevemente.",
+    "Entre todas as nações foram os gregos aqueles que de forma mais bela sonharam o sonho da vida.",
+    "Quem é tão firme de caráter que não pode ser seduzido?",
+    "Os caçadores, em função do perigo, tinham conseguido um abrigo protegido contra as feras. ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Sistemas  Tipo Branca – Página 3"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 8,
+   "enunciado": "Assinale a frase cujo tema é a própria linguagem.",
+   "enun_raw": "Assinale a frase cujo tema é a própria linguagem.",
+   "alts": [
+    "Uma casa é feita de tijolo e pedra. Um lar é feito apenas de amor.",
+    "O destino normal das novas verdades é começar como heresias e terminar como superstições.",
+    "Se um homem não descobriu nada pelo que morreria, não está pronto para viver.",
+    "Tantas cabeças, quantas sentenças: cada um tem o seu modo de ver.",
+    "O medo segue o crime e é seu castigo."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 9,
+   "enunciado": "O verbo ficar pode ser empregado como verbo de ligação, com o sentido de “mudança de estado”, equivalente a “tornar-se”. Assinale a frase que serve de exemplo para esse emprego.",
+   "enun_raw": "O verbo ficar pode ser empregado como verbo de ligação, com o\nsentido de “mudança de estado”, equivalente a “tornar-se”.\nAssinale a frase que serve de exemplo para esse emprego.",
+   "alts": [
+    "Nossos corpos são onde nós ficamos, nossos espíritos são o que nós somos.",
+    "Os homens não podem ficar parados no mesmo lugar.",
+    "Onde fica o bairro da Prainha nesta cidade?",
+    "Os livros mais caros ficam nas prateleiras mais altas.",
+    "A justiça pode ficar cega, mas tem dispositivos de escuta muito sofisticados."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 10,
+   "enunciado": "Assinale a frase em que houve troca indevida entre se não / senão.",
+   "enun_raw": "Assinale a frase em que houve troca indevida entre se não / senão.",
+   "alts": [
+    "O único senão da prova era a presença de textos muito longos.",
+    "Só ocorrerá a prova de ciclismo se não chover.",
+    "Fará a prova senão ficará arrependido.",
+    "Comprará um carro novo se não tiver problemas econômicos.",
+    "Ninguém, se não ela, para fazer esse trabalho."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 11,
+   "enunciado": "Todas as frases abaixo são compostas de dois períodos. A ligação lógica entre eles que está corretamente identificada, é:",
+   "enun_raw": "Todas as frases abaixo são compostas de dois períodos.\nA ligação lógica entre eles que está corretamente identificada, é:",
+   "alts": [
+    "Faz parte da natureza dos mortais pisar ainda mais em quem já caiu. / os dois períodos estão em comparação.",
+    "Quando se tem tudo para temer, não se deve temer nada. / o segundo período é a causa do primeiro.",
+    "Eu não podia esperar pelo sucesso. Assim eu fui em frente sem ele. / o segundo período é uma conclusão do primeiro.",
+    "A vitória tem mil pais, mas a derrota é órfã. / o segundo período é cronologicamente posterior ao primeiro.",
+    "É melhor reinar no inferno do que servir no céu. / os períodos mostram uma relação de alternância."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 12,
+   "enunciado": "Assinale a frase em que houve troca indevida entre os parônimos colocados entre parênteses.",
+   "enun_raw": "Assinale a frase em que houve troca indevida entre os parônimos\ncolocados entre parênteses.",
+   "alts": [
+    "Durante a conversa, ele não pôde deixar de fazer alusão à sua vida difícil (alusão / ilusão).",
+    "Ele evocou o heroísmo de seus comandados (evocou / invocou).",
+    "Diante daquela proposta inepta ele se limitou a bocejar (inepta / inapta).",
+    "A família perpetuava a memória do general, levando flores ao túmulo (perpetuava / perpetrava).",
+    "Pensando no futuro, o presidente se perdia em toda espécie de conjecturas (conjecturas / conjunturas)."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 13,
+   "enunciado": "Assinale a frase em que a expressão “é que” não mostra valor enfático, fazendo parte da estrutura sintática da frase.",
+   "enun_raw": "Assinale a frase em que a expressão “é que” não mostra valor\nenfático, fazendo parte da estrutura sintática da frase.",
+   "alts": [
+    "É o uniforme que faz esquecer aquele que o veste.",
+    "O hábito é que torna suportáveis até as coisas assustadoras.",
+    "A resposta é que todos devem colaborar.",
+    "A leitura é que nos torna mais cultos.",
+    "Não sabemos quando é que custa a vida."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 14,
+   "enunciado": "“O modo de se vestir é uma preocupação ridícula. Mas é muito ridículo para um homem não estar bem-vestido”. Sobre os componentes e o sentido desse pensamento de um estadista inglês, assinale a afirmação inadequada.",
+   "enun_raw": "“O modo de se vestir é uma preocupação ridícula. Mas é muito\nridículo para um homem não estar bem-vestido”.\nSobre os componentes e o sentido desse pensamento de um\nestadista inglês, assinale a afirmação inadequada.",
+   "alts": [
+    "O segmento “O modo de se vestir” mostra uma forma impessoal.",
+    "O segundo período funciona como argumento a favor do anterior.",
+    "Há uma contradição clara entre os dois períodos da frase.",
+    "O primeiro período do texto contém valor concessivo.",
+    "O segmento “não estar bem-vestido” equivale a “estar malvestido”."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 15,
+   "enunciado": "Assinale a frase em que a substituição do adjetivo sublinhado por uma oração adjetiva de valor semântico equivalente foi feita de forma adequada.",
+   "enun_raw": "Assinale a frase em que a substituição do adjetivo sublinhado por\numa oração adjetiva de valor semântico equivalente foi feita de\nforma adequada.",
+   "alts": [
+    "O estilo é um modo muito simples de dizer coisas complicadas / que se complicam.",
+    "Serviço de emergência disponível só com 24 horas de antecedência / que se mostra disposto.",
+    "Meu animal favorito é o bife / que me favorece.",
+    "Moda, afinal, são apenas epidemias induzidas / que se induzem.",
+    "O poder não satisfaz, é como a droga que sempre exige doses maiores / que são mais perigosas."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 16,
+   "enunciado": "O adjetivo pode ser substituído por algumas outras palavras ou estruturas de valor equivalente. Assinale a frase em que a adjetivação relacionada ao substantivo sublinhado é realizada por meio de uma oração desenvolvida.",
+   "enun_raw": "O adjetivo pode ser substituído por algumas outras palavras ou\nestruturas de valor equivalente.\nAssinale a frase em que a adjetivação relacionada ao substantivo\nsublinhado é realizada por meio de uma oração desenvolvida.",
+   "alts": [
+    "O homem que se vende recebe sempre mais do que vale.",
+    "Os lutadores determinados a vencer são adversários difíceis.",
+    "Não confie nas mulheres de mais de quarenta anos.",
+    "Os livros escritos no Romantismo são sentimentais.",
+    "As frutas alimentam o corpo e a alma."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 17,
+   "enunciado": "Nas frases a seguir foram feitas modificações de modo a mudar o adjetivo da primeira frase para substantivo na segunda. Assinale a opção em que essa modificação é inadequada.",
+   "enun_raw": "Nas frases a seguir foram feitas modificações de modo a mudar o\nadjetivo da primeira frase para substantivo na segunda.\nAssinale a opção em que essa modificação é inadequada.",
+   "alts": [
+    "A afirmação categórica / a categorização da afirmação.",
+    "Uma frase prolixa / a prolixidade da frase.",
+    "Uma apresentação brilhante / o brilhantismo da apresentação.",
+    "A cor opaca / a opacidade da cor.",
+    "O céu escuro / a escuridão do céu. ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Sistemas  Tipo Branca – Página 4"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 18,
+   "enunciado": "“Um asno será sempre um asno, mesmo se o cobrires de ouro”. A ideia central dessa frase é a de que",
+   "enun_raw": "“Um asno será sempre um asno, mesmo se o cobrires de ouro”.\nA ideia central dessa frase é a de que",
+   "alts": [
+    "os animais nunca deixarão de ser animais.",
+    "os seres menores costumam apresentar-se como maiores.",
+    "a riqueza não deve ser desperdiçada.",
+    "muda-se a aparência, mas não a essência.",
+    "homens e animais se equiparam."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 19,
+   "enunciado": "As frases a seguir são construídas com dois segmentos. Assinale aquela em que não há oposição entre eles.",
+   "enun_raw": "As frases a seguir são construídas com dois segmentos. Assinale\naquela em que não há oposição entre eles.",
+   "alts": [
+    "Nos mortos eu sempre lia alguma coisa nova / e nos vivos ouvia repetir mil vezes mil coisas velhas.",
+    "Chama-se perseverança quando é por uma boa causa / e obstinação quando é por uma ruim.",
+    "O poder desgosta / quem não o possui.",
+    "O segredo de todo poder consiste em saber / que os outros são mais covardes do que nós.",
+    "Deus fez a fêmea / e os costureiros fizeram a mulher."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 20,
+   "enunciado": "Observe o seguinte segmento textual, de autoria do célebre escritor francês Diderot: “Além do equador um homem não é inglês, holandês, francês, espanhol ou português. Ele se apega somente àqueles princípios e preconceitos de seu país de origem que justificam a sua conduta ou servem de desculpa para esta. Ele rasteja quando está fraco; ele é violento quando forte; ele tem pressa para adquirir, pressa para desfrutar, e é capaz de todo crime que o conduza mais rapidamente a seus objetivos. Ele é um tigre doméstico que retorna à selva; a sede de sangue toma conta dele outra vez. É assim que todos os europeus, cada um deles indistintamente, têm se mostrado nos países do Novo Mundo. Um delírio coletivo toma conta deles – a sede de ouro”. Todas as opções a seguir trazem informações explícitas ou implícitas contidas nesse texto. Assinale a opção que mostra uma informação explícita.",
+   "enun_raw": "Observe o seguinte segmento textual, de autoria do célebre\nescritor francês Diderot:\n“Além do equador um homem não é inglês, holandês, francês,\nespanhol ou português. Ele se apega somente àqueles princípios e\npreconceitos de seu país de origem que justificam a sua conduta\nou servem de desculpa para esta. Ele rasteja quando está fraco; ele\né violento quando forte; ele tem pressa para adquirir, pressa para\ndesfrutar, e é capaz de todo crime que o conduza mais\nrapidamente a seus objetivos. Ele é um tigre doméstico que retorna\nà selva; a sede de sangue toma conta dele outra vez. É assim que\ntodos os europeus, cada um deles indistintamente, têm se\nmostrado nos países do Novo Mundo. Um delírio coletivo toma\nconta deles – a sede de ouro”.\nTodas as opções a seguir trazem informações explícitas ou\nimplícitas contidas nesse texto.\nAssinale a opção que mostra uma informação explícita.",
+   "alts": [
+    "quando viajam para o Novo Mundo, todos os europeus pretendem enriquecer.",
+    "os europeus, quando no Novo Mundo, voltam a um estágio anterior primitivo, não respeitando as leis.",
+    "os europeus, culturalmente falando, são superiores aos povos do Novo Mundo.",
+    "os europeus, no Novo Mundo, apesar de diferentes países, se igualam em seu procedimento primitivo e ilegal.",
+    "os europeus procedem de forma irracional quando, no Novo Mundo, pretendem adquirir riqueza."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 21,
+   "enunciado": "Observe o texto a seguir. A palavra aborígine (ou aborígene) é com frequência empregada para designar autóctone de um país, nativo, indígena, principalmente em referência a populações originárias da Austrália. Sua origem está no latim aborígines, um, (os autóctones ou primeiros habitantes do Lácio e da Itália, cujos reis lendários são Latino, Saturno e Fauno). O vocábulo é geralmente explicado como derivado de ab origine (desde o princípio), se bem que seu emprego como etnônimo pelos historiadores romanos (entre eles Catão, Salústio e Tito Lívio) sugira tratar-se do nome de um povo. (Roosevelt Nogueira de Hollanda, Palavras – origens e curiosidades) A ideia central desse texto é a de",
+   "enun_raw": "Observe o texto a seguir.\nA palavra aborígine (ou aborígene) é com frequência empregada\npara designar autóctone de um país, nativo, indígena,\nprincipalmente em referência a populações originárias da\nAustrália. Sua origem está no latim aborígines, um, (os autóctones\nou primeiros habitantes do Lácio e da Itália, cujos reis lendários\nsão Latino, Saturno e Fauno). O vocábulo é geralmente explicado\ncomo derivado de ab origine (desde o princípio), se bem que seu\nemprego como etnônimo pelos historiadores romanos (entre eles\nCatão, Salústio e Tito Lívio) sugira tratar-se do nome de um povo.\n(Roosevelt Nogueira de Hollanda, Palavras – origens e curiosidades)\nA ideia central desse texto é a de",
+   "alts": [
+    "chamar a atenção do leitor para algumas curiosidades linguísticas.",
+    "indicar a provável origem etimológica de uma expressão.",
+    "justificar o significado do vocábulo aborígine.",
+    "documentar historicamente o surgimento de um vocábulo.",
+    "promover cientificamente o estudo das palavras."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 22,
+   "enunciado": "O filósofo Nietzsche escreveu: “Os jovens amam o que é interessante e peculiar, não importa até onde seja verdadeiro ou falso. Espíritos mais maduros amam na verdade aquilo que nela é interessante e peculiar. Por fim, cabeças totalmente amadurecidas amam a verdade também onde ela parece ingênua e simples e é enfadonha para o homem comum, porque notaram que a verdade costuma dizer com ar de simplicidade o que tem de mais alto em espírito”. (Eduardo Giannetti, O livro das citações) A ideia central desse texto é a de",
+   "enun_raw": "O filósofo Nietzsche escreveu:\n“Os jovens amam o que é interessante e peculiar, não importa até\nonde seja verdadeiro ou falso. Espíritos mais maduros amam na\nverdade aquilo que nela é interessante e peculiar. Por fim, cabeças\ntotalmente amadurecidas amam a verdade também onde ela\nparece ingênua e simples e é enfadonha para o homem comum,\nporque notaram que a verdade costuma dizer com ar de\nsimplicidade o que tem de mais alto em espírito”.\n(Eduardo Giannetti, O livro das citações)\nA ideia central desse texto é a de",
+   "alts": [
+    "mostrar que as verdades mais profundas são inalcançáveis.",
+    "indicar a causa de o homem comum não atingir a verdade.",
+    "distinguir interesses variados na observação da verdade.",
+    "demonstrar que as grandes verdades são simples na aparência.",
+    "criticar a forma superficial de algumas mentes."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 23,
+   "enunciado": "O projeto “Livro livre” publica uma explicação do responsável pela publicação digital de um romance de Adolfo Caminha: “O Projeto Livro Livre é uma iniciativa que propõe o compartilhamento, livre e gratuito, de obras literárias já em Domínio Público ou que tenham a sua divulgação devidamente autorizada, especialmente o livro em seu formato Digital. Sendo assim, não objetivamos fins comerciais ou promoção política. Tal qual o saudoso Nelson Jahr Garcia, pioneiro na divulgação do Livro Digital no idioma português, sempre estudei por conta do Estado, ou melhor, da Sociedade que paga impostos. Por isso, sinto-me também na obrigação de “retribuir ao menos uma gota do que ela me proporcionou”. Daí o nosso esforço que se resume na simplicidade e na solidariedade”. As informações contidas num texto podem ser explícitas ou implícitas. Entre as informações abaixo sobre o projeto citado, assinale aquela que se inclui entre as implícitas.",
+   "enun_raw": "O projeto “Livro livre” publica uma explicação do responsável pela\npublicação digital de um romance de Adolfo Caminha:\n“O Projeto Livro Livre é uma iniciativa que propõe o\ncompartilhamento, livre e gratuito, de obras literárias já em\nDomínio Público ou que tenham a sua divulgação devidamente\nautorizada, especialmente o livro em seu formato Digital. Sendo\nassim, não objetivamos fins comerciais ou promoção política. Tal\nqual o saudoso Nelson Jahr Garcia, pioneiro na divulgação do Livro\nDigital no idioma português, sempre estudei por conta do Estado,\nou melhor, da Sociedade que paga impostos. Por isso, sinto-me\ntambém na obrigação de “retribuir ao menos uma gota do que ela\nme proporcionou”. Daí o nosso esforço que se resume na\nsimplicidade e na solidariedade”.\nAs informações contidas num texto podem ser explícitas ou\nimplícitas. Entre as informações abaixo sobre o projeto citado,\nassinale aquela que se inclui entre as implícitas.",
+   "alts": [
+    "a ausência de interesses políticos na divulgação das obras.",
+    "a divulgação das obras segue exemplo anterior de Jahr Garcia.",
+    "as obras divulgadas são fruto da solidariedade dos responsáveis.",
+    "o projeto mostra a consciência social do seu criador.",
+    "a divulgação se restringe a obras literárias. ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Sistemas  Tipo Branca – Página 5"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 24,
+   "enunciado": "Assinale a frase em que o vocábulo SE está corretamente identificado.",
+   "enun_raw": "Assinale a frase em que o vocábulo SE está corretamente\nidentificado.",
+   "alts": [
+    "Se hoje não nos sentimos alegres, até quando esperaremos? / conjunção condicional.",
+    "O sorriso é o telégrafo sem fio com que a alma enamorada se confessa; / pronome recíproco.",
+    "Felicidade é ter uma família grande, amorosa, cuidadosa, que se preocupa com você, só que em outra cidade; / parte integrante do verbo.",
+    "Faça-se justiça, ainda que o mundo pereça / pronome indeterminador do sujeito.",
+    "Já sabes que crer-se feliz não é suficiente para sê-lo / pronome apassivador."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 25,
+   "enunciado": "Assinale a frase em que a preposição sublinhada é uma exigência de um termo anterior.",
+   "enun_raw": "Assinale a frase em que a preposição sublinhada é uma exigência\nde um termo anterior.",
+   "alts": [
+    "Não pergunte a um barbeiro se você precisa de um corte de cabelo.",
+    "Até paranoicos têm inimigos de verdade.",
+    "A imitação é a forma mais sincera de elogio.",
+    "Aqueles que vivem em casas de vidro não deveriam atirar pedras.",
+    "A mesma cerca que impede os outros de sair impede sua entrada."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 26,
+   "enunciado": "Determinada Comissão da Assembleia Legislativa do Estado do Maranhão (ALEMA) terá de examinar uma proposição que veicula uma matéria em regime de prioridade. Assim, em regra, dita Comissão obedecerá ao seguinte prazo para exame dessa matéria:",
+   "enun_raw": "Determinada Comissão da Assembleia Legislativa do Estado do\nMaranhão (ALEMA) terá de examinar uma proposição que veicula\numa matéria em regime de prioridade.\nAssim, em regra, dita Comissão obedecerá ao seguinte prazo para\nexame dessa matéria:",
+   "alts": [
+    "cinco dias.",
+    "oito dias.",
+    "dez dias.",
+    "quinze dias.",
+    "trinta dias."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 27,
+   "enunciado": "A iniciativa popular de lei é um mecanismo singular de participação da sociedade civil nos rumos do governo. Por isso, é prevista também no Regimento Interno da Assembleia Legislativa do Estado do Maranhão (ALEMA), o qual veicula algumas regras para a tramitação de tais projetos de iniciativa popular. Acerca desse tema e à luz do referido Regimento Interno, avalie se as afirmativas a seguir são falsas (F) ou verdadeiras (V): ( ) Será lícito a entidade da sociedade civil patrocinar a apresentação de projeto de lei de iniciativa popular, responsabilizando-se inclusive pela coleta das assinaturas. ( ) Projeto de lei de iniciativa popular pode versar sobre o plano de carreiras do Ministério Público Estadual. ( ) O projeto de lei de iniciativa popular deve ser subscrito por, no mínimo, um por cento do eleitorado estadual, distribuído por pelo menos dezoito por cento dos municípios, com não menos de três décimos por cento dos eleitores de cada um deles. As afirmativas são, respectivamente,",
+   "enun_raw": "A iniciativa popular de lei é um mecanismo singular de participação\nda sociedade civil nos rumos do governo. Por isso, é prevista\ntambém no Regimento Interno da Assembleia Legislativa do\nEstado do Maranhão (ALEMA), o qual veicula algumas regras para\na tramitação de tais projetos de iniciativa popular.\nAcerca desse tema e à luz do referido Regimento Interno, avalie se\nas afirmativas a seguir são falsas (F) ou verdadeiras (V):\n( ) Será lícito a entidade da sociedade civil patrocinar a\napresentação de projeto de lei de iniciativa popular,\nresponsabilizando-se inclusive pela coleta das assinaturas.\n( ) Projeto de lei de iniciativa popular pode versar sobre o plano\nde carreiras do Ministério Público Estadual.\n( ) O projeto de lei de iniciativa popular deve ser subscrito por, no\nmínimo, um por cento do eleitorado estadual, distribuído por\npelo menos dezoito por cento dos municípios, com não menos\nde três décimos por cento dos eleitores de cada um deles.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – V – V.",
+    "V – V – F.",
+    "V – F – V.",
+    "F – V – F.",
+    "F – F – F."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 28,
+   "enunciado": "A apreciação de Proposta de Emenda à Constituição do Estado do Maranhão está entre as atividades mais relevantes da Assembleia Legislativa do Estado do Maranhão (ALEMA) no exercício de seu poder constituinte decorrente. Acerca dessa competência no Regimento Interno da ALEMA, assinale a afirmativa correta.",
+   "enun_raw": "A apreciação de Proposta de Emenda à Constituição do Estado do\nMaranhão está entre as atividades mais relevantes da Assembleia\nLegislativa do Estado do Maranhão (ALEMA) no exercício de seu\npoder constituinte decorrente.\nAcerca dessa competência no Regimento Interno da ALEMA,\nassinale a afirmativa correta.",
+   "alts": [
+    "A proposta de Emenda à Constituição será submetida a três turnos de discussão e votação.",
+    "Será aprovada a proposta que obtiver, em todos os turnos de votação, o voto favorável da maioria absoluta dos membros da ALEMA, em votação nominal.",
+    "A matéria constante de proposta de Emenda à Constituição rejeitada ou havida por prejudicada pode ser objeto de nova proposta na mesma sessão legislativa se subscrita por maioria absoluta dos membros da ALEMA.",
+    "A Emenda à Constituição será promulgada pelo Presidente da ALEMA com o respectivo número de ordem e dela enviada cópia ao Governador do Estado e ao Presidente do Tribunal de Justiça.",
+    "A ALEMA apreciará proposta de Emenda à Constituição se for apresentada por mais da metade das Câmaras Municipais do Estado com a manifestação de cada uma delas, pela maioria relativa de seus membros. ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Sistemas  Tipo Branca – Página 6"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 29,
+   "enunciado": "Em determinada sessão plenária da Assembleia Legislativa do Estado do Maranhão (ALEMA), estavam presentes, ocupando as bancadas, deputados estaduais, convidados do Presidente, exparlamentares e funcionários da ALEMA cujas funções estavam diretamente ligadas à sessão plenária. Um dos deputados estaduais inscrito como orador solicitou ao Presidente para falar sentado e de sua bancada. Acerca dessa sessão, de acordo com o Regimento Interno da ALEMA, é correto afirmar que",
+   "enun_raw": "Em determinada sessão plenária da Assembleia Legislativa do\nEstado do Maranhão (ALEMA), estavam presentes, ocupando as\nbancadas, deputados estaduais, convidados do Presidente, ex-\nparlamentares e funcionários da ALEMA cujas funções estavam\ndiretamente ligadas à sessão plenária. Um dos deputados\nestaduais inscrito como orador solicitou ao Presidente para falar\nsentado e de sua bancada.\nAcerca dessa sessão, de acordo com o Regimento Interno da\nALEMA, é correto afirmar que",
+   "alts": [
+    "convidados do Presidente podem participar de sessão da ALEMA ocupando as bancadas.",
+    "funcionários da ALEMA que estejam a exercer funções diretamente ligadas à sessão podem permanecer no Plenário e, havendo vagas, inclusive ocupar bancadas.",
+    "em razão de já terem ocupado o cargo público no passado, exparlamentares possuem a prerrogativa regimental de, estando presentes às sessões, ocuparem bancadas que estejam vagas.",
+    "o orador deverá falar obrigatoriamente da tribuna, e não de sua bancada.",
+    "o orador deverá falar obrigatoriamente de pé, e não sentado."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 30,
+   "enunciado": "José, servidor público da Assembleia Legislativa do Estado do Maranhão não reincidente em falta funcional, fez uma crítica ao Governador do Estado do Maranhão, com uso de palavras depreciativas, em determinado despacho em processo administrativo que estava sob sua condução. Sobre a conduta de José, à luz do Estatuto dos Servidores Públicos Civis do Estado do Maranhão, é correto afirmar que",
+   "enun_raw": "José, servidor público da Assembleia Legislativa do Estado do\nMaranhão não reincidente em falta funcional, fez uma crítica ao\nGovernador do Estado do Maranhão, com uso de palavras\ndepreciativas, em determinado despacho em processo\nadministrativo que estava sob sua condução.\nSobre a conduta de José, à luz do Estatuto dos Servidores Públicos\nCivis do Estado do Maranhão, é correto afirmar que",
+   "alts": [
+    "é lícito a José criticar autoridade pública em tal despacho, ainda que se utilize de palavras depreciativas, desde que seus atos não constituam crimes contra a honra.",
+    "José cometeu falta administrativa, sendo passível de punição com suspensão por até 15 (quinze) dias.",
+    "José cometeu falta administrativa, sendo passível de punição com multa correspondente a até 5 (cinco) dias de sua remuneração.",
+    "José cometeu falta administrativa, sendo passível de punição com pena de advertência por escrito.",
+    "José, por não ser reincidente, embora tenha cometido falta administrativa, é passível de punição com pena de advertência de forma oral."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 31,
+   "enunciado": "O BPMN (Business Process Model and Notation) apresenta um conjunto robusto de símbolos para modelagem de diferentes aspectos de processos de negócio. Analise a notação gráfica a seguir: De acordo com o BPMN 2.0, esta notação representa",
+   "enun_raw": "O BPMN (Business Process Model and Notation) apresenta um\nconjunto robusto de símbolos para modelagem de diferentes\naspectos de processos de negócio. Analise a notação gráfica a\nseguir:\nDe acordo com o BPMN 2.0, esta notação representa",
+   "alts": [
+    "uma atividade de transação.",
+    "um evento de sincronização.",
+    "um gateway inclusivo.",
+    "um subprocesso de eventos.",
+    "uma tarefa de compensação."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 32,
+   "enunciado": "A elicitação de requisitos é uma atividade central da engenharia de requisitos. Assinale a técnica de elicitação que extrai informações necessárias para construir um novo sistema a partir do código fonte de um sistema legado.",
+   "enun_raw": "A elicitação de requisitos é uma atividade central da engenharia de\nrequisitos. Assinale a técnica de elicitação que extrai informações\nnecessárias para construir um novo sistema a partir do código\nfonte de um sistema legado.",
+   "alts": [
+    "arqueologia de sistemas.",
+    "entrevista dos stakeholders.",
+    "leitura baseada em perspectiva.",
+    "mapas mentais.",
+    "observação de campo."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 33,
+   "enunciado": "A análise de pontos de função é uma técnica de medição das funcionalidades fornecidas por um sistema de informação do ponto de vista do usuário. De acordo com a IFPUG (International Function Point Users Group), um grupo de dados ou informações de controle, identificável pelo usuário, logicamente relacionado e mantido dentro da fronteira do sistema sendo contado é classificado como",
+   "enun_raw": "A análise de pontos de função é uma técnica de medição das\nfuncionalidades fornecidas por um sistema de informação do\nponto de vista do usuário.\nDe acordo com a IFPUG (International Function Point Users\nGroup), um grupo de dados ou informações de controle,\nidentificável pelo usuário, logicamente relacionado e mantido\ndentro da fronteira do sistema sendo contado é classificado como",
+   "alts": [
+    "uma saída externa (SE).",
+    "uma entrada externa (EE).",
+    "uma consulta externa (CE).",
+    "um arquivo lógico interno (ALI).",
+    "um arquivo de interface externa (AIE). ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Sistemas  Tipo Branca – Página 7"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 34,
+   "enunciado": "Um padrão de projeto é uma solução geral para um problema que ocorre com frequência dentro de um determinado contexto no projeto de software. O padrão de projeto de software denominado Bridge é um padrão",
+   "enun_raw": "Um padrão de projeto é uma solução geral para um problema que\nocorre com frequência dentro de um determinado contexto no\nprojeto de software. O padrão de projeto de software denominado\nBridge é um padrão",
+   "alts": [
+    "estrutural que desacopla uma abstração de sua implementação para que os dois possam variar independentemente.",
+    "comportamental destinado a armazenar o estado interno de um objeto em um dado momento para que seja possível retorná-lo a este estado.",
+    "de controle de objetos utilizado para garantir que determinada classe só tenha uma única instância e prover um ponto de acesso global a ela.",
+    "de criação para instanciar famílias de objetos relacionados por meio de uma única interface e sem que a classe concreta seja especificada.",
+    "de interação para prover uma maneira de acessar os elementos de um objeto agregado sequencialmente sem expor sua representação interna."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 35,
+   "enunciado": "A UML (Unified Modeling Language) oferece um conjunto de notações gráficas amplamente utilizado em projetos de sistemas de software. O diagrama de atividades previsto na UML é o mais indicado para",
+   "enun_raw": "A UML (Unified Modeling Language) oferece um conjunto de\nnotações gráficas amplamente utilizado em projetos de sistemas\nde software.\nO diagrama de atividades previsto na UML é o mais indicado para",
+   "alts": [
+    "observar as mudanças de comportamento de um único objeto com foco nas restrições de temporização.",
+    "mostrar o layout físico de um sistema, revelando quais partes do software são executadas em quais partes do hardware.",
+    "representar um instantâneo dos objetos em um sistema em um determinado ponto no tempo.",
+    "descrever lógica de procedimento, processo de negócio, fluxo de trabalho e etapas executadas por um sistema.",
+    "decompor hierarquicamente uma classe em uma estrutura interna para visualizar um objeto complexo em partes."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 36,
+   "enunciado": "O Processo Unificado de desenvolvimento de software é o conjunto de atividades necessárias para transformar requisitos do usuário em um sistema de software. As quatro fases que compõem o ciclo de vida do Processo Unificado são",
+   "enun_raw": "O Processo Unificado de desenvolvimento de software é o\nconjunto de atividades necessárias para transformar requisitos do\nusuário em um sistema de software.\nAs quatro fases que compõem o ciclo de vida do Processo\nUnificado são",
+   "alts": [
+    "planejamento, desenvolvimento, revisão e retrospectiva.",
+    "análise, projeto, implementação e teste.",
+    "concepção, elaboração, construção e transição.",
+    "análise, planejamento, execução e encerramento.",
+    "planejamento, execução, verificação e correção."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 37,
+   "enunciado": "De acordo com o COBIT 2019, considera-se um Fator de Design que pode influenciar na adequação do sistema de governança de uma empresa:",
+   "enun_raw": "De acordo com o COBIT 2019, considera-se um Fator de Design que\npode influenciar na adequação do sistema de governança de uma\nempresa:",
+   "alts": [
+    "computação em nuvem.",
+    "cultura e comportamento.",
+    "estrutura organizacional.",
+    "pessoas e competências.",
+    "perfil de risco."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 38,
+   "enunciado": "SOA é um padrão de arquitetura de software de baixo acoplamento e baseada em princípios de computação distribuída. Na arquitetura SOA, o UDDI define um padrão para",
+   "enun_raw": "SOA é um padrão de arquitetura de software de baixo\nacoplamento e baseada em princípios de computação distribuída.\nNa arquitetura SOA, o UDDI define um padrão para",
+   "alts": [
+    "renderização de documentos XML em navegadores web.",
+    "ofuscação de informações em banco de dados relacionais.",
+    "transferência de ficheiros entre computadores remotos.",
+    "visibilidade, reutilização e gerenciabilidade de serviços web.",
+    "conversão de endpoints em endereços da camada de enlace."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 39,
+   "enunciado": "De acordo com o ITIL 4, a dimensão do gerenciamento de serviço que define as atividades, controles e procedimentos necessários para alcançar os objetivos acordados é a de",
+   "enun_raw": "De acordo com o ITIL 4, a dimensão do gerenciamento de serviço\nque define as atividades, controles e procedimentos necessários\npara alcançar os objetivos acordados é a de",
+   "alts": [
+    "fluxos e processos de valor.",
+    "informação e tecnologia.",
+    "organizações e pessoas.",
+    "parceiros e fornecedores.",
+    "riscos e incidentes."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 40,
+   "enunciado": "Analise o código a seguir, escrito em linguagem Java e com anotações do Hibernate 6.1. Considere que os métodos de acesso get e set foram omitidos da especificação das classes abaixo para efeitos de brevidade. Sobre o modelo de banco de dados decorrente deste mapeamento objeto-relacional, é correto afirmar que",
+   "enun_raw": "Analise o código a seguir, escrito em linguagem Java e com\nanotações do Hibernate 6.1. Considere que os métodos de acesso\nget e set foram omitidos da especificação das classes abaixo para\nefeitos de brevidade.\nSobre o modelo de banco de dados decorrente deste mapeamento\nobjeto-relacional, é correto afirmar que",
+   "alts": [
+    "o atributo nome da tabela Pessoa será do tipo VARCHAR.",
+    "o atributo salario da tabela Professor não poderá ser nulo.",
+    "o atributo id da tabela Aluno será uma chave primária.",
+    "o atributo diurno da tabela Pessoa poderá ter só 2 valores.",
+    "o atributo cpf da tabela Pessoa poderá ter 11 caracteres."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 41,
+   "enunciado": "A interface javax.servlet.Servlet define métodos que são acionados durante o ciclo de vida padrão do servlet. O método service() desta interface",
+   "enun_raw": "A interface javax.servlet.Servlet define métodos que são\nacionados durante o ciclo de vida padrão do servlet.\nO método service() desta interface",
+   "alts": [
+    "sincroniza o acesso aos recursos compartilhados.",
+    "libera todos os recursos alocados e utilizados pelo servlet.",
+    "é idempotente quando utilizado para gerar páginas JSP.",
+    "executa somente se o método init() já tiver sido concluído.",
+    "invoca o método done() para registrar o fim da execução. ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Sistemas  Tipo Branca – Página 8"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 42,
+   "enunciado": "As estruturas organizacionais assumem muitas formas ou tipos. De acordo com o PMBOK 6ª edição, o tipo de estrutura organizacional na qual o gerente de projeto divide as responsabilidades com os gerentes funcionais para atribuição de prioridades e orientação do trabalho das pessoas alocadas no projeto é a",
+   "enun_raw": "As estruturas organizacionais assumem muitas formas ou tipos. De\nacordo com o PMBOK 6ª edição, o tipo de estrutura organizacional\nna qual o gerente de projeto divide as responsabilidades com os\ngerentes funcionais para atribuição de prioridades e orientação do\ntrabalho das pessoas alocadas no projeto é a",
+   "alts": [
+    "funcional.",
+    "matricial.",
+    "orgânica.",
+    "projetizada.",
+    "virtual."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 43,
+   "enunciado": "A XML (Extensible Markup Language) é um tipo de linguagem de marcação que representa informações no formato texto. Sua gramática permite que comentários sejam adicionados para ajudar na compreensão dos documentos XML. O fragmento que representa um comentário permitido pela gramática XML é",
+   "enun_raw": "A XML (Extensible Markup Language) é um tipo de linguagem de\nmarcação que representa informações no formato texto. Sua\ngramática permite que comentários sejam adicionados para\najudar na compreensão dos documentos XML.\nO fragmento que representa um comentário permitido pela\ngramática XML é",
+   "alts": [
+    "/* comentário */",
+    "// comentário",
+    "''' comentário '''",
+    "(* comentário *)",
+    "<!-- comentário -->"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 44,
+   "enunciado": "Marcos está trabalhando em um projeto de sistemas em Java e quer garantir que o atributo de uma classe seja inicializado apenas uma vez e que seu valor não possa ser modificado posteriormente. Na linguagem de programação Java, esse atributo deve ser definido com o modificador",
+   "enun_raw": "Marcos está trabalhando em um projeto de sistemas em Java e\nquer garantir que o atributo de uma classe seja inicializado apenas\numa vez e que seu valor não possa ser modificado posteriormente.\nNa linguagem de programação Java, esse atributo deve ser\ndefinido com o modificador",
+   "alts": [
+    "abstract.",
+    "default.",
+    "final.",
+    "native.",
+    "volatile."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 45,
+   "enunciado": "O SNMP (Simple Network Management Protocol) oferece um padrão de arquitetura para monitoramento de ativos de rede. De acordo com este modelo de gerenciamento, o agente SNMP é o componente arquitetural que",
+   "enun_raw": "O SNMP (Simple Network Management Protocol) oferece um\npadrão de arquitetura para monitoramento de ativos de rede.\nDe acordo com este modelo de gerenciamento, o agente SNMP é\no componente arquitetural que",
+   "alts": [
+    "especifica as estruturas comuns e esquemas de identificação dos elementos de rede.",
+    "representa a base de dados de objetos que residem no dispositivo de rede.",
+    "define o caminho que os pacotes de dados devem percorrer a partir do elemento de rede até as estações de gerência.",
+    "atua como interface para o gerente humano num sistema de gerenciamento de rede.",
+    "recebe mensagens para recuperar ou modificar variáveis no elemento de rede monitorado."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 46,
+   "enunciado": "As VPNs permitem que empresas utilizem redes de comunicação públicas e não confiáveis para trafegar informações de forma segura. A suíte de protocolos utilizada para configurar conexões VPN e que opera na camada de rede do modelo OSI e provê autenticação em nível da rede, verificação da integridade de dados e transmissão com criptografia é",
+   "enun_raw": "As VPNs permitem que empresas utilizem redes de comunicação\npúblicas e não confiáveis para trafegar informações de forma\nsegura.\nA suíte de protocolos utilizada para configurar conexões VPN e que\nopera na camada de rede do modelo OSI e provê autenticação em\nnível da rede, verificação da integridade de dados e transmissão\ncom criptografia é",
+   "alts": [
+    "atm.",
+    "ppp.",
+    "netbios.",
+    "ipsec.",
+    "tls."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 47,
+   "enunciado": "Um ataque de negação de serviço distribuído (DDoS) é um ataque cibernético do tipo",
+   "enun_raw": "Um ataque de negação de serviço distribuído (DDoS) é um ataque\ncibernético do tipo",
+   "alts": [
+    "backdoor.",
+    "flood.",
+    "phishing.",
+    "spoofing.",
+    "spyware."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 48,
+   "enunciado": "Em criptografia, a cifra simétrica que encripta dados em blocos e tem comprimento de chave variável é a",
+   "enun_raw": "Em criptografia, a cifra simétrica que encripta dados em blocos e\ntem comprimento de chave variável é a",
+   "alts": [
+    "blowfish.",
+    "cramer.",
+    "md5.",
+    "paillier.",
+    "sha-2."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 49,
+   "enunciado": "No sistema operacional GNU/Linux, a ferramenta de linha de comando que exibe os processos em execução e o uso de recursos do sistema é denominada",
+   "enun_raw": "No sistema operacional GNU/Linux, a ferramenta de linha de\ncomando que exibe os processos em execução e o uso de recursos\ndo sistema é denominada",
+   "alts": [
+    "cal.",
+    "cat.",
+    "df.",
+    "job.",
+    "top."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 50,
+   "enunciado": "As tecnologias de armazenamento NAS, DAS e SAN são frequentemente utilizadas em datacenters e infraestruturas de TI. Sobre essas tecnologias, assinale a afirmativa correta.",
+   "enun_raw": "As tecnologias de armazenamento NAS, DAS e SAN são\nfrequentemente utilizadas em datacenters e infraestruturas de TI.\nSobre essas tecnologias, assinale a afirmativa correta.",
+   "alts": [
+    "SAN e NAS podem ser equipados com vários hard disks ao passo que DAS é restrito a apenas um HD de alta capacidade.",
+    "NAS transfere os dados em nível de bloco entre servidores e dispositivos de armazenamento.",
+    "DAS possui seu próprio sistema operacional, por isso não depende de um computador para funcionar.",
+    "NAS e DAS são sistemas de armazenamento conectados a redes locais e baseados em memória flash.",
+    "SAN pode usar protocolos como iSCSI ou Fibre Channel para o transporte de dados. ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Sistemas  Tipo Branca – Página 9"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 51,
+   "enunciado": "Márcia precisa adquirir um novo servidor; para se proteger contra possíveis defeitos que possam ocorrer no disco rígido, ela escolheu um modelo de servidor que possui dois HDs e oferece redundância por espelhamento, isto é, os dados são gravados de forma idêntica nas duas unidades de disco rígido. Caso algum setor de um dos discos venha a falhar, basta recuperar o setor defeituoso copiando os arquivos contidos no segundo disco. Este subsistema de armazenamento composto por dois discos rígidos que implementa o espelhamento é o",
+   "enun_raw": "Márcia precisa adquirir um novo servidor; para se proteger contra\npossíveis defeitos que possam ocorrer no disco rígido, ela escolheu\num modelo de servidor que possui dois HDs e oferece redundância\npor espelhamento, isto é, os dados são gravados de forma idêntica\nnas duas unidades de disco rígido.\nCaso algum setor de um dos discos venha a falhar, basta recuperar\no setor defeituoso copiando os arquivos contidos no segundo\ndisco. Este subsistema de armazenamento composto por dois\ndiscos rígidos que implementa o espelhamento é o",
+   "alts": [
+    "RAID 0.",
+    "RAID 1.",
+    "RAID 4.",
+    "RAID 10.",
+    "RAID 50."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 52,
+   "enunciado": "A norma NBR ISO/IEC 27001:2022 é composta por um conjunto de controles que as organizações interessadas em implementar um sistema de gestão de segurança da informação devem adotar. De acordo com esta norma, um exemplo de controle organizacional é",
+   "enun_raw": "A norma NBR ISO/IEC 27001:2022 é composta por um conjunto de\ncontroles que as organizações interessadas em implementar um\nsistema de gestão de segurança da informação devem adotar.\nDe acordo com esta norma, um exemplo de controle\norganizacional é",
+   "alts": [
+    "o uso de criptografia.",
+    "a classificação das informações.",
+    "a prevenção de vazamento de dados.",
+    "o acordo de confidencialidade ou não divulgação.",
+    "o descarte seguro ou reutilização de equipamentos."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 53,
+   "enunciado": "A norma NBR ISO/IEC 27005:2019 fornece diretrizes para a gestão de riscos de segurança da informação em uma organização. De acordo com esta norma, é conveniente que",
+   "enun_raw": "A norma NBR ISO/IEC 27005:2019 fornece diretrizes para a gestão\nde riscos de segurança da informação em uma organização. De\nacordo com esta norma, é conveniente que",
+   "alts": [
+    "o nível de risco seja determinado para todos os cenários de incidentes relevantes.",
+    "seja dada atenção unicamente a incidentes que causem consequências de natureza permanente.",
+    "o valor do impacto ao negócio seja sempre expresso de forma quantitativa.",
+    "controles para modificar, reter ou compartilhar os riscos sejam prontamente evitados.",
+    "sejam identificados somente os riscos cujas fontes estejam sob controle da organização."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 54,
+   "enunciado": "A Lei nº 8.666, de 21 de junho de 1993, regulamenta o artigo 37, inciso XXI, da Constituição Federal, institui normas para licitações e contratos da Administração Pública e dá outras providências. As licitações para a execução de obras e para a prestação de serviços obedecerão ao disposto no artigo 7º e, em particular, à seguinte sequência:",
+   "enun_raw": "A Lei nº 8.666, de 21 de junho de 1993, regulamenta o artigo 37,\ninciso XXI, da Constituição Federal, institui normas para licitações\ne contratos da Administração Pública e dá outras providências.\nAs licitações para a execução de obras e para a prestação de\nserviços obedecerão ao disposto no artigo 7º e, em particular, à\nseguinte sequência:",
+   "alts": [
+    "projeto civil, projeto viabilidade técnica e projeto executivo.",
+    "projeto de engenharia, projeto econômico e projeto executivo.",
+    "projeto básico, projeto executivo e execução das obras e serviços.",
+    "projeto socioambiental, projeto civil, projeto piloto e execução das obras.",
+    "projeto social, projeto econômico-financeiro, projeto piloto e execução dos serviços."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 55,
+   "enunciado": "O Art. 22 da Lei nº 8.666, de 21 de junho de 1993, lista diversas modalidades de licitação. A modalidade de licitação entre quaisquer interessados que, na fase inicial de habilitação preliminar, comprovem possuir os requisitos mínimos de qualificação exigidos no edital para execução de seu objeto se denomina",
+   "enun_raw": "O Art. 22 da Lei nº 8.666, de 21 de junho de 1993, lista diversas\nmodalidades de licitação. A modalidade de licitação entre\nquaisquer interessados que, na fase inicial de habilitação\npreliminar, comprovem possuir os requisitos mínimos de\nqualificação exigidos no edital para execução de seu objeto se\ndenomina",
+   "alts": [
+    "leilão.",
+    "convite.",
+    "concurso.",
+    "concorrência.",
+    "tomada de preços."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 56,
+   "enunciado": "Seggundo o eMAG - Modelo de Acessibilidade em Governo Eletrônico, Versão 3.1, o processo para desenvolver um sítio acessível é realizado em três passos. Em relação ao tema, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F). ( ) Seguir os padrões Web: Para criar um ambiente online efetivamente acessível é necessário, primeiramente, que o código esteja dentro dos padrões Web internacionais definidos pelo W3C, devendo estar em conformidade com as normas HTML, XML, XHTML e CSS, seguindo as regras de formatação sintática. Além disso, é importante que o código seja semanticamente correto, cada elemento seja utilizado de acordo com um significado apropriado, valor e propósito. ( ) Seguir as diretrizes ou recomendações de acessibilidade: As diretrizes explicam como tornar o conteúdo Web acessível a todas as pessoas, destinando-se aos criadores de conteúdo Web ou mídias sociais e aos programadores de ferramentas para criação de conteúdo. Sendo que a principal documentação nessa área é a WAI (Web Accessibility Initiative), desenvolvida pelo consórcio W3C a partir da criação do WCAG (Web Content Accessibility Guidelines), contendo as recomendações de acessibilidade para conteúdo Web. ( ) Realizar avaliações de usabilidade, navegabilidade e compatibilidade: Após a construção do ambiente online de acordo com os padrões Web e as diretrizes de acessibilidade, é necessário testá-lo para garantir sua acessibilidade. No caso dos padrões Web, não se recomenda o uso validadores automáticos. Em relação às diretrizes de acessibilidade, é necessário realizar, inicialmente, uma validação manual que ajudam a determinar se um sítio respeitou ou não as recomendações de usabilidade e navegabilidade, gerando um relatório de erros. As afirmativas são, respectivamente,",
+   "enun_raw": "Seggundo o eMAG - Modelo de Acessibilidade em Governo\nEletrônico, Versão 3.1, o processo para desenvolver um sítio\nacessível é realizado em três passos.\nEm relação ao tema, avalie se as afirmativas a seguir são\nverdadeiras (V) ou falsas (F).\n( ) Seguir os padrões Web: Para criar um ambiente online\nefetivamente acessível é necessário, primeiramente, que o\ncódigo esteja dentro dos padrões Web internacionais\ndefinidos pelo W3C, devendo estar em conformidade com as\nnormas HTML, XML, XHTML e CSS, seguindo as regras de\nformatação sintática. Além disso, é importante que o código\nseja semanticamente correto, cada elemento seja utilizado de\nacordo com um significado apropriado, valor e propósito.\n( ) Seguir as diretrizes ou recomendações de acessibilidade: As\ndiretrizes explicam como tornar o conteúdo Web acessível a\ntodas as pessoas, destinando-se aos criadores de conteúdo\nWeb ou mídias sociais e aos programadores de ferramentas\npara criação de conteúdo. Sendo que a principal\ndocumentação nessa área é a WAI (Web Accessibility\nInitiative), desenvolvida pelo consórcio W3C a partir da criação\ndo WCAG (Web Content Accessibility Guidelines), contendo as\nrecomendações de acessibilidade para conteúdo Web.\n( ) Realizar avaliações de usabilidade, navegabilidade e\ncompatibilidade: Após a construção do ambiente online de\nacordo com os padrões Web e as diretrizes de acessibilidade,\né necessário testá-lo para garantir sua acessibilidade. No caso\ndos padrões Web, não se recomenda o uso validadores\nautomáticos. Em relação às diretrizes de acessibilidade, é\nnecessário realizar, inicialmente, uma validação manual que\najudam a determinar se um sítio respeitou ou não as\nrecomendações de usabilidade e navegabilidade, gerando um\nrelatório de erros.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – V – F.",
+    "V – F – F.",
+    "V – F – V.",
+    "F – V – V.",
+    "F – V – F. ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Sistemas  Tipo Branca – Página 10"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 57,
+   "enunciado": "Os pacotes padrão que fazem parte especificação da API JSR 362 Portlet 3.0 são",
+   "enun_raw": "Os pacotes padrão que fazem parte especificação da API JSR 362\nPortlet 3.0 são",
+   "alts": [
+    "java.portlet, java.portlets.annotation e java.portlets.flag.",
+    "javax.portlet, javax.portlet.annotations e javax.portlet.filter.",
+    "javax.portlets, javax.portlets.annotations e javax.portlets.flags.",
+    "java.portlet.rss, java.portlet.annotations.rss, java.portlet.filter.rss e java.portlet.request.rss.",
+    "javax.portlets.rss, javax.portlets.annotations.rss, javax.portlets.flags.rs, javax.portlet.request.rss e javax.portlet.responses.rss."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 58,
+   "enunciado": "O custo total da execução de uma consulta SQL inclui diversos componentes de custos. Em relação ao tema, analise as afirmativas a seguir: I. Custo de acesso ao armazenamento secundário é aquele que considera os custos de transferência (leitura e escritas) de blocos de dados entre o armazenamento de disco secundário e os buffers da memória principal. II. Custo de operação é o custo de realização de operações na memória em registros dentro do buffer de dados durante a execução da consulta. III. Custo de uso da memória é o custo de envio de consulta e seus resultados do local do banco de dados até o local ou equipamento onde foi originada a consulta. Está correto o que se afirma em",
+   "enun_raw": "O custo total da execução de uma consulta SQL inclui diversos\ncomponentes de custos.\nEm relação ao tema, analise as afirmativas a seguir:\nI. Custo de acesso ao armazenamento secundário é aquele que\nconsidera os custos de transferência (leitura e escritas) de\nblocos de dados entre o armazenamento de disco secundário\ne os buffers da memória principal.\nII. Custo de operação é o custo de realização de operações na\nmemória em registros dentro do buffer de dados durante a\nexecução da consulta.\nIII. Custo de uso da memória é o custo de envio de consulta e seus\nresultados do local do banco de dados até o local ou\nequipamento onde foi originada a consulta.\nEstá correto o que se afirma em",
+   "alts": [
+    "I apenas.",
+    "II apenas.",
+    "I e III, apenas",
+    "I e II, apenas.",
+    "II e III, apenas."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 59,
+   "enunciado": "Os data warehouses e data marts possuem características técnicas próprias. Em relação ao tema, analise as afirmativas a seguir: I. Data warehouse de nível empresarial: oferecem múltiplas visões sobre bancos operacionais, as visões são materializadas para obter acessos mais seguros aos dados. II. Data mart: possuem um foco mais específico, são direcionados para um subconjunto de setores de uma organização, por exemplo, um departamento. III. Data mart virtuais: são imensos projetos complexos que demandam investimentos expressivos de tempo e de recursos computacionais e humanos. Está correto o que se afirma em",
+   "enun_raw": "Os data warehouses e data marts possuem características técnicas\npróprias.\nEm relação ao tema, analise as afirmativas a seguir:\nI. Data warehouse de nível empresarial: oferecem múltiplas\nvisões sobre bancos operacionais, as visões são materializadas\npara obter acessos mais seguros aos dados.\nII. Data mart: possuem um foco mais específico, são direcionados\npara um subconjunto de setores de uma organização, por\nexemplo, um departamento.\nIII. Data mart virtuais: são imensos projetos complexos que\ndemandam investimentos expressivos de tempo e de recursos\ncomputacionais e humanos.\nEstá correto o que se afirma em",
+   "alts": [
+    "I apenas.",
+    "II apenas.",
+    "III apenas.",
+    "I e II, apenas.",
+    "II e III, apenas."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 60,
+   "enunciado": "Os data warehouse existem para facilitar consultas ocasionais e complexas com uso intensivo de dados. Com relação às aplicações e funcionalidades típicas de um data warehouse, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F): I. No Roll-up, os níveis cada vez menores de detalhes dos dados são revelados. II. No Drill-down, os dados são expandidos com generalizações cada vez maiores, por exemplo, de quinzenal para mensal para trimestral para semestral. III. No Slice-and-dice, as operações de projeção são realizadas nas dimensões do modelo multidimensional. As afirmativas são, respectivamente,",
+   "enun_raw": "Os data warehouse existem para facilitar consultas ocasionais e\ncomplexas com uso intensivo de dados.\nCom relação às aplicações e funcionalidades típicas de um data\nwarehouse, avalie se as afirmativas a seguir são verdadeiras (V) ou\nfalsas (F):\nI. No Roll-up, os níveis cada vez menores de detalhes dos dados\nsão revelados.\nII. No Drill-down, os dados são expandidos com generalizações\ncada vez maiores, por exemplo, de quinzenal para mensal para\ntrimestral para semestral.\nIII. No Slice-and-dice, as operações de projeção são realizadas nas\ndimensões do modelo multidimensional.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – V – V.",
+    "V – V – F.",
+    "F – F – V.",
+    "F – V – V.",
+    "F – F – F. ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Sistemas  Tipo Branca – Página 11 Questão Discursiva Observe o seguinte texto do filósofo Friedrich Nietzsche: “Buscar trabalho pelo salário – nisso quase todos os homens dos países civilizados são iguais; para eles o trabalho é um meio, não um fim em si; e por isso são pouco refinados na escolha do trabalho, desde que proporcione uma boa renda. Mas existem seres raros, que preferem morrer a trabalhar sem ter prazer no trabalho: são aqueles seletivos, difíceis de satisfazer, aos quais não serve uma boa renda, se o trabalho mesmo não for a maior de todas as rendas. A essa rara espécie de homem pertencem os artistas e contemplativos de todos os gêneros, mas também os ociosos que passam a vida a caçar, em viagens, em atividades amorosas e aventuras. Todos estes querem o trabalho e a necessidade enquanto estejam associados ao prazer, e até o mais duro e difícil trabalho, se tiver de ser. De outro modo são de uma resoluta indolência, ainda que ela traga miséria, desonra, perigo para a saúde e a vida. Não é o tédio que eles tanto receiam, mas o trabalho sem prazer; necessitam mesmo de muito tédio, para serem bem-sucedidos no seu trabalho”. (1882) Esse texto trata das relações das pessoas com o trabalho no século XIX. E você, qual a sua visão acerca do trabalho em sua vida? Como você o encara? Diga o que pensa a respeito, num texto dissertativo-argumentativo, em linguagem culta, com no mínimo 15 e no máximo 20 linhas. 1 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 2 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 3 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 4 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 5 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 6 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 7 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 8 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 9 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 10 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 11 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 12 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 13 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 14 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 15 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 16 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 17 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 18 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 19 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 20 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  }
+ ]
+}

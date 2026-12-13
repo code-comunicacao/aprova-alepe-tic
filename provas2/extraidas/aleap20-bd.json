@@ -1,0 +1,726 @@
+{
+ "meta": {
+  "orgao": "ALEAP",
+  "ano": 2020,
+  "banca": "FCC",
+  "cargo": "Analista Legislativo – TI: Banco de Dados",
+  "ti": true,
+  "nalts": 5
+ },
+ "textos": {
+  "T1": "Conhecimentos Gerais\nConhecimentos Específicos\n000000−PG01\n0000000000000000\nTIPO−001\n00001 0001 0001\n\n2 ALEAP-Conhec.Gerais2\nCONHECIMENTOS GERAIS\nPortuguês\nAtenção: Para responder às questões de números 1 a 5, baseie-se no texto abaixo.\nDistribuição justa\nA justiça de um resultado distributivo das riquezas depende das dotações iniciais dos participantes e da lisura do processo do\nqual ele decorre. Do ponto de vista coletivo, a questão crucial é: a desigualdade observada reflete essencialmente os talentos,\nesforços e valores diferenciados dos indivíduos, ou, ao contrário, ela resulta de um jogo viciado na origem e no processo, de uma\nprofunda falta de equidade nas condições iniciais de vida, da privação de direitos elementares ou da discriminação racial, sexual, de\ngênero ou religiosa?\nA condição da família em que uma criança tiver a sorte ou o infortúnio de nascer, um risco comum, a todos, passa a exercer\num papel mais decisivo na definição de seu futuro do que qualquer outra coisa ou escolha que possa fazer no ciclo da vida. A falta de\num mínimo de equidade nas condições iniciais e na capacitação para a vida tolhe a margem de escolha, vicia o jogo distributivo e\nenvenena os valores da convivência. A igualdade de oportunidades está na origem da emancipação das pessoas. Crianças e jovens\nprecisam ter a oportunidade de desenvolver seus talentos de modo a ampliar seu leque de escolhas possíveis na vida prática e eleger\nseus projetos, apostas e sonhos de realização.\n(Adaptado de: GIANETTI, Eduardo. Trópicos utópicos. São Paulo: Companhia das Letras, 2016, p. 106)",
+  "T2": "Atenção: Para responder às questões de números 6 a 10, baseie-se no texto abaixo.\nO século XX, Era dos Extremos\nO século XX deixou um legado inegável de questões e impasses. Para o grande historiador Eric Hobsbawm, neste livro Era\ndos Extremos − o breve século XX − 1914-1991, esse século foi breve e extremado: sua história e suas possibilidades edificaram-se\nsobre catástrofes, incertezas e crises, decompondo o que fora construído no longo século XIX.\nHobsbawm divide a história do século XX em três “eras”. A primeira, “da catástrofe”, é marcada pelas duas grandes guerras,\npelas ondas de revolução global em que o sistema político e econômico da URSS surgia como alternativa histórica para o capitalismo\ne pela virulência da crise econômica de 1929. Também nesse período os fascismos e o descrédito das democracias liberais surgem\ncomo proposta mundial.\nA segunda “era” são os anos dourados das décadas de 1950 e 1960 que, em sua paz congelada, viram a viabilização e a\nestabilização do capitalismo, responsável pela promoção de uma extraordinária expansão econômica e profundas transformações\nsociais.\nPor fim, entre 1970 e 1991, dá-se o “desmoronamento” final, em que caem por terra os sistemas institucionais que previnem e\nlimitam o barbarismo contemporâneo, dando lugar à brutalização da política e à irresponsabilidade teórica da ortodoxia econômica,\nabrindo as portas para um futuro incerto.\n(Adaptado da “orelha”, sem indicação autoral, do livro de Eric Hobsbawm acima referido, editado em São Paulo pela Companhia das Letras,\nem 1995)"
+ },
+ "questoes": [
+  {
+   "num": 1,
+   "enunciado": "No contexto do primeiro parágrafo, as expressões dotações iniciais de participantes e lisura do processo constituem",
+   "enun_raw": "No contexto do primeiro parágrafo, as expressões dotações iniciais de participantes e lisura do processo constituem",
+   "alts": [
+    "as metas mais justas a serem alcançadas por um conveniente processo distributivo das limitadas riquezas disponíveis.",
+    "os fatores diretamente condicionantes da possibilidade de haver justiça no processo distributivo das riquezas.",
+    "as razões de ser de todo processo de distribuição de riquezas que premie o talento inato dos mais competentes.",
+    "um objetivo idealista cuja aparência de justiça se apaga quando competidores aproveitam mal oportunidades iguais.",
+    "as causas ocultas da distribuição de riquezas que acaba por não fazer justiça às habilidades próprias dos indivíduos."
+   ],
+   "texto": "T1",
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 2,
+   "enunciado": "Em síntese, depreende-se da leitura do segundo parágrafo que",
+   "enun_raw": "Em síntese, depreende-se da leitura do segundo parágrafo que",
+   "alts": [
+    "a condição familiar de origem não tem peso determinante no desenvolvimento das qualidades pessoais de uma criança.",
+    "as aspirações e os sonhos das crianças e dos jovens só se formularão quando tiverem alcançado alguma possibilidade de realização.",
+    "a dotação injusta de talentos individuais faz com que não haja equidade ao final do processo de distribuição das riquezas.",
+    "a capacitação natural para a vida leva a tornar vicioso o jogo distributivo das riquezas disponíveis em cada ocasião.",
+    "as escolhas nas quais se faz justiça aos talentos das crianças e dos jovens tornam-se possíveis com a equidade das condições iniciais."
+   ],
+   "texto": "T1",
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 3,
+   "enunciado": "Considerando-se o contexto, traduz-se adequadamente o sentido de um segmento do texto em:",
+   "enun_raw": "Considerando-se o contexto, traduz-se adequadamente o sentido de um segmento do texto em:",
+   "alts": [
+    "dotações iniciais dos participantes (1o parágrafo) = licitações originais dos concorrentes.",
+    "jogo viciado na origem e no processo (1o parágrafo) = processo fraudulento do acaso.",
+    "falta de um mínimo de equidade (2o parágrafo) = carência de discriminação equivalente.",
+    "envenena os valores da convivência (2o parágrafo) = corrompe a qualidade do convívio.",
+    "de modo a ampliar seu leque (2o parágrafo) = por conta da aberta indisponibilidade."
+   ],
+   "texto": "T1",
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 4,
+   "enunciado": "Está clara e correta a redação deste livre comentário sobre o texto:",
+   "enun_raw": "Está clara e correta a redação deste livre comentário sobre o texto:",
+   "alts": [
+    "Por mais que se esforcem, tem gente que não consegue obter sucesso em face dos vícios e da falta de oportunidade que o determinam.",
+    "O autor do texto está convicto sobre o papel que desempenha no futuro de cada indivíduo as condições de seu nascimento.",
+    "Argumenta-se no texto que a equidade de oportunidades é um fator determinante para uma justa distribuição das riquezas.",
+    "A menos que houvessem mais oportunidades para que cada indivíduo desenvolva seu talento, não ocorrerá justiça no processo.",
+    "Aos sonhos e aspirações das crianças e dos jovens devem corresponder sua realização, para que não se frustrem seu desenvolvimento."
+   ],
+   "texto": "T1",
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 5,
+   "enunciado": "No emprego das formas verbais, são regulares a flexão e a concordância na frase:",
+   "enun_raw": "No emprego das formas verbais, são regulares a flexão e a concordância na frase:",
+   "alts": [
+    "Se não se contiverem os vícios do processo de distribuição das riquezas, ele seguirá sendo envenenado pelas mesmas injustiças.",
+    "Caso não se retenhem seus pecados de origem, a distribuição de riquezas não alcançará os objetivos da justiça que se desejam fazer.",
+    "Como eles não requiseram maior igualdade de oportunidades, viram-se prejudicados pelo processo a que se deram um referendo.",
+    "Se ninguém se dispuser a mudar esse processo, ou vir pelo menos a reavaliá-lo, não se fará justiça quanto às riquezas a se distribuir.",
+    "À medida que se recomporem as condições iniciais do processo, será maior a possibilidade de se atenderem a cada um de seus ideais. 000000−PG02 Caderno de Prova ’B17’, Tipo 001 ALEAP-Conhec.Gerais2 3"
+   ],
+   "texto": "T1",
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 6,
+   "enunciado": "Ao constituir uma visão geral do século XX, que considera breve e extremado, o historiador Eric Hobsbawm",
+   "enun_raw": "Ao constituir uma visão geral do século XX, que considera breve e extremado, o historiador Eric Hobsbawm",
+   "alts": [
+    "salienta a importância que tiveram as metas o século XIX para a consecução dos objetivos alcançados no século seguinte.",
+    "leva em conta, como critério fundamental para essa divisão a emancipação política desfrutada pelas classes trabalhadoras de diferentes países.",
+    "faz reconhecer uma desconstrução geral e radical das expectativas e dos ideais gerados no decorrer do longo século XIX.",
+    "aponta como único saldo positivo a oportuna emergência do moderno liberalismo econômico, já ao final da década de 1920.",
+    "salienta a importância que alcançaram as décadas de 1950 e 1960, nas quais se efetivou o descrédito das democracias liberais."
+   ],
+   "texto": "T2",
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 7,
+   "enunciado": "Estabelecem entre si uma relação de causa e efeito, nessa ordem, os seguintes segmentos:",
+   "enun_raw": "Estabelecem entre si uma relação de causa e efeito, nessa ordem, os seguintes segmentos:",
+   "alts": [
+    "deixou um legado inegável / decompondo o que fora construído (1o parágrafo).",
+    "alternativa histórica para o capitalismo / virulência da crise econômica (2o parágrafo).",
+    "ondas de revolução global / a história do século XX em três “eras” (2o parágrafo).",
+    "a segunda era são os anos dourados / paz congelada (3o parágrafo).",
+    "caem por terra os sistemas institucionais / barbárie da política (4o parágrafo)."
+   ],
+   "texto": "T2",
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 8,
+   "enunciado": "Entre 1970 e 1991 dá-se o desmoronamento final em que caem por terra os sistemas institucionais que previnem e limitam o barbarismo contemporâneo. A frase acima permanecerá coerente, coesa e correta caso se substitua o segmento",
+   "enun_raw": "Entre 1970 e 1991 dá-se o desmoronamento final em que caem por terra os sistemas institucionais que previnem e limitam o\nbarbarismo contemporâneo.\nA frase acima permanecerá coerente, coesa e correta caso se substitua o segmento",
+   "alts": [
+    "dá-se o desmoronamento por propiscia-se a ruína.",
+    "em que caem por terra por em cujo se solapam.",
+    "desmoronamento final em que caem por desvirtuamento fatal aonde submergem.",
+    "sistemas institucionais que previnem por instituições estruturadas que premunem.",
+    "limitam o barbarismo contemporâneo por fazem fronteira com a atual barbárie."
+   ],
+   "texto": "T2",
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 9,
+   "enunciado": "Há forma verbal na voz passiva e adequada articulação entre os tempos e os modos verbais na frase:",
+   "enun_raw": "Há forma verbal na voz passiva e adequada articulação entre os tempos e os modos verbais na frase:",
+   "alts": [
+    "Foi-nos legado do século XX um conjunto de desmoronamentos sociais que não fizeram jus às expectativas que criara o século XIX.",
+    "Ficamos desconcertados quando nos deparássemos com as promessas que o longo século XIX deixava abertas para o século seguinte.",
+    "Era de se esperar que ao menos algumas das expectativas criadas pelo século XIX venham a concretizar-se no século passado.",
+    "Fossem menos otimistas as expectativas criadas pelo século XIX, possivelmente hoje não estejamos a lamentar todo o seu desmoronamento.",
+    "Ainda que os homens do século XX viessem a cumprir algumas das metas projetadas no século XIX, não impedirão o advento da barbárie. 000000−PG03 4 ALEAP-Conhec.Gerais2"
+   ],
+   "texto": "T2",
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 10,
+   "enunciado": "É inegável que o século XX deixou-nos um legado de impasses, a gravidade desses impasses se faz sentir até hoje, uma vez que não solucionamos esses impasses nem mesmo amenizamos as consequências desses impasses. Evitam-se as viciosas repetições da frase acima substituindo-se os elementos sublinhados, na ordem dada, por:",
+   "enun_raw": "É inegável que o século XX deixou-nos um legado de impasses, a gravidade desses impasses se faz sentir até hoje, uma vez\nque não solucionamos esses impasses nem mesmo amenizamos as consequências desses impasses.\nEvitam-se as viciosas repetições da frase acima substituindo-se os elementos sublinhados, na ordem dada, por:",
+   "alts": [
+    "em cuja gravidade − lhes solucionamos − suas consequências",
+    "cuja gravidade − os solucionamos − suas consequências",
+    "da qual gravidade − solucionamo-los − as consequências dos mesmos",
+    "onde a gravidade − lhes solucionamos − as próprias consequências",
+    "a gravidade de cujos − os solucionamos − as consequências em si mesmas"
+   ],
+   "texto": "T2",
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 11,
+   "enunciado": "Um reservatório de água estava completamente cheio quando passou a perder água a um ritmo constante. Após 30 dias, o volume de água no reservatório correspondia a 2/3 da capacidade máxima. Contando a partir do momento em que o reservatório estava cheio, o tempo necessário para que o volume de água atinja a marca de 10% da capacidade máxima do reservatório é",
+   "enun_raw": "Um reservatório de água estava completamente cheio quando passou a perder água a um ritmo constante. Após 30 dias, o\nvolume de água no reservatório correspondia a 2/3 da capacidade máxima. Contando a partir do momento em que o reservatório\nestava cheio, o tempo necessário para que o volume de água atinja a marca de 10% da capacidade máxima do reservatório é",
+   "alts": [
+    "81 dias.",
+    "60 dias.",
+    "270 dias.",
+    "45 dias.",
+    "171 dias."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 12,
+   "enunciado": "Em um circo, todo trapezista é também malabarista. Sabendo que, nesse circo, se um artista é contorcionista e não é equilibrista, então ele não é malabarista, é correto concluir que se um artista é trapezista, então ele",
+   "enun_raw": "Em um circo, todo trapezista é também malabarista. Sabendo que, nesse circo, se um artista é contorcionista e não é equi-\nlibrista, então ele não é malabarista, é correto concluir que se um artista é trapezista, então ele",
+   "alts": [
+    "não é contorcionista nem equilibrista.",
+    "não é malabarista.",
+    "é equilibrista ou não é contorcionista.",
+    "é equilibrista ou contorcionista.",
+    "é malabarista e não é equilibrista."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 13,
+   "enunciado": "Em um determinado estado, 30% dos domicílios estão na zona rural e os demais, em zonas urbanas. Sabe-se que apenas 80% dos municípios nesse estado têm agências bancárias. Sabendo que exatamente metade dos municípios na zona rural têm agências bancárias, a porcentagem de municípios nas zonas urbanas sem agências bancárias em relação ao total de municípios nesse estado é",
+   "enun_raw": "Em um determinado estado, 30% dos domicílios estão na zona rural e os demais, em zonas urbanas. Sabe-se que apenas 80%\ndos municípios nesse estado têm agências bancárias. Sabendo que exatamente metade dos municípios na zona rural têm\nagências bancárias, a porcentagem de municípios nas zonas urbanas sem agências bancárias em relação ao total de municípios\nnesse estado é",
+   "alts": [
+    "2,5%",
+    "0,5%",
+    "1%",
+    "0,1%",
+    "5%"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 14,
+   "enunciado": "Há 51 pessoas em uma fila. Algumas pessoas dessa fila serão sorteadas. O menor número de pessoas que devem ser sorteadas para garantir que dentre elas haja pelo menos duas que são vizinhas na fila é",
+   "enun_raw": "Há 51 pessoas em uma fila. Algumas pessoas dessa fila serão sorteadas. O menor número de pessoas que devem ser\nsorteadas para garantir que dentre elas haja pelo menos duas que são vizinhas na fila é",
+   "alts": [
+    "25",
+    "27",
+    "24",
+    "26",
+    "28 Geografia e História do Amapá"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 15,
+   "enunciado": "Município mais extenso do estado também se destaca como o terceiro mais populoso e o terceiro maior Produto Interno Bruto (PIB) do Amapá. Trata-se de",
+   "enun_raw": "Município mais extenso do estado também se destaca como o terceiro mais populoso e o terceiro maior Produto Interno Bruto\n(PIB) do Amapá. Trata-se de",
+   "alts": [
+    "Calçoene.",
+    "Mazagão.",
+    "Santana.",
+    "Laranjal do Jari.",
+    "Vitória do Jari. 000000−PG04 Caderno de Prova ’B17’, Tipo 001 ALEAP-Conhec.Gerais2 5"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 16,
+   "enunciado": "O conjunto de características físicas da porção oeste do Amapá é:",
+   "enun_raw": "O conjunto de características físicas da porção oeste do Amapá é:",
+   "alts": [
+    "predomínio de terrenos recentes que dão origem a tabuleiros de baixas altitudes cortados por rios com meandros e grande volume de água.",
+    "formação geológica antiga de escudos cristalinos em planaltos erodidos que abrigam inúmeras nascentes de rios; é área menos chuvosa do estado.",
+    "existência de importantes jazidas minerais em terrenos recentes, com baixa altitude; área florestal que se beneficia de precipitações anuais acima de 2.800 mm.",
+    "predomínio de terras baixas inundáveis nas cheias periódicas; floresta ombrófila com grande biodiversidade que garante clima super úmido.",
+    "superfície ondulada cortada por rios com forte ação erosiva; a presença de terrenos antigos torna os solos pobres com fraca aptidão para a agricultura."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 17,
+   "enunciado": "Considere o gráfico abaixo. Amapá: Evolução da área plantada de X e Y (2013-2018) (Disponível em: https://cidades.ibge.gov.br/brasil/ap/pesquisa/14/10193) Os produtos agrícolas X e Y são, respectivamente,",
+   "enun_raw": "Considere o gráfico abaixo.\nAmapá: Evolução da área plantada de X e Y (2013-2018)\n(Disponível em: https://cidades.ibge.gov.br/brasil/ap/pesquisa/14/10193)\nOs produtos agrícolas X e Y são, respectivamente,",
+   "alts": [
+    "arroz e mandioca.",
+    "milho e arroz.",
+    "soja e arroz.",
+    "cana-de-açúcar e milho.",
+    "mandioca e soja."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 18,
+   "enunciado": "As relações entre Amapá e Guiana Francesa foram permeadas por tensões que, no século XX, ocorreram quando",
+   "enun_raw": "As relações entre Amapá e Guiana Francesa foram permeadas por tensões que, no século XX, ocorreram quando",
+   "alts": [
+    "a França foi ocupada pelos nazistas e os Estados Unidos construíram uma Base aérea no Amapá, durante a II Guerra Mundial.",
+    "o Brasil ocupou a Guiana Francesa, sob as ordens do Barão do Rio Branco, no contexto da anexação do Acre.",
+    "a ponte sobre o rio Oiapoque foi construída pelo governo brasileiro, sem o consentimento da Guiana Francesa.",
+    "a Guiana Francesa foi proibida pelo governo brasileiro de praticar a pesca e a navegação no rio Oiapoque.",
+    "o Amapá tornou-se um estado brasileiro, justamente em um momento em que a França negociava a sua anexação à Guiana."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 19,
+   "enunciado": "Conforme a Constituição Federal de 1967, durante o período do regime militar, o governo do território do Amapá deveria ser constituído por",
+   "enun_raw": "Conforme a Constituição Federal de 1967, durante o período do regime militar, o governo do território do Amapá deveria ser\nconstituído por",
+   "alts": [
+    "uma junta militar nomeada pela alta cúpula das Forças Armadas.",
+    "um representante eleito, no Pará, por meio de eleições indiretas.",
+    "um governador nomeado pelo Presidente da República, depois de aprovado pelo Senado.",
+    "um interventor federal indicado pelo Ministério do Interior.",
+    "um general escolhido pela Assembleia estadual e referendado pelo Congresso nacional."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 20,
+   "enunciado": "Antes da criação do Território Federal do Amapá, houve tentativas de criação de uma província separada do Grão Pará, com sede administrativa em Macapá, tal como a proposta de",
+   "enun_raw": "Antes da criação do Território Federal do Amapá, houve tentativas de criação de uma província separada do Grão Pará, com\nsede administrativa em Macapá, tal como a proposta de",
+   "alts": [
+    "associação do Amapá à Guiana Francesa e ao Suriname, numa confederação governada pelos brasileiros a partir da capital amapaense e em regime republicano.",
+    "fusão do Amapá com Roraima e o norte do Pará, de modo a criar um estado compatível, em área, aos tamanhos com que ficariam o Pará e o Amazonas.",
+    "fundação de uma província desvinculada da Região Norte, idealizada pelo Barão do Rio Branco, cuja administração se daria tal como a estabelecida no Acre.",
+    "criação da Província de Oiapókya, pelo deputado Cândido Mendes, porém rejeitada pela Assembleia Geral do Império do Brasil.",
+    "vinculação do Amapá ao Maranhão, considerando as rotas comerciais marítimas existentes e as afinidades políticas entre as elites das duas localidades, na época do Império. 000000−PG05 6 ALEAP-An.Leg.-ATL-Des.Banco Dados-B17"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 21,
+   "enunciado": "O PostgreSQL, versão 8.2 por exemplo, gerencia várias conexões com o banco de dados de uma única vez, utilizando um recurso oferecido pelos Sistemas Operacionais, que é:",
+   "enun_raw": "O PostgreSQL, versão 8.2 por exemplo, gerencia várias conexões com o banco de dados de uma única vez, utilizando um\nrecurso oferecido pelos Sistemas Operacionais, que é:",
+   "alts": [
+    "Multithreads.",
+    "IN GROUP.",
+    "Sistema ACID.",
+    "Integridade Relacional de Dados.",
+    "Replicação."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 22,
+   "enunciado": "Os diferentes Sistemas Gerenciadores de Bancos de Dados Relacionais (SGBDRs) concorrem entre si, disponibilizando os melhores recursos, portabilidade, segurança e alta disponibilidade. Este último conceito, alta disponibilidade, tem a ver com",
+   "enun_raw": "Os diferentes Sistemas Gerenciadores de Bancos de Dados Relacionais (SGBDRs) concorrem entre si, disponibilizando os\nmelhores recursos, portabilidade, segurança e alta disponibilidade. Este último conceito, alta disponibilidade, tem a ver com",
+   "alts": [
+    "Vetores.",
+    "Page-Pull.",
+    "Cluster.",
+    "Backup as a Service − BaaS.",
+    "Disaster Recovery as a Service − DraaS."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 23,
+   "enunciado": "Triggers ou Gatilhos são comandos (ação) executados automaticamente (um tipo especial de procedimento armazenado) em consequência de uma modificação (evento) que produziu uma restrição (condição) que implique em defeito ou falta de integridade nos dados. É correto afirmar que",
+   "enun_raw": "Triggers ou Gatilhos são comandos (ação) executados automaticamente (um tipo especial de procedimento armazenado) em\nconsequência de uma modificação (evento) que produziu uma restrição (condição) que implique em defeito ou falta de\nintegridade nos dados. É correto afirmar que",
+   "alts": [
+    "um trigger é usado com enorme eficiência para impor e manter integridade referencial de alto nível e, também, para ajudar na elaboração de resultados de consultas.",
+    "um trigger e o evento que o disparou devem ser considerados como uma mesma transação.",
+    "triggers são criados utilizando a instrução SQL Generate Trigger, que especifica o Banco onde ele atuará e para que tipo de ocorrência disparará suas ações.",
+    "os triggers podem ser executados, independentemente dos eventos aos quais foram associados.",
+    "triggers e Stored Procedures são procedimentos equivalentes; enquanto triggers disparam em função de uma ação, as Stored Procedures são disparadas por eventos temporais."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 24,
+   "enunciado": "Todo processo de atualização aguda, que envolva tipos de dados de tamanho variável, tais como CHAR ou VARCHAR, com muita inclusão e exclusão de registros, acaba produzindo muita fragmentação do espaço em disco. Para contornar o problema, o SGBD PostgreSQL, em sua versão 8.2, recomenda executar com frequência, sobre as tabelas muito atualizadas, o seguinte comando:",
+   "enun_raw": "Todo processo de atualização aguda, que envolva tipos de dados de tamanho variável, tais como CHAR ou VARCHAR, com\nmuita inclusão e exclusão de registros, acaba produzindo muita fragmentação do espaço em disco. Para contornar o problema,\no SGBD PostgreSQL, em sua versão 8.2, recomenda executar com frequência, sobre as tabelas muito atualizadas, o seguinte\ncomando:",
+   "alts": [
+    "ANALYSE [Banco] [VERBOSE] [modo];",
+    "ANALYSE [modo] [VERBOSE] [VACUUM] [tabela];",
+    "REWRITE [tabela] [VERBOSE] [modo];",
+    "REWRITE [banco] AFTER REINDEX [VERBOSE];",
+    "VACUUM [modo] [VERBOSE] [ANALYSE] [tabela];"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 25,
+   "enunciado": "Atualmente, diversos dados são coletados pelos sistemas digitais de empresas na internet para constituir Big Data com conteúdo sobre os resultados alcançados por seus produtos e serviços, prestígio da imagem da organização e seus representantes. Porém, parte desses dados pode ser falsa ou manipulada por internautas. O tratamento dos dados, a fim de qualificá-los antes de disponibilizá-los para a tomada de decisão na empresa, segundo o conceito das cinco dimensões “V” de avaliação de um Big Data, se refere",
+   "enun_raw": "Atualmente, diversos dados são coletados pelos sistemas digitais de empresas na internet para constituir Big Data com\nconteúdo sobre os resultados alcançados por seus produtos e serviços, prestígio da imagem da organização e seus\nrepresentantes. Porém, parte desses dados pode ser falsa ou manipulada por internautas. O tratamento dos dados, a fim de\nqualificá-los antes de disponibilizá-los para a tomada de decisão na empresa, segundo o conceito das cinco dimensões “V” de\navaliação de um Big Data, se refere",
+   "alts": [
+    "ao valor.",
+    "à variedade.",
+    "à veracidade.",
+    "à velocidade.",
+    "ao volume. 000000−PG06 Caderno de Prova ’B17’, Tipo 001 ALEAP-An.Leg.-ATL-Des.Banco Dados-B17 7"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 26,
+   "enunciado": "Um conjunto de programas de computador está sendo executado em um conjunto de servidores conectados em rede local, para alimentar um data warehouse a partir dos bancos de dados transacionais de uma empresa, sendo que: um primeiro programa realiza uma cópia de dados transacionais selecionados em estruturas de dados que formam um staging area; um segundo programa faz a leitura dos dados na staging area e alimenta estruturas de bancos de dados em um Operational Data Storage (ODS), que consolida dados operacionais de diversas aplicações e complementa conteúdo. Por fim, outro programa de aplicação faz a leitura do ODS e carrega estruturas de dados em uma estrutura não relacional de tabelas em um data warehouse. Esse processo para integrar os bancos de dados que são heterogêneos é denominado:",
+   "enun_raw": "Um conjunto de programas de computador está sendo executado em um conjunto de servidores conectados em rede local, para\nalimentar um data warehouse a partir dos bancos de dados transacionais de uma empresa, sendo que: um primeiro programa\nrealiza uma cópia de dados transacionais selecionados em estruturas de dados que formam um staging area; um segundo\nprograma faz a leitura dos dados na staging area e alimenta estruturas de bancos de dados em um Operational Data Storage\n(ODS), que consolida dados operacionais de diversas aplicações e complementa conteúdo. Por fim, outro programa de aplicação\nfaz a leitura do ODS e carrega estruturas de dados em uma estrutura não relacional de tabelas em um data warehouse.\nEsse processo para integrar os bancos de dados que são heterogêneos é denominado:",
+   "alts": [
+    "troca de arquivos por mídia externa física.",
+    "Data base link (DB Link).",
+    "replicação de dados.",
+    "File Transfer Protocol.",
+    "ETL (Extract, Transform, Load)."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 27,
+   "enunciado": "Duas definições de estruturas de dados estão determinadas para um projeto de datamart de uma loja de varejo: uma delas (tabela A) contém a data da venda, a identificação do produto vendido, a quantidade vendida do produto no dia e o valor total das vendas do produto no dia; a outra (tabela B) contém a identificação do produto, nome do produto, marca, modelo, unidade de medida de peso, largura, altura e profundidade da embalagem. Considerando os conceitos de modelagem multidimensional de data warehouse, as tabelas A e B são, respectivamente:",
+   "enun_raw": "Duas definições de estruturas de dados estão determinadas para um projeto de datamart de uma loja de varejo: uma delas\n(tabela A) contém a data da venda, a identificação do produto vendido, a quantidade vendida do produto no dia e o valor total\ndas vendas do produto no dia; a outra (tabela B) contém a identificação do produto, nome do produto, marca, modelo, unidade\nde medida de peso, largura, altura e profundidade da embalagem.\nConsiderando os conceitos de modelagem multidimensional de data warehouse, as tabelas A e B são, respectivamente:",
+   "alts": [
+    "Query e Réplica",
+    "Fato e Dimensão",
+    "Dimensão e Réplica",
+    "Fato e ETL",
+    "ETL e Query"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 28,
+   "enunciado": "Considere uma tabela de produtos em estoque e outra de pedidos, em um banco de dados. Toda vez que um item for incluído na tabela de pedidos, a quantidade em estoque desse item, na tabela de produtos, deve ser diminuída de modo equivalente. Um Analista pode solucionar essa situação, e ainda ganhar em desempenho,",
+   "enun_raw": "Considere uma tabela de produtos em estoque e outra de pedidos, em um banco de dados. Toda vez que um item for incluído\nna tabela de pedidos, a quantidade em estoque desse item, na tabela de produtos, deve ser diminuída de modo equivalente. Um\nAnalista pode solucionar essa situação, e ainda ganhar em desempenho,",
+   "alts": [
+    "usando um trigger.",
+    "criando uma view com dados de produtos e de pedidos.",
+    "atribuindo o acesso a essas tabelas para apenas um usuário responsável.",
+    "atribuindo privilégios à tabela de pedidos.",
+    "atribuindo privilégios à tabela de produtos."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 29,
+   "enunciado": "Considere um sistema de banco de dados geograficamente distribuído e que, em cada um deles, são replicadas as mesmas informações, a fim de obter o melhor desempenho no acesso. Todavia, isso gera um problema de redundância. Uma das formas de cuidar desse aspecto é estabelecer",
+   "enun_raw": "Considere um sistema de banco de dados geograficamente distribuído e que, em cada um deles, são replicadas as mesmas\ninformações, a fim de obter o melhor desempenho no acesso. Todavia, isso gera um problema de redundância. Uma das formas\nde cuidar desse aspecto é estabelecer",
+   "alts": [
+    "espelhamento não controlado, em que o SGBD, a partir de um ambiente central, acessa os ambientes espelhados, de forma programada, para informar ao usuário onde ele deve realizar os ajustes das informações.",
+    "redundância controlada, em que o SGBD tem conhecimento da múltipla representação da informação e garante a sincronização entre as diversas representações.",
+    "espelhamento controlado, em que o usuário, a partir de um ambiente central, aciona os ambientes replicados, de forma programada, para realizar os ajustes das informações.",
+    "redundância controlada, em que o usuário é responsável pela manutenção da sincronia entre as diversas representações.",
+    "redundância de controle compartilhado, em que o SGBD não garante a sincronização, mas entrega facilidade ao usuário, para que ele execute as atividades de sincronia necessárias."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 30,
+   "enunciado": "Em uma arquitetura cliente-servidor em três camadas, o modelo de distribuição de processos pode ter algumas combinações, tais como",
+   "enun_raw": "Em uma arquitetura cliente-servidor em três camadas, o modelo de distribuição de processos pode ter algumas combinações,\ntais como",
+   "alts": [
+    "apresentação centralizada, onde a camada de apresentação fica no servidor.",
+    "centrada em lógica de negócio, onde a apresentação fica no servidor .",
+    "centrado em arquitetura, onde a gerência de dados se distribui no cliente.",
+    "gerenciamento de dados distribuídos, onde a gerência de dados se distribui no cliente e no servidor.",
+    "centrado em transação, onde a gerência de dados é de responsabilidade do cliente. 000000−PG07 8 ALEAP-An.Leg.-ATL-Des.Banco Dados-B17"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 31,
+   "enunciado": "No contexto de data mining, considere o caso hipotético a seguir: Uma financeira possui o histórico de seus clientes e o comportamento destes em relação ao pagamento de empréstimos contraídos previamente. Existem dois tipos de clientes: adimplentes e inadimplentes. Estas são as categorias do problema (valores do atributo alvo). Uma aplicação de mining, neste caso, consiste em descobrir uma função que mapeie corretamente os clientes, a partir de seus dados (valores dos atributos previsores), em uma destas categorias. Tal função pode ser utilizada para prever o comportamento de novos clientes que desejem contrair empréstimos junto à financeira. Esta função pode ser incorporada a um sistema de apoio à decisão que auxilie na filtragem e na concessão de empréstimos somente a clientes classificados como bons pagadores. Trata-se de uma atividade denominada",
+   "enun_raw": "No contexto de data mining, considere o caso hipotético a seguir:\nUma financeira possui o histórico de seus clientes e o comportamento destes em relação ao pagamento de empréstimos\ncontraídos previamente. Existem dois tipos de clientes: adimplentes e inadimplentes. Estas são as categorias do problema\n(valores do atributo alvo). Uma aplicação de mining, neste caso, consiste em descobrir uma função que mapeie corretamente os\nclientes, a partir de seus dados (valores dos atributos previsores), em uma destas categorias. Tal função pode ser utilizada para\nprever o comportamento de novos clientes que desejem contrair empréstimos junto à financeira. Esta função pode ser\nincorporada a um sistema de apoio à decisão que auxilie na filtragem e na concessão de empréstimos somente a clientes\nclassificados como bons pagadores.\nTrata-se de uma atividade denominada",
+   "alts": [
+    "sumarização.",
+    "descoberta de associações.",
+    "classificação.",
+    "descoberta de sequências.",
+    "previsão de séries temporais."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 32,
+   "enunciado": "As boas práticas em Sistemas Gerenciadores de Bancos de Dados Relacionais (SGBDRs) reforçam que todas as redundâncias não controladas (não planejadas) devem ser minimizadas ou, se possível, eliminadas. Ou seja, as redundâncias produzidas por falta de projeto lógico de banco de dados devem ser minimizadas ou eliminadas, enquanto as redundâncias controladas são aceitas e, muitas vezes, constituem a política de replicação de dados. A grande vantagem da replicação é",
+   "enun_raw": "As boas práticas em Sistemas Gerenciadores de Bancos de Dados Relacionais (SGBDRs) reforçam que todas as redundâncias\nnão controladas (não planejadas) devem ser minimizadas ou, se possível, eliminadas. Ou seja, as redundâncias produzidas por\nfalta de projeto lógico de banco de dados devem ser minimizadas ou eliminadas, enquanto as redundâncias controladas são\naceitas e, muitas vezes, constituem a política de replicação de dados. A grande vantagem da replicação é",
+   "alts": [
+    "a menor fragmentação horizontal.",
+    "o aumento do overhead durante a atualização dos dados.",
+    "a menor exigência de recursos do sistema (memória, processador).",
+    "a maior disponibilidade dos dados.",
+    "a menor fragmentação vertical."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 33,
+   "enunciado": "Na configuração de replicação de um banco de dados SQL Server 2016, mais especificamente durante a criação da publicação, a atividade no banco de dados",
+   "enun_raw": "Na configuração de replicação de um banco de dados SQL Server 2016, mais especificamente durante a criação da publicação,\na atividade no banco de dados",
+   "alts": [
+    "deve ser interrompida, pois o consumo de memória se torna muito alto, gerando indisponibilidade.",
+    "pode continuar normalmente.",
+    "é impactada pelo Snapshot Agent e deve ser bloqueada pelo administrador.",
+    "pode continuar sempre que a publicação tratar de bancos de dados já replicados.",
+    "é automaticamente interrompida, por padrão, pois o Snapshot Agent é bloqueado pelo DBMS."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 34,
+   "enunciado": "No gerenciamento de configuração de um banco de dados Oracle, um parâmetro muito importante é o Redo Log Buffer, cuja função é",
+   "enun_raw": "No gerenciamento de configuração de um banco de dados Oracle, um parâmetro muito importante é o Redo Log Buffer, cuja\nfunção é",
+   "alts": [
+    "guardar informações sobre os logs de usuários e correspondentes conexões.",
+    "guardar informações das transações ainda não encerradas.",
+    "permitir reconstruir ou desfazer mudanças feitas em um banco de dados por meios de operações DML.",
+    "guardar a relação de Rollbacks realizados nas últimas conexões.",
+    "permitir reconstituir um banco de dados a partir dos dados do backup guardados na área Redo."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 35,
+   "enunciado": "O Log Writer Process (LGWR) é um processo em segundo plano (background) do Oracle 11g que grava em disco uma porção contígua de buffer e outras diferentes informações. O LGWR grava, também,",
+   "enun_raw": "O Log Writer Process (LGWR) é um processo em segundo plano (background) do Oracle 11g que grava em disco uma porção\ncontígua de buffer e outras diferentes informações. O LGWR grava, também,",
+   "alts": [
+    "o processo do usuário quando ele efetua uma transação.",
+    "os blocos de Program Global Area − PGA já preenchidos.",
+    "as variáveis de sessão (session-dependent variables) requeridas pelos processos dedicados ou compartilhados do servidor (server side).",
+    "o conteúdo da SQL Work Areas, quando atinge 1/3 do total.",
+    "o conteúdo das páginas de dados contidas na OLAP page pool. 000000−PG08 Caderno de Prova ’B17’, Tipo 001 ALEAP-An.Leg.-ATL-Des.Banco Dados-B17 9"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 36,
+   "enunciado": "O uso impróprio de opções de inicialização pode afetar o desempenho do servidor e impedir o SQL Server, versão 2016, de iniciar. Eventualmente, pode ser preciso iniciar o SQL Server em modo de usuário único. Normalmente, essa opção será usada ao se perceber problemas com bancos de dados do sistema que devem ser corrigidos. A opção de inicialização que deve ser especificada com o SQL Server Configuration Manager, para que uma instância do SQL Server seja iniciada em modo de usuário único, é:",
+   "enun_raw": "O uso impróprio de opções de inicialização pode afetar o desempenho do servidor e impedir o SQL Server, versão 2016, de\niniciar. Eventualmente, pode ser preciso iniciar o SQL Server em modo de usuário único. Normalmente, essa opção será usada\nao se perceber problemas com bancos de dados do sistema que devem ser corrigidos.\nA opção de inicialização que deve ser especificada com o SQL Server Configuration Manager, para que uma instância do SQL\nServer seja iniciada em modo de usuário único, é:",
+   "alts": [
+    "-c",
+    "-m",
+    "-x",
+    "-s",
+    "-t"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 37,
+   "enunciado": "É aconselhável que a opção user connections seja alterada somente por profissional de banco de dados SQL Server, versão 2016, experiente. Ela ajuda a evitar sobrecarregar o servidor com muitas conexões simultâneas e pode calcular o número de conexões com base no sistema e nos requisitos do usuário. Usuários que executam aplicativos ODBC (Conectividade Aberta de Banco de Dados) precisam de uma conexão para cada",
+   "enun_raw": "É aconselhável que a opção user connections seja alterada somente por profissional de banco de dados SQL Server, versão\n2016, experiente. Ela ajuda a evitar sobrecarregar o servidor com muitas conexões simultâneas e pode calcular o número de\nconexões com base no sistema e nos requisitos do usuário. Usuários que executam aplicativos ODBC (Conectividade Aberta de\nBanco de Dados) precisam de uma conexão para cada",
+   "alts": [
+    "processo não gerenciado pelo aplicativo.",
+    "objeto de conexão aberto.",
+    "processo iniciado que chama a função dbopen do DB-Library.",
+    "atividade gerenciada no aplicativo.",
+    "atividade que também referencie OLE DB."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 38,
+   "enunciado": "O bloqueio em nível de linha ou registro, no PostgreSQL versão 11.x, é obtido automaticamente quando a linha é atualizada ou excluída. Os bloqueios em nível de linha não afetam a consulta aos dados, já que bloqueiam apenas gravações na mesma linha. Para ‘forçar’ um bloqueio de linha em um comando SELECT, deve-se usar:",
+   "enun_raw": "O bloqueio em nível de linha ou registro, no PostgreSQL versão 11.x, é obtido automaticamente quando a linha é atualizada\nou excluída. Os bloqueios em nível de linha não afetam a consulta aos dados, já que bloqueiam apenas gravações na mesma\nlinha.\nPara ‘forçar’ um bloqueio de linha em um comando SELECT, deve-se usar:",
+   "alts": [
+    "WITH LOCK.",
+    "EXCLUSIVE.",
+    "FOR UPDATE.",
+    "NO UPDATE.",
+    "LINE LOCK."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 39,
+   "enunciado": "É possível fazer backup no PostgreSQL, versão 9.x, acessando o executável pg_dump através do prompt de comando, seguindo os passos: 1. Localizar a pasta bin de instalação do PostgreSQL (c:\\Arquivos de Programas\\PostgreSQL\\9.x\\bin). Dentro dela está localizado o executável pg_dump.exe, utilizado para fazer a exportação (dump). 2. Digite o comando:",
+   "enun_raw": "É possível fazer backup no PostgreSQL, versão 9.x, acessando o executável pg_dump através do prompt de comando,\nseguindo os passos:\n1. Localizar a pasta bin de instalação do PostgreSQL (c:\\Arquivos de Programas\\PostgreSQL\\9.x\\bin). Dentro dela\nestá localizado o executável pg_dump.exe, utilizado para fazer a exportação (dump).\n2. Digite o comando:",
+   "alts": [
+    "pg_dump.exe –host localhost –port 5432 –username postgres –format tar –file c:\\nome_arquivo_que_sera_gerado.backup > DBase1",
+    "pg_dump.exe -host localhost – port 5432 -username admin -file c:\\nome_arquivo_que_será_gerado.backup",
+    "pg_dump.exe -host localhost – port 5432 -username user -backup file c:\\nome_arquivo_que_será_gerado.backup Files -format tar",
+    "pg_dump.exe -host localhost – port 5432 -username -backup file c:\\nome_arquivo_que_será_gerado.backup Files < Dbase1.Dump",
+    "pg_dump.exe -host localhost – port 5432 -username DBase1 -format tar -file c:\\nome_arquivo_que_será_gerado Dump Files 000000−PG09 10 ALEAP-An.Leg.-ATL-Des.Banco Dados-B17"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 40,
+   "enunciado": "Considere o programa PL/SQL abaixo, criado em um ambiente Oracle em condições ideais. VARIABLE resultado NUMBER BEGIN SELECT (salario*12) + NVL(comissao,0) INTO   I FROM colaboradores WHERE id_colaborador = 255; END; / PRINT resultado A forma correta de inserir a variável de bind (criada em um ambiente de host) resultado na lacuna I acima é:",
+   "enun_raw": "Considere o programa PL/SQL abaixo, criado em um ambiente Oracle em condições ideais.\nVARIABLE resultado NUMBER\nBEGIN\nSELECT (salario*12) + NVL(comissao,0) INTO \n\nI\nFROM colaboradores WHERE id_colaborador = 255;\nEND;\n/\nPRINT resultado\nA forma correta de inserir a variável de bind (criada em um ambiente de host) resultado na lacuna I acima é:",
+   "alts": [
+    ">>resultado",
+    "$resultado",
+    "!resultado",
+    "#resultado",
+    ":resultado"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 41,
+   "enunciado": "Considere o bloco PL/SQL abaixo, em um ambiente Oracle em condições ideais. DECLARE vColNo colaborador.idColaborador%TYPE := 371; vAst colaborador.estrelas%TYPE := NULL; vSal colaborador.salario%TYPE; BEGIN SELECT NVL(ROUND(salario/5000), 0) INTO vSal FROM colaborador WHERE idColaborador = vColNo;   I UPDATE colaborador SET estrelas = vAst WHERE idColaborador = vColNo; COMMIT; END; / Para adicionar um asterisco na coluna estrelas para cada R$5000 do salário do funcionário (se o número for 10.000, existirão 2 asteriscos, por exemplo), a lacuna I acima deve ser preenchida por",
+   "enun_raw": "Considere o bloco PL/SQL abaixo, em um ambiente Oracle em condições ideais.\nDECLARE\nvColNo colaborador.idColaborador%TYPE := 371;\nvAst colaborador.estrelas%TYPE := NULL;\nvSal colaborador.salario%TYPE;\nBEGIN\nSELECT NVL(ROUND(salario/5000), 0) INTO vSal\nFROM colaborador WHERE idColaborador = vColNo;\n\n\nI\nUPDATE colaborador SET estrelas = vAst\nWHERE idColaborador = vColNo;\nCOMMIT;\nEND;\n/\nPara adicionar um asterisco na coluna estrelas para cada R$5000 do salário do funcionário (se o número for 10.000, existirão\n2 asteriscos, por exemplo), a lacuna I acima deve ser preenchida por",
+   "alts": [
+    "FOR i:=0 TO vSal.length STEP 1 BEGIN vAst:= vAst + '*'; END FOR;",
+    "FOR i IN 1.. vSal LOOP vAst:= vAst ||'*'; END LOOP;",
+    "VAR i:=1 WHILE(i <= vSal.lenght) BEGIN vAst:= vAst || '*'; i++; END WHILE;",
+    "FOR i:=0 TO vSal.lenght STEP 1 LOOP vAst:= vAst + '*'; END LOOP;",
+    "FOR i IN 0.. vSal STEP 1 BEGIN vAst:= vAst + '*'; END; 000000−PG10 Caderno de Prova ’B17’, Tipo 001 ALEAP-An.Leg.-ATL-Des.Banco Dados-B17 11"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 42,
+   "enunciado": "Em um ambiente Oracle, em condições ideais, um Analista precisa criar uma consulta para exibir o nome e o salário dos funcionários cujos números de departamento e salários correspondam a números de departamento e salários de funcionários que ganham comissão. Considerando que os campos usados na instrução existem na tabela colaboradores, a instrução PL/SQL correta que o Analista deve utilizar é:",
+   "enun_raw": "Em um ambiente Oracle, em condições ideais, um Analista precisa criar uma consulta para exibir o nome e o salário dos\nfuncionários cujos números de departamento e salários correspondam a números de departamento e salários de funcionários\nque ganham comissão. Considerando que os campos usados na instrução existem na tabela colaboradores, a instrução\nPL/SQL correta que o Analista deve utilizar é:",
+   "alts": [
+    "SELECT nome, salario FROM colaboradores WHERE (salario, idDepartamento) HAVE comissao NOT NULL;",
+    "SELECT nome, salario FROM colaboradores WHERE (salario, idDepartamento) = (SELECT salario, idDepartamento FROM colaboradores WHERE comissao IS NOT NULL);",
+    "SELECT nome, salario FROM colaboradores WHERE (salario, idDepartamento) IN (SELECT salario, idDepartamento FROM colaboradores WHERE comissao IS NOT NULL);",
+    "SELECT nome, salario FROM colaboradores WHERE (comissão!=0 OR comissão IS NOT NULL);",
+    "SELECT nome, salario FROM colaboradores WHERE (salario, idDepartamento) IS (SELECT salario, idDepartamento FROM colaboradores WHERE comissao!=0);"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 43,
+   "enunciado": "Considere a função PL/SQL abaixo, criada no Oracle, em ambiente ideal. CREATE OR REPLACE FUNCTION obterDados( vSal IN colaborador.salario%TYPE, vAdicional IN colaborador.adicional%TYPE) RETURN NUMBER IS BEGIN   I END obterDados; / O objetivo da função é retornar o salário anual calculado a partir do salário mensal e do adicional (extra) de um funcionário, utilizando a fórmula (salário do funcionário * 12) + (adicional recebido * salário * 12). Para que a função realize a operação desejada, a lacuna I acima deverá ser preenchida por:",
+   "enun_raw": "Considere a função PL/SQL abaixo, criada no Oracle, em ambiente ideal.\nCREATE OR REPLACE FUNCTION obterDados(\nvSal IN colaborador.salario%TYPE,\nvAdicional IN colaborador.adicional%TYPE)\nRETURN NUMBER IS\nBEGIN\n\n\nI\nEND obterDados;\n/\nO objetivo da função é retornar o salário anual calculado a partir do salário mensal e do adicional (extra) de um funcionário,\nutilizando a fórmula (salário do funcionário * 12) + (adicional recebido * salário * 12). Para que a\nfunção realize a operação desejada, a lacuna I acima deverá ser preenchida por:",
+   "alts": [
+    "this.salario:= (vSal * 12) + (vAdicional * vSal * 12);",
+    "RETURN (NVL(vSal,0) * 12 + (NVL(vAdicional,0) * NVL(vSal,0) * 12));",
+    "salario:=(NVL(vSal,0) * 12 + (NVL(vAdicional,0) * NVL(vSal,0) * 12));",
+    "RETURN (ROUNDTO(vSal,2) * 12 + (ROUNDTO(vAdicional,2) * ROUNDTO(vSal,2) * 12));",
+    "RETURN (DECIMAL(vSal,2) * 12 + (DECIMAL(vAdicional,2) * DECIMAL(vSal,2) * 12));"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 44,
+   "enunciado": "No SQL Server (T-SQL) e no Oracle (PL/SQL), para converter um valor nulo para um valor numérico real, utilizam-se, respectivamente, as funções:",
+   "enun_raw": "No SQL Server (T-SQL) e no Oracle (PL/SQL), para converter um valor nulo para um valor numérico real, utilizam-se,\nrespectivamente, as funções:",
+   "alts": [
+    "NVL e ISNULL.",
+    "AVG e NVL.",
+    "ISNULL e NULL.",
+    "ISNULL e NVL.",
+    "NULLIF e COALESCE."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 45,
+   "enunciado": "No Oracle 11g, para criar um papel chamado gerentes com a senha aB1d97B, deve-se utilizar a instrução:",
+   "enun_raw": "No Oracle 11g, para criar um papel chamado gerentes com a senha aB1d97B, deve-se utilizar a instrução:",
+   "alts": [
+    "CREATE ROLE gerentes SET PASSWORD TO aB1d97B;",
+    "CREATE PROFILE gerentes IDENTIFIED BY PASSWORD aB1d97B;",
+    "CREATE ROLE gerentes PASSWORD aB1d97B ON;",
+    "CREATE PROFILE gerentes SET PASSWORD aB1d97B;",
+    "CREATE ROLE gerentes IDENTIFIED BY aB1d97B; 000000−PG11 12 ALEAP-An.Leg.-ATL-Des.Banco Dados-B17"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 46,
+   "enunciado": "De acordo com a Constituição do Estado do Amapá, o Tribunal de Contas",
+   "enun_raw": "De acordo com a Constituição do Estado do Amapá, o\nTribunal de Contas",
+   "alts": [
+    "assinalará prazo, quando constatada ilegalidade, para que o órgão adote as providências necessárias ao exato cumprimento da lei, não podendo, porém, sustar a execução do ato impugnado, caso não atendido, devendo comunicar o descumprimento ao Ministério Público para as medidas cabíveis.",
+    "é competente para negar a aplicação de lei ou ato normativo considerado inconstitucional que tenha reflexo no erário federal, estadual ou municipal, incumbindo-lhe, no prazo de sessenta dias, justificar a ilegalidade, devendo, ainda, propor à Assembleia Legislativa a arguição de inconstitucionalidade.",
+    "é integrado por sete Conselheiros, nomeados dentre os brasileiros que tenham notórios conhecimentos jurídicos, contábeis, econômicos e financeiros, tem sede no Estado, não tem autonomia financeira, mas tem quadro próprio de pessoal e jurisdição em todo o território estadual.",
+    "é integrado por sete Conselheiros escolhidos pelo Governador do Estado, com aprovação do Tribunal de Justiça, que terão as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Desembargadores do Tribunal de Justiça do Estado.",
+    "é competente para editar acórdãos, atos, resoluções e pareceres prévios, no âmbito de suas atribuições e competências, para o completo desempenho do controle externo, os quais deverão ser cumpridos pelas administrações estadual e municipais, sob pena de responsabilidade, bem como para o seu regular funcionamento. _________________________________________________________"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 47,
+   "enunciado": "Quanto à discricionariedade ou vinculação dos atos administrativos, é correto afirmar:",
+   "enun_raw": "Quanto à discricionariedade ou vinculação dos atos admi-\nnistrativos, é correto afirmar:",
+   "alts": [
+    "Quanto ao ato vinculado, o administrador público goza de certo poder para praticá-lo ou não, havendo possibilidade de opção para sua atuação no caso concreto; com relação ao ato discricionário, o administrador público pode praticá-lo ainda que não previsto em lei.",
+    "Pode o regramento jurídico em vigor dar ao administrador público a possibilidade de opção para sua atuação no caso concreto sob sua análise, observados, porém, certos limites que esse mesmo regramento fornece, caso em que se diz que o ato administrativo é discricionário, não sendo totalmente livre.",
+    "Atos vinculados são aqueles que a administração pratica com certa margem de liberdade de decisão, admitindo a lei a adoção de diversos comportamentos possíveis, a critério do administrador; atos discricionários são aqueles que a administração pratica sem qualquer margem de liberdade de decisão.",
+    "Na defesa do interesse público, que se sobrepõe ao interesse particular, o sistema jurídico nacional sempre confere ao administrador público total liberdade de atuação na prática de atos administrativos, sem o que a Administração Pública jamais poderia alcançar o bem comum.",
+    "Quando à atuação do administrador público na prática de ato administrativo é imposto algum limite, qualquer que seja, diz-se que o ato é vinculado; quando sua atuação não se sujeita senão, apenas, a limites de ordem constitucional ou quando lhe é permitida a prática de ato não previsto em lei, diz-se que o ato é discricionário."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 48,
+   "enunciado": "Considerando os princípios que regem a Administração Pública, de acordo com o princípio da: I. Indisponibilidade do interesse público, os interesses públicos não se encontram à livre disposição do Administrador público. II. Supremacia do interesse público, a Administração Pública está sempre acima dos direitos e garantias individuais. III. Segurança jurídica, deve ser prestada a assistência jurídica integral e gratuita aos que comprovem insuficiência de recursos. IV. Continuidade do serviço público, o serviço público, atendendo a necessidades essenciais da coletividade, como regra, não deve parar. Está correto o que se afirma APENAS em",
+   "enun_raw": "Considerando os princípios que regem a Administração\nPública, de acordo com o princípio da:\nI. Indisponibilidade do interesse público, os interesses\npúblicos não se encontram à livre disposição do\nAdministrador público.\nII. Supremacia do interesse público, a Administração\nPública está sempre acima dos direitos e garantias\nindividuais.\nIII. Segurança jurídica, deve ser prestada a assistência\njurídica integral e gratuita aos que comprovem\ninsuficiência de recursos.\nIV. Continuidade do serviço público, o serviço público,\natendendo a necessidades essenciais da coleti-\nvidade, como regra, não deve parar.\nEstá correto o que se afirma APENAS em",
+   "alts": [
+    "II e III.",
+    "I e II.",
+    "III e IV.",
+    "I e IV.",
+    "II e IV. _________________________________________________________"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 49,
+   "enunciado": "Se o Poder Judiciário, no exercício do controle judicial, considerar ilegal determinado ato discricionário praticado pelo Poder Executivo,",
+   "enun_raw": "Se o Poder Judiciário, no exercício do controle judicial,\nconsiderar ilegal determinado ato discricionário praticado\npelo Poder Executivo,",
+   "alts": [
+    "poderá anulá-lo, inclusive se o considerar apenas inconveniente ou inoportuno, aferindo seu mérito, desde que mediante provocação de interessado ou legitimado, não podendo nenhuma lesão a direito ser excluída do Poder Judiciário.",
+    "poderá revogá-lo, pois o Poder Judiciário realiza o controle, no exercício da sua atividade jurisdicional, sobre os atos administrativos editados, no exercício de função administrativa, pelo Poder Executivo.",
+    "não poderá revogá-lo, sendo possível, entretanto, que o Poder Judiciário revogue ato administrativo discricionário válido por ele mesmo praticado, em sua função atípica administrativa, atuando como administração.",
+    "não poderá anulá-lo, pois não se admite análise do ato administrativo pelo Poder Judiciário praticado legitimamente pela Administração, pois os poderes são independentes e harmônicos entre si, não podendo haver interferência de um no outro.",
+    "poderá revogá-lo, sendo também possível a revogação de ato administrativo discricionário ilegal pelo Poder Judiciário quando praticado por ele mesmo, em sua função atípica administrativa, atuando como administração. _________________________________________________________"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 50,
+   "enunciado": "O ato administrativo, à luz da teoria dos motivos determinantes,",
+   "enun_raw": "O ato administrativo, à luz da teoria dos motivos deter-\nminantes,",
+   "alts": [
+    "será nulo, se comprovada a não ocorrência da situação exposta, pelo administrador público, na motivação que o fundamentou.",
+    "não se vincula à motivação se esta, conquanto exposta pelo administrador público que o pratica, não era obrigatória.",
+    "vincula-se à motivação exposta na sua fundamentação apenas quando se tratar de ato discricionário.",
+    "tem sua eficácia vinculada à motivação exposta na sua fundamentação apenas quando se tratar de ato vinculado.",
+    "não exige, quando vinculado, motivação por parte da autoridade que o pratica, visto que os motivos que o determinam já constam da norma legal. 000000−PG12 Caderno de Prova ’B17’, Tipo 001"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  }
+ ]
+}

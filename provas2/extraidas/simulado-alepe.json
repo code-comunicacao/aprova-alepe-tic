@@ -1,0 +1,966 @@
+{
+ "meta": {
+  "orgao": "ALEPE (simulado)",
+  "ano": 2026,
+  "banca": "FGV (simulado)",
+  "cargo": "Técnico Legislativo — simulado preparatório",
+  "ti": true,
+  "nalts": 5,
+  "gabarito": "elaborado"
+ },
+ "textos": {},
+ "questoes": [
+  {
+   "num": 1,
+   "enunciado": "“As coisas passam a existir a partir dos seus nomes. Nós só conhecemos a realidade através das palavras. Essa mediação já a tinham visto os escolásticos na Idade Média: vox significat mediantibus conceptibus “a palavra significa por meio do conceito”. Quer dizer que o conhecimento das coisas se faz atravessando um percurso triádico: a voz, conceito, a coisa. Suponhamos uma coisa, digamos um gato (coisa no sentido amplo de res). Nós vemos um gato, são os sentidos que nos transmitem a imagem do animal (até aqui com os animais superiores essa forma de conhecimento). Mas a mente humana depreende dessa imagem, que é particular, individual, uma ideia geral, dita conceito, pelo processo da abstração, que é exclusivo do ser humano. A ideia da coisa já não se refere a um determinado gato, mas a uma espécie de animal, que recebe precisamente esse nome.\" Assinale a afirmativa correta sobre a significação do texto acima.",
+   "enun_raw": "“As coisas passam a existir a partir dos seus nomes. Nós só\nconhecemos a realidade através das palavras. Essa mediação já a\ntinham visto os escolásticos na Idade Média: vox significat\nmediantibus conceptibus “a palavra significa por meio do\nconceito”. Quer dizer que o conhecimento das coisas se faz\natravessando um percurso triádico: a voz, conceito, a coisa.\nSuponhamos uma coisa, digamos um gato (coisa no sentido amplo\nde res). Nós vemos um gato, são os sentidos que nos transmitem\na imagem do animal (até aqui com os animais superiores essa\nforma de conhecimento). Mas a mente humana depreende dessa\nimagem, que é particular, individual, uma ideia geral, dita conceito,\npelo processo da abstração, que é exclusivo do ser humano. A\nideia da coisa já não se refere a um determinado gato, mas a uma\nespécie de animal, que recebe precisamente esse nome.\"\nAssinale a afirmativa correta sobre a significação do texto acima.",
+   "alts": [
+    "Sem os nomes que lhes são atribuídos, as coisas só existiriam em nossa imaginação.",
+    "A citação latina comprova uma afirmação anterior e é seguida de sua tradução para mais clareza do texto.",
+    "As palavras, como informa o texto, dão ao homem a possibilidade de passar de uma ideia geral para uma realidade particular.",
+    "Os homens se distinguem dos outros animais, entre outras coisas, por sua possibilidade de conhecer as realidades do mundo.",
+    "Nossos sentidos, segundo o texto, nos trazem imagens defeituosas do mundo, que são corrigidas por nossa capacidade de abstração."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 2,
+   "enunciado": "Leia o texto abaixo, presente na contracapa de um livro sobre temas ligados à língua portuguesa: “Há duas maneiras de aprender qualquer coisa: uma, leve, suave, pela incompletude da lição, não indo aos assuntos a ela correlatos, acaba sendo insuficiente para permitir a fixação da aprendizagem. É um método que pode agradar, e até divertir o leitor menos exigente, mas não lhe garante o sucesso do conhecimento.” (Evanildo Bechara) Assinale a afirmativa correta sobre a estruturação ou significação do texto de Bechara.",
+   "enun_raw": "Leia o texto abaixo, presente na contracapa de um livro sobre\ntemas ligados à língua portuguesa:\n“Há duas maneiras de aprender qualquer coisa: uma, leve, suave,\npela\nincompletude da lição, não indo aos assuntos a ela correlatos,\nacaba sendo insuficiente para permitir a fixação da aprendizagem.\nÉ um método que pode agradar, e até divertir o leitor menos\nexigente, mas não lhe garante o sucesso do conhecimento.”\n(Evanildo Bechara)\nAssinale a afirmativa correta sobre a estruturação ou significação\ndo texto de Bechara.",
+   "alts": [
+    "As duas maneiras de aprendizagem indicadas na primeira frase com informações corretas, mas superficiais, que, do texto estão explicitadas a seguir.",
+    "Segundo o texto, são as relações entre as informações que estruturam a perfeita aprendizagem.",
+    "A oração “não indo aos assuntos a ela correlatos” mostra o valor semântico de consequência.",
+    "O termo “incompletude”, que mostra uma opinião do autor, não é explicado no desenvolvimento do texto.",
+    "A diversão, na aprendizagem, é vista como aliada importante na aquisição do conhecimento eficiente."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 3,
+   "enunciado": "A hipérbole é uma amostra de linguagem figurada caracterizada pelo exagero na expressão, para enfatizar algum aspecto do texto. As opções abaixo, retiradas de obras de Machado de Assis, mostram hipérboles, à exceção de uma. Assinale-a.",
+   "enun_raw": "A hipérbole é uma amostra de linguagem figurada caracterizada\npelo exagero na expressão, para enfatizar algum aspecto do texto.\nAs opções abaixo, retiradas de obras de Machado de Assis,\nmostram hipérboles, à exceção de uma. Assinale-a.",
+   "alts": [
+    "“Uma noite Estêvão assistira à representação de Otelo, palmeando até romper as luvas, aclamando até cansar-lhe a voz.” (A Mão e a Luva)",
+    "“Estácio encontrou D. Úrsula a ler um tomo do Saint-Clair das Ilhas, enternecida pela centésima vez com as tristezas dos desterrados da Ilha da Barra.” (Helena)",
+    "“Quando esta carta te chegar às mãos, estarei morto, morto de saudades da minha tia e de ti.” (Helena)",
+    "“Desejei penteá-los por todos os séculos dos séculos, tecer duas tranças que pudessem envolver o infinito por um número inominável de vezes.” (Dom Casmurro)",
+    "“E elas ouviam tudo (castas estrelas!), tudo o que a boca temerária de Rubião ia entornando na alma pasmada de Sofia.” (Quincas Borba)"
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 4,
+   "enunciado": "As opções a seguir contêm frases retiradas do livro Os Sertões, de Euclides da Cunha. Selecione a que apresenta uma troca indevida entre os parônimos absolver / absorver.",
+   "enun_raw": "As opções a seguir contêm frases retiradas do livro Os Sertões, de\nEuclides da Cunha.\nSelecione a que apresenta uma troca indevida entre os parônimos\nabsolver / absorver.",
+   "alts": [
+    "“O saque das povoações que conquistam, tem-no como direito de guerra, e neste ponto os absorve a História inteira.”",
+    "“Mas a situação não mudou. Aquele fragmento revolto do arraial, para cuja expugnação pareciam excessivas duas brigadas, absorvera-as; absorvera o reforço enviado; ia absorver batalhões inteiros.” (1902-EC1)",
+    "“...e descem insensivelmente para o Vaza-Barris, formando no ligeiro divortium aquarum, entre este e o Itapicuru, desmedidos areais sem o mais exíguo regato, porque absorvem, numa sucção de esponja, os mais impetuosos aguaceiros.”",
+    "“A travessia foi penosamente feita. O terreno inconsistente e móvel fugia sob os passos aos caminhantes; remorava a tração das carretas absorvendo as rodas até ao meio dos raios;”",
+    "“Os chuvisqueiros da véspera, como sucede na plenitude do estio, haviam passado sem deixarem traços. O solo requeimado absorvera-os e repelira-os, permanecendo ressequido e agro.”"
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 5,
+   "enunciado": "Nosso gramático Evanildo Bechara, recentemente falecido, já apontou a existência do dequeísmo entre nós; trata-se do emprego da preposição de junto à conjunção que em orações subordinadas substantivas, construção considerada errada. Assinale a opção em que a presença do dequeísmo é considerada válida.",
+   "enun_raw": "Nosso gramático Evanildo Bechara, recentemente falecido, já\napontou a existência do dequeísmo entre nós; trata-se do emprego\nda preposição de junto à conjunção que em orações subordinadas\nsubstantivas, construção considerada errada.\nAssinale a opção em que a presença do dequeísmo é considerada\nválida.",
+   "alts": [
+    "Reconheço de que o resultado não foi o esperado.",
+    "A afirmação de que todos vieram é falsa.",
+    "Creio de que você está com a razão.",
+    "É notório de que chegaremos atrasados.",
+    "Nego de que as coisas se tenham passado desse modo. ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO FGV CONHECIMENTO "
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 6,
+   "enunciado": "O cacófato é a construção frasal em que a junção da sílaba final de uma palavra com a sílaba inicial do vocábulo seguinte provoca o aparecimento de um vocábulo fonicamente desagradável, ridículo ou grosseiro. Assinale os versos a seguir, de Luís de Camões, que mostram um exemplo famoso de cacófato.",
+   "enun_raw": "O cacófato é a construção frasal em que a junção da sílaba final\nde\numa palavra com a sílaba inicial do vocábulo seguinte provoca o\naparecimento de um vocábulo fonicamente desagradável, ridículo\nou grosseiro.\nAssinale os versos a seguir, de Luís de Camões, que mostram um\nexemplo famoso de cacófato.",
+   "alts": [
+    "As armas e os barões assinalados.",
+    "Estavas, linda Inês, posta em sossego.",
+    "Alma minha gentil que te partiste.",
+    "Porém já cinco sóis eram passados.",
+    "Mas um velho de aspecto venerando."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 7,
+   "enunciado": "No célebre romance Dom Casmurro, Machado de Assis constrói o seguinte trecho: “Não consultes dicionários. Casmurro não está aqui no sentido que eles lhe dão, mas no que lhe pôs o vulgo de homem calado e metido consigo. Dom veio por ironia, para atribuir-me fumos de fidalgo.” Em relação a esse texto, a função de linguagem predominante é a",
+   "enun_raw": "No célebre romance Dom Casmurro, Machado de Assis constrói o\nseguinte trecho:\n“Não consultes dicionários. Casmurro não está aqui no sentido que\neles lhe dão, mas no que lhe pôs o vulgo de homem calado e\nmetido consigo. Dom veio por ironia, para atribuir-me fumos de\nfidalgo.”\nEm relação a esse texto, a função de linguagem predominante é a",
+   "alts": [
+    "referencial.",
+    "emotiva.",
+    "fática.",
+    "metalinguística.",
+    "conativa."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 8,
+   "enunciado": "Há um grupo de palavras em língua portuguesa que não se enquadram em nenhuma das classes gramaticais da nomenclatura oficial, não desempenham função sintática na frase, mas apresentam importância semântica e estilística. São chamadas palavras denotativas. A frase abaixo, retirada de obras de Machado de Assis, que não se enquadra entre esse tipo de palavras, é a seguinte:",
+   "enun_raw": "Há um grupo de palavras em língua portuguesa que não se\nenquadram em nenhuma das classes gramaticais da nomenclatura\noficial, não desempenham função sintática na frase, mas\napresentam importância semântica e estilística. São chamadas\npalavras denotativas.\nA frase abaixo, retirada de obras de Machado de Assis, que não se\nenquadra entre esse tipo de palavras, é a seguinte:",
+   "alts": [
+    "!Eis aí um mistério; deixemos ao leitor o tempo de decifrar este mistério.” (Memórias Póstumas de Brás Cubas)",
+    "“Não há nada no mundo que a faça mudar de resolução; só o tempo.” (Dom Casmurro)",
+    "“Não falo de mim, Deus meu, que apenas tive veleidades sexagenárias.” (Crônicas)",
+    "“-Você não me convidou. – Pois precisa convidar? Lá em casa todos ficaram gostando muito de você.” (Dom Casmurro)",
+    "“Reflexionou muito sem adiantar nada. Ora que sim, ora que não.” (Quincas Borba)"
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 9,
+   "enunciado": "Leia o trecho inicial do romance A Morte e a Morte de Quincas Berro Dágua, do escritor modernista Jorge Amado. “Até hoje permanece certa confusão em torno da morte de Quincas Berro Dágua. Dúvidas por explicar, detalhes absurdos, contradições no depoimento das testemunhas, lacunas diversas. Não há clareza sobre hora, local e frase derradeira.” Assinale a afirmação correta sobre a sua significação ou estruturação.",
+   "enun_raw": "Leia o trecho inicial do romance A Morte e a Morte de Quincas\nBerro Dágua, do escritor modernista Jorge Amado.\n“Até hoje permanece certa confusão em torno da morte de\nQuincas Berro Dágua. Dúvidas por explicar, detalhes absurdos,\ncontradições no depoimento das testemunhas, lacunas diversas.\nNão há clareza sobre hora, local e frase derradeira.”\nAssinale a afirmação correta sobre a sua significação ou\nestruturação.",
+   "alts": [
+    "O primeiro período do segmento é explicitado pelo restante do texto.",
+    "Entre o primeiro e o segundo período do texto, em lugar do ponto poderia ser empregado o conectivo “apesar de”.",
+    "A expressão “lacunas diversas” mostra o mesmo sentido que “diversas lacunas”.",
+    "Apesar de ser o início de um romance, o segmento textual mostra traços de uma reportagem jornalística.",
+    "A pontuação empregada no texto segue rigorosamente as regras normativas."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 10,
+   "enunciado": "A respeito da regência dos verbos, assinale a opção que mostra uma correta dupla possibilidade de contrução.",
+   "enun_raw": "A respeito da regência dos verbos, assinale a opção que mostra\numa correta dupla possibilidade de contrução.",
+   "alts": [
+    "Avisei-o do ocorrido / avisei-lhe o ocorrido.",
+    "Cientifiquei-os dos fatos / cientifiquei-lhe os fatos.",
+    "Contei-o da novidade / contei-lhe a novidade.",
+    "Disse-o da notícia / disse-lhe a notícia.",
+    "Narrei--lhe os detalhes / narrei-o dos detalhes."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 11,
+   "enunciado": "Observe o seguinte texto publicitário: “Renault, porque é líder, dispõe de meios para uma política ambiciosa de pesquisa. Assim, quando a Renault concebe a série Sandero, tudo é pensado, nada é desprezado, para que não haja risco de ser caricaturizado.” Esse fragmento textual argumentativo, mostra",
+   "enun_raw": "Observe o seguinte texto publicitário:\n“Renault, porque é líder, dispõe de meios para uma política\nambiciosa de pesquisa. Assim, quando a Renault concebe a série\nSandero, tudo é pensado, nada é desprezado, para que não haja\nrisco de ser caricaturizado.”\nEsse fragmento textual argumentativo, mostra",
+   "alts": [
+    "cuidado com a força dos argumentos utilizados.",
+    "preocupação com a imagem do argumentador.",
+    "detalhes pertinentes ao público-alvo da publicidade.",
+    "foco na possível mudança de opinião do comprador.",
+    "destaque das diversas qualidades do produto anunciado."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 12,
+   "enunciado": "Observe o seguinte segmento textual, retirado de um artigo - Quais escolhas para o futuro? – de Eric Cauchaix: “Torna-se assim urgente mudar radicalmente de orientação e de reconsiderar, enquanto ainda há tempo, a evolução de nossas sociedades industriais grandes consumidoras de energia.” Esse texto mostra",
+   "enun_raw": "Observe o seguinte segmento textual, retirado de um artigo -\nQuais escolhas para o futuro? – de Eric Cauchaix:\n“Torna-se assim urgente mudar radicalmente de orientação e de\nreconsiderar, enquanto ainda há tempo, a evolução de nossas\nsociedades industriais grandes consumidoras de energia.”\nEsse texto mostra",
+   "alts": [
+    "a força dos argumentos, contra os quais é impossível ou difícil opor um contra-argumento.",
+    "o destaque da tese argumentativa, ideia central que é acompanhada de argumentos pertinentes.",
+    "a conclusão, que coloca um ponto final na argumentação, com marcas linguísticas dessa conclusão.",
+    "um encadeamento perfeito de ideias, em que a tese é seguida de argumentos em etapas sucessivas.",
+    "os tipos de argumentos empregados na tentativa de fazer o público-alvo mudar de opinião. "
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 13,
+   "enunciado": "Leia com atenção o seguinte anúncio publicitário de uma revista: “Cada semana, parta ao encontro da grande aventura do mundo e se deixe levar pela narrativa da história dos homens e das suas descobertas. Completamente nova em sua apresentação, cada número de “Descobertas” dará aos jovens a possibilidade de satisfazer sua curiosidade e de compreender tudo com prazer.” A afirmação, que está de acordo com a significação e a estruturação do presente texto, é",
+   "enun_raw": "Leia com atenção o seguinte anúncio publicitário de uma revista:\n“Cada semana, parta ao encontro da grande aventura do mundo e\nse deixe levar pela narrativa da história dos homens e das suas\ndescobertas. Completamente nova em sua apresentação, cada\nnúmero de “Descobertas” dará aos jovens a possibilidade de\nsatisfazer sua curiosidade e de compreender tudo com prazer.”\nA afirmação, que está de acordo com a significação e a\nestruturação do presente texto, é",
+   "alts": [
+    "a estratégia argumentativa do texto tenta levar o receptor a reconhecer que ele partilha a mesma opinião que o argumentador.",
+    "os argumentos apresentados no texto se apoiam na autoridade dos mais velhos, que tentam ensinar o caminho aos mais novos.",
+    "o argumentador faz questão de destacar o rigor científico da revista, apesar de dirigida aos jovens.",
+    "o texto foi escrito para jovens, como mostram os argumentos de estruturação narrativa e de compreensão prazerosa.",
+    "o texto indica, subliminarmente, a decadência do conhecimento tradicional."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 14,
+   "enunciado": "Machado de Assis foi um grande criador de frases de efeito, de aforismos, marcadas por originalidade. Essas frases aparecem impregnadas de humor ou ironia, deixando ver sua visão filosófica a respeito do mundo, do homem e das coisas. A frase retirada de uma de suas obras, que não se enquadra nesse tipo de frase, é a seguinte:",
+   "enun_raw": "Machado de Assis foi um grande criador de frases de efeito, de\naforismos, marcadas por originalidade. Essas frases aparecem\nimpregnadas de humor ou ironia, deixando ver sua visão filosófica\na respeito do mundo, do homem e das coisas.\nA frase retirada de uma de suas obras, que não se enquadra nesse\ntipo de frase, é a seguinte:",
+   "alts": [
+    "“A vida é uma ópera bufa com intervalos de música séria.” (Ressurreição)",
+    "“As nossas paixões não aceleram nem moderam o passo do tempo.” (A Mão e a Luva)",
+    "“A velhice ridícula é, porventura, a mais triste e derradeira surpresa da natureza humana.” (Memórias Póstumas de Brás Cubas)",
+    "“O maior pecado, depois do pecado, é a publicação do pecado.” (Quincas Borba)",
+    "“A missa é que era a mesma, e o evangelho começava como o de S. João.” (Esaú e Jacó)"
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 15,
+   "enunciado": "Observe o seguinte diálogo: - O que você quer comer no almoço? - Sei lá! - Que tal... - Ah, já sei: camarão à milanesa. - Tá bom! Para dar verossimilhança ao diálogo acima, a estratégia que NÃO foi empregada no texto, é",
+   "enun_raw": "Observe o seguinte diálogo:\n- O que você quer comer no almoço?\n- Sei lá!\n- Que tal...\n- Ah, já sei: camarão à milanesa.\n- Tá bom!\nPara dar verossimilhança ao diálogo acima, a estratégia que NÃO\nfoi empregada no texto, é",
+   "alts": [
+    "utilizar pontuação que demonstra a entoação.",
+    "usar frases curtas ou incompletas.",
+    "utilizar nível de linguagem adequado à situação.",
+    "empregar estruturas repetidas, típicas da fala.",
+    "acrescentar interjeições, próprias da língua falada."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 16,
+   "enunciado": "Em um grupo formado por 11 pessoas, no máximo 5 pessoas não possuem doutorado, nem seguem uma carreira acadêmica. Tal característica pode ser recolocada, de modo logicamente equivalente, pela seguinte assertiva:",
+   "enun_raw": "Em um grupo formado por 11 pessoas, no máximo 5 pessoas\nnão possuem doutorado, nem seguem uma carreira acadêmica.\nTal característica pode ser recolocada, de modo logicamente\nequivalente, pela seguinte assertiva:",
+   "alts": [
+    "Até 6 pessoas de um grupo formado por 11 pessoas possuem doutorado e seguem uma carreira acadêmica.",
+    "Até 6 pessoas de um grupo formado por 11 pessoas possuem doutorado ou seguem uma carreira acadêmica.",
+    "Pelo menos 6 pessoas de um grupo formado por 11 pessoas possuem doutorado ou seguem uma carreira acadêmica.",
+    "Pelo menos 5 pessoas de um grupo formado por 11 pessoas possuem doutorado ou seguem uma carreira acadêmica.",
+    "Até 5 pessoas de um grupo formado por 11 pessoas não possuem doutorado, mas seguem uma carreira acadêmica."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 17,
+   "enunciado": "Uma criança percorre as linhas do desenho partindo do vértice A e Considere a seguinte implicação lógica: Se o terreno é permeável e o fluxo de chuva é intenso, então o deslizamento é certo. Essa implicação é logicamente equivalente à seguinte implicação:",
+   "enun_raw": "Uma criança percorre as linhas do desenho partindo do vértice A e\nConsidere a seguinte implicação lógica:\nSe o terreno é permeável e o fluxo de chuva é intenso, então o\ndeslizamento é certo.\nEssa implicação é logicamente equivalente à seguinte implicação:",
+   "alts": [
+    "Se o deslizamento é certo, então o terreno é impermeável e o fluxo de chuva é intenso.",
+    "Se o deslizamento é certo, então o terreno não é impermeável e o fluxo de chuva não é intenso.",
+    "Se o deslizamento não é certo, então o terreno não é impermeável ou o fluxo de chuva não é intenso.",
+    "Se o deslizamento não é certo, então o terreno será permeável, quando o fluxo de chuva não for intenso.",
+    "Se o deslizamento não é certo, então o terreno não é impermeável, mas o fluxo de chuva pode ser intenso."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 18,
+   "enunciado": "Em uma biblioteca, a presença de alguma obra rara no salão de leitura é suficiente para garantir que os bibliotecários João e Maria acompanharão a visitação do público. Portanto, nessa biblioteca,",
+   "enun_raw": "Em uma biblioteca, a presença de alguma obra rara no salão de\nleitura é suficiente para garantir que os bibliotecários João e Maria\nacompanharão a visitação do público.\nPortanto, nessa biblioteca,",
+   "alts": [
+    "o fato de João e Maria não acompanharem a visitação do público é necessário para se garantir que não há qualquer obra rara no salão de leitura.",
+    "o fato de João ou Maria não acompanharem a visitação do público é suficiente para se garantir que não há qualquer obra rara no salão de leitura.",
+    "o fato de João ou Maria não acompanharem a visitação do público é necessário para se garantir que não há qualquer obra rara no salão de leitura.",
+    "a ausência de qualquer obra rara no salão de leitura é suficiente para se garantir a dispensa de João e Maria.",
+    "apenas João e Maria trabalham com obras raras."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 19,
+   "enunciado": "Uma empresa de advocacia possui escritórios em duas cidades do Estado. No Escritório A trabalham 8 homens e 2 mulheres, e no Escritório B trabalham 7 homens e 5 mulheres. A empresa irá selecionar aleatoriamente dois funcionários, um de cada escritório, para desenvolver um novo projeto.",
+   "enun_raw": "Uma empresa de advocacia possui escritórios em duas cidades do\nEstado. No Escritório A trabalham 8 homens e 2 mulheres, e no\nEscritório B trabalham 7 homens e 5 mulheres. A empresa irá\nselecionar aleatoriamente dois funcionários, um de cada escritório,\npara desenvolver um novo projeto.",
+   "alts": [
+    "probabilidade de que esses dois funcionários sejam de sexos diferentes é A 35%.",
+    "40%.",
+    "45%.",
+    "50%.",
+    "55%."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 20,
+   "enunciado": "Lauro, Mário e Pedro são amigos e estão inscritos em um concurso público. Um deles é contador, outro é economista e outro é jornalista. Das afirmativas abaixo apenas uma é verdadeira. • Lauro é jornalista. • Mário não é economista. • Pedro não é jornalista. É correto afirmar que",
+   "enun_raw": "Lauro, Mário e Pedro são amigos e estão inscritos em um\nconcurso\npúblico. Um deles é contador, outro é economista e outro é\njornalista.\nDas afirmativas abaixo apenas uma é verdadeira.\n• Lauro é jornalista.\n• Mário não é economista.\n• Pedro não é jornalista.\nÉ correto afirmar que",
+   "alts": [
+    "Lauro é economista.",
+    "Mário é jornalista.",
+    "Pedro é economista.",
+    "Lauro é contador.",
+    "Pedro não é jornalista."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 21,
+   "erro": "alternativas",
+   "bruto": "",
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 22,
+   "enunciado": "Um Deputado esteve ausente por várias Reuniões Ordinárias Plenárias mensais. Nos termos do Regimento da ALEPE, deverá apresentar pedido de licença se essas ausências forem superiores a",
+   "enun_raw": "Um Deputado esteve ausente por várias Reuniões Ordinárias\nPlenárias mensais. Nos termos do Regimento da ALEPE, deverá\napresentar pedido de licença se essas ausências forem\nsuperiores a",
+   "alts": [
+    "8 reuniões.",
+    "3 reuniões.",
+    "10 reuniões.",
+    "5 reuniões.",
+    "7 reuniões."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 23,
+   "enunciado": "",
+   "enun_raw": "",
+   "alts": [
+    "estrutura organizacional da ALEPE está estabelecida no seu Regimento Interno. Nesses termos, é órgão da ALEPE A as lideranças parlamentares.",
+    "os partidos políticos.",
+    "os blocos partidários.",
+    "o corpo de Segurança Interna.",
+    "o Deputado."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 24,
+   "enunciado": "O Palácio Joaquim Nabuco, localizado na cidade de Recife, é o recinto das reuniões legislativas da ALEPE. Todavia, o Presidente da ALEPE solicitou que a Assembleia se reunisse em outro local do Estado por motivo relevante. Essa medida necessita ser aprovada por",
+   "enun_raw": "O Palácio Joaquim Nabuco, localizado na cidade de Recife, é o\nrecinto das reuniões legislativas da ALEPE. Todavia, o Presidente da\nALEPE solicitou que a Assembleia se reunisse em outro local do\nEstado por motivo relevante. Essa medida necessita ser aprovada\npor",
+   "alts": [
+    "2/3 dos membros da Assembleia.",
+    "2/5 dos membros da Assembleia.",
+    "3/5 dos membros da Assembleia.",
+    "4/5 dos membros da Assembleia.",
+    "1/3 dos membros da Assembleia. "
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 25,
+   "enunciado": "Um Deputado entrou no recinto da ALEPE portando arma, fato que obrigou a ação do corpo de segurança da Casa. Essa conduta, caso não caiba cominação mais grave, está sujeita à medida disciplinar de",
+   "enun_raw": "Um Deputado entrou no recinto da ALEPE portando arma, fato que\nobrigou a ação do corpo de segurança da Casa. Essa conduta, caso\nnão caiba cominação mais grave, está sujeita à medida disciplinar\nde",
+   "alts": [
+    "advertência.",
+    "suspensão temporária do exercício do mandato.",
+    "censura escrita.",
+    "perda do mandato mediante declaração da Mesa Diretora.",
+    "perda do mandato mediante decisão do Plenário."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 26,
+   "enunciado": "As Reuniões Ordinárias do Plenário são realizadas de segunda a quinta-feira, em rito preestabelecidas no Regimento Interno da ALEPE, que prevê sua realização em partes na seguinte ordem:",
+   "enun_raw": "As Reuniões Ordinárias do Plenário são realizadas de segunda a\nquinta-feira, em rito preestabelecidas no Regimento Interno da\nALEPE, que prevê sua realização em partes na seguinte ordem:",
+   "alts": [
+    "Expediente Inicial, Pequeno Expediente, Grande Ex- pediente, Ordem do Dia, Comunicação de Lideranças e Explicação Pessoal.",
+    "Expediente Inicial, Ordem do Dia, Pequeno Expediente, Grande Expediente, Comunicação de Lideranças e Explicação Pessoal.",
+    "Explicação Pessoal, Expediente Inicial, Ordem do Dia, Pequeno Expediente, Grande Expediente e Comunicação de Lideranças.",
+    "Comunicação de Lideranças, Expediente Inicial, Explicação Pessoal, Ordem do Dia, Pequeno Expediente e Grande Expediente.",
+    "Explicação Pessoal, Expediente Inicial, Comunicação de Lideranças, Ordem do Dia, Pequeno Expediente e Grande Expediente."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 27,
+   "enunciado": "",
+   "enun_raw": "",
+   "alts": [
+    "Assembleia Legislativa do Estado de Pernambuco - ALEPE, nos termos do seu Regimento Interno, é competente para deliberar sobre a exoneração do Procurador-Geral de Justiça antes do término do seu mandato, aprovar a escolha dos Conselheiros do Tribunal de Contas e apreciar vetos apostos pelo Governador. Em todos esses casos, o quorum necessário é A maioria simples.",
+    "2/3 de seus membros.",
+    "3/5 de seus membros.",
+    "maioria qualificada.",
+    "maioria absoluta. ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO"
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 28,
+   "enunciado": "As Comissões Parlamentares Permanentes apreciam as matérias em reuniões. Nos termos do Regimento Interno da ALEPE, o pronunciamento da Comissão sobre a matéria sujeita a seu estudo denomina-se",
+   "enun_raw": "As Comissões Parlamentares Permanentes apreciam as matérias\nem reuniões. Nos termos do Regimento Interno da ALEPE, o\npronunciamento da Comissão sobre a matéria sujeita a seu estudo\ndenomina-se",
+   "alts": [
+    "Documento Final.",
+    "Parecer.",
+    "Relatório.",
+    "Conclusão.",
+    "Ata. ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO"
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 29,
+   "enunciado": "O termo em inglês utilizado para fazer referência ao processo de inicialização de um computador, que ocorre a partir do momento em que se pressiona o botão “Ligar” da máquina até o total carregamento do sistema operacional instalado, sendo considerado completo quando esse sistema operacional pode ser utilizado por uma pessoa, é conhecido por",
+   "enun_raw": "O termo em inglês utilizado para fazer referência ao processo de\ninicialização de um computador, que ocorre a partir do momento\nem que se pressiona o botão “Ligar” da máquina até o total\ncarregamento do sistema operacional instalado, sendo considerado\ncompleto quando esse sistema operacional pode ser utilizado por\numa pessoa, é conhecido por",
+   "alts": [
+    "bios.",
+    "boot.",
+    "batch.",
+    "burst.",
+    "bash."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 30,
+   "erro": "alternativas",
+   "bruto": "Noções de Informática  Conhecimentos Específicos Direito Constitucional",
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 31,
+   "enunciado": "O Chefe do Poder Executivo do Estado Beta decretou a intervenção estadual no Município Sigma, situado no território estadual, sob o argumento de não ter sido aplicado o mínimo da receita municipal em ações e serviços públicos de saúde. O decreto de intervenção foi submetido à Assembleia Legislativa do Estado Beta, vinte e quatro horas após a sua edição. A Comissão competente, para examinar o decreto de intervenção observou corretamente que",
+   "enun_raw": "O Chefe do Poder Executivo do Estado Beta decretou a\nintervenção\nestadual no Município Sigma, situado no território estadual, sob o\nargumento de não ter sido aplicado o mínimo da receita municipal\nem ações e serviços públicos de saúde. O decreto de intervenção\nfoi submetido à Assembleia Legislativa do Estado Beta, vinte e\nquatro horas após a sua edição.\nA Comissão competente, para examinar o decreto de intervenção\nobservou corretamente que",
+   "alts": [
+    "a situação descrita não autoriza a decretação da intervenção estadual.",
+    "os direitos individuais somente podem ser restringidos de maneira fundamentada e nos estreitos limites do decreto de intervenção.",
+    "embora seja possível a decretação da intervenção estadual na situação descrita, era necessário o prévio provimento de representação interventiva pelo Tribunal de Justiça.",
+    "a situação descrita autoriza a decretação da intervenção, e as autoridades afastadas dos seus cargos retornarão a esses, salvo impedimento legal, cessados os motivos da intervenção.",
+    "a decretação da intervenção na situação descrita pressupõe prova pré-constituída de irregularidade no montante das despesas realizadas, conforme análise do Tribunal de Contas do Estado Beta."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 32,
+   "enunciado": "Foi ajuizada representação de inconstitucionalidade da Lei estadual nº X perante o Tribunal de Justiça do Estado Alfa, o que levou à solicitação de informações à Assembleia Legislativa do referido Estado. Instado a elaborar a minuta de informações pelo Presidente da Assembleia Legislativa, o assessor jurídico observou corretamente, em relação ao paradigma de confronto, que",
+   "enun_raw": "Foi ajuizada representação de inconstitucionalidade da Lei\nestadual nº X perante o Tribunal de Justiça do Estado Alfa, o que\nlevou à solicitação de informações à Assembleia Legislativa do\nreferido Estado.\nInstado a elaborar a minuta de informações pelo Presidente da\nAssembleia Legislativa, o assessor jurídico observou corretamente,\nem relação ao paradigma de confronto, que",
+   "alts": [
+    "pode ser norma da Constituição da República, não se exigindo que seja norma de reprodução obrigatória.",
+    "pode ser norma da Constituição da República, desde que haja norma de remissão na Constituição Estadual.",
+    "somente pode ser norma da Constituição Estadual, desde que não reproduza norma da Constituição da República.",
+    "somente pode ser norma da Constituição Estadual, quer reproduza, quer não, norma da Constituição da República.",
+    "pode ser norma da Constituição da República, contanto que seja de reprodução obrigatória pela Constituição Estadual, ainda que essa reprodução não tenha ocorrido."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 33,
+   "enunciado": "Ao analisar uma proposição legislativa na perspectiva da conformidade constitucional, prevaleceu o entendimento, no âmbito da Comissão de Constituição e Justiça da Assembleia Legislativa do Estado Alfa, de que o texto constitucional sofre a influência de aspectos circunstanciais subjacentes à sua aplicação. Em razão dessa influência, é possível que uma pluralidade de significados sejam potencialmente enquadráveis no significante interpretado, o que potencializa a atividade do intérprete. Na situação descrita na narrativa, é correto afirmar que",
+   "enun_raw": "Ao analisar uma proposição legislativa na perspectiva da\nconformidade constitucional, prevaleceu o entendimento, no\nâmbito da Comissão de Constituição e Justiça da Assembleia\nLegislativa do Estado Alfa, de que o texto constitucional sofre a\ninfluência de aspectos circunstanciais subjacentes à sua aplicação.\nEm razão dessa influência, é possível que uma pluralidade de\nsignificados sejam potencialmente enquadráveis no significante\ninterpretado, o que potencializa a atividade do intérprete.\nNa situação descrita na narrativa, é correto afirmar que",
+   "alts": [
+    "a solução mais justa deve ser aquela buscada pelo intérprete, ainda que haja a preterição de referenciais de natureza semiótica.",
+    "a preeminência de referenciais semióticos é absoluta, de modo que aspectos sociológicos influem no processo de criação da norma, não na sua aplicação.",
+    "a necessidade de resolução das conflitualidades intrínsecas que se desenvolvem no curso do processo de interpretação é refratária ao exercício de uma atividade puramente cognoscitiva.",
+    "o processo de interpretação constitucional deve observar a ratio essendi dos padrões normativos interpretados, ínsitos e no inseparáveis do texto constitucional, não influir delineamento do seu conteúdo.",
+    "a construção normativa é influenciada por referenciais axiológicos, mas não por referenciais de natureza sociológica, que se mostram cambiáveis e insindicáveis, podendo redundar em decisões arbitrárias."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 34,
+   "enunciado": "Foi ajuizada ação penal em face do Deputado Federal XX, em razão de fato ocorrido após a sua diplomação pela Justiça Eleitoral, mas em momento anterior à posse do parlamentar perante a respectiva Casa Legislativa. À luz da sistemática constitucional, é correto afirmar que",
+   "enun_raw": "Foi ajuizada ação penal em face do Deputado Federal XX, em razão\nde fato ocorrido após a sua diplomação pela Justiça Eleitoral, mas\nem momento anterior à posse do parlamentar perante a\nrespectiva Casa Legislativa.\nÀ luz da sistemática constitucional, é correto afirmar que",
+   "alts": [
+    "a ação penal deve ser encaminhada ao Supremo Tribunal Federal, tão logo o parlamentar tome posse.",
+    "a sustação da ação, por decisão da Câmara dos Deputados, interrompe a prescrição enquanto durar o mandato.",
+    "a Câmara dos Deputados, desde que haja o voto de dois terços dos seus membros, pode sustar o andamento da ação.",
+    "um partido político com representação na Câmara dos Deputados pode requerer que essa Casa suste o andamento da ação.",
+    "é necessária autorização da Câmara dos Deputados para a apreciação da ação penal pelo órgão jurisdicional competente. ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO "
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 35,
+   "enunciado": "Em razão da brusca queda da arrecadação tributária do Estado Sigma, João, Deputado Estadual, submeteu projeto de lei à Assembleia Legislativa, cujos artigos versavam sobre as seguintes temáticas: Art. 1º - criação de uma nova taxa, cujo fato gerador é o exercício do poder de polícia em relação à determinada atividade econômica potencialmente lesiva. Art. 2º - renúncia fiscal, relativa a uma exação tributária, reduzindo a arrecadação em menos da metade do montante, que será aumentado com a taxa. Art. 3º - criação, no âmbito do Poder Executivo de Sigma, da para acompanhar a integralização da receita tributária estimada no orçamento anual, e a evolução da proporcionalidade da arrecadação. A Comissão de Constituição e Justiça da Assembleia Legislativa do Estado Alfa, ao analisar a conformidade constitucional dos três artigos, concluiu corretamente que",
+   "enun_raw": "Em razão da brusca queda da arrecadação tributária do Estado\nSigma, João, Deputado Estadual, submeteu projeto de lei à\nAssembleia Legislativa, cujos artigos versavam sobre as seguintes\ntemáticas:\nArt. 1º - criação de uma nova taxa, cujo fato gerador é o exercício\ndo poder de polícia em relação à determinada atividade\neconômica potencialmente lesiva.\nArt. 2º - renúncia fiscal, relativa a uma exação tributária, reduzindo\na arrecadação em menos da metade do montante, que será\naumentado com a taxa.\nArt. 3º - criação, no âmbito do Poder Executivo de Sigma, da\npara\nacompanhar a integralização da receita tributária estimada no\norçamento anual, e a evolução da proporcionalidade da\narrecadação.\nA Comissão de Constituição e Justiça da Assembleia Legislativa do\nEstado Alfa, ao analisar a conformidade constitucional dos três\nartigos, concluiu corretamente que",
+   "alts": [
+    "todos são constitucionais.",
+    "apenas o Art. 1º é constitucional.",
+    "apenas o Art. 3º é constitucional.",
+    "apenas os Artigos 1º e 2º são constitucionais.",
+    "apenas os Artigos 2º e 3º são constitucionais."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 36,
+   "enunciado": "O Estado Alfa está passando por uma fase muito turbulenta em razão de movimentos conduzidos tanto por empregados da iniciativa privada como por servidores públicos, que reivindicam melhores condições de trabalho e melhorias de caráter remuneratório. Em razão desse estado de coisas, dois casos despertaram maior atenção: Coordenadoria de Arrecadação, com competência I. a ocupação, pelos empregados, do parque industrial de uma siderúrgica, o que levou à paralisação da produção, embora fosse parcialmente automatizada, pelo fato de a sociedade empresária ter sido privada da posse do local; a deflagração de greve pelos servidores públicos celetistas da Administração Pública Direta do Estado Alfa, que era intitulada de abusiva pelo alto escalão do Poder Executivo. II. À luz desse quadro, é correto afirmar, em relação a eventuais medidas a serem ajuizadas pelos legitimados, em sentido contrário às condutas descritas em I e II, que deve ser observado o seguinte:",
+   "enun_raw": "O Estado Alfa está passando por uma fase muito turbulenta em\nrazão de movimentos conduzidos tanto por empregados da\niniciativa privada como por servidores públicos, que reivindicam\nmelhores condições de trabalho e melhorias de caráter\nremuneratório. Em razão desse estado de coisas, dois casos\ndespertaram maior atenção:\nCoordenadoria de Arrecadação, com competência\nI. a ocupação, pelos empregados, do parque industrial de uma\nsiderúrgica, o que levou à paralisação da produção, embora\nfosse parcialmente automatizada, pelo fato de a sociedade\nempresária ter sido privada da posse do local;\na deflagração de greve pelos servidores públicos celetistas da\nAdministração Pública Direta do Estado Alfa, que era intitulada\nde abusiva pelo alto escalão do Poder Executivo.\nII.\nÀ luz desse quadro, é correto afirmar, em relação a eventuais\nmedidas a serem ajuizadas pelos legitimados, em sentido contrário\nàs condutas descritas em I e II, que deve ser observado o seguinte:",
+   "alts": [
+    "nos casos I e II, a ação deve ser ajuizada perante a Justiça Comum.",
+    "nos casos I e II, a ação deve ser ajuizada perante a Justiça do Trabalho.",
+    "no caso I, a ação deve ser ajuizada perante a Justiça do Trabalho, e no caso II perante a Justiça Comum.",
+    "no caso I, a ação deve ser ajuizada perante a Justiça Comum, e no caso II perante a Justiça do Trabalho.",
+    "nos casos I e II, a competência será da Justiça Comum ou da Justiça do Trabalho, conforme haja, ou não, ação já ajuizada com o objetivo de discutir as relações de trabalho."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 37,
+   "enunciado": "O Tribunal de Contas do Estado Alfa, ao analisar o edital de licitação que disciplina a contratação de obra pública pela Administração Pública Direta do Poder Executivo do Estado Alfa, constatou a prática de ilegalidade. Nessa situação, é correto afirmar, à luz da sistemática constitucional, que o Tribunal de Contas deve",
+   "enun_raw": "O Tribunal de Contas do Estado Alfa, ao analisar o edital de\nlicitação que disciplina a contratação de obra pública pela\nAdministração Pública Direta do Poder Executivo do Estado Alfa,\nconstatou a prática de ilegalidade.\nNessa situação, é correto afirmar, à luz da sistemática\nconstitucional, que o Tribunal de Contas deve",
+   "alts": [
+    "anular o edital e assinar prazo que o órgão competente adote outro com plena observância da legalidade, considerando os aspectos pontuados no acórdão.",
+    "alterar o edital, restabelecendo o primado da legalidade, observando, em qualquer caso, o contraditório e a ampla defesa em relação ao órgão que o elaborou.",
+    "comunicar o ocorrido ao Poder Legislativo, que adotará as medidas legislativas, considerando que a atuação do Tribunal de Contas se desenvolve na condição de auxiliar dessa estrutura.",
+    "assinar prazo para que o órgão competente adote as providências necessárias ao cumprimento da lei e, se não atendido, sustar a realização da licitação, comunicando a decisão à Assembleia Legislativa.",
+    "assinar prazo para que o órgão competente adote as providências necessárias ao cumprimento da lei e, se não for atendido, comunicar a decisão à Assembleia Legislativa, que decidirá pela sustação, ou não, do ato."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 38,
+   "enunciado": "João, servidor público estadual, vinha tendo resultados insatisfatórios, nos últimos 4 (quatro) anos, nas avaliações anuais de desempenho a que era submetido por força da Lei estadual nº X, que veiculou o regime jurídico em que estava enquadrado. Por tal razão, o seu superior hierárquico lhe informou que solicitaria ao setor competente a adoção das medidas necessárias para que ele perdesse o cargo. Ao analisar a sistemática constitucional vigente, João concluiu corretamente, em relação à perda do cargo, que",
+   "enun_raw": "João, servidor público estadual, vinha tendo\nresultados\ninsatisfatórios, nos últimos 4 (quatro) anos, nas avaliações anuais\nde desempenho a que era submetido por força da Lei estadual nº\nX, que veiculou o regime jurídico em que estava enquadrado. Por\ntal razão, o seu superior hierárquico lhe informou que solicitaria\nao setor competente a adoção das medidas necessárias para que\nele perdesse o cargo.\nAo analisar a sistemática constitucional vigente, João concluiu\ncorretamente, em relação à perda do cargo, que",
+   "alts": [
+    "pressupõe a decretação em sentença judicial transitada em julgado.",
+    "é vedada, em razão do valor do trabalho para a pessoa humana.",
+    "pressupõe a edição de diploma normativo aprovado por maioria absoluta.",
+    "está prevista em norma constitucional de eficácia plena e aplicabilidade imediata.",
+    "pode ser aplicada em processo administrativo em que seja assegurada a ampla defesa. ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO "
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 39,
+   "enunciado": "Um terço dos Deputados da Assembleia Legislativa do Estado Delta apresentou proposta de emenda constitucional instituindo as emendas parlamentares impositivas à lei orçamentária anual, no percentual de 2,5% da receita corrente líquida, sendo que metade desse percentual deve ser destinada a ações e serviços de saúde. Ainda foi previsto que era vedado o cômputo dos restos a pagar, para fins de cumprimento da execução orçamentária e financeira. Ao analisar a proposição legislativa, a Comissão de Constituição e Justiça concluiu corretamente que, à luz da sistemática constitucional,",
+   "enun_raw": "Um terço dos Deputados da Assembleia Legislativa do Estado\nDelta\napresentou proposta de emenda constitucional instituindo as\nemendas parlamentares impositivas à lei orçamentária anual, no\npercentual de 2,5% da receita corrente líquida, sendo que metade\ndesse percentual deve ser destinada a ações e serviços de saúde.\nAinda foi previsto que era vedado o cômputo dos restos a pagar,\npara fins de cumprimento da execução orçamentária e financeira.\nAo analisar a proposição legislativa, a Comissão de Constituição e\nJustiça concluiu corretamente que, à luz da sistemática\nconstitucional,",
+   "alts": [
+    "há afronta à separação dos poderes na previsão de dotações de caráter impositivo, não propriamente autorizativo.",
+    "não é possível a instituição das emendas impositivas no percentual indicado, mas a vedação de cômputo dos restos a pagar o é.",
+    "é possível a instituição das emendas impositivas no percentual indicado, sendo a vedação de cômputo dos restos a pagar vedada.",
+    "não é possível a instituição de emendas impositivas no percentual indicado, o mesmo ocorrendo com a vedação ao cômputo dos restos a pagar.",
+    "é possível a instituição das emendas impositivas no percentual indicado, o mesmo ocorrendo com a vedação de cômputo dos restos a pagar."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 40,
+   "enunciado": "João decidiu concorrer ao cargo eletivo de Deputado Estadual da Assembleia Legislativa do Estado Alfa, passando a ocupar, dois meses antes do início do processo eletivo, o cargo de diretor, demissível ad nutum, de uma concessionária de serviço público estadual, cujo contrato de concessão tinha cláusulas específicas, considerando a natureza da atividade desenvolvida. Logo após a proclamação dos eleitos pela Justiça Eleitoral, João consultou a sistemática vigente e concluiu corretamente, em relação ao cargo de diretor, que",
+   "enun_raw": "João decidiu concorrer ao cargo eletivo de Deputado Estadual da\nAssembleia Legislativa do Estado Alfa, passando a ocupar, dois\nmeses antes do início do processo eletivo, o cargo de diretor,\ndemissível ad nutum, de uma concessionária de serviço público\nestadual, cujo contrato de concessão tinha cláusulas específicas,\nconsiderando a natureza da atividade desenvolvida.\nLogo após a proclamação dos eleitos pela Justiça Eleitoral, João\nconsultou a sistemática vigente e concluiu corretamente, em\nrelação ao cargo de diretor, que",
+   "alts": [
+    "ao tomar posse como Deputado Estadual, não pode continuar a exercê-lo.",
+    "ao ser expedido o diploma pela Justiça Eleitoral, não pode continuar a exercê-lo.",
+    "ao iniciar as atividades do mandato eletivo, não pode continuar a exercê-lo.",
+    "como o início do exercício antecedeu o processo eleitoral, não há óbice a que continue a exercê-lo juntamente com o mandato.",
+    "o seu exercício de modo concomitante com o mandato pressupõe que a comissão de ética da Assembleia Legislativa não identifique potencial conflito de interesses."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 41,
+   "enunciado": "O Estado Alfa editou a Lei nº X, que considerou isentos do imposto sobre a propriedade de veículos automotores (IPVA), os veículos adquiridos mediante arrendamento mercantil e utilizados no aluguel, prestado por permissionários. Esse diploma normativo foi muito comemorado pelos setores econômicos, e criticado por aqueles não alcançados pela benesse. À luz da sistemática constitucional vigente, é correto afirmar que a Lei nº X é",
+   "enun_raw": "O Estado Alfa editou a Lei nº X, que considerou isentos do imposto\nsobre a propriedade de veículos automotores (IPVA), os veículos\nadquiridos mediante arrendamento mercantil e utilizados no\naluguel,\nprestado por permissionários. Esse diploma normativo foi muito\ncomemorado pelos setores econômicos, e criticado por aqueles\nnão alcançados pela benesse.\nÀ luz da sistemática constitucional vigente, é correto afirmar que\na Lei nº X é",
+   "alts": [
+    "inconstitucional, transporte individual de passageiros, na categoria por afrontar a isonomia entre os proprietários de veículos automotores.",
+    "inconstitucional, pois a legislação estadual não pode incursionar na temática, que é regida por lei complementar nacional.",
+    "inconstitucional, pois o sujeito passivo do IPVA é apenas o proprietário do imóvel, não sendo cabível incluir terceiro por equiparação.",
+    "constitucional, pois o tipo e a utilização dada ao veículo podem ser utilizados como critérios diferenciadores da sujeição ao IPVA.",
+    "constitucional, pois o fato gerador do IPVA, à míngua de qualquer referência constitucional, deve ser estabelecido pelo sujeito ativo da obrigação tributária."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 42,
+   "enunciado": "Foi criado grupo de trabalho, no âmbito da Assembleia Legislativa do Estado Delta, com o objetivo de verificar a conformidade constitucional de eventuais medidas legislativas de fomento ao desporto de alto rendimento, bem como em relação à possibilidade de se estabelecer tratamento diferenciado, considerando a forma de exercício do desporto, vale dizer, em caráter profissional e não profissional. Ao fim das reuniões, o grupo de trabalho concluiu corretamente que",
+   "enun_raw": "Foi criado grupo de trabalho, no âmbito da Assembleia Legislativa\ndo Estado Delta, com o objetivo de verificar a conformidade\nconstitucional de eventuais medidas legislativas de fomento ao\ndesporto de alto rendimento, bem como em relação à\npossibilidade de se estabelecer tratamento diferenciado,\nconsiderando a forma de exercício do desporto, vale dizer, em\ncaráter profissional e não profissional.\nAo fim das reuniões, o grupo de trabalho concluiu corretamente\nque",
+   "alts": [
+    "as medidas legislativas alvitradas afrontam a isonomia, não sendo admitidas.",
+    "a destinação de recursos públicos para o desporto de alto rendimento é vedada.",
+    "o Estado Delta deve assumir uma posição de neutralidade em relação ao desporto que não tenha caráter educacional.",
+    "as medidas alvitradas podem ser adotadas com a observância do dever do Estado de fomentar prioritariamente as práticas desportivas não formais.",
+    "as medidas alvitradas se ajustam aos padrões constitucionais, mas a destinação de recursos públicos ao desporto de alto rendimento apenas deve ocorrer em casos específicos. ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO "
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 43,
+   "enunciado": "Pedro, Prefeito do Município Alfa, em seu primeiro mandato eletivo, estava com a saúde debilitada e tinha dúvidas se iria se candidatar à reeleição. Por tal razão, almejava que, caso não se candidatasse, Maria, sua filha, cidadã brasileira com 21 (vinte e um) anos de idade, viesse a fazê-lo. Após consultar a legislação vigente, concluiu Pedro corretamente que Maria",
+   "enun_raw": "Pedro, Prefeito do Município Alfa, em seu primeiro mandato\neletivo, estava com a saúde debilitada e tinha dúvidas se iria se\ncandidatar à reeleição. Por tal razão, almejava que, caso não se\ncandidatasse, Maria, sua filha, cidadã brasileira com 21 (vinte e\num) anos de idade, viesse a fazê-lo.\nApós consultar a legislação vigente, concluiu Pedro corretamente\nque Maria",
+   "alts": [
+    "pode concorrer a qualquer eletivo municipal.",
+    "pode concorrer a um cargo eletivo, mas não ao cargo de Prefeita do Município Alfa.",
+    "pode concorrer ao cargo eletivo de Prefeita do Município Alfa, caso Pedro renuncie ao respectivo mandato até seis meses antes do pleito.",
+    "está inelegível para concorrer a qualquer eletivo em Alfa, óbice que não pode ser afastado, logo, não pode concorrer ao cargo de Prefeita Municipal.",
+    "pode concorrer ao cargo eletivo de Prefeita do Município Alfa, caso Pedro comprove, perante a Justiça Eleitoral, que está acometido de doença grave."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 44,
+   "enunciado": "Foi apresentado projeto de lei ordinária, no âmbito da Assembleia Legislativa do Estado Sigma, visando à criação de uma região metropolitana abrangendo os Municípios W, X e Y, limítrofes entre si. A região passaria a ser responsável pela prestação de serviços públicos de interesse comum, contando com um órgão deliberativo colegiado, do qual participariam os Municípios W, X, Y e o Estado Sigma. A integração à região metropolitana, ademais, independeria da aquiescência dos Municípios. A Comissão de Constituição e Justiça da Assembleia Legislativa concluiu corretamente, ao apreciar a proposição legislativa, que",
+   "enun_raw": "Foi apresentado projeto de lei ordinária, no âmbito da Assembleia\nLegislativa do Estado Sigma, visando à criação de uma região\nmetropolitana abrangendo os Municípios W, X e Y, limítrofes entre\nsi. A região passaria a ser responsável pela prestação de serviços\npúblicos de interesse comum, contando com um órgão\ndeliberativo colegiado, do qual participariam os Municípios W, X,\nY e o Estado Sigma. A integração à região metropolitana, ademais,\nindependeria da aquiescência dos Municípios. A Comissão de\nConstituição e Justiça da Assembleia Legislativa\nconcluiu corretamente, ao apreciar a proposição legislativa, que",
+   "alts": [
+    "há vício de inconstitucionalidade somente em relação à forma adotada.",
+    "não há vício de inconstitucionalidade no projeto de lei apresentado.",
+    "há vício de inconstitucionalidade somente em relação à participação do Estado Sigma no órgão deliberativo da região metropolitana.",
+    "há vício de inconstitucionalidade somente em relação à não exigência de aquiescência dos Municípios, por meio de lei local, para integrar a região metropolitana.",
+    "há vício de inconstitucionalidade em razão da desconsideração da autonomia política dos Municípios na criação, na estruturação e na competência da região metropolitana."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 45,
+   "enunciado": "O planejamento foi alçado a princípio das licitações e contratações da Administração Pública pela Lei nº 14.133/2021. No âmbito dos contratos atinentes às compras a serem realizadas pelo Poder Público, nos termos do mencionado Diploma Legal, é correto afirmar que o planejamento deverá observar o seguinte:",
+   "enun_raw": "O planejamento foi alçado a princípio das licitações e contratações\nda Administração Pública pela Lei nº 14.133/2021. No âmbito dos\ncontratos atinentes às compras a serem realizadas pelo Poder\nPúblico, nos termos do mencionado Diploma Legal, é correto\nafirmar que o planejamento deverá observar o seguinte:",
+   "alts": [
+    "vedação ao parcelamento, ainda que tecnicamente viável e economicamente vantajoso para a Administração Pública;",
+    "dilação do prazo anual para quinquenal em relação à o expectativa de compras quando for pertinente processamento pelo sistema de registro de preços;",
+    "atendimento, dentre outros, do princípio da padronização, considerada a compatibilidade de especificações estéticas, técnicas ou de desempenho;",
+    "condições de aquisição e pagamento de forma diferenciada daquelas do setor privado, bem como condições de guarda e armazenamento que não permitam a deterioração do material;",
+    "determinação de unidades e quantidades a serem adquiridas em função de consumo e utilização prováveis, cuja estimativa será obtida, sempre que possível, mediante adequadas técnicas quantitativas, sendo vedado o fornecimento contínuo."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 46,
+   "enunciado": "Considere as situações abaixo descritas, envolvendo condutas adotadas pela Administração Pública com relação à temática atinente às condições de ingresso no serviço público mediante concurso público: I. Remarcação de teste de aptidão física na data e local previstos em edital de concurso público para candidata gestante II. Realização de etapa de concurso público em dias e horários distintos do previsto no edital do concurso público, por candidato que invoca escusa de consciência religiosa, quando presentes a razoabilidade da alteração, a preservação da igualdade entre todos os candidatos e que não acarrete ônus desproporcional à Administração Pública III. Vedação à posse em cargo Público de candidato aprovado em concurso público que, embora tenha sido acometido por doença grave, não apresenta sintoma incapacitante nem possui restrição relevante que impeça o exercício da função pretendida. À luz da jurisprudência do Supremo Tribunal Federal, são constitucionais as condutas adotadas:",
+   "enun_raw": "Considere as situações abaixo descritas, envolvendo condutas\nadotadas pela Administração Pública com relação à temática\natinente às condições de ingresso no serviço público mediante\nconcurso público:\nI. Remarcação de teste de aptidão física na data e local previstos\nem edital de concurso público para candidata gestante\nII. Realização de etapa de concurso público em dias e horários\ndistintos do previsto no edital do concurso público, por\ncandidato que invoca escusa de consciência religiosa, quando\npresentes a razoabilidade da alteração, a preservação da\nigualdade entre todos os candidatos e que não acarrete ônus\ndesproporcional à Administração Pública\nIII. Vedação à posse em cargo Público de candidato aprovado em\nconcurso público que, embora tenha sido acometido por\ndoença grave, não apresenta sintoma incapacitante nem\npossui restrição relevante que impeça o exercício da função\npretendida.\nÀ luz da jurisprudência do Supremo Tribunal Federal, são\nconstitucionais as condutas adotadas:",
+   "alts": [
+    "Em todos os itens.",
+    "Apenas no item III.",
+    "Apenas nos itens II e III.",
+    "Apenas nos itens I e II.",
+    "Em nenhum dos itens."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 47,
+   "enunciado": "No âmbito do Estado de Pernambuco estão sendo promovidos debates sobre a formalização de consórcios públicos com outros entes federativos para a realização de atividades de interesse comum. Acerca da mencionada temática, tendo em conta o disposto na Lei nº 11.107/2005, assinale a alternativa correta.",
+   "enun_raw": "No âmbito do Estado de Pernambuco estão sendo promovidos\ndebates sobre a formalização de consórcios públicos com outros\nentes federativos para a realização de atividades de interesse\ncomum.\nAcerca da mencionada temática, tendo em conta o disposto na Lei\nnº 11.107/2005, assinale a alternativa correta.",
+   "alts": [
+    "A formalização de consórcio público entre o Estado do Amazonas e Municípios situados no respectivo território não é possível sem a participação da União.",
+    "O consócio público pode importar na instituição de uma Associação Pública, entidade autárquica, que será criada por meio de Decreto a ser editado pelo Governador do Estado do Amazonas, após a formalização do protocolo de intenções.",
+    "O Estado Amazonas é obrigado a submeter o protocolo de intenções à ratificação da Assembleia Legislativa, ainda que a editada lei anterior a sua subscrição disciplinando participação do ente federativo no consórcio público.",
+    "A celebração de um consórcio público entre o Estado do Amazonas e Municípios depende da edição de lei complementar estadual que institua a respectiva aglomeração urbana para viabilizar a sua formalização.",
+    "A formalização de um consórcio público pelo Estado do Amazonas permite que a União celebre convênios com tal consórcio, com o objetivo de viabilizar a descentralização e a prestação de políticas públicas em escalas adequadas."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 48,
+   "enunciado": "Pietro é servidor público do Estado de Pernambuco que está consciente e arrependido da prática de ato doloso de improbidade administrativa que causou prejuízo ao erário, de modo que passou a analisar as normas constantes da Lei nº 8.429/92, com a redação conferida pela Lei nº 14.230/2021 sobre o acordo de não persecução civil, bem como a orientação já consolidada pelo Supremo Tribunal Federal acerca do tema. Assinale a alternativa que apresenta a correta conclusão alcançada por Pietro no contexto apresentado.",
+   "enun_raw": "Pietro é servidor público do Estado de Pernambuco que está\nconsciente e arrependido da prática de ato doloso de improbidade\nadministrativa que causou prejuízo ao erário, de modo que passou\na analisar as normas constantes da Lei nº 8.429/92, com a redação\nconferida pela Lei nº 14.230/2021 sobre o acordo de não\npersecução civil, bem como a orientação já consolidada pelo\nSupremo Tribunal Federal acerca do tema.\nAssinale a alternativa que apresenta a correta conclusão alcançada\npor Pietro no contexto apresentado.",
+   "alts": [
+    "O ente federativo lesado não pode formalizar acordo de não persecução civil, considerando que apenas o Ministério Público tem legitimidade para tanto.",
+    "A celebração de acordo de não persecução civil independe de homologação judicial, quando realizada antes do ajuizamento da ação de improbidade administrativa",
+    "O acordo de não persecução civil não é admitido para os atos de improbidade que causam prejuízo ao erário.",
+    "O acordo de não persecução civil poderá ser formalizado no momento da execução da sentença condenatória.",
+    "Para a formalização do acordo de não persecução civil é prescindível a determinação de reparação integral do dano."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 49,
+   "enunciado": "As questões atinentes ao sistema remuneratório constitucional dos servidores públicos ensejam muitas controvérsias, de modo que existem diversas súmulas vinculantes que versam sobre a matéria. Assinale a alternativa que indica corretamente o teor de uma das aludidas Súmulas.",
+   "enun_raw": "As questões atinentes ao sistema remuneratório constitucional\ndos servidores públicos ensejam muitas controvérsias, de modo\nque existem diversas súmulas vinculantes que versam sobre a\nmatéria.\nAssinale a alternativa que indica corretamente o teor de uma das\naludidas Súmulas.",
+   "alts": [
+    "O vencimento básico do servidor público não pode ser inferior ao salário mínimo.",
+    "Cabe ao Poder Judiciário aumentar o vencimento dos servidores públicos exclusivamente sob o fundamento de isonomia, sem a edição de lei em tal sentido.",
+    "É inconstitucional a vinculação do reajuste de vencimentos de servidores estaduais ou municipais a índices federais de correção monetária.",
+    "Viola a Constituição o estabelecimento de remuneração inferior ao salário mínimo para as praças prestadoras de serviço militar inicial.",
+    "É vedada a edição de lei que adote o subsídio para os servidores organizados em carreira, diante do reconhecimento de direito adquirido ao regime jurídico atinente à remuneração."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 50,
+   "enunciado": "Associação Comidaboa é uma organização da sociedade civil sem fins lucrativos, que se destina a promover a alimentação saudável, a qual desenvolveu um projeto de excelência no seu âmbito de atuação, com relação às merendas escolares nas instituições públicas, que foi apresentado a certo Estado da federação por meio de procedimento de manifestação de interesse social. Após os devidos trâmites, diante da verificação da conveniência e oportunidade em implementar o aludido projeto, o ente federativo pretende formalizar a parceria pertinente, que envolve a transferência de recursos financeiros. Considerando a situação descrita, com base nas disposições constantes da Lei nº 13.019/2014, assinale a alternativa correta.",
+   "enun_raw": "Associação Comidaboa é uma organização da sociedade civil sem\nfins lucrativos, que se destina a promover a alimentação saudável,\na qual desenvolveu um projeto de excelência no seu âmbito de\natuação, com relação às merendas escolares nas instituições\npúblicas, que foi apresentado a certo Estado da federação por\nmeio de procedimento de manifestação de interesse social. Após\nos devidos trâmites, diante da verificação da conveniência e\noportunidade em implementar o aludido projeto, o ente\nfederativo pretende formalizar a parceria pertinente, que envolve\na transferência de recursos financeiros.\nConsiderando a situação descrita, com base nas disposições\nconstantes da Lei nº 13.019/2014, assinale a alternativa correta.",
+   "alts": [
+    "O Estado poderá realizar um termo de fomento para a transferência de recursos públicos objeto de tal parceria, após a realização de chamamento público e mediante cumprimento dos demais requisitos estabelecidos em lei, considerando que a iniciativa foi da Associação Comidaboa.",
+    "A aludida norma determina que a proposta para os instrumentos de parceria que envolvam a transferência de recursos públicos somente pode ser de iniciativa do Poder Público, de modo que a parceria pode ser realizada com a Associação Comidaboa mediante termo de colaboração, após a realização do chamamento público pertinente.",
+    "A aprovação do projeto encaminhado por Associação Comidaboa importa no direito subjetivo à formalização do respectivo acordo de cooperação com o Estado, hipótese em que dispensada a realização de chamamento público.",
+    "O fato de o projeto encaminhado pela Associação Comidaboa ter sido aprovado e resultar na formalização da respectiva parceira não tem relevância para o instrumento, que deverá ser o termo de parceria, sem a necessidade de realização de chamamento público em tais circunstâncias.",
+    "O contrato de gestão é o instrumento adequado para a formalização da parceria decorrente do projeto apresentado pela Associação Comidaboa, sendo dispensada a realização de procedimento licitatório ou outro processo seletivo, em razão de sua aprovação pelas vias pertinentes. ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO "
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 51,
+   "enunciado": "Ao estudar a responsabilidade civil do Estado, Gislaine verificou hipóteses em que doutrina e jurisprudência reconhecem, excepcionalmente, a aplicação da teoria do risco integral, dentre as quais é correto indicar as situações atinentes",
+   "enun_raw": "Ao estudar a responsabilidade civil do Estado, Gislaine verificou\nhipóteses em que doutrina e jurisprudência reconhecem,\nexcepcionalmente, a aplicação da teoria do risco integral, dentre\nas quais é correto indicar as situações atinentes",
+   "alts": [
+    "aos danos provenientes de erro judiciário e aqueles relativos à segurança pública.",
+    "aos danos nucleares e aqueles decorrentes de atividades terroristas em aeronaves de matrícula brasileira operadas por empresa brasileira.",
+    "aos danos ambientais e aqueles concernentes à responsabilização pessoal dos agentes públicos atuando nessa qualidade.",
+    "aos danos relacionados à exploração de minérios e aqueles decorrentes das atividades das concessionárias de serviços públicos.",
+    "aos danos ocasionados pelas pessoas jurídicas de direito aqueles público, decorrentes de atos de guerra. no exercício de suas atribuições, e"
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 52,
+   "enunciado": "Considerando que a doutrina costuma distinguir as modalidades da intervenção do Estado na propriedade em supressivas e restritivas, é correto apontar como exemplo daquelas:",
+   "enun_raw": "Considerando que a doutrina costuma distinguir as modalidades\nda intervenção do Estado na propriedade em supressivas e\nrestritivas, é correto apontar como exemplo daquelas:",
+   "alts": [
+    "as desapropriações indiretas e as servidões administrativas.",
+    "as ocupações temporárias e os tombamentos realizados sobre bens públicos.",
+    "os tombamentos de bens particulares e as requisições administrativas.",
+    "as limitações administrativas que esvaziem o conteúdo econômico da propriedade e as ocupações temporárias.",
+    "as desapropriações por interesse social e as requisições administrativas, em que haja o perecimento do objeto."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 53,
+   "enunciado": "Rogério é servidor estável do Estado do Amazonas que atua na área de controle interno. Diante de questionamentos relacionados à sua função, Rogério esclareceu que o exercício da atividade controladora deve observar as normas elencadas no Decreto-Lei nº 4.567/42 (Lei de Introdução ao Direito Brasileiro – LINDB), com a redação conferida pela Lei nº 13.655/2018. Assinale a alternativa correta quanto aos esclarecimentos prestados por Rogério em tais circunstâncias com base no mencionado Diploma Legal.",
+   "enun_raw": "Rogério é servidor estável do Estado do Amazonas que atua na\nárea de controle interno. Diante de questionamentos relacionados\nà sua função, Rogério esclareceu que o exercício da atividade\ncontroladora deve observar as normas elencadas no Decreto-Lei\nnº 4.567/42 (Lei de Introdução ao Direito Brasileiro – LINDB), com\na redação conferida pela Lei nº 13.655/2018.\nAssinale a alternativa correta quanto aos esclarecimentos\nprestados por Rogério em tais circunstâncias com base no\nmencionado Diploma Legal.",
+   "alts": [
+    "No exercício da atividade controladora, é pertinente a invalidação de atos administrativos com base em valores jurídicos abstratos que sejam consideradas sem as consequências práticas da decisão.",
+    "Na atividade de controle interno, a decretação de invalidação de ato deverá apontar de modo expresso suas consequências administrativas, sendo vedado que a Administração indique condições para que se promova eventual regularização.",
+    "No âmbito do controle interno, caso verificada a ocorrência de vício insanável no ato administrativo, não é necessária a motivação para a respectiva invalidação de pronunciamento que está em dissonância com o ordenamento jurídico.",
+    "Na esfera controladora, a revisão quanto à validade de ato administrativo cuja produção já se houver completado levará em conta as orientações gerais da época, sendo vedado que, com base em mudança posterior de orientação geral, se declarem inválidas situações plenamente constituídas.",
+    "No que concerne à atividade controladora, a decisão acerca da validade de ato administrativo deve averiguar estritamente aspectos de juridicidade, de modo que não podem ser consideradas as circunstâncias práticas que houverem imposto, limitado ou condicionado a ação do agente responsável pela sua edição."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 54,
+   "enunciado": "Sociedade Vigilante cometeu grave infração à Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais) e está muito preocupada com as sanções administrativas que podem ser aplicadas pela autoridade competente. Assinale a alternativa correta acerca da penalidade que está prevista na mencionada norma.",
+   "enun_raw": "Sociedade Vigilante cometeu grave infração à Lei nº 13.709/2018\n(Lei Geral de Proteção de Dados Pessoais) e está muito preocupada\ncom as sanções administrativas que podem ser aplicadas pela\nautoridade competente.\nAssinale a alternativa correta acerca da penalidade que está\nprevista na mencionada norma.",
+   "alts": [
+    "Perdimento de bens e valores.",
+    "Dissolução compulsória da sociedade.",
+    "Declaração de inidoneidade para licitar e contratar com a Administração.",
+    "Multa diária, sem previsão de limites para o total que pode ser alcançado.",
+    "Publicização da infração após devidamente apurada e confirmada a sua ocorrência. ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO "
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 55,
+   "enunciado": "Neide, servidora estável do Estado do Amazonas, estava preparando um colóquio acerca das sociedades de economia mista do respectivo Estado, de modo que entendeu ser pertinente citar algumas peculiaridades previstas na Lei nº 13.303/2016. Assinale a alternativa correta acerca do apontamento a ser realizado por Neide, com base na aludida norma.",
+   "enun_raw": "Neide, servidora estável do Estado do Amazonas, estava\npreparando um colóquio acerca das sociedades de economia mista\ndo respectivo Estado, de modo que entendeu ser pertinente citar\nalgumas peculiaridades previstas na Lei nº 13.303/2016.\nAssinale a alternativa correta acerca do apontamento a ser\nrealizado por Neide, com base na aludida norma.",
+   "alts": [
+    "As sociedades de economia mista estaduais que realizam atividade econômica em regime concorrencial não precisam fazer licitação para a contratação de terceiros para a prestação de serviços, inclusive de engenharia.",
+    "Apenas as sociedades de economia mista estaduais que prestam serviços públicos estão submetidas ao aludido estatuto jurídico, independentemente de atuarem em regime concorrencial ou de monopólio.",
+    "A norma em comento assegura para as sociedades de economia mista estaduais as garantias processuais da Fazenda Pública, bem como a imunidade tributária recíproca.",
+    "Os contratos celebrados no regime da empreitada integral podem ser alterados unilateralmente pelas sociedades de economia estaduais, independentemente, portanto, de cláusula contratual e de acordo entre as partes.",
+    "O estatuto das sociedades de economia mista estaduais de transparência e de estruturas, além de, dentre outros aspectos, mecanismos para proteção dos acionistas. deverá observar regras de governança corporativa,"
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 56,
+   "enunciado": "Ao aprofundar os seus estudos acerca dos atos administrativo, Suelena verificou que nem todos os atos administrativos são dotados do atributo da imperatividade, vindo a concluir corretamente que um exemplo de ato em tais circunstâncias é o seguinte:",
+   "enun_raw": "Ao aprofundar os seus estudos acerca dos atos administrativo,\nSuelena verificou que nem todos os atos administrativos são\ndotados do atributo da imperatividade, vindo a concluir\ncorretamente que um exemplo de ato em tais circunstâncias é o\nseguinte:",
+   "alts": [
+    "Certidão.",
+    "Multa.",
+    "Decreto.",
+    "Portaria.",
+    "Remoção de veículo."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 57,
+   "enunciado": "Em relação à motivação dos atos administrativos, analise as assertivas a seguir: I. As empresas públicas e as sociedades de economia mista têm o dever jurídico de motivar, em ato formal, a demissão de seus empregados concursados. Tal motivação deve consistir em fundamento razoável, não se exigindo, porém, que se legislação enquadre nas hipóteses de justa causa da trabalhista. II. O ato de qualquer dos poderes públicos que seja restritivo de publicidade deve ser motivado objetiva, específica e formalmente, sendo nulos os atos públicos que imponham, genericamente e sem fundamentação válida e específica, impeditivo do direito fundamental à informação. III. Conforme a teoria dos motivos determinantes, a validade do ato administrativo está vinculada à existência e à veracidade dos motivos apontados como fundamentos para a sua adoção, sujeitando o ente público a todos os seus termos. Estão em consonância com a orientação dos Tribunais Superiores as afirmações constantes:",
+   "enun_raw": "Em relação à motivação dos atos administrativos, analise as\nassertivas a seguir:\nI. As empresas públicas e as sociedades de economia mista têm\no dever jurídico de motivar, em ato formal, a demissão de seus\nempregados concursados. Tal motivação deve consistir em\nfundamento razoável, não se exigindo, porém, que se\nlegislação enquadre nas hipóteses de justa causa da trabalhista.\nII. O ato de qualquer dos poderes públicos que seja restritivo de\npublicidade deve ser motivado objetiva, específica e\nformalmente, sendo nulos os atos públicos que imponham,\ngenericamente e sem fundamentação válida e específica,\nimpeditivo do direito fundamental à informação.\nIII. Conforme a teoria dos motivos determinantes, a validade do\nato administrativo está vinculada à existência e à veracidade\ndos motivos apontados como fundamentos para a sua adoção,\nsujeitando o ente público a todos os seus termos.\nEstão em consonância com a orientação dos Tribunais Superiores\nas afirmações constantes:",
+   "alts": [
+    "Apenas do item I.",
+    "Somente do Itens II e III.",
+    "De nenhum dos itens.",
+    "Exclusivamente do item III.",
+    "De todos os itens."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 58,
+   "enunciado": "Osmir, no exercício de suas atribuições como servidor público de certo Estado da Federação, integra um grupo de trabalho que tem por objeto a análise de questões relacionadas aos Programa de Parcerias de Investimentos – PPI, regulamentado pela Lei nº 13.334/2016, de modo que teve que perquirir os objetivos elencados na aludida norma, dentre os quais:",
+   "enun_raw": "Osmir, no exercício de suas atribuições como servidor público de\ncerto Estado da Federação, integra um grupo de trabalho que tem\npor objeto a análise de questões relacionadas aos Programa de\nParcerias de Investimentos – PPI, regulamentado pela Lei nº\n13.334/2016, de modo que teve que perquirir os objetivos\nelencados na aludida norma, dentre os quais:",
+   "alts": [
+    "garantir a expansão com qualidade da infraestrutura pública, com tarifas adequadas.",
+    "reduzir a competição na celebração das parcerias e na prestação dos serviços.",
+    "assegurar a estabilidade e a segurança jurídica, mediante a e ampliação da intervenção estatal nos negócios investimentos.",
+    "promover a estabilidade das políticas públicas de infraestrutura, bem como a legalidade, qualidade, eficiência e transparência da atuação estatal.",
+    "fortalecer o papel regulador do Estado, diminuindo, por conseguinte, a autonomia das entidades estatais de regulação. ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO "
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 59,
+   "erro": "alternativas",
+   "bruto": "",
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 60,
+   "enunciado": "ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO",
+   "enun_raw": "ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO",
+   "alts": [
+    "Lei de Diretrizes Orçamentárias (LDO) do Estado Alfa dispôs em seu Art. X que, no exercício financeiro subsequente, a diferença entre (i) a arrecadação do governo, descartados os juros que auferisse, além de outras receitas similares, e (ii) os gastos realizados, descartados os juros que pagasse, além de outras despesas semelhantes, (iii) deveriam permanecer nos patamares indicados, alcançando, com isso, um objetivo fiscal. À luz da sistemática constitucional, é correto afirmar que o Art. X da LDO dispôs sobre A a meta de resultado nominal.",
+    "a meta de resultado primário.",
+    "a meta de resultado consolidado.",
+    "o espaço fiscal de reinvestimento.",
+    "a trajetória de sustentabilidade da dívida."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 61,
+   "erro": "alternativas",
+   "bruto": "",
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 62,
+   "enunciado": "Com base na Lei de Orçamento (Lei nº 4.320/1964), assinale (V) para a afirmativa verdadeira e (F) para a falsa. ( ) Compreenderá todas as receitas, inclusive as provenientes de operações de crédito por antecipação da receita e as emissões de papel-moeda. ( ) Todas as receitas e despesas constarão pelo seu valor total, vedadas quaisquer deduções. ( ) As cotas de receitas que uma entidade pública deva transferir a outra serão registradas como despesa, no orçamento da entidade obrigada à transferência, e como receita, no orçamento da entidade beneficiada. As afirmativas são, respectivamente,",
+   "enun_raw": "Com base na Lei de Orçamento (Lei nº 4.320/1964), assinale (V)\npara a afirmativa verdadeira e (F) para a falsa.\n( ) Compreenderá todas as receitas, inclusive as provenientes de\noperações de crédito por antecipação da receita e as emissões\nde papel-moeda.\n( ) Todas as receitas e despesas constarão pelo seu valor total,\nvedadas quaisquer deduções.\n( ) As cotas de receitas que uma entidade pública deva transferir\na outra serão registradas como despesa, no orçamento da\nentidade obrigada à transferência, e como receita, no orçamento\nda entidade beneficiada.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – V – V.",
+    "V – V – F.",
+    "V – F – V.",
+    "F – V – V.",
+    "F – V – F."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 63,
+   "enunciado": "Em 2020, um estado brasileiro contraiu um empréstimo de longo prazo, com amortização gradual realizada anualmente. De acordo com a Lei nº 4.320/64, as dotações para amortização da dívida pública são classificadas como",
+   "enun_raw": "Em 2020, um estado brasileiro contraiu um empréstimo de longo\nprazo, com amortização gradual realizada anualmente.\nDe acordo com a Lei nº 4.320/64, as dotações para amortização\nda dívida pública são classificadas como",
+   "alts": [
+    "investimentos",
+    "despesas de custeio.",
+    "inversões financeiras.",
+    "transferências correntes",
+    "transferências de capital."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 64,
+   "enunciado": "De acordo com a Constituição Federal, a Lei de Diretrizes Orçamentárias (LDO) é o instrumento que estabelece uma série de elementos constitutivos, entre os quais: I. a inclusão das metas e prioridades da Administração Pública federal; II. o estabelecimento da política de aplicação das agências financeiras oficiais de fomento; III. o estabelecimento das diretrizes de política fiscal e respectivas metas, em consonância com trajetória sustentável da dívida pública.",
+   "enun_raw": "De acordo com a Constituição Federal, a Lei de Diretrizes\nOrçamentárias (LDO) é o instrumento que estabelece uma série\nde elementos constitutivos, entre os quais:\nI. a inclusão das metas e prioridades da Administração Pública\nfederal;\nII. o estabelecimento da política de aplicação das agências\nfinanceiras oficiais de fomento;\nIII. o estabelecimento das diretrizes de política fiscal e\nrespectivas metas, em consonância com trajetória sustentável da\ndívida pública.",
+   "alts": [
+    "LDO contém o que se afirma em A I, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III. "
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 65,
+   "enunciado": "ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO De acordo com a Constituição Federal, a Lei Orçamentária Anual compreenderá o orçamento",
+   "enun_raw": "ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO\nDe acordo com a Constituição Federal, a Lei Orçamentária Anual\ncompreenderá o orçamento",
+   "alts": [
+    "fiscal, da educação e da saúde.",
+    "de investimento, saúde e segurança.",
+    "fiscal, de investimento e de seguridade social.",
+    "de seguridade social, saúde e educação.",
+    "de investimento, seguridade social e saúde."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 66,
+   "enunciado": "Em 15/02/2024, em seu último ano de mandato, o prefeito de determinado Município pretendeu realizar operação de crédito por antecipação de receita para cobrir insuficiência de caixa no valor de R$ 1.000.000,00, considerado material, durante o exercício. À luz da Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal), tal ato estava",
+   "enun_raw": "Em 15/02/2024, em seu último ano de mandato, o prefeito de\ndeterminado Município pretendeu realizar operação de crédito\npor antecipação de receita para cobrir insuficiência de caixa no\nvalor de R$ 1.000.000,00, considerado material, durante o\nexercício.\nÀ luz da Lei Complementar nº 101/2000 (Lei de Responsabilidade\nFiscal), tal ato estava",
+   "alts": [
+    "proibido, pelo fato de o valor ser considerado material.",
+    "proibido, por ser o último ano de mandato do Prefeito Municipal.",
+    "proibido, uma vez que deve ser realizado até o décimo dia do início do exercício.",
+    "permitido, desde que não exista, na data, operação anterior da mesma natureza não integralmente resgatada.",
+    "permitido, desde que o Município tenha formalizado seu pleito, fundamentando-o em parecer que demonstra a relação custo-benefício."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 67,
+   "enunciado": "De acordo com a Lei nº 4.320/1964, a abertura dos créditos suplementares e especiais depende da existência de recursos disponíveis e deve ser precedida de exposição justificativa. Entre esses recursos, estão os provenientes de excesso de arrecadação. No entanto, para determinar os recursos utilizáveis decorrentes de excesso de arrecadação, deve-se deduzir a importância do(s)",
+   "enun_raw": "De acordo com a Lei nº 4.320/1964, a abertura dos créditos\nsuplementares e especiais depende da existência de recursos\ndisponíveis e deve ser precedida de exposição justificativa. Entre\nesses recursos, estão os provenientes de excesso de\narrecadação.\nNo entanto, para determinar os recursos utilizáveis decorrentes\nde excesso de arrecadação, deve-se deduzir a importância do(s)",
+   "alts": [
+    "total de dotações orçamentárias.",
+    "produto de operações de crédito autorizadas.",
+    "créditos extraordinários abertos no exercício.",
+    "créditos suplementares e especiais abertos no exercício anterior.",
+    "resultado da subtração do ativo financeiro e do passivo financeiro."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 68,
+   "enunciado": "Ano: 2025 Banca: FGV Órgão: PGM - RJ Prova: FGV - 2025 - PGM - RJ - Analista de Procuradoria - Especialidade Gestão Com relação à inclusão da administração indireta no Plano Plurianual (PPA), na Lei de Diretrizes Orçamentárias (LDO) e na Lei Orçamentária Anual (LOA), especialmente quanto a empresas estatais dependentes e independentes, avalie as afirmativas a seguir e assinale (V) para afirmativa verdadeira e (F) para falsa. ( ) As empresas estatais dependentes devem ser incluídas no orçamento fiscal da LOA, abrangendo suas receitas e despesas. ( ) As empresas estatais independentes, que não recebem recursos do ente para custeio ou pessoal, devem ser completamente excluídas do PPA e da LDO, sem necessidade de alinhamento às metas fiscais ou diretrizes orçamentárias. ( ) A LDO disporá sobre condições e exigências para transferências de recursos às empresas estatais. As afirmativas são, respectivamente,",
+   "enun_raw": "Ano: 2025 Banca: FGV Órgão: PGM - RJ Prova: FGV - 2025 - PGM\n- RJ - Analista de Procuradoria - Especialidade Gestão\nCom relação à inclusão da administração indireta no Plano\nPlurianual (PPA), na Lei de Diretrizes Orçamentárias (LDO) e na\nLei Orçamentária Anual (LOA), especialmente quanto a empresas\nestatais dependentes e independentes, avalie as afirmativas a\nseguir e assinale (V) para afirmativa verdadeira e (F) para falsa.\n( ) As empresas estatais dependentes devem ser incluídas no\norçamento fiscal da LOA, abrangendo suas receitas e despesas.\n( ) As empresas estatais independentes, que não recebem\nrecursos do ente para custeio ou pessoal, devem ser\ncompletamente excluídas do PPA e da LDO, sem necessidade de\nalinhamento às metas fiscais ou diretrizes orçamentárias.\n( ) A LDO disporá sobre condições e exigências para\ntransferências de recursos às empresas estatais.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – F – V.",
+    "V – V – F.",
+    "F – V – V.",
+    "F – F – V.",
+    "F – V – F."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 69,
+   "enunciado": "ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO De acordo com a Lei nº 4.320/64, a Lei do Orçamento deve discriminar a receita e a despesa de modo a evidenciar a política econômico-financeira e o programa de trabalho do Governo, obedecidos os princípios orçamentários de unidade, universalidade e anualidade. Com base nesses princípios, analise as assertivas a seguir. I. O princípio da unidade determina a existência de orçamento único para cada um dos entes federados, a fim de evitar de múltiplos orçamentos paralelos dentro da mesma pessoa política. Assim, todas as receitas previstas e despesas fixadas, em cada exercício financeiro, devem integrar um único documento legal em cada esfera federativa. II. O princípio da universalidade determina que a Lei Orçamentária Anual não poderá conter dispositivo estranho à previsão da receita e à fixação da despesa, ressalvando-se a autorização para abertura de crédito suplementar e a contratação de operações de crédito. III. O princípio da anualidade determina que a Lei Orçamentária Anual de cada ente federado deverá conter todas as receitas e despesas dos órgãos, entidades, fundos e fundações instituídas e mantidas pelo poder público daquele intervalo, definido de acordo com as suas especificidades. Está correto o que se afirma em",
+   "enun_raw": "ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO\nDe acordo com a Lei nº 4.320/64, a Lei do Orçamento deve\ndiscriminar a receita e a despesa de modo a evidenciar a política\neconômico-financeira e o programa de trabalho do Governo,\nobedecidos os princípios orçamentários de unidade,\nuniversalidade e anualidade.\nCom base nesses princípios, analise as assertivas a seguir.\nI. O princípio da unidade determina a existência de orçamento\núnico para cada um dos entes federados, a fim de evitar de\nmúltiplos orçamentos paralelos dentro da mesma pessoa\npolítica. Assim, todas as receitas previstas e despesas fixadas, em\ncada exercício financeiro, devem integrar um único documento\nlegal em cada esfera federativa.\nII. O princípio da universalidade determina que a Lei\nOrçamentária Anual não poderá conter dispositivo estranho à\nprevisão da receita e à fixação da despesa, ressalvando-se a\nautorização para abertura de crédito suplementar e a\ncontratação de operações de crédito.\nIII. O princípio da anualidade determina que a Lei Orçamentária\nAnual de cada ente federado deverá conter todas as receitas e\ndespesas dos órgãos, entidades, fundos e fundações instituídas e\nmantidas pelo poder público daquele intervalo, definido de\nacordo com as suas especificidades.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": null,
+   "anulada": false
+  },
+  {
+   "num": 70,
+   "enunciado": "O orçamento público constitui instrumento fundamental de planejamento e gestão estatal. Trata-se de peça que materializa a relação entre os Poderes Executivo e Legislativo, submetendose a princípios constitucionais e legais específicos. Considerando essas características e a disciplina jurídica aplicável ao tema, assinale a afirmativa correta.",
+   "enun_raw": "O orçamento público constitui instrumento fundamental de\nplanejamento e gestão estatal. Trata-se de peça que materializa\na relação entre os Poderes Executivo e Legislativo, submetendo-\nse a princípios constitucionais e legais específicos.\nConsiderando essas características e a disciplina jurídica\naplicável ao tema, assinale a afirmativa correta.",
+   "alts": [
+    "O orçamento público é um ato administrativo interno que dispensa aprovação do Poder Legislativo.",
+    "O orçamento público deve ser elaborado e executado a cada dois anos, coincidindo com o mandato do chefe do Poder Executivo.",
+    "O orçamento público tem como função principal estimar as receitas e fixar as despesas para um determinado exercício financeiro, sendo aprovado por lei.",
+    "O orçamento público não segue princípios constitucionais e legais, podendo excluir receitas ou despesas que o Executivo julgar desnecessárias.",
+    "O orçamento público é instrumento do Poder Legislativo, que o elabora e o executa sem participação do Poder Executivo."
+   ],
+   "gabarito": null,
+   "anulada": false
+  }
+ ]
+}

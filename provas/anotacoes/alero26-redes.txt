@@ -1,0 +1,41 @@
+# ALERO 2026 (FGV) — TI: Infraestrutura de Redes e Comunicação
+41|alg|Fila × pilha|Processar na ordem de chegada é fila (FIFO). Histórico de navegação, em que se volta à página mais recente, é pilha (LIFO) (D).
+42|so|TLB — tradução de endereços|A TLB é a cache de hardware da tabela de páginas, que acelera a tradução de endereços virtuais em físicos. Se não for isolada ou invalidada corretamente na troca de contexto, pode expor dados entre processos (canais laterais) (D).
+43|dev|Python — decorators|Um decorator (@) envolve uma função existente com lógica adicional — log, autenticação, cache — sem alterar seu código (D).
+44|dev|Python — duck typing|Duck typing: "se anda e grasna como pato, é pato" — basta o objeto ter o método contabilizar(), sem exigir herança ou interface declarada (A).
+45|dev|Python — imutabilidade e chaves de dicionário|Chaves de dicionário precisam ser hashable; os imutáveis (int, str, tuplas de imutáveis) têm hash estável, o que garante a integridade da tabela hash (B). Uma tupla que contém lista não é hashable; classes próprias podem ser chaves (o hash padrão é por identidade).
+46|alg|Hash — agrupamento primário|Na sondagem linear, com ocupação alta, formam-se longas sequências contíguas de posições ocupadas que crescem e aumentam o custo das buscas: agrupamento primário (B). O agrupamento secundário ocorre na sondagem quadrática.
+47|redes|OSI — camada de enlace|A camada de enlace (2) organiza os bits em quadros, detecta erros (FCS/CRC) e usa endereços físicos (MAC) (C).
+48|redes|Fibra monomodo|Para 10 Gbps a 15 km usa-se fibra monomodo: o núcleo fino propaga um único modo de luz, com baixa dispersão e atenuação em longas distâncias (C). A multimodo alcança poucas centenas de metros nessa taxa.
+49|redes|Topologia em estrela|Todos os dispositivos ligados a um nó central (switch) formam a topologia em estrela (C).
+50|redes|TCP|O TCP é orientado a conexão e garante entrega confiável e ordenada, com confirmações, retransmissão e números de sequência (D).
+51|redes|IPv6 — notação abreviada|Remove-se zeros à esquerda (0DB8→DB8, 0001→1) e substitui-se uma única sequência de grupos zerados por "::": 2001:DB8::FE00:1 (E). (D) perde dois grupos; (C) mantém zeros desnecessários e mistura formas.
+52|redes|Roteador|O roteador decide por endereços lógicos (IP), roda protocolos como OSPF e BGP e opera na camada de rede (3) (D).
+53|redes|HTTP|O HTTP transfere as páginas e os recursos web entre servidor e navegador (A); com TLS, torna-se HTTPS.
+54|redes|MPLS — camada|O MPLS é chamado de "camada 2,5": insere um rótulo entre o cabeçalho de enlace e o IP e é usado para engenharia de tráfego, QoS e VPNs (C).
+55|redes|Sub-redes — /27|Para 30 hosts, 2⁵ − 2 = 30 → /27 (255.255.255.224) (C). /28 dá apenas 14.
+56|redes|Wi-Fi — 5 GHz|O 802.11ac opera em 5 GHz com canais de 80/160 MHz, e o 802.11ax também usa 5 GHz (além de 2,4/6 GHz) com canais largos (D). 802.11b/g são de 2,4 GHz; 802.3 é Ethernet.
+57|redes|Repetidor/hub — camada física|Repetidor (e hub) apenas regenera o sinal elétrico, sem ler MAC nem IP: camada física (1) (D).
+58|seg|Worm|O worm se autorreplica e se propaga pela rede explorando vulnerabilidades, sem ação do usuário (C).
+59|seg|NGFW — firewall de nova geração|O NGFW soma ao filtro de pacotes a inspeção profunda (DPI), o controle por aplicação e por usuário e o IPS integrado — camadas 4 a 7 (A). O WAF protege especificamente aplicações web.
+60|seg|Assinatura digital — criptografia assimétrica|A assinatura usa par de chaves: o hash é cifrado com a chave privada do signatário e verificado com a pública — criptografia assimétrica (C).
+61|seg|DDoS|Milhares de máquinas comprometidas (botnet) inundando o alvo caracterizam negação de serviço distribuída — DDoS (B).
+62|seg|IPS|O IPS detecta e age: bloqueia a conexão ou o IP de origem em tempo real (D). O IDS apenas alerta.
+63|seg|Phishing|E-mail que se passa por entidade confiável e leva a uma página falsa de login para roubar credenciais é phishing (C).
+64|seg|VPN|A VPN cria um túnel criptografado sobre a internet, dando a usuários remotos acesso à rede corporativa com confidencialidade e integridade (C).
+65|seg|Resposta a incidentes — contenção|Na contenção inicial, isola-se o sistema ou segmento afetado para interromper a ação do invasor, preservando evidências (C). A restauração vem depois, na recuperação.
+66|redes|NAT|O NAT (especialmente o PAT/sobrecarga) traduz IPs privados em públicos e permite que vários hosts compartilhem poucos endereços públicos (D).
+67|seg|Ransomware|O ransomware criptografa os dados e exige resgate pela chave (C).
+68|seg|Spoofing|Falsificar o endereço de origem (MAC, IP, ARP) para se passar por dispositivo legítimo é spoofing (B).
+69|seg|Criptografia simétrica|A cifra simétrica (por exemplo, AES) usa a mesma chave para cifrar e decifrar e tem alto desempenho, por isso é ideal para grandes volumes de dados (E).
+70|seg|Proxy|O proxy (forward) intermedeia o acesso dos usuários internos à internet, aplica filtragem de conteúdo, faz cache e pode ocultar os clientes (B).
+71|seg|WAF|O WAF inspeciona o tráfego HTTP/HTTPS e bloqueia ataques de aplicação, como SQL injection e XSS (C).
+72|seg|Spyware e keylogger|O spyware monitora e envia dados e capturas de tela; o keylogger registra as teclas digitadas (B).
+73|seg|SSL/TLS e S/MIME|O TLS (sucessor do SSL) protege o HTTP (HTTPS); o S/MIME assina e cifra o conteúdo de e-mails (D).
+74|seg|Resposta a incidentes — recuperação|Depois da contenção e da erradicação vêm a recuperação (restabelecer serviços, restaurar backups) e as lições aprendidas (documentar e prevenir), como no NIST SP 800-61 (E).
+75|seg|SYN flood|O envio massivo de SYN com IPs forjados deixa conexões semiabertas e esgota a tabela de estados: ataque de inundação (flood) (C). Mitigação: SYN cookies e rate limiting.
+76|so|VDI|A VDI hospeda os desktops virtuais no datacenter, acessados por thin clients ou outros dispositivos, com gestão centralizada (B).
+77|devops|GCP — App Engine|O App Engine é o PaaS do Google Cloud: implanta e escala aplicações automaticamente, sem gerenciar servidores (C). O Compute Engine é IaaS (VMs); o Cloud Functions é FaaS/serverless.
+78|bd|Sharding|Sharding é o particionamento horizontal dos dados entre vários nós independentes, para escalar (D).
+79|devops|Nuvem — responsabilidade compartilhada (SaaS)|No SaaS, o provedor cuida de infraestrutura, sistema operacional e aplicação; ao cliente cabe gerenciar dados, identidades e controle de acesso dos usuários (D).
+80|so|Paravirtualização|Na paravirtualização, o kernel do SO convidado é modificado para fazer hypercalls ao hipervisor, com ganho de desempenho (D). Na virtualização completa, o SO convidado roda sem modificação.

@@ -1,0 +1,41 @@
+# ALEAM 2025 (FGV) — Analista de Redes de Comunicação de Dados — específicas
+41|redes|Modelo TCP/IP — transporte|A camada de transporte (TCP/UDP) faz a comunicação fim a fim entre processos: segmentação, controle de fluxo e, no TCP, estabelecimento de conexão (B). A camada de sessão não existe no modelo TCP/IP.
+42|redes|ARP|O ARP descobre o endereço MAC correspondente a um IP da rede local, enviando requisição em broadcast (C). O RARP faz o inverso (obsoleto); ICMP envia mensagens de controle; IGMP gerencia grupos multicast.
+43|bd|Portas padrão de SGBDs|Oracle = 1521 (B). SQL Server = 1433; MySQL = 3306; PostgreSQL = 5432; MongoDB = 27017.
+44|redes|VoIP — codec G.711|O G.711 usa PCM sem compressão: 8.000 amostras/s × 8 bits = 64 kbps (D). G.729 usa 8 kbps, com compressão.
+45|redes|RIP — limite de saltos|O RIP considera válida uma rota de até 15 saltos; 16 significa inalcançável (B). Por isso o protocolo não serve a redes grandes.
+46|redes|UDP × TCP|O UDP não é orientado a conexão e não garante entrega, ordem nem controle de fluxo — daí a baixa latência (D). Handshake de três vias e janelas deslizantes são características do TCP.
+47|redes|Virtual IP (VIP)|O IP virtual é compartilhado entre servidores e não fica preso a uma interface física; em falha, migra para outro nó (failover) via VRRP, HSRP ou keepalived (C).
+48|redes|VPN LAN-to-LAN|A VPN site-a-site (LAN-to-LAN) liga permanentemente redes inteiras (matriz e filiais); o acesso remoto conecta usuários individuais sob demanda (B).
+49|redes|Wi-Fi 802.11n|O 802.11n (Wi-Fi 4) opera em 2,4 e 5 GHz, introduziu MIMO e a união de canais de 40 MHz, com até 600 Mbps teóricos (D). O 802.11ac opera só em 5 GHz; o 802.11ax, em 2,4, 5 e 6 GHz.
+50|bd|Transações|A transação agrupa operações como unidade lógica de trabalho: ou tudo é confirmado (COMMIT) ou tudo é desfeito (ROLLBACK), garantindo atomicidade (C).
+51|seg|IDS × IPS|O IPS fica em linha (inline) e bloqueia automaticamente o tráfego malicioso; o IDS, tipicamente passivo (porta espelhada), apenas detecta e alerta (D).
+52|redes|DNS — registro AAAA|O registro AAAA aponta um nome para um IPv6 (B). A = IPv4; CNAME = apelido; MX = servidor de e-mail; PTR = resolução reversa.
+53|redes|RTP|O RTP transporta a mídia em tempo real com timestamps e números de sequência (C). O SIP sinaliza (estabelece e encerra chamadas); o RTCP monitora a qualidade; H.323 é uma suíte de protocolos.
+54|bd|Stored procedure|O procedimento armazenado é um conjunto de comandos SQL armazenado no servidor, parametrizável e reutilizável (C). A trigger dispara automaticamente com eventos; a view é uma consulta nomeada.
+55|redes|Meios de transmissão — fibra óptica|A fibra óptica transmite luz, por isso é imune a interferência eletromagnética, e alcança longas distâncias sem regeneração (A).
+56|redes|Spanning Tree|O STP (802.1D) evita loops de camada 2 bloqueando portas redundantes e mantendo uma topologia em árvore; se um enlace falha, reativa o caminho alternativo (E).
+57|bd|Triggers|A trigger (gatilho) executa ações automaticamente em resposta a INSERT, UPDATE ou DELETE em uma tabela (E).
+58|redes|H.323 — H.245|Na suíte H.323, o H.245 negocia capacidades e controla os canais lógicos de mídia (B). O H.225 cuida da sinalização de chamada e do RAS; H.261 e H.264 são codecs de vídeo; H.450 trata de serviços suplementares.
+59|redes|CSMA/CD|CD (Collision Detection) é a detecção de colisões durante a transmissão, em redes half-duplex: ao detectar a colisão, a estação envia um sinal de jam e espera um tempo aleatório (backoff) (C).
+60|so|Tolerância a falhas|Continuar operando normalmente apesar da falha de componentes, graças à redundância e ao failover, é tolerância a falhas (D). Escalabilidade trata de crescer; disaster recovery, de recuperar após um desastre.
+61|redes|Sub-redes IPv4|Para criar 32 sub-redes a partir de /18 são necessários 5 bits (2⁵ = 32) → /23. Sobram 9 bits para hosts: 2⁹ − 2 = 510 hosts válidos por sub-rede (A).
+62|bd|MySQL InnoDB — tuning|As três afirmativas são boas práticas: buffer pool com cerca de 70–80% da RAM em servidor dedicado; innodb_flush_log_at_trx_commit = 2 (grava no cache do SO a cada commit e faz o flush a cada segundo — perda de até ~1 s em queda do SO); redo log dimensionado para 1–2 h de escrita (D).
+63|redes|RADIUS — portas|O RADIUS usa UDP, porta 1812 para autenticação e 1813 para contabilização (accounting) (D). As antigas 1645/1646 também são UDP; TACACS+ usa TCP 49.
+64|redes|Wi-Fi 6 (802.11ax)|I correta (OFDMA divide o canal entre vários clientes). III correta (Target Wake Time economiza energia em IoT). II errada: o 802.11ac opera só em 5 GHz, e o 802.11ax opera em 2,4 e 5 GHz (6 GHz no Wi-Fi 6E) (B).
+65|redes|BGP|O BGP é protocolo de vetor de caminho (path vector), EGP entre sistemas autônomos, e estabelece sessões TCP na porta 179 (C). Não usa contagem de saltos nem atualizações periódicas de 30 s (isso é RIP).
+66|redes|SD-WAN|O SD-WAN abstrai vários transportes (MPLS, internet, LTE) e escolhe dinamicamente o caminho por políticas, desempenho das aplicações e estado dos enlaces, com gerência centralizada (E).
+67|bd|Níveis de isolamento|READ UNCOMMITTED permite ler dados não confirmados de outras transações — leitura suja (dirty read) (A). READ COMMITTED já impede a leitura suja.
+68|redes|802.1X — componentes|Os três papéis do 802.1X são: suplicante (dispositivo do usuário), autenticador (switch ou AP) e servidor de autenticação (geralmente RADIUS) (B).
+69|seg|DDoS por amplificação|A mitigação inclui BCP 38 (filtrar pacotes com IP de origem falsificado na entrada da rede), limitar a taxa de respostas (rate limiting) e separar DNS autoritativo de recursivo, evitando resolvedores abertos (E).
+70|bd|Oracle — Fine-Grained Auditing|O FGA permite auditar acessos com condições detalhadas (por exemplo, SELECT em linhas em que salario > X), por política (DBMS_FGA) (E).
+71|redes|MPLS — LSR|Os roteadores do núcleo MPLS que comutam apenas pelo rótulo (label) são os LSR — Label Switch Routers (C). Os LER/PE ficam na borda, inserem e removem rótulos.
+72|redes|H.264|O H.264 (MPEG-4 AVC) oferece ótima qualidade com alta eficiência de compressão e tem suporte amplo, sendo adequado a tempo real (C).
+73|bd|SQL Server AlwaysOn — backup|I correta (backups completos COPY_ONLY nas réplicas secundárias). III correta (BACKUP_PRIORITY define a preferência de réplica). II é falsa: backups de log podem ser feitos nas secundárias, e a cadeia de LSN se mantém consistente no grupo (A).
+74|redes|SDN — OpenFlow|As três estão corretas: as entradas de fluxo têm match fields, prioridade, contadores, instruções e timeouts; no table-miss, pode-se descartar, enviar ao controlador ou seguir para outra tabela; entradas de maior prioridade são avaliadas primeiro (A).
+75|bd|PostgreSQL — otimizador|O planejador depende de estatísticas e de parâmetros de custo: ajustar random_page_cost ao tipo de storage (SSD), effective_cache_size e work_mem, aumentar default_statistics_target em colunas críticas e rodar ANALYZE (C). Desligar índices ou o autovacuum, ou rodar VACUUM FULL em horário comercial, piora o cenário.
+76|redes|Wi-Fi de alta densidade|I correta (taxas legadas ocupam muito tempo de ar). III correta (BSS Coloring melhora o reúso espacial). II errada: em alta densidade usam-se canais estreitos (20/40 MHz), para ter mais canais sem sobreposição; 160 MHz aumentaria a interferência (A).
+77|seg|WAF|O WAF atua na camada 7 contra ataques de aplicação (SQLi, XSS), mas não substitui o desenvolvimento seguro (B). Recomenda-se começar em modo de detecção/aprendizado para calibrar regras e evitar falsos positivos.
+78|bd|Oracle RAC — Cache Fusion|As três estão corretas: o Cache Fusion transfere blocos entre instâncias pela interconexão, sem passar pelo disco; o GCS coordena os blocos compartilhados; o GES gerencia enfileiramentos e bloqueios e se reconfigura após falha de nó (A).
+79|redes|IPv6 — endereçamento|A prática recomendada é /64 por segmento: é o tamanho exigido pelo SLAAC e simplifica a operação. Um /48 fornece 65.536 sub-redes /64 (E).
+80|bd|MySQL — atraso de replicação|Replicação paralela (slave_parallel_workers), otimização das consultas pesadas na réplica e, para escritas críticas, replicação semissíncrona atacam a causa do atraso de forma sustentável (B). Desligar o binlog quebraria a replicação.

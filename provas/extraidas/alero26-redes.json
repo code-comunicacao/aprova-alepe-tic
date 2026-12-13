@@ -1,0 +1,1223 @@
+{
+ "meta": {
+  "orgao": "ALERO",
+  "ano": 2026,
+  "banca": "FGV",
+  "cargo": "Analista Legislativo – TI: Infraestrutura de Redes e Comunicação"
+ },
+ "textos": {
+  "T1": "ATENÇÃO: o texto a seguir, que é a última página do livro\nOs Sertões, de Euclides da Cunha, refere-se às próximas\n10 questões.\nCanudos não se rendeu\nFechemos este livro.\nCanudos não se rendeu. Exemplo único em toda a história,\nresistiu até ao esgotamento completo. Expugnado palmo a palmo,\nna precisão integral do termo, caiu no dia 5, ao entardecer, quando\ncaíram os seus últimos defensores, que todos morreram. Eram\nquatro apenas: um velho, dois homens feitos e uma criança, na\nfrente dos quais rugiam raivosamente 5 mil soldados.\nForremo-nos à tarefa de descrever os seus últimos momentos.\nNem poderíamos fazê-lo. Esta página, imaginamo-la sempre\nprofundamente emocionante e trágica; mas cerramo-la vacilante\ne sem brilhos.\nVimos como quem vinga uma montanha altíssima. No alto, a\npar de uma perspectiva maior, a vertigem...\nAdemais, não desafiaria a incredulidade do futuro a narrativa\nde pormenores em que se amostrassem mulheres precipitando-se\nnas fogueiras dos próprios lares, abraçadas aos filhos\npequeninos...\n[...] Caiu o arraial a 5. No dia 6 acabaram de o destruir\ndesmanchando-lhe as casas, 5.200, cuidadosamente contadas."
+ },
+ "questoes": [
+  {
+   "num": 1,
+   "disciplina": "",
+   "enunciado": "A primeira frase do texto – “Fechemos este livro” – aparece escrita na primeira pessoa do plural porque",
+   "enun_raw": "A primeira frase do texto – “Fechemos este livro” – aparece escrita\nna primeira pessoa do plural porque",
+   "alts": [
+    "se refere ao autor e aos seus possíveis leitores.",
+    "está ligada à pessoa do autor e ao grupo de pessoas que o auxiliavam.",
+    "se trata de um plural enfático, já que se trata de uma ação praticada pelo autor do livro.",
+    "se liga às pessoas do autor e do editor do texto.",
+    "se prende a todos os futuros leitores da obra."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 2,
+   "disciplina": "",
+   "enunciado": "“Eram quatro apenas: um velho, dois homens feitos e uma criança, na frente dos quais rugiam raivosamente 5 mil soldados.” Com esse segmento, o autor pretende",
+   "enun_raw": "“Eram quatro apenas: um velho, dois homens feitos e uma criança,\nna frente dos quais rugiam raivosamente 5 mil soldados.”\nCom esse segmento, o autor pretende",
+   "alts": [
+    "indicar o despreparo dos habitantes de Canudos diante de um poderoso inimigo.",
+    "demonstrar o heroísmo dos defensores do povoado de Canudos diante da tropa do Exército brasileiro.",
+    "mostrar o fanatismo dos moradores de Canudos, já que não havia a menor chance de resistência.",
+    "destacar a crueldade das tropas, já que os adversários não tinham a menor chance de enfrentá-los.",
+    "comprovar a veracidade de sua narrativa, dando pormenores da situação narrada."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 3,
+   "disciplina": "",
+   "enunciado": "“Forremo-nos à tarefa de descrever os seus últimos momentos. Nem poderíamos fazê-lo. Esta página, imaginamo-la sempre profundamente emocionante e trágica; mas cerramo-la vacilante e sem brilhos. “ Assinale a afirmativa incorreta sobre esse segmento do texto.",
+   "enun_raw": "“Forremo-nos à tarefa de descrever os seus últimos momentos.\nNem poderíamos fazê-lo. Esta página, imaginamo-la sempre\nprofundamente emocionante e trágica; mas cerramo-la vacilante\ne sem brilhos. “\nAssinale a afirmativa incorreta sobre esse segmento do texto.",
+   "alts": [
+    "O autor se nega a relatar os últimos acontecimentos pela impossibilidade de fazê-lo.",
+    "O verbo “descrever” está empregado em lugar de “narrar”, já que se trata de uma sequência de acontecimentos.",
+    "O narrador mostra sua decepção diante dos acontecimentos que ele imaginara grandiosos.",
+    "O escritor mostra a impossibilidade de descrever os fatos por sua exagerada crueldade.",
+    "O texto indica a limitação do autor do texto diante de alguns."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 4,
+   "disciplina": "",
+   "enunciado": "“Ademais, não desafiaria a incredulidade do futuro a narrativa de pormenores em que se amostrassem mulheres precipitando-se nas fogueiras dos próprios lares, abraçadas aos filhos pequeninos... “ A incredulidade dos leitores futuros se deve",
+   "enun_raw": "“Ademais, não desafiaria a incredulidade do futuro a narrativa de\npormenores em que se amostrassem mulheres precipitando-se\nnas fogueiras dos próprios lares, abraçadas aos filhos\npequeninos... “\nA incredulidade dos leitores futuros se deve",
+   "alts": [
+    "à presença de ações humanamente inimagináveis.",
+    "à falta de documentos que comprovem os fatos narrados.",
+    "à ausência de outros depoimentos que confirmem o que é relatado.",
+    "ao fato de as ações narradas não terem sido presenciadas pelo autor, mas somente contadas a ele.",
+    "ao exagero das histórias contadas sobre esse episódio da história nacional."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 5,
+   "disciplina": "",
+   "enunciado": "“Eram quatro apenas: um velho, dois homens feitos e uma criança, na frente dos quais rugiam raivosamente 5 mil soldados.” Nesse segmento o termo “dos quais” retoma um termo anterior – “um velho, dois homens feitos e uma criança”. Nas opções a seguir, de citações diversas, há termos destacados que são referidos na continuidade da frase. Assinale aquela em que essa segunda referência é feita por um termo cognato.",
+   "enun_raw": "“Eram quatro apenas: um velho, dois homens feitos e uma criança,\nna frente dos quais rugiam raivosamente 5 mil soldados.”\nNesse segmento o termo “dos quais” retoma um termo anterior –\n“um velho, dois homens feitos e uma criança”.\nNas opções a seguir, de citações diversas, há termos destacados\nque são referidos na continuidade da frase. Assinale aquela em\nque essa segunda referência é feita por um termo cognato.",
+   "alts": [
+    "“Muitos julgam cumprir o seu dever pronunciando aforismos abstratos para uso alheio em vez de pregar por meio de exemplo.” (Ibsen)",
+    "“Qualquer coisa que faças, faze-o com prudência e considera o fim.” (Gesta Romanorum)",
+    "“Nunca fazemos bem alguma coisa enquanto não paramos de pensar na maneira de fazê-la.” (W. Hazlitt)",
+    "“Viver é raciocinar. E o raciocínio é o supremo bem da vida. Quem raciocina não sofre.” (Joracy Camargo)",
+    "“Água, água por toda a parte, e nenhuma gota para beber.” (Coleridge)"
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 6,
+   "disciplina": "",
+   "enunciado": "O texto traz uma série de vocábulos cultos, próprios da época do livro. Assinale a frase em que a substituição de um termo abrangente por um mais simples foi feita de forma inadequada.",
+   "enun_raw": "O texto traz uma série de vocábulos cultos, próprios da época do\nlivro.\nAssinale a frase em que a substituição de um termo abrangente\npor um mais simples foi feita de forma inadequada.",
+   "alts": [
+    "“O absurdo é o mistério dos incrédulos/descrentes.” (Mário da Silva Brito)",
+    "“A finalidade/O término da humanidade é produzir grandes homens.” (Renan)",
+    "“O irreligioso/O ateu é como o enjeitado que não conhece o seu pai, é como o animal bruto, comensal do banquete da natureza, que não cuida nem pergunta pelo seu benfeitor.” (Marquês de Maricá)",
+    "“A vida é cheia de obrigatoriedades/obrigações que a gente cumpre por mais vontade que tenha de as infringir deslavadamente.” (Machado de Assis)",
+    "“Os mortos param no cemitério, e lá vai ter a afeição dos vivos, com as suas flores e recordações/lembranças.” (Memorial de Aires, Machado de Assis)"
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 7,
+   "disciplina": "",
+   "enunciado": "“Ademais, não desafiaria a incredulidade do futuro a narrativa de pormenores em que se amostrassem mulheres precipitando-se nas fogueiras...”. Nessa frase, o vocábulo “amostrassem” equivale a “mostrassem”. Assinale a frase em que houve troca indevida entre parônimos, com relação às palavras sublinhadas.",
+   "enun_raw": "“Ademais, não desafiaria a incredulidade do futuro a narrativa de\npormenores em que se amostrassem mulheres precipitando-se\nnas fogueiras...”.\nNessa frase, o vocábulo “amostrassem” equivale a “mostrassem”.\nAssinale a frase em que houve troca indevida entre parônimos,\ncom relação às palavras sublinhadas.",
+   "alts": [
+    "“Pode-se precisar espiar não somente más ações, mas erros da própria natureza.” (Marquês de Custine) / espiar / expiar.",
+    "“É de altos espíritos aspirar a coisas altas.” (Cervantes) / aspirar / expirar.",
+    "“A descrença é fenômeno alheio à vontade do eleitor; a abstenção é propósito.” (A Semana, Machado de Assis) / abstenção / abstração.",
+    "“A ternura não embarga a discrição nem esta diminui aquela.” (Memorial de Aires, Machado de Assis) / descrição / discrição.",
+    "“Era esperto e arguto: entendia as coisas sem largo dispêndio de palavras.” (Papéis Avulsos, Machado de Assis) / esperto / experto."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 8,
+   "disciplina": "",
+   "enunciado": "“Caiu o arraial a 5. No dia 6 acabaram de o destruir desmanchando-lhe as casas, 5.200, cuidadosamente contadas.” Nesse último parágrafo do texto, o termo “arraial” foi substituído, na continuidade do texto, pelo pronome pessoal “o”. Assinale a frase abaixo em que o termo sublinhado não é repetido na sequência da frase por um pronome pessoal.",
+   "enun_raw": "“Caiu o arraial a 5. No dia 6 acabaram de o destruir\ndesmanchando-lhe as casas, 5.200, cuidadosamente contadas.”\nNesse último parágrafo do texto, o termo “arraial” foi substituído,\nna continuidade do texto, pelo pronome pessoal “o”.\nAssinale a frase abaixo em que o termo sublinhado não é repetido\nna sequência da frase por um pronome pessoal.",
+   "alts": [
+    "“A natureza nunca traiu o coração que a amou.” (William Wordsworth)",
+    "“Ponha o pé com cuidado sobre a crosta terrestre – ela é fina.” (Edna St. Vicente Milley)",
+    "“A vida que a gente vive não deixa a gente viver.” (Álvaro Pacheco)",
+    "“Qual pode ser a vida que começa pelos gritos da mãe, que a dá, e o choro do filho que a recebe?” (Baltasar Gracián)",
+    "“Não penso na idade, ela cuida de si.” (Tatiana Belinky)"
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 9,
+   "disciplina": "",
+   "enunciado": "“Esta página, imaginamo-la sempre profundamente emocionante e trágica; mas cerramo-la vacilante e sem brilhos.” Nessa frase, o autor evitou usar expressões negativas ou agressivas, substituindo-as por “vacilante e sem brilhos”. As frases abaixo mostram processos de atenuar expressões consideradas agressivas, prejudiciais ou desagradáveis. Assinale a opção em que esse processo foi realizado de forma adequada.",
+   "enun_raw": "“Esta página, imaginamo-la sempre profundamente emocionante\ne trágica; mas cerramo-la vacilante e sem brilhos.” Nessa frase, o\nautor evitou usar expressões negativas ou agressivas,\nsubstituindo-as por “vacilante e sem brilhos”.\nAs frases abaixo mostram processos de atenuar expressões\nconsideradas agressivas, prejudiciais ou desagradáveis.\nAssinale a opção em que esse processo foi realizado de forma\nadequada.",
+   "alts": [
+    "O jogador, quando criança, morava num bairro miserável. / numa área socioeconômica baixa.",
+    "O horário dos coletores de lixo no bairro estava marcado às 9 horas / lixeiros.",
+    "A empresa reconhece problemas na nova distribuição de empregos / de desemprego.",
+    "A indústria reconhece estar falida / com fluxo de caixa altamente positivo.",
+    "O foguete lançado chocou-se prematuramente contra o solo / despencou."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 10,
+   "disciplina": "",
+   "enunciado": "Um texto, às vezes, perde leitores por ser mal construído, o que não ocorre com o texto. Assinale a frase a seguir, mal-estruturada, que mostra seu problema de escrita perfeitamente identificado.",
+   "enun_raw": "Um texto, às vezes, perde leitores por ser mal construído, o que\nnão ocorre com o texto.\nAssinale a frase a seguir, mal-estruturada, que mostra seu\nproblema de escrita perfeitamente identificado.",
+   "alts": [
+    "Sabemos todos que você comprou um carro novo e, por isso, pode estacionar teu carro no meu prédio. / Mistura de pessoas pronominais.",
+    "Você e sua esposa estão convidados para a festa na minha casa de praia. / Ambiguidade.",
+    "Embora a chuva tenha durado pouco tempo, foi o suficiente para encher algumas ruas. / Uso inadequado de conectivos.",
+    "Todos os moradores da cidade requereram mais policiamento nas ruas. / Mau emprego de formas verbais.",
+    "Como havia tempestade, o avião teve que aterrissar em outro aeroporto do estado. / A segunda frase não é uma sequência lógica da primeira."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 11,
+   "disciplina": "",
+   "enunciado": "Entre as frases abaixo, assinale aquela que mostra uma construção correta e adequada no uso do pronome relativo.",
+   "enun_raw": "Entre as frases abaixo, assinale aquela que mostra uma construção\ncorreta e adequada no uso do pronome relativo.",
+   "alts": [
+    "O operário o qual ficou ferido no desabamento está fora de perigo, segundo os médicos.",
+    "Os romancistas de quem falaram muito bem no Congresso, enviaram agradecimentos.",
+    "O cantor afirmou que o momento que conheceu sua atual esposa, foi mágico.",
+    "Há canções que sua fama continua viva.",
+    "Roberto Bach, muitos quadros do qual são expostos em museus mineiros, viajou definitivamente para a Europa."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 12,
+   "disciplina": "",
+   "enunciado": "As opções a seguir mostram frases de Graça Aranha, com o emprego do verbo abaixar. A frase em que deveria ser empregado o verbo baixar, por ser mais adequado, é:",
+   "enun_raw": "As opções a seguir mostram frases de Graça Aranha, com o\nemprego do verbo abaixar.\nA frase em que deveria ser empregado o verbo baixar, por ser mais\nadequado, é:",
+   "alts": [
+    "“O agrimensor calou-se ainda mais solene e entregou-se todo ao instrumento; mirava na objetiva, abaixava-se, erguia-se para espiar por cima...”",
+    "“Todos os moradores do povoado ficaram contentes porque todos os preços tinham abaixado.”",
+    "“Com a presença dos estranhos, o jovem abaixou a cabeça enleado, disfarçando a remexer nos gravetos esparsos no chão.”",
+    "“Ela não respondeu e ligeiramente abaixou os olhos; quando logo depois os ergueu, mudou de assunto.”",
+    "“Por contágio e por instintivo sinal de respeito dos humildes colonos, as saudações propagavam-se e daí só se viam as cabeças abaixando-se na direção dos magistrados, que correspondiam desdenhosos.”"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 13,
+   "disciplina": "Raciocínio Lógico-matemático",
+   "enunciado": "Alberto comprou um carro por 50.000 reais e o vendeu com lucro de 40%. Em seguida, comprou outro carro por 75.000 reais e o vendeu com lucro de 10%. O lucro total de Alberto nessas duas transações foi de",
+   "enun_raw": "Alberto comprou um carro por 50.000 reais e o vendeu com lucro\nde 40%. Em seguida, comprou outro carro por 75.000 reais e o\nvendeu com lucro de 10%.\nO lucro total de Alberto nessas duas transações foi de",
+   "alts": [
+    "22%.",
+    "25%.",
+    "28%.",
+    "36%.",
+    "50%."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 14,
+   "disciplina": "Raciocínio Lógico-matemático",
+   "enunciado": "João e Manoel estão em uma fila. Há 17 pessoas antes de João, 22 pessoas entre João e Manoel e 14 pessoas depois de Manoel. Eles percebem que Francisco, um amigo comum é a pessoa central da fila, ou seja, há tantas pessoas antes de Francisco quantas depois dele. O número de pessoas entre Francisco e Manoel é",
+   "enun_raw": "João e Manoel estão em uma fila. Há 17 pessoas antes de João, 22\npessoas entre João e Manoel e 14 pessoas depois de Manoel. Eles\npercebem que Francisco, um amigo comum é a pessoa central da\nfila, ou seja, há tantas pessoas antes de Francisco quantas depois\ndele.\nO número de pessoas entre Francisco e Manoel é",
+   "alts": [
+    "11.",
+    "12.",
+    "13.",
+    "14.",
+    "15."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 15,
+   "disciplina": "Raciocínio Lógico-matemático",
+   "enunciado": "Considere verdadeiras as afirmações: • Se o cão não ladra, Maria dorme. • Se o cão ladra, Joana não sai de casa. Considere também como verdadeira que: Joana sai de casa. É correto concluir que",
+   "enun_raw": "Considere verdadeiras as afirmações:\n• Se o cão não ladra, Maria dorme.\n• Se o cão ladra, Joana não sai de casa.\nConsidere também como verdadeira que: Joana sai de casa.\nÉ correto concluir que",
+   "alts": [
+    "o cão ladra e Maria dorme.",
+    "o cão ladra e Maria não dorme.",
+    "o cão não ladra e Maria dorme.",
+    "o cão não ladra e Maria não dorme.",
+    "se Joana sai de casa então Maria não dorme."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 16,
+   "disciplina": "Raciocínio Lógico-matemático",
+   "enunciado": "Em julho de 2025 o Brasil atingiu a produção de 5 milhões de barris de petróleo por dia (Fonte: Agência Brasil em 01/09/2025). Considere que 1 barril de petróleo seja equivalente a 160 litros. A produção diária de petróleo nesse mês em metros cúbicos foi de",
+   "enun_raw": "Em julho de 2025 o Brasil atingiu a produção de 5 milhões de barris\nde petróleo por dia (Fonte: Agência Brasil em 01/09/2025).\nConsidere que 1 barril de petróleo seja equivalente a 160 litros.\nA produção diária de petróleo nesse mês em metros cúbicos foi de",
+   "alts": [
+    "80.000.",
+    "800.000.",
+    "8.000.000.",
+    "80.000.000.",
+    "800.000.000."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 17,
+   "disciplina": "Raciocínio Lógico-matemático",
+   "enunciado": "Ana, Bernardo, César e Débora vão ocupar 4 poltronas vizinhas de uma fila do cinema. O lugar de cada um será decidido por sorteio. Entretanto, Ana deseja ficar ao lado de Bernardo e não gostaria de ficar ao lado de César. Nesse sorteio, a probabilidade de que os desejos de Ana sejam atendidos é",
+   "enun_raw": "Ana, Bernardo, César e Débora vão ocupar 4 poltronas vizinhas de\numa fila do cinema. O lugar de cada um será decidido por sorteio.\nEntretanto, Ana deseja ficar ao lado de Bernardo e não gostaria de\nficar ao lado de César.\nNesse sorteio, a probabilidade de que os desejos de Ana sejam\natendidos é",
+   "alts": [
+    "1/2.",
+    "1/3.",
+    "2/3.",
+    "1/4.",
+    "3/4."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 18,
+   "disciplina": "Raciocínio Lógico-matemático",
+   "enunciado": "Os números inteiros 1, 2, 3, ..., 19 são escritos nessa ordem em volta de um círculo no sentido anti-horário. Uma borracha está sobre o número 1. A borracha inicia seu movimento, também no sentido anti-horário, apagando o número onde está, pulando os dois números seguintes e apagando o próximo. A borracha continua seu movimento em volta do círculo, repetindo o mesmo procedimento, volta após volta, até que sobrem apenas dois números. A soma desses dois números é",
+   "enun_raw": "Os números inteiros 1, 2, 3, ..., 19 são escritos nessa ordem em\nvolta de um círculo no sentido anti-horário. Uma borracha está\nsobre o número 1. A borracha inicia seu movimento, também no\nsentido anti-horário, apagando o número onde está, pulando os\ndois números seguintes e apagando o próximo. A borracha\ncontinua seu movimento em volta do círculo, repetindo o mesmo\nprocedimento, volta após volta, até que sobrem apenas dois\nnúmeros.\nA soma desses dois números é",
+   "alts": [
+    "17.",
+    "19.",
+    "21.",
+    "23.",
+    "25."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 19,
+   "disciplina": "Raciocínio Lógico-matemático",
+   "enunciado": "Um grupo de crianças em bicicletas e triciclos passou em frente à casa de Joana. Em cada veículo havia uma única criança. Joana contou 11 crianças e 28 rodas. O número de triciclos que passou em frente à casa de Joana foi",
+   "enun_raw": "Um grupo de crianças em bicicletas e triciclos passou em frente à\ncasa de Joana. Em cada veículo havia uma única criança. Joana\ncontou 11 crianças e 28 rodas.\nO número de triciclos que passou em frente à casa de Joana foi",
+   "alts": [
+    "4.",
+    "5.",
+    "6.",
+    "7.",
+    "8."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 20,
+   "disciplina": "Raciocínio Lógico-matemático",
+   "enunciado": "Para caminhar 1,2 quilômetro em seu quintal retangular, Mariana tem que caminhar 30 vezes o comprimento ou 10 vezes o perímetro do quintal. A área do quintal de Mariana, em metros quadrados, é",
+   "enun_raw": "Para caminhar 1,2 quilômetro em seu quintal retangular, Mariana\ntem que caminhar 30 vezes o comprimento ou 10 vezes o\nperímetro do quintal.\nA área do quintal de Mariana, em metros quadrados, é",
+   "alts": [
+    "600.",
+    "800.",
+    "900.",
+    "1000.",
+    "1200."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 21,
+   "disciplina": "Raciocínio Lógico-matemático",
+   "enunciado": "Márcia pagou um certo valor por 3 picolés e 5 bombons. Bruno pagou o dobro do valor pago por Márcia por 5 picolés e 13 bombons. A razão entre o valor de 1 picolé e o valor de 1 bombom é igual a",
+   "enun_raw": "Márcia pagou um certo valor por 3 picolés e 5 bombons. Bruno\npagou o dobro do valor pago por Márcia por 5 picolés e 13\nbombons.\nA razão entre o valor de 1 picolé e o valor de 1 bombom é igual a",
+   "alts": [
+    "1.",
+    "3/2.",
+    "2.",
+    "5/2.",
+    "3."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 22,
+   "disciplina": "Raciocínio Lógico-matemático",
+   "enunciado": "Para quaisquer números reais 𝑥 e 𝑦, com 𝑦 ≠ 0, pode-se definir 𝑟𝑒𝑠𝑡𝑜(𝑥, 𝑦) = 𝑥 − 𝑦 ⌊𝑥 𝑦 ⌋, onde ⌊𝑥 𝑦 ⌋ representa o maior número inteiro que é menor ou igual a 𝑥 𝑦 . O valor de 𝑟𝑒𝑠𝑡𝑜 (3 5 , − 2 7 ) é:",
+   "enun_raw": "Para quaisquer números reais 𝑥 e 𝑦, com 𝑦 ≠ 0, pode-se definir\n𝑟𝑒𝑠𝑡𝑜(𝑥, 𝑦) = 𝑥 − 𝑦 ⌊𝑥\n𝑦\n⌋, onde ⌊𝑥\n𝑦\n⌋ representa o maior número\ninteiro que é menor ou igual a\n𝑥\n𝑦\n.\nO valor de 𝑟𝑒𝑠𝑡𝑜 (3\n5\n, − 2\n7\n) é:",
+   "alts": [
+    "−9/35.",
+    "−6/35.",
+    "−21/10.",
+    "14/15.",
+    "5/12."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 23,
+   "disciplina": "Raciocínio Lógico-matemático",
+   "enunciado": "Cecília leu 21 livros, um de cada vez. O primeiro livro ela leu em 1 dia, o segundo em 2 dias, o terceiro em 3 dias, e assim por diante, cada livro demorando mais 1 dia do que o anterior. Cecília terminou o primeiro livro em uma terça-feira e o segundo, em uma quinta-feira. O dia da semana em que Cecília terminou de ler o 21º livro foi:",
+   "enun_raw": "Cecília leu 21 livros, um de cada vez. O primeiro livro ela leu em 1\ndia, o segundo em 2 dias, o terceiro em 3 dias, e assim por diante,\ncada livro demorando mais 1 dia do que o anterior.\nCecília terminou o primeiro livro em uma terça-feira e o segundo,\nem uma quinta-feira.\nO dia da semana em que Cecília terminou de ler o 21º livro foi:",
+   "alts": [
+    "domingo.",
+    "segunda-feira.",
+    "terça-feira.",
+    "quarta-feira.",
+    "quinta-feira."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 24,
+   "disciplina": "Raciocínio Lógico-matemático",
+   "enunciado": "Luiza, Maria e Nair estavam andando de bicicleta e se perguntaram a que distância estava a cidade mais próxima. Luiza disse: “a cidade mais próxima está no mínimo a 11 km de distância”. Maria discordou: “a cidade mais próxima está no máximo a 7 km de distância”. Por último, Nair completou: “a cidade mais próxima está no máximo a 8 km de distância. Na realidade, as 3 estavam erradas. Sendo D a distância da cidade mais próxima a elas, o intervalo que contém todos os possíveis valores de D é:",
+   "enun_raw": "Luiza, Maria e Nair estavam andando de bicicleta e se perguntaram\na que distância estava a cidade mais próxima.\nLuiza disse: “a cidade mais próxima está no mínimo a 11 km de\ndistância”. Maria discordou: “a cidade mais próxima está no\nmáximo a 7 km de distância”. Por último, Nair completou: “a\ncidade mais próxima está no máximo a 8 km de distância.\nNa realidade, as 3 estavam erradas.\nSendo D a distância da cidade mais próxima a elas, o intervalo que\ncontém todos os possíveis valores de D é:",
+   "alts": [
+    "(0, 7).",
+    "(6, 7).",
+    "(7, 8).",
+    "(8, 11).",
+    "(11, 26)."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 25,
+   "disciplina": "Legislação Específica",
+   "enunciado": "Foi solicitada, a uma Secretaria do Poder Executivo do Estado de Rondônia, a cedência de João, servidor ocupante de cargo de provimento efetivo no âmbito da referida estrutura orgânica. Ao ser consultado em relação ao requerimento apresentado, João analisou o Regime Jurídico dos Servidores Públicos Civis do Estado de Rondônia, tendo concluído corretamente que",
+   "enun_raw": "Foi solicitada, a uma Secretaria do Poder Executivo do Estado de\nRondônia, a cedência de João, servidor ocupante de cargo de\nprovimento efetivo no âmbito da referida estrutura orgânica.\nAo ser consultado em relação ao requerimento apresentado, João\nanalisou o Regime Jurídico dos Servidores Públicos Civis do Estado\nde Rondônia, tendo concluído corretamente que",
+   "alts": [
+    "não poderá progredir na carreira durante o período de cedência.",
+    "somente pode vir a ser cedido a outro poder, entidade ou órgão de âmbito estadual.",
+    "deve ser considerado o tempo de cedência como tempo cumprido no próprio órgão cedente.",
+    "cabe ao órgão cedente, conforme informações do órgão para o qual João seja cedido, a realização das avaliações necessárias à progressão funcional.",
+    "deve ser observado o teto remuneratório em vigor no órgão ao qual João seja cedido, sendo exigida a aquiescência desse último, com a cessão, caso haja decréscimo remuneratório."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 26,
+   "disciplina": "Legislação Específica",
+   "enunciado": "Maria, servidora ocupante de cargo de provimento efetivo na Assembleia Legislativa do Estado de Rondônia, decidiu requerer a percepção do adicional de responsabilidade técnica (ADRT), por ter preenchido os requisitos exigidos pela Lei Complementar nº 731/2013. À luz dos balizamentos estabelecidos pela sistemática legal, é correto afirmar que Maria",
+   "enun_raw": "Maria, servidora ocupante de cargo de provimento efetivo na\nAssembleia Legislativa do Estado de Rondônia, decidiu requerer a\npercepção do adicional de responsabilidade técnica (ADRT), por\nter preenchido os requisitos exigidos pela Lei Complementar\nnº 731/2013.\nÀ luz dos balizamentos estabelecidos pela sistemática legal, é\ncorreto afirmar que Maria",
+   "alts": [
+    "deve exercer a atividade técnica de Engenharia.",
+    "pode ser ocupante de cargo de provimento efetivo ou em comissão.",
+    "pode ser ocupante do cargo de analista legislativo, especialidade de Arquitetura.",
+    "deve ter atuado, por no mínimo dez anos contínuos, como responsável técnica de projetos estruturais.",
+    "fará jus ao ADTR no percentual de 25% do vencimento básico da Referência 1, Classe 1, do grupo ocupacional \"atividades de suporte\"."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 27,
+   "disciplina": "Legislação Específica",
+   "enunciado": "Em um processo administrativo que tramitou no âmbito da Assembleia Legislativa do Estado de Rondônia, o legítimo interessado obteve êxito em sua pretensão, no plano recursal, após percorrer o número máximo de instâncias previsto na Lei nº 3.830/2016, manejando os instrumentos legais cabíveis. Na situação descrita, considerando a sistemática legal vigente, é correto afirmar que",
+   "enun_raw": "Em um processo administrativo que tramitou no âmbito da\nAssembleia Legislativa do Estado de Rondônia, o legítimo\ninteressado obteve êxito em sua pretensão, no plano recursal,\napós percorrer o número máximo de instâncias previsto na\nLei nº 3.830/2016, manejando os instrumentos legais cabíveis.\nNa situação descrita, considerando a sistemática legal vigente, é\ncorreto afirmar que",
+   "alts": [
+    "o recurso administrativo teve efeito suspensivo, salvo disposição legal ou regulamentar em contrário.",
+    "o recurso administrativo tramitou por, no máximo, de três instâncias administrativas, salvo disposição legal diversa.",
+    "a desistência de recurso, condicionada à anuência da Administração, embora cabível, não foi manejada pelo legítimo interessado.",
+    "o referido interessado observou o prazo máximo de 10 dias na interposição de recurso administrativo, contados da ciência ou divulgação oficial da decisão recorrida.",
+    "a decisão de recurso administrativo deve ter sido proferida no prazo máximo e improrrogável de 30 dias, contados do recebimento dos autos pela autoridade competente."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 28,
+   "disciplina": "Legislação Específica",
+   "enunciado": "Determinada estrutura orgânica da Assembleia Legislativa do Estado de Rondônia, ao identificar a necessidade de serem adquiridos materiais de escritório, constatou a existência de ata de registro de preços, no âmbito de certa estrutura federal, que apresentava condições vantajosas, admitia adesões e abrangia a integralidade dos materiais a serem adquiridos. Nesse caso, à luz da sistemática estabelecida na Resolução ALE/RO nº 593/2024, é correto afirmar que",
+   "enun_raw": "Determinada estrutura orgânica da Assembleia Legislativa do\nEstado de Rondônia, ao identificar a necessidade de serem\nadquiridos materiais de escritório, constatou a existência de ata de\nregistro de preços, no âmbito de certa estrutura federal, que\napresentava condições vantajosas, admitia adesões e abrangia a\nintegralidade dos materiais a serem adquiridos.\nNesse caso, à luz da sistemática estabelecida na Resolução ALE/RO\nnº 593/2024, é correto afirmar que",
+   "alts": [
+    "é necessária a elaboração de termo de referência pelo setor requisitante, detalhando os materiais a serem adquiridos, seu valor de mercado e as razões da vantajosidade da adesão.",
+    "é necessária a elaboração de estudo técnico preliminar, contendo informações que bem caracterizem a contratação, como o quantitativo demandado e o local de entrega do bem ou de prestação do serviço.",
+    "deve ser adotada a totalidade dos procedimentos exigidos para a realização de uma licitação, sendo que o desfecho consistirá na autorização, pela autoridade competente, da adesão à ata de registro de preços.",
+    "deve ser requerida a adesão à ata de registro de preços, pelo setor requisitante, acompanhada de documento de oficialização de demanda, documentos utilizados para obtenção do valor estimado, projeto básico e matriz de riscos.",
+    "é dispensada a apresentação de estudo técnico preliminar e de projeto básico, desde que apresentada planilha com os materiais a serem adquiridos, elaborada pelo órgão requisitante, acompanhada de pesquisa de preços e aquiescência, com a adesão, pela estrutura federal."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 29,
+   "disciplina": "Legislação Específica",
+   "enunciado": "Foi instaurado, no âmbito da Assembleia Legislativa do Estado de Rondônia, expediente cujo objetivo é o de instar a iniciativa privada a propor uma solução inovadora que contribua para a resolução de determinada demanda de relevância pública, o que permitirá a melhor instrução da etapa de planejamento da contratação. À luz da sistemática estabelecida na Resolução ALE/RO nº 593/2024, é correto afirmar que esse procedimento",
+   "enun_raw": "Foi instaurado, no âmbito da Assembleia Legislativa do Estado de\nRondônia, expediente cujo objetivo é o de instar a iniciativa\nprivada a propor uma solução inovadora que contribua para a\nresolução de determinada demanda de relevância pública, o que\npermitirá a melhor instrução da etapa de planejamento da\ncontratação.\nÀ luz da sistemática estabelecida na Resolução ALE/RO\nnº 593/2024, é correto afirmar que esse procedimento",
+   "alts": [
+    "é o credenciamento.",
+    "é o registro cadastral.",
+    "é o procedimento de pré-qualificação.",
+    "deve ser regulado por meio de edital de chamamento público.",
+    "deve ser antecedido de audiência pública, sendo admitido o direcionamento dos convites aos participantes escolhidos."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 30,
+   "disciplina": "Legislação Específica",
+   "enunciado": "Determinada estrutura administrativa da Administração Pública estadual começou a adotar as medidas necessárias com o objetivo de realizar licitação visando à contratação de obra pública. Nesse momento, foi concluído o documento que contém os levantamentos topográficos e o conjunto de elementos necessários e suficientes para definir e dimensionar a obra, de modo a assegurar a sua viabilidade técnica, o tratamento do impacto ambiental, a avaliação do custo e o prazo de execução, mas não a identificação de serviços, materiais e equipamentos a serem incorporados à obra, com suas especificações técnicas. O documento referido é o",
+   "enun_raw": "Determinada estrutura administrativa da Administração Pública\nestadual começou a adotar as medidas necessárias com o objetivo\nde realizar licitação visando à contratação de obra pública. Nesse\nmomento, foi concluído o documento que contém os\nlevantamentos topográficos e o conjunto de elementos\nnecessários e suficientes para definir e dimensionar a obra, de\nmodo a assegurar a sua viabilidade técnica, o tratamento do\nimpacto ambiental, a avaliação do custo e o prazo de execução,\nmas não a identificação de serviços, materiais e equipamentos a\nserem incorporados à obra, com suas especificações técnicas.\nO documento referido é o",
+   "alts": [
+    "anteprojeto.",
+    "projeto básico.",
+    "projeto executivo.",
+    "termo de referência.",
+    "estudo técnico preliminar."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 31,
+   "disciplina": "Legislação Específica",
+   "enunciado": "Pedro, servidor público ocupante de cargo efetivo na Administração Pública do Estado de Rondônia, foi condenado, no início do corrente mês, em sentença proferida por juízo monocrático, pela prática de ato de improbidade administrativa tipificado no Art. 11 da Lei nº 8.429/1992. Na situação descrita, é correto afirmar que",
+   "enun_raw": "Pedro, servidor público ocupante de cargo efetivo na\nAdministração Pública do Estado de Rondônia, foi condenado, no\ninício do corrente mês, em sentença proferida por juízo\nmonocrático, pela prática de ato de improbidade administrativa\ntipificado no Art. 11 da Lei nº 8.429/1992.\nNa situação descrita, é correto afirmar que",
+   "alts": [
+    "a conduta de Pedro pode ter sido praticada com dolo ou culpa.",
+    "a sanção de perda da função pública pode ter sido aplicada a Pedro.",
+    "a conduta de Pedro foi enquadrada na tipologia exemplificativa prevista no referido preceito legal.",
+    "o enriquecimento ilícito de Pedro deve ter sido superado com a perda dos bens ou valores adquiridos ilicitamente.",
+    "a conduta de Pedro foi praticada para obter proveito ou benefício indevido pra si ou para outra pessoa ou entidade."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 32,
+   "disciplina": "Legislação Específica",
+   "enunciado": "Foi constatado que determinada estrutura de poder da Administração Pública estadual promoveu o tratamento de informações afetas a certo grupo de pessoas naturais e jurídicas, com total inobservância da sistemática estabelecida na legislação de regência. Considerando os balizamentos estabelecidos pela Lei nº 12.257/2011, é correto afirmar que esse diploma normativo",
+   "enun_raw": "Foi constatado que determinada estrutura de poder da\nAdministração Pública estadual promoveu o tratamento de\ninformações afetas a certo grupo de pessoas naturais e jurídicas,\ncom total inobservância da sistemática estabelecida na legislação\nde regência.\nConsiderando os balizamentos estabelecidos pela Lei\nnº 12.257/2011, é correto afirmar que esse diploma normativo",
+   "alts": [
+    "somente dispõe sobre direitos e deveres, não incursionando na temática da responsabilização.",
+    "tipificou uma infração disciplinar para o servidor público que concorreu à prática do ilícito.",
+    "versa sobre a responsabilização pelos danos causados às pessoas naturais na situação descrita, não incursionando na temática das pessoas jurídicas.",
+    "consagra a possibilidade de responsabilização civil direta do servidor público que concorreu para a prática do ilícito, de modo solidário com a pessoa jurídica.",
+    "admite a responsabilização direta do órgão ou da entidade pública, reconhecendo a apuração da responsabilidade funcional em caso de dolo ou culpa, assegurando o direito de regresso. História e Geografia de Rondônia"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 33,
+   "disciplina": "Legislação Específica",
+   "enunciado": "A ocupação colonial da Amazônia, nos séculos XVII e XVIII, articulou estratégias militares, administrativas, religiosas e econômicas, para afirmar a soberania portuguesa, explorar recursos e controlar populações indígenas, sendo os rios Amazonas, Madeira, Guaporé e Mamoré decisivos para a incorporação da região ao Império Português. Sobre as bases da ocupação colonial da Amazônia e seus desdobramentos na região que hoje corresponde ao estado de Rondônia, assinale a afirmativa correta.",
+   "enun_raw": "A ocupação colonial da Amazônia, nos séculos XVII e XVIII,\narticulou estratégias militares, administrativas, religiosas e\neconômicas, para afirmar a soberania portuguesa, explorar\nrecursos e controlar populações indígenas, sendo os rios\nAmazonas, Madeira, Guaporé e Mamoré decisivos para a\nincorporação da região ao Império Português.\nSobre as bases da ocupação colonial da Amazônia e seus\ndesdobramentos na região que hoje corresponde ao estado de\nRondônia, assinale a afirmativa correta.",
+   "alts": [
+    "Entre 1580-1640, a ocupação militar portuguesa concentrouse nas regiões de fronteira entre a América Portuguesa e a Espanhola, tal como delimitado pelo Tratado de Tordesilhas, o que retardou a presença lusa na Amazônia.",
+    "No século XVIII, para assegurar a posse do território, foram criadas novas unidades político-administrativas, como o Estado do Maranhão, com sede em São Luiz, e o Estado do Grão Pará e Maranhão, com sede em Belém.",
+    "Na primeira metade do século XVII, no contexto das ações para garantir a posse e estender o território conquistado pelos portugueses, foram organizadas expedições como a de Francisco de Melo Palheta, subindo o rio Amazonas até Quito, no Peru.",
+    "No período colonial, com o objetivo de assegurar a soberania portuguesa, foram construídos fortins nos locais de concentração da população indígena, como os fortes de São João da Barra e o do Príncipe da Beira.",
+    "No século XVIII, diversas freguesias foram fundadas a partir de missões e aldeias administradas por missionários, as quais, com a política pombalina, foram elevadas à condição de vilas com denominação de cidades portuguesas."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 34,
+   "disciplina": "Legislação Específica",
+   "enunciado": "A Estrada de Ferro Madeira Mamoré (EFMM) foi o primeiro grandioso processo de desenvolvimento para a Amazônia Ocidental, potencializando um significativo fluxo humano para a região de Porto Velho e Guajará-Mirim. Por isso, é comum encontrar nos escritores regionais rondonienses a afirmativa de que a história de Rondônia se confunde, de tão próxima, com a própria história da EFMM. E eles têm razão ao fazerem isso. Adaptado de CAVALCANTE, Fábio Robson Casara. Formação Institucional e Desenvolvimento Regional no Estado do Rondônia. In: SILVA, Fábio Carlos e RAVENA, Nírvia. (Orgs.). Formação Institucional da Amazônia. Belém: Editora do NAEA, 2015, p 400-401. Ao analisar a formação histórica da região que corresponde ao atual estado de Rondônia, o autor enfatiza que a Estrada de Ferro Madeira-Mamoré (EFMM)",
+   "enun_raw": "A Estrada de Ferro Madeira Mamoré (EFMM) foi o primeiro\ngrandioso processo de desenvolvimento para a Amazônia\nOcidental, potencializando um significativo fluxo humano para a\nregião de Porto Velho e Guajará-Mirim. Por isso, é comum\nencontrar nos escritores regionais rondonienses a afirmativa de\nque a história de Rondônia se confunde, de tão próxima, com a\nprópria história da EFMM. E eles têm razão ao fazerem isso.\nAdaptado de CAVALCANTE, Fábio Robson Casara. Formação Institucional e\nDesenvolvimento Regional no Estado do Rondônia. In: SILVA, Fábio Carlos e\nRAVENA, Nírvia. (Orgs.). Formação Institucional da Amazônia. Belém: Editora do\nNAEA, 2015, p 400-401.\nAo analisar a formação histórica da região que corresponde ao\natual estado de Rondônia, o autor enfatiza que a Estrada de Ferro\nMadeira-Mamoré (EFMM)",
+   "alts": [
+    "teve impacto no escoamento da produção agrícola regional e na concentração populacional, sobretudo de trabalhadores africanos utilizados para construção da ferrovia.",
+    "representou um empreendimento de alcance limitado, em função de sua precoce desativação, sem impacto duradouro sobre a história regional.",
+    "foi um projeto de política migratória para povoar as regiões amazônicas fronteiriças, na Primeira República do território nacional, não estando associado a fluxos migratórios nem à formação de centros urbanos.",
+    "contribuiu para o desenvolvimento inicial da Amazônia Ocidental ao intensificar o fluxo populacional para Porto Velho e Guajará-Mirim, desencadeando novos processos institucionais e estruturantes para a região.",
+    "exerceu um papel importante na formação histórica de Rondônia, uma vez que alavancou a economia da borracha na primeira metade do século XX, motivo pelo qual é estimada pela historiografia de caráter regionalista."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 35,
+   "disciplina": "Legislação Específica",
+   "enunciado": "Sem dúvida alguma, o número de negros escravos entrados na Amazônia colonial foi bem menor que aquele introduzido no Nordeste, contudo, a questão que se coloca não é a de inverter as cifras do tráfico negreiro ou a de se comprovar que a Amazônia, enquanto região cultural é tão ou mais africana do que o Nordeste Agrário do Litoral. Trata-se, isso sim, de se duvidar do “vazio humano” (no caso, a presença africana) com o qual sempre se caracterizou a região. Adaptado de VERGOLINO-HENRY, Anaíza; FIGUEIREDO, Napoleão. A presença africana na Amazônia colonial: uma notícia histórica, Belém: Arquivo Público do Pará, 1990. p. 31. A respeito da formação social da Amazônia colonial e da presença africana na região, é correto informar que a interpretação do autor, no trecho apresentado,",
+   "enun_raw": "Sem dúvida alguma, o número de negros escravos entrados na\nAmazônia colonial foi bem menor que aquele introduzido no\nNordeste, contudo, a questão que se coloca não é a de inverter as\ncifras do tráfico negreiro ou a de se comprovar que a Amazônia,\nenquanto região cultural é tão ou mais africana do que o Nordeste\nAgrário do Litoral. Trata-se, isso sim, de se duvidar do “vazio\nhumano” (no caso, a presença africana) com o qual sempre se\ncaracterizou a região.\nAdaptado de VERGOLINO-HENRY, Anaíza; FIGUEIREDO, Napoleão. A presença\nafricana na Amazônia colonial: uma notícia histórica, Belém: Arquivo Público do\nPará, 1990. p. 31.\nA respeito da formação social da Amazônia colonial e da presença\nafricana na região, é correto informar que a interpretação do\nautor, no trecho apresentado,",
+   "alts": [
+    "questiona a caracterização da sociedade colonial amazônica com base em dados quantitativos, pois esse procedimento oculta ou minimiza os papéis representados pela população de origem africana em solo Amazônico.",
+    "defende que as populações coloniais da região eram predominantemente compostas por nativos, tapuios e mamelucos (caboclos), que formaram, desde cedo, a base colonial de ocupação europeia da Amazônia.",
+    "sustenta que a reduzida presença numérica de africanos escravizados na Amazônia inviabilizou um impacto social, cultural ou econômico relevante dessa população na formação da região colonial.",
+    "argumenta que o debate historiográfico sobre a presença africana na Amazônia deve concentrar-se na comparação estatística com o Nordeste, a fim de redefinir a centralidade demográfica do tráfico negreiro na região.",
+    "valida a noção de “vazio humano” da Amazônia colonial, ao priorizar a análise das populações indígenas e mestiças e entendendo a presença africana como episódica no processo de ocupação portuguesa."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 36,
+   "disciplina": "Legislação Específica",
+   "enunciado": "Com base no processo de transformação econômica do Território Federal do Guaporé (atual Rondônia), no período posterior ao segundo ciclo da borracha, analise as afirmativas a seguir e assinale (V) para verdadeira e (F) para falsa. ( ) Após o segundo ciclo da borracha, impulsionado pela Segunda Guerra Mundial, a economia de Rondônia retornou a um padrão de relativa estagnação, sustentado principalmente por atividades extrativistas tradicionais, como a borracha, a castanha, a poaia, peles de animais e óleos vegetais. ( ) A descoberta de diamantes no rio Ji-Paraná, no início dos anos 1950, nas proximidades da antiga Vila de Rondônia, estimulou a chegada de aventureiros oriundos sobretudo da região Centro-Oeste, atraídos pela exploração mineral no Território do Guaporé. ( ) A cassiterita, conhecida na região desde os anos 1930, teve exploração limitada em Rondônia, em razão da retração da demanda internacional por estanho, ocorrida a partir da década de 1970, quando a China se consolidou como principal produtora mundial do minério. ( ) O fechamento da lavra manual da cassiterita, em 1971, esteve associado principalmente à crescente preocupação do Estado com os impactos ambientais do garimpo, levando à adoção de medidas de proteção ecológica e de ordenamento sustentável da atividade mineradora em Rondônia. As afirmativas são, respectivamente,",
+   "enun_raw": "Com base no processo de transformação econômica do Território\nFederal do Guaporé (atual Rondônia), no período posterior ao\nsegundo ciclo da borracha, analise as afirmativas a seguir e\nassinale (V) para verdadeira e (F) para falsa.\n( ) Após o segundo ciclo da borracha, impulsionado pela Segunda\nGuerra Mundial, a economia de Rondônia retornou a um\npadrão de relativa estagnação, sustentado principalmente por\natividades extrativistas tradicionais, como a borracha, a\ncastanha, a poaia, peles de animais e óleos vegetais.\n( ) A descoberta de diamantes no rio Ji-Paraná, no início dos anos\n1950, nas proximidades da antiga Vila de Rondônia, estimulou\na chegada de aventureiros oriundos sobretudo da região\nCentro-Oeste, atraídos pela exploração mineral no Território\ndo Guaporé.\n( ) A cassiterita, conhecida na região desde os anos 1930, teve\nexploração limitada em Rondônia, em razão da retração da\ndemanda internacional por estanho, ocorrida a partir da\ndécada de 1970, quando a China se consolidou como principal\nprodutora mundial do minério.\n( ) O fechamento da lavra manual da cassiterita, em 1971, esteve\nassociado principalmente à crescente preocupação do Estado\ncom os impactos ambientais do garimpo, levando à adoção de\nmedidas de proteção ecológica e de ordenamento sustentável\nda atividade mineradora em Rondônia.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – V – F – F.",
+    "V – F – F – V.",
+    "F – V – V – F.",
+    "V – V – V – F.",
+    "F – F – V – V."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 37,
+   "disciplina": "Legislação Específica",
+   "enunciado": "A rede hidrográfica de Rondônia faz parte, num contexto mais amplo, da grande Bacia do Rio Madeira e é, localmente, formada pelas bacias tributárias dos rios Guaporé, Mamoré, Alto Madeira, Abunã, Jamari, Machado ou Ji-Paraná, e Roosevelt. Considerando a geografia de Rondônia e a organização da rede hidrográfica integrante da Bacia do rio Madeira, assinale a afirmativa correta.",
+   "enun_raw": "A rede hidrográfica de Rondônia faz parte, num contexto mais\namplo, da grande Bacia do Rio Madeira e é, localmente, formada\npelas bacias tributárias dos rios Guaporé, Mamoré, Alto Madeira,\nAbunã, Jamari, Machado ou Ji-Paraná, e Roosevelt.\nConsiderando a geografia de Rondônia e a organização da rede\nhidrográfica integrante da Bacia do rio Madeira, assinale a\nafirmativa correta.",
+   "alts": [
+    "O rio Guaporé nasce na Chapada dos Parecis (Mato Grosso) e deságua no rio Mamoré, (Rondônia) e, a partir de seu médio curso, ele representa a fronteira entre o Brasil e a Bolívia.",
+    "O rio Mamoré nasce na Serra dos Pacaás Novos, no município de Governador Jorge Teixeira, e deságua no Madeira a jusante da cidade de Porto Velho.",
+    "O rio Jamari tem sua nascente na vizinha, Bolívia, e se junta ao Beni no oeste rondoniano, para formar o rio Madeira.",
+    "O rio Machado ou Ji-Paraná, assim como o Jamari, tem sua nascente no município de Vilhena, em Rondônia, passa pelo Mato Grosso e vai até o Amazonas onde deságua no rio Aripuanã.",
+    "O rio Roosevelt tem seu curso inteiramente localizado dentro do estado de Rondônia e é considerado um importante afluente do rio Madeira nesse estado."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 38,
+   "disciplina": "Legislação Específica",
+   "enunciado": "Segundo o IBGE, os povos e comunidades tradicionais são grupos culturalmente diferenciados, que possuem próprias formas próprias de organização social e mantêm relação direta e histórica com territórios e recursos naturais, indispensáveis à sua reprodução cultural, social, religiosa, ancestral e econômica, com base em conhecimentos, práticas e saberes transmitidos pela tradição. Em Rondônia, dentre esses grupos etnicamente diferenciados, destacam-se: (1) os que vivem às margens dos rios Madeira, Guaporé, Mamoré, Ji-Paraná, Jamari e seus afluentes, cujo modo de vida está associado à pesca artesanal, à agricultura de várzea, ao extrativismo vegetal e ao uso dos rios como principal via de transporte e sociabilidade; (2) os descendentes de migrantes nordestinos e amazônicos, que se fixaram na região durante os ciclos da borracha, atuam na extração de látex, castanha-do-brasil, óleos vegetais (andiroba, copaíba) e outros produtos florestais não madeireiros, especialmente em reservas extrativistas. Os grupos descritos nos itens (1) e (2) exemplificam, respectivamente,",
+   "enun_raw": "Segundo o IBGE, os povos e comunidades tradicionais são grupos\nculturalmente diferenciados, que possuem próprias formas\npróprias de organização social e mantêm relação direta e histórica\ncom territórios e recursos naturais, indispensáveis à sua\nreprodução cultural, social, religiosa, ancestral e econômica, com\nbase em conhecimentos, práticas e saberes transmitidos pela\ntradição.\nEm Rondônia, dentre esses grupos etnicamente diferenciados,\ndestacam-se:\n(1) os que vivem às margens dos rios Madeira, Guaporé, Mamoré,\nJi-Paraná, Jamari e seus afluentes, cujo modo de vida está\nassociado à pesca artesanal, à agricultura de várzea, ao\nextrativismo vegetal e ao uso dos rios como principal via de\ntransporte e sociabilidade;\n(2) os descendentes de migrantes nordestinos e amazônicos, que\nse fixaram na região durante os ciclos da borracha, atuam na\nextração de látex, castanha-do-brasil, óleos vegetais\n(andiroba, copaíba) e outros produtos florestais não\nmadeireiros, especialmente em reservas extrativistas.\nOs grupos descritos nos itens (1) e (2) exemplificam,\nrespectivamente,",
+   "alts": [
+    "povos indígenas e ribeirinhos.",
+    "ribeirinhos e seringueiros e extrativistas.",
+    "quilombolas e coletores tradicionais.",
+    "seringueiros e castanheiros.",
+    "quilombolas e povos indígenas."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 39,
+   "disciplina": "Legislação Específica",
+   "enunciado": "O processo de instalação da Assembleia Legislativa de Rondônia (ALE-RO) por meio da promulgação da Constituição de 1983 foi fundamental na transição de antigo Território Federal para a condição de estado-membro da Federação brasileira. A respeito da conjuntura política relativa à criação da ALE-RO, avalie as afirmativas a seguir. I. A Lei Complementar nº 41/1981 foi o instrumento jurídico que elevou o antigo Território Federal à categoria de Estado e foi sancionada pelo então presidente, João Figueiredo. O governo militar buscava garantir maior representatividade no Congresso Nacional. A criação de Rondônia permitiria a eleição de três senadores e oito deputados federais, com a expectativa de que o PDS, partido de sustentação do regime, vencesse o pleito de 1982. II. Apesar do esforço do PDS na criação do novo Estado e de sua Assembleia Legislativa, o partido saiu derrotado nas eleições executivas e legislativas estaduais de 1982 em Rondônia, sobretudo em função do movimento pela reconquista da democracia, com forte atuação da oposição organizada ao redor do PMDB e do PDT. III. A nova dinâmica da competição eleitoral no recém-criado estado de Rondônia alterou a composição das elites políticas e a própria configuração do sistema partidário, entre as décadas de 1980 e 1990, com a substituição da antiga elite política territorial, com bases na capital Porto Velho, para uma nova classe política dominante, oriunda majoritariamente do interior do estado, especificamente no eixo da BR-364 e associada ao PMDB. Está correto o que se afirma em",
+   "enun_raw": "O processo de instalação da Assembleia Legislativa de Rondônia\n(ALE-RO) por meio da promulgação da Constituição de 1983 foi\nfundamental na transição de antigo Território Federal para a\ncondição de estado-membro da Federação brasileira.\nA respeito da conjuntura política relativa à criação da ALE-RO,\navalie as afirmativas a seguir.\nI. A Lei Complementar nº 41/1981 foi o instrumento jurídico que\nelevou o antigo Território Federal à categoria de Estado e foi\nsancionada pelo então presidente, João Figueiredo.\nO governo militar buscava garantir maior representatividade\nno Congresso Nacional. A criação de Rondônia permitiria a\neleição de três senadores e oito deputados federais, com a\nexpectativa de que o PDS, partido de sustentação do regime,\nvencesse o pleito de 1982.\nII. Apesar do esforço do PDS na criação do novo Estado e de sua\nAssembleia Legislativa, o partido saiu derrotado nas eleições\nexecutivas e legislativas estaduais de 1982 em Rondônia,\nsobretudo em função do movimento pela reconquista da\ndemocracia, com forte atuação da oposição organizada ao\nredor do PMDB e do PDT.\nIII. A nova dinâmica da competição eleitoral no recém-criado\nestado de Rondônia alterou a composição das elites políticas e\na própria configuração do sistema partidário, entre as décadas\nde 1980 e 1990, com a substituição da antiga elite política\nterritorial, com bases na capital Porto Velho, para uma nova\nclasse política dominante, oriunda majoritariamente do\ninterior do estado, especificamente no eixo da BR-364 e\nassociada ao PMDB.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 40,
+   "disciplina": "Legislação Específica",
+   "enunciado": "Sobre o processo de formação histórica e político-administrativa do atual estado de Rondônia ao longo do século XX, assinale a afirmativa incorreta.",
+   "enun_raw": "Sobre o processo de formação histórica e político-administrativa\ndo atual estado de Rondônia ao longo do século XX, assinale a\nafirmativa incorreta.",
+   "alts": [
+    "A região onde hoje se localiza Rondônia foi marcada por sucessivos processos de colonização e povoamento ao longo do século XX, intensificados por políticas estatais de ocupação e integração territorial.",
+    "O Território Federal do Guaporé foi criado em 1943, durante o Estado Novo, incorporando áreas que anteriormente pertenciam aos estados do Mato Grosso e do Amazonas.",
+    "Em 1956, o Território Federal do Guaporé passou a denominarse Território Federal de Rondônia, em homenagem ao Marechal Cândido Mariano da Silva Rondon.",
+    "A transformação de Rondônia em estado ocorreu em 1982, no contexto final do regime militar, encerrando um período de quase quatro décadas como território federal.",
+    "O surgimento de Porto Velho como município se deu em função de sua elevação a capital do Território Federal do Guaporé, no segundo Governo Vargas."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 41,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Para gerenciar o sistema de feedback da Ouvidoria da Assembleia, o Engenheiro deve escolher entre duas estruturas para processamento de requisições: (1) uma para processar eventos de log na ordem em que chegam, ou seja, o primeiro que chega é o primeiro que sai; e (2) outra para gerenciar o histórico de navegação do usuário em um Web Service. Assinale a alternativa que correlaciona corretamente a estrutura de dados e a ordem de processamento.",
+   "enun_raw": "Para gerenciar o sistema de feedback da Ouvidoria da Assembleia,\no Engenheiro deve escolher entre duas estruturas para\nprocessamento de requisições:\n(1) uma para processar eventos de log na ordem em que chegam,\nou seja, o primeiro que chega é o primeiro que sai; e\n(2) outra para gerenciar o histórico de navegação do usuário em\num Web Service.\nAssinale a alternativa que correlaciona corretamente a estrutura\nde dados e a ordem de processamento.",
+   "alts": [
+    "(1) Pilha - LIFO; (2) Fila - FIFO.",
+    "(1) Lista Encadeada - Acesso aleatório; (2) Árvore B+ - Acesso ordenado.",
+    "(1) Tabela Hash - Acesso 𝑂(1); (2) Fila de Prioridades - Acesso 𝑂(𝑙𝑜𝑔 𝑁).",
+    "(1) Fila - FIFO; (2) Pilha – LIFO.",
+    "(1) Heap Binária - Extração máxima; (2) Fila de Duas Pontas - LIFO."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 42,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Um Analista de TI está investigando a queda de desempenho em um servidor de Business Intelligence (BI) e suspeita da ocorrência de thrashing, decorrente do excesso de trocas de páginas. Considerando que o sistema operacional Linux utiliza paginação para gerenciamento de memória, assinale a alternativa que identifica o principal mecanismo de hardware responsável por acelerar a tradução de endereços virtuais em endereços físicos nesse esquema e o risco de segurança associado à sua manipulação inadequada em ambientes multiusuário.",
+   "enun_raw": "Um Analista de TI está investigando a queda de desempenho em\num servidor de Business Intelligence (BI) e suspeita da ocorrência\nde thrashing, decorrente do excesso de trocas de páginas.\nConsiderando que o sistema operacional Linux utiliza paginação\npara gerenciamento de memória, assinale a alternativa que\nidentifica o principal mecanismo de hardware responsável por\nacelerar a tradução de endereços virtuais em endereços físicos\nnesse esquema e o risco de segurança associado à sua\nmanipulação inadequada em ambientes multiusuário.",
+   "alts": [
+    "Cache L3, que armazena blocos de código e dados.",
+    "O Superblock do sistema de arquivos, que armazena metadados de paginação.",
+    "Header Checksum IP, armazena o valor calculado de todo cabeçalho IPv4.",
+    "TLB, cache de hardware da Tabela de Páginas; seu uso inadequado pode expor dados entre processos.",
+    "Unidade Aritmética e Lógica (ULA), que armazena o fator de preempção."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 43,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Um Engenheiro de Computação precisa implementar um log de auditoria para todas as chamadas de funções críticas no sistema de aprovação de verbas, sem alterar o código interno dessas funções. Assinale a alternativa que identifica o recurso de metaprogramação do Python que permite envolver uma função existente com lógica adicional de forma transparente.",
+   "enun_raw": "Um Engenheiro de Computação precisa implementar um log de\nauditoria para todas as chamadas de funções críticas no sistema\nde aprovação de verbas, sem alterar o código interno dessas\nfunções.\nAssinale a alternativa que identifica o recurso de\nmetaprogramação do Python que permite envolver uma função\nexistente com lógica adicional de forma transparente.",
+   "alts": [
+    "List Comprehension",
+    "Generators",
+    "Type Hinting",
+    "Decorators (@)",
+    "Context Managers (com with)"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 44,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O Analista está desenvolvendo uma função em Python que recebe um objeto e invoca o método contabilizar(). Assinale a alternativa que identifica o princípio do sistema de tipos de Python que permite que a função aceite qualquer objeto que implemente esse método, independentemente de herança ou declaração formal.",
+   "enun_raw": "O Analista está desenvolvendo uma função em Python que recebe\num objeto e invoca o método contabilizar().\nAssinale a alternativa que identifica o princípio do sistema de tipos\nde Python que permite que a função aceite qualquer objeto que\nimplemente esse método, independentemente de herança ou\ndeclaração formal.",
+   "alts": [
+    "Duck Typing",
+    "Static Typing",
+    "Polimorfismo Subtipo",
+    "Tipagem Forte e Nominal",
+    "Type Casting Explícito."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 45,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Um Engenheiro de Computação precisa utilizar uma lista de tuplas em Python para representar pares de votação no formato (Parlamentar_ID, Voto) e empregá-las como chaves em um dicionário, estrutura que depende de hashing. Assinale a alternativa correta acerca do conceito de imutabilidade em Python e de como ele determina quais objetos podem ser usados como chaves em dicionários.",
+   "enun_raw": "Um Engenheiro de Computação precisa utilizar uma lista de tuplas\nem Python para representar pares de votação no formato\n(Parlamentar_ID, Voto) e empregá-las como chaves\nem um dicionário, estrutura que depende de hashing.\nAssinale a alternativa correta acerca do conceito de imutabilidade\nem Python e de como ele determina quais objetos podem ser\nusados como chaves em dicionários.",
+   "alts": [
+    "Objetos mutáveis, como list e dict, podem ser usados como chaves porque em Python há o recalculo do hash dinamicamente.",
+    "Apenas objetos imutáveis, como tuple, str e int, podem ser usados como chaves de dicionários, pois o valor de hash de um objeto imutável é fixo e garante a integridade da tabela hash.",
+    "A imutabilidade é irrelevante para o hashing; o Python usa o endereço de memória para calcular o hash.",
+    "Tuplas que contenham elementos mutáveis, como listas, podem ser usadas como chaves desde que o hash seja recalculado.",
+    "Classes personalizadas não podem ser usadas como chaves de dicionário."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 46,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Para um cache de alta velocidade, o Engenheiro utiliza uma Tabela Hash com endereçamento aberto e sondagem linear. A taxa de ocupação 𝛼 está alta (𝛼 ≈ 0.8). Assinale a alternativa que descreve o efeito principal da alta taxa de ocupação com sondagem linear.",
+   "enun_raw": "Para um cache de alta velocidade, o Engenheiro utiliza uma Tabela\nHash com endereçamento aberto e sondagem linear. A taxa de\nocupação 𝛼 está alta (𝛼 ≈ 0.8).\nAssinale a alternativa que descreve o efeito principal da alta taxa\nde ocupação com sondagem linear.",
+   "alts": [
+    "Underflow de dados.",
+    "Agrupamento Primário.",
+    "Overflow de Pilha.",
+    "Agrupamento Secundário.",
+    "O hash se torna 𝑂(𝑙𝑜𝑔 𝑁)."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 47,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Ao diagnosticar uma falha de comunicação entre o servidor e um switch, o Engenheiro precisa determinar qual camada do Modelo OSI é responsável por organizar os bits em frames, realizar a detecção de erros por checksum e utilizar endereços físicos. Assinale a alternativa que identifica a camada do Modelo OSI com estas responsabilidades.",
+   "enun_raw": "Ao diagnosticar uma falha de comunicação entre o servidor e um\nswitch, o Engenheiro precisa determinar qual camada do Modelo\nOSI é responsável por organizar os bits em frames, realizar a\ndetecção de erros por checksum e utilizar endereços físicos.\nAssinale a alternativa que identifica a camada do Modelo OSI com\nestas responsabilidades.",
+   "alts": [
+    "Camada de Rede",
+    "Camada Física",
+    "Camada de Enlace",
+    "Camada de Transporte",
+    "Camada de Aplicação"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 48,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "No Data Center da Assembleia, o Engenheiro deve instalar uma conexão de alta velocidade (10 Gbps) que precisa percorrer uma distância de 15 km entre dois campi metropolitanos. Assinale a alternativa que identifica o tipo de fibra óptica mais adequado para essa conexão e a razão técnica para a sua escolha.",
+   "enun_raw": "No Data Center da Assembleia, o Engenheiro deve instalar uma\nconexão de alta velocidade (10 Gbps) que precisa percorrer uma\ndistância de 15 km entre dois campi metropolitanos.\nAssinale a alternativa que identifica o tipo de fibra óptica mais\nadequado para essa conexão e a razão técnica para a sua escolha.",
+   "alts": [
+    "Fibra Multimodo, pois utiliza múltiplas fontes de luz e tem menor custo.",
+    "Cabo UTP Categoria 6, pois suporta 10 Gbps até 100 m.",
+    "Fibra Monomodo (Single-Mode), pois permite o tráfego de apenas um modo de luz.",
+    "Fibra Multimodo, pois o diâmetro do núcleo é maior.",
+    "Cabo Coaxial, por ser mais resistente a interferências eletromagnéticas."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 49,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O Engenheiro está configurando a rede local de um dos gabinetes da Assembleia Legislativa. A topologia física é centralizada, onde todos os computadores estão conectados a um switch central. Assinale a alternativa que nomeia a topologia de rede na qual todos os dispositivos se conectam a um nó central.",
+   "enun_raw": "O Engenheiro está configurando a rede local de um dos gabinetes\nda Assembleia Legislativa. A topologia física é centralizada, onde\ntodos os computadores estão conectados a um switch central.\nAssinale a alternativa que nomeia a topologia de rede na qual\ntodos os dispositivos se conectam a um nó central.",
+   "alts": [
+    "Topologia em Anel",
+    "Topologia em Barramento",
+    "Topologia em Estrela",
+    "Topologia em Malha",
+    "Topologia Híbrida"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 50,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O sistema de votação da Assembleia Legislativa exige que cada voto seja entregue ao servidor de forma ordenada e garantida. Assinale a alternativa que identifica o protocolo da Camada de Transporte que oferece essas características de confiabilidade e orientação à conexão.",
+   "enun_raw": "O sistema de votação da Assembleia Legislativa exige que cada\nvoto seja entregue ao servidor de forma ordenada e garantida.\nAssinale a alternativa que identifica o protocolo da Camada de\nTransporte que oferece essas características de confiabilidade e\norientação à conexão.",
+   "alts": [
+    "UDP",
+    "IP",
+    "SMTP",
+    "TCP",
+    "ICMP"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 51,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O Engenheiro da Computação está migrando a rede da Assembleia para IPv6. O endereço completo é: 2001:0DB8:0000:0000:0000:0000:FE00:0001. Assinale a alternativa que apresenta a forma de notação simplificada válida para este endereço IPv6.",
+   "enun_raw": "O Engenheiro da Computação está migrando a rede da Assembleia\npara IPv6. O endereço completo é:\n2001:0DB8:0000:0000:0000:0000:FE00:0001.\nAssinale a alternativa que apresenta a forma de notação\nsimplificada válida para este endereço IPv6.",
+   "alts": [
+    "2001:DB8:00:0:FE0:0:1",
+    "2001:DB8:0:0:0:0:FE00:1",
+    "2001:DB8:0000::FE00:0001",
+    "2001:DB8:0:0:FE00:1",
+    "2001:DB8::FE00:1"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 52,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Para conectar a LAN da Assembleia à WAN (Internet), o Engenheiro utiliza um dispositivo que toma decisões baseadas em endereços lógicos e utiliza protocolos como o OSPF ou BGP. Assinale a alternativa que identifica este dispositivo e a camada do Modelo OSI em que ele opera.",
+   "enun_raw": "Para conectar a LAN da Assembleia à WAN (Internet), o Engenheiro\nutiliza um dispositivo que toma decisões baseadas em endereços\nlógicos e utiliza protocolos como o OSPF ou BGP.\nAssinale a alternativa que identifica este dispositivo e a camada do\nModelo OSI em que ele opera.",
+   "alts": [
+    "Switch; Camada de Enlace",
+    "Repetidor; Camada Física",
+    "Gateway; Camada de Aplicação",
+    "Roteador; Camada de Rede",
+    "Hub; Camada Física"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 53,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O Engenheiro da Computação está configurando o servidor web do portal de transparência da Assembleia. Assinale a alternativa que identifica o protocolo de aplicação usado para transferir e exibir páginas web no navegador dos usuários.",
+   "enun_raw": "O Engenheiro da Computação está configurando o servidor web do\nportal de transparência da Assembleia.\nAssinale a alternativa que identifica o protocolo de aplicação\nusado para transferir e exibir páginas web no navegador dos\nusuários.",
+   "alts": [
+    "HTTP",
+    "SMTP",
+    "FTP",
+    "DNS",
+    "SSH"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 54,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "A conexão WAN entre o Data Center e o prédio principal da Assembleia utiliza o protocolo MPLS (Multiprotocol Label Switching) para garantir a qualidade de serviço (QoS) e a priorização de tráfego de votação. Assinale a alternativa correta sobre o funcionamento e a camada de operação do protocolo MPLS.",
+   "enun_raw": "A conexão WAN entre o Data Center e o prédio principal da\nAssembleia utiliza o protocolo MPLS (Multiprotocol Label\nSwitching) para garantir a qualidade de serviço (QoS) e a\npriorização de tráfego de votação.\nAssinale a alternativa correta sobre o funcionamento e a camada\nde operação do protocolo MPLS.",
+   "alts": [
+    "O MPLS opera na Camada de Aplicação (L7) e usa sockets para priorização.",
+    "O MPLS é um protocolo de roteamento L3 operando na camada de aplicação e que substitui o IP.",
+    "O MPLS opera em uma camada entre a de Enlace (L2) e a de Rede (L3), sendo usado para engenharia de tráfego e VPNs.",
+    "O MPLS usa handshake de três vias para garantir a ordem de entrega.",
+    "O MPLS é uma tecnologia obsoleta, substituída pelo Frame Relay."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 55,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "A rede principal da Assembleia é 192.168.10.0/24. O Engenheiro precisa criar uma sub-rede para a rede de Convidados que suporte no máximo 30 hosts. Assinale a alternativa que identifica a máscara de sub-rede e o número máximo de hosts utilizáveis para atender a esse requisito.",
+   "enun_raw": "A rede principal da Assembleia é 192.168.10.0/24. O Engenheiro\nprecisa criar uma sub-rede para a rede de Convidados que suporte\nno máximo 30 hosts.\nAssinale a alternativa que identifica a máscara de sub-rede e o\nnúmero máximo de hosts utilizáveis para atender a esse requisito.",
+   "alts": [
+    "Máscara 255.255.255.192 (prefixo /26), máximo de 62 hosts.",
+    "Máscara 255.255.255.240 (prefixo /28), máximo de 14 hosts.",
+    "Máscara 255.255.255.224 (prefixo /27), máximo de 30 hosts.",
+    "Máscara 255.255.255.0 (prefixo /24), máximo de 254 hosts.",
+    "Máscara 255.255.254.0 (prefixo /23), máximo de 510 hosts."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 56,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O Engenheiro está implantando um novo ponto de acesso Wi-Fi para aumentar a capacidade da rede de gabinetes da Assembleia Legislativa. É responsabilidade dele escolher o padrão que ofereça a melhor combinação de alta velocidade e baixa interferência. Assinale a alternativa que identifica o padrão Wi-Fi que utiliza primariamente a faixa de frequência de 5 GHz e oferece canais mais amplos.",
+   "enun_raw": "O Engenheiro está implantando um novo ponto de acesso Wi-Fi\npara aumentar a capacidade da rede de gabinetes da Assembleia\nLegislativa. É responsabilidade dele escolher o padrão que ofereça\na melhor combinação de alta velocidade e baixa interferência.\nAssinale a alternativa que identifica o padrão Wi-Fi que utiliza\nprimariamente a faixa de frequência de 5 GHz e oferece canais\nmais amplos.",
+   "alts": [
+    "IEEE 802.11b e IEEE 802.11c",
+    "IEEE 802.11g",
+    "IEEE 802.11n",
+    "IEEE 802.11ac e IEEE 802.11ax",
+    "IEEE 802.3"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 57,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O Engenheiro de redes precisa estender o sinal de uma rede Ethernet em 100 metros e utiliza um dispositivo que regenera o sinal elétrico sem analisar ou interpretar o endereço MAC ou IP. Assinale a alternativa correta que identifica este dispositivo e a camada do Modelo OSI em que ele opera.",
+   "enun_raw": "O Engenheiro de redes precisa estender o sinal de uma rede\nEthernet em 100 metros e utiliza um dispositivo que regenera o\nsinal elétrico sem analisar ou interpretar o endereço MAC ou IP.\nAssinale a alternativa correta que identifica este dispositivo e a\ncamada do Modelo OSI em que ele opera.",
+   "alts": [
+    "Switch; Camada L2",
+    "Roteador; Camada L3",
+    "Firewall; Camada L3/L4",
+    "Repetidor ou Hub; Camada L1",
+    "Bridge; Camada L2"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 58,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Durante um procedimento de monitoramento de segurança da informação, um analista constata a disseminação acelerada de um código malicioso na rede interna da Assembleia. Esse código explora falhas de segurança em sistemas operacionais e serviços de rede desatualizados, propagando-se de forma autônoma, sem depender de ações do usuário, como o clique em links ou a abertura de anexos. Considerando essas características, assinale a alternativa que indica o tipo de malware capaz de se autorreplicar e se espalhar automaticamente por meio da própria infraestrutura de rede, consumindo recursos dos sistemas afetados.",
+   "enun_raw": "Durante um procedimento de monitoramento de segurança da\ninformação, um analista constata a disseminação acelerada de um\ncódigo malicioso na rede interna da Assembleia. Esse código\nexplora falhas de segurança em sistemas operacionais e serviços\nde rede desatualizados, propagando-se de forma autônoma, sem\ndepender de ações do usuário, como o clique em links ou a\nabertura de anexos.\nConsiderando essas características, assinale a alternativa que\nindica o tipo de malware capaz de se autorreplicar e se espalhar\nautomaticamente por meio da própria infraestrutura de rede,\nconsumindo recursos dos sistemas afetados.",
+   "alts": [
+    "Cavalo de Tróia",
+    "Vírus de Boot",
+    "Worm",
+    "Spyware",
+    "Adware"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 59,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "No contexto da modernização das políticas de segurança da informação, a Assembleia Legislativa estabelece a necessidade de mecanismos capazes de filtrar o tráfego de rede não apenas com base em endereços IP e portas, mas também considerando o conteúdo dos pacotes, a identidade do usuário e o controle de aplicações específicas, como redes sociais e serviços de streaming, especialmente durante o expediente. Diante desse cenário, assinale a alternativa que apresenta o tipo de dispositivo de segurança mais indicado para realizar inspeção profunda de pacotes (Deep Packet Inspection – DPI) e o controle de aplicações, atendendo aos requisitos de proteção nas camadas 4 a 7 do modelo OSI.",
+   "enun_raw": "No contexto da modernização das políticas de segurança da\ninformação, a Assembleia Legislativa estabelece a necessidade de\nmecanismos capazes de filtrar o tráfego de rede não apenas com\nbase em endereços IP e portas, mas também considerando o\nconteúdo dos pacotes, a identidade do usuário e o controle de\naplicações específicas, como redes sociais e serviços de streaming,\nespecialmente durante o expediente.\nDiante desse cenário, assinale a alternativa que apresenta o tipo\nde dispositivo de segurança mais indicado para realizar inspeção\nprofunda de pacotes (Deep Packet Inspection – DPI) e o controle\nde aplicações, atendendo aos requisitos de proteção nas camadas\n4 a 7 do modelo OSI.",
+   "alts": [
+    "Firewall de Próxima Geração (NGFW).",
+    "Network Address Translation (NAT).",
+    "Intrusion Detection System (IDS) baseado em host.",
+    "Proxy Reverso.",
+    "Web Application Firewall (WAF)."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 60,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Com o objetivo de assegurar a autenticidade, a integridade e o não repúdio de documentos digitais oficiais produzidos pelo setor jurídico da Assembleia, torna-se necessária a adoção de um mecanismo de assinatura digital fundamentado na Infraestrutura de Chaves Públicas (ICP). Nesse contexto, assinale o conceito de criptografia essencial para a geração de uma assinatura digital, baseado no uso de um par de chaves matematicamente relacionadas, no qual a chave privada, de conhecimento exclusivo do signatário, é utilizada para proteger o resumo criptográfico (hash) da informação.",
+   "enun_raw": "Com o objetivo de assegurar a autenticidade, a integridade e o não\nrepúdio de documentos digitais oficiais produzidos pelo setor\njurídico da Assembleia, torna-se necessária a adoção de um\nmecanismo de assinatura digital fundamentado na Infraestrutura\nde Chaves Públicas (ICP).\nNesse contexto, assinale o conceito de criptografia essencial para\na geração de uma assinatura digital, baseado no uso de um par de\nchaves matematicamente relacionadas, no qual a chave privada,\nde conhecimento exclusivo do signatário, é utilizada para proteger\no resumo criptográfico (hash) da informação.",
+   "alts": [
+    "Criptografia Simétrica.",
+    "Função Hash Criptográfica.",
+    "Criptografia Assimétrica.",
+    "Esteganografia.",
+    "Criptografia de Fluxo."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 61,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O site oficial da Assembleia Legislativa sofre um ataque onde múltiplos acessos simultâneos e coordenados, provenientes de milhares de máquinas comprometidas espalhadas pelo mundo, inundam os servidores, esgotando sua capacidade de processamento e banda, tornando o serviço indisponível para o público. Esse cenário de sobrecarga maciça de um alvo, caracterizado por utilizar uma grande quantidade de fontes controladas remotamente, descreve o seguinte tipo de ataque:",
+   "enun_raw": "O site oficial da Assembleia Legislativa sofre um ataque onde\nmúltiplos acessos simultâneos e coordenados, provenientes de\nmilhares de máquinas comprometidas espalhadas pelo mundo,\ninundam os servidores, esgotando sua capacidade de\nprocessamento e banda, tornando o serviço indisponível para o\npúblico.\nEsse cenário de sobrecarga maciça de um alvo, caracterizado por\nutilizar uma grande quantidade de fontes controladas\nremotamente, descreve o seguinte tipo de ataque:",
+   "alts": [
+    "Man-in-the-Middle (MITM)",
+    "Denial of Service Distribuído (DDoS).",
+    "Phishing",
+    "Spoofing de IP.",
+    "Cross-Site Request Forgery (CSRF)."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 62,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "A equipe de segurança da Assembleia busca um dispositivo que possa monitorar o tráfego de rede em tempo real, identificar padrões de ataques conhecidos ou anomalias comportamentais e, especificamente, tomar uma ação imediata, como derrubar a conexão ou bloquear o endereço IP de origem do tráfego malicioso detectado. O dispositivo de segurança, responsável pela detecção de intrusão e pela prevenção ou bloqueio ativo do tráfego malicioso, é",
+   "enun_raw": "A equipe de segurança da Assembleia busca um dispositivo que\npossa monitorar o tráfego de rede em tempo real, identificar\npadrões de ataques conhecidos ou anomalias comportamentais e,\nespecificamente, tomar uma ação imediata, como derrubar a\nconexão ou bloquear o endereço IP de origem do tráfego malicioso\ndetectado.\nO dispositivo de segurança, responsável pela detecção de intrusão\ne pela prevenção ou bloqueio ativo do tráfego malicioso, é",
+   "alts": [
+    "Network Access Control (NAC).",
+    "Intrusion Detection System (IDS).",
+    "Network Address Translation (NAT).",
+    "Intrusion Prevention System (IPS).",
+    "Web Application Firewall (WAF)."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 63,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Um servidor da Assembleia foi comprometido após um funcionário do setor administrativo clicar em um link malicioso contido em um e-mail. O e-mail simulava ser da equipe de TI da Assembleia, solicitando a atualização urgente de credenciais em uma página que imitava o portal de login interno. O ataque que se utiliza de engenharia social, se passando por uma entidade confiável para induzir vítimas a fornecerem dados sensíveis, é conhecido como",
+   "enun_raw": "Um servidor da Assembleia foi comprometido após um funcionário\ndo setor administrativo clicar em um link malicioso contido em um\ne-mail. O e-mail simulava ser da equipe de TI da Assembleia,\nsolicitando a atualização urgente de credenciais em uma página\nque imitava o portal de login interno.\nO ataque que se utiliza de engenharia social, se passando por uma\nentidade confiável para induzir vítimas a fornecerem dados\nsensíveis, é conhecido como",
+   "alts": [
+    "Cavalo de Tróia.",
+    "Backdoor.",
+    "Phishing.",
+    "Ransomware.",
+    "Flood."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 64,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Os assessores parlamentares da Assembleia Legislativa precisam acessar com segurança os sistemas internos e documentos confidenciais de fora do ambiente físico da Assembleia, utilizando a Internet pública de suas residências. A tecnologia essencial para criar um túnel seguro, criptografado e logicamente privado através de uma rede pública, permitindo que usuários remotos se conectem à rede corporativa com confidencialidade e integridade como se estivessem fisicamente presentes, é",
+   "enun_raw": "Os assessores parlamentares da Assembleia Legislativa precisam\nacessar com segurança os sistemas internos e documentos\nconfidenciais de fora do ambiente físico da Assembleia, utilizando\na Internet pública de suas residências.\nA tecnologia essencial para criar um túnel seguro, criptografado e\nlogicamente privado através de uma rede pública, permitindo que\nusuários remotos se conectem à rede corporativa com\nconfidencialidade e integridade como se estivessem fisicamente\npresentes, é",
+   "alts": [
+    "Proxy Transparente.",
+    "Network Address Translation (NAT).",
+    "Virtual Private Network (VPN).",
+    "Web Application Firewall (WAF).",
+    "Service Set Identifier (SSID)."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 65,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Após a identificação de um acesso não autorizado a um servidor crítico da Assembleia, o Analista de Redes deve iniciar o processo de resposta a incidentes. A primeira etapa é garantir que o invasor não possa mais atuar e preservar evidências. Diante desse cenário, a primeira ação a ser tomada após a detecção e durante o estágio inicial de contenção de um incidente de segurança, é",
+   "enun_raw": "Após a identificação de um acesso não autorizado a um servidor\ncrítico da Assembleia, o Analista de Redes deve iniciar o processo\nde resposta a incidentes. A primeira etapa é garantir que o invasor\nnão possa mais atuar e preservar evidências.\nDiante desse cenário, a primeira ação a ser tomada após a\ndetecção e durante o estágio inicial de contenção de um incidente\nde segurança, é",
+   "alts": [
+    "notificar imediatamente a mídia e o público.",
+    "restaurar o sistema a partir do backup mais recente.",
+    "desconectar o sistema ou segmento de rede afetado para isolar a ameaça.",
+    "executar uma varredura completa de antivírus em toda a rede.",
+    "iniciar a análise forense no sistema sem interromper a atividade."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 66,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "A rede interna da Assembleia utiliza endereços IP privados (faixas RFC 1918) e precisa se comunicar com a Internet. Existe um número limitado de endereços IP públicos disponíveis para o acesso externo. O protocolo ou serviço utilizado para traduzir o endereço IP privado de um host interno para um endereço IP público, permitindo que múltiplos hosts internos compartilhem um ou poucos endereços públicos para acesso à Internet, é denominado",
+   "enun_raw": "A rede interna da Assembleia utiliza endereços IP privados (faixas\nRFC 1918) e precisa se comunicar com a Internet. Existe um\nnúmero limitado de endereços IP públicos disponíveis para o\nacesso externo.\nO protocolo ou serviço utilizado para traduzir o endereço IP\nprivado de um host interno para um endereço IP público,\npermitindo que múltiplos hosts internos compartilhem um ou\npoucos endereços públicos para acesso à Internet, é denominado",
+   "alts": [
+    "DHCP (Dynamic Host Configuration Protocol).",
+    "VPN (Virtual Private Network).",
+    "DNS (Domain Name System).",
+    "NAT (Network Address Translation).",
+    "ARP (Address Resolution Protocol)."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 67,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Um ataque atinge a rede da Assembleia, criptografa todos os arquivos críticos de diversos setores, e apresenta uma mensagem de resgate que exige pagamento em criptomoedas para a liberação dos dados mediante o envio de uma chave de decifração. A categoria de malware que se encaixa nessa descrição, que bloqueia o acesso a dados ou sistemas exigindo um pagamento para restaurar o acesso, é conhecida como",
+   "enun_raw": "Um ataque atinge a rede da Assembleia, criptografa todos os\narquivos críticos de diversos setores, e apresenta uma mensagem\nde resgate que exige pagamento em criptomoedas para a\nliberação dos dados mediante o envio de uma chave de decifração.\nA categoria de malware que se encaixa nessa descrição, que\nbloqueia o acesso a dados ou sistemas exigindo um pagamento\npara restaurar o acesso, é conhecida como",
+   "alts": [
+    "Spyware",
+    "Keylogger",
+    "Ransomware",
+    "Adware",
+    "Cavalo de Tróia de acesso remoto."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 68,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "No contexto de ataques em redes locais, um agente malicioso presente na infraestrutura da Assembleia passa a transmitir pacotes utilizando endereços MAC ou IP de origem falsificados, com o objetivo de se fazer passar por um equipamento legítimo — como um gateway ou outro host autorizado — a fim de interceptar comunicações ou burlar mecanismos de controle de acesso. Essa prática de mascarar ou falsificar a identidade de um dispositivo para enganar sistemas, usuários ou componentes da rede é genericamente denominada",
+   "enun_raw": "No contexto de ataques em redes locais, um agente malicioso\npresente na infraestrutura da Assembleia passa a transmitir\npacotes utilizando endereços MAC ou IP de origem falsificados,\ncom o objetivo de se fazer passar por um equipamento legítimo —\ncomo um gateway ou outro host autorizado — a fim de interceptar\ncomunicações ou burlar mecanismos de controle de acesso.\nEssa prática de mascarar ou falsificar a identidade de um\ndispositivo para enganar sistemas, usuários ou componentes da\nrede é genericamente denominada",
+   "alts": [
+    "Flooding",
+    "Spoofing",
+    "Tuning",
+    "Clipping",
+    "Phreaking"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 69,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Para a transferência de grandes volumes de dados de backup entre dois data centers da Assembleia, em que o desempenho e a velocidade de processamento são fatores críticos, torna-se necessário empregar um mecanismo criptográfico que utilize a mesma chave secreta tanto para a cifragem quanto para a decifragem das informações. Nesse contexto, assinale o tipo de criptografia caracterizado pelo alto desempenho computacional e pelo uso de uma única chave secreta compartilhada entre as partes envolvidas.",
+   "enun_raw": "Para a transferência de grandes volumes de dados de backup entre\ndois data centers da Assembleia, em que o desempenho e a\nvelocidade de processamento são fatores críticos, torna-se\nnecessário empregar um mecanismo criptográfico que utilize a\nmesma chave secreta tanto para a cifragem quanto para a\ndecifragem das informações.\nNesse contexto, assinale o tipo de criptografia caracterizado pelo\nalto desempenho computacional e pelo uso de uma única chave\nsecreta compartilhada entre as partes envolvidas.",
+   "alts": [
+    "Criptografia Baseada em Curvas Elípticas (ECC).",
+    "Função Hash.",
+    "Criptografia Assimétrica (RSA).",
+    "Criptografia de Chave Pública.",
+    "Criptografia Simétrica (AES)."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 70,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Com o objetivo de centralizar o controle das conexões de saída da rede, a Assembleia pretende adotar uma solução capaz de intermediar o acesso dos usuários internos à Internet, permitindo a aplicação de políticas detalhadas de filtragem de conteúdo, a otimização do uso de banda por meio do armazenamento em cache de páginas web e, de forma opcional, a preservação do anonimato dos usuários internos. Nesse contexto, assinale a alternativa que identifica o dispositivo de segurança que atua como intermediário entre o cliente interno e o servidor externo, sendo apto a realizar as funcionalidades descritas.",
+   "enun_raw": "Com o objetivo de centralizar o controle das conexões de saída da\nrede, a Assembleia pretende adotar uma solução capaz de\nintermediar o acesso dos usuários internos à Internet, permitindo\na aplicação de políticas detalhadas de filtragem de conteúdo, a\notimização do uso de banda por meio do armazenamento em\ncache de páginas web e, de forma opcional, a preservação do\nanonimato dos usuários internos.\nNesse contexto, assinale a alternativa que identifica o dispositivo\nde segurança que atua como intermediário entre o cliente interno\ne o servidor externo, sendo apto a realizar as funcionalidades\ndescritas.",
+   "alts": [
+    "Web Application Firewall (WAF).",
+    "Proxy Server.",
+    "Intrusion Prevention System (IPS).",
+    "Network Address Translation (NAT).",
+    "Gateway padrão."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 71,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O Portal da Transparência e o sistema de protocolo eletrônico da Assembleia Legislativa constituem aplicações web de caráter crítico, estando continuamente expostos a ataques direcionados à camada de aplicação, como SQL Injection e Cross-Site Scripting (XSS), que exploram vulnerabilidades no código das aplicações. Diante desse cenário, assinale a alternativa que identifica o dispositivo de segurança especificamente projetado para proteger servidores web e suas aplicações, por meio da inspeção e filtragem do tráfego HTTP/HTTPS, mitigando ataques típicos da camada de aplicação.",
+   "enun_raw": "O Portal da Transparência e o sistema de protocolo eletrônico da\nAssembleia Legislativa constituem aplicações web de caráter\ncrítico, estando continuamente expostos a ataques direcionados à\ncamada de aplicação, como SQL Injection e Cross-Site Scripting\n(XSS), que exploram vulnerabilidades no código das aplicações.\nDiante desse cenário, assinale a alternativa que identifica o\ndispositivo de segurança especificamente projetado para proteger\nservidores web e suas aplicações, por meio da inspeção e filtragem\ndo tráfego HTTP/HTTPS, mitigando ataques típicos da camada de\naplicação.",
+   "alts": [
+    "Next Generation Firewall (NGFW).",
+    "Intrusion Detection System (IDS).",
+    "Web Application Firewall (WAF).",
+    "Virtual Private Network (VPN) Concentrator.",
+    "Load Balancer."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 72,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Um funcionário da Assembleia nota que seu computador está enviando dados de acesso e capturas de tela para um servidor externo sem o seu conhecimento, enquanto ele utiliza o sistema normalmente. Além disso, ele percebe lentidão ao digitar, sugerindo que suas teclas estão sendo gravadas. Assinale a opção que apresenta a combinação de malwares que tem o objetivo principal de monitorar e coletar informações sobre as atividades do usuário e o que é digitado no teclado",
+   "enun_raw": "Um funcionário da Assembleia nota que seu computador está\nenviando dados de acesso e capturas de tela para um servidor\nexterno sem o seu conhecimento, enquanto ele utiliza o sistema\nnormalmente. Além disso, ele percebe lentidão ao digitar,\nsugerindo que suas teclas estão sendo gravadas.\nAssinale a opção que apresenta a combinação de malwares que\ntem o objetivo principal de monitorar e coletar informações sobre\nas atividades do usuário e o que é digitado no teclado",
+   "alts": [
+    "Adware e Rootkit.",
+    "Spyware e Keylogger.",
+    "Worm e Vírus.",
+    "Ransomware e Backdoor.",
+    "Cavalo de Tróia e Adware."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 73,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Para assegurar a confidencialidade e a integridade das comunicações da Assembleia, tanto na navegação web quanto no envio e recebimento de mensagens eletrônicas, é indispensável a utilização de protocolos que estabeleçam canais criptografados. Nesse contexto, assinale a alternativa que apresenta os protocolos ou padrões adotados para prover segurança ao protocolo HTTP, viabilizando o HTTPS, bem como para proteger o conteúdo das mensagens de e-mail.",
+   "enun_raw": "Para assegurar a confidencialidade e a integridade das\ncomunicações da Assembleia, tanto na navegação web quanto no\nenvio e recebimento de mensagens eletrônicas, é indispensável a\nutilização de protocolos que estabeleçam canais criptografados.\nNesse contexto, assinale a alternativa que apresenta os protocolos\nou padrões adotados para prover segurança ao protocolo HTTP,\nviabilizando o HTTPS, bem como para proteger o conteúdo das\nmensagens de e-mail.",
+   "alts": [
+    "FTP e SNMP.",
+    "TCP e UDP.",
+    "SSH e Telnet.",
+    "SSL/TLS e S/MIME.",
+    "DNS e ICMP."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 74,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Após a execução das etapas de contenção e erradicação de um incidente de segurança na rede da Assembleia, a equipe de tecnologia da informação deve realizar a fase subsequente do processo de resposta a incidentes. Assinale a alternativa que identifica essa etapa, responsável pelo restabelecimento dos serviços ao estado normal, pela restauração de backups e pela documentação do incidente, bem como pela implementação de medidas destinadas a prevenir novas ocorrências.",
+   "enun_raw": "Após a execução das etapas de contenção e erradicação de um\nincidente de segurança na rede da Assembleia, a equipe de\ntecnologia da informação deve realizar a fase subsequente do\nprocesso de resposta a incidentes.\nAssinale a alternativa que identifica essa etapa, responsável pelo\nrestabelecimento dos serviços ao estado normal, pela restauração\nde backups e pela documentação do incidente, bem como pela\nimplementação de medidas destinadas a prevenir novas\nocorrências.",
+   "alts": [
+    "Detecção.",
+    "Documentação.",
+    "Preparação.",
+    "Análise Forense.",
+    "Recuperação e Lições Aprendidas."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 75,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Um agente malicioso provoca a sobrecarga de um servidor de aplicações da Assembleia. Para isso, envia continuamente um grande volume de pacotes SYN, utilizando endereços IP de origem forjados. O objetivo é esgotar os recursos responsáveis pelo gerenciamento de conexões e impedir o estabelecimento de sessões legítimas. Diante desse cenário, assinale a alternativa que classifica o tipo de ataque caracterizado pelo esgotamento da tabela de estados de conexão de um servidor ou dispositivo de rede, por meio do envio de requisições parciais ou inválidas.",
+   "enun_raw": "Um agente malicioso provoca a sobrecarga de um servidor de\naplicações da Assembleia. Para isso, envia continuamente um\ngrande volume de pacotes SYN, utilizando endereços IP de origem\nforjados. O objetivo é esgotar os recursos responsáveis pelo\ngerenciamento de conexões e impedir o estabelecimento de\nsessões legítimas.\nDiante desse cenário, assinale a alternativa que classifica o tipo de\nataque caracterizado pelo esgotamento da tabela de estados de\nconexão de um servidor ou dispositivo de rede, por meio do envio\nde requisições parciais ou inválidas.",
+   "alts": [
+    "Spoofing de ARP.",
+    "Cross-Site Scripting (XSS).",
+    "Flood.",
+    "Man-in-the-Browser.",
+    "Zero-Day."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 76,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Com o objetivo de centralizar a administração e reforçar a segurança dos ambientes computacionais utilizados por servidores e parlamentares, a Assembleia optou por hospedar os sistemas operacionais e as aplicações dos usuários em servidores centrais, possibilitando o acesso remoto aos respectivos ambientes de trabalho. Nesse contexto, assinale a alternativa que identifica a tecnologia de virtualização empregada para o provisionamento e o gerenciamento centralizado de desktops e aplicações em um Data Center, permitindo o acesso dos usuários por meio de thin clients ou outros dispositivos remotos.",
+   "enun_raw": "Com o objetivo de centralizar a administração e reforçar a\nsegurança dos ambientes computacionais utilizados por servidores\ne parlamentares, a Assembleia optou por hospedar os sistemas\noperacionais e as aplicações dos usuários em servidores centrais,\npossibilitando o acesso remoto aos respectivos ambientes de\ntrabalho.\nNesse contexto, assinale a alternativa que identifica a tecnologia\nde virtualização empregada para o provisionamento e o\ngerenciamento centralizado de desktops e aplicações em um Data\nCenter, permitindo o acesso dos usuários por meio de thin clients\nou outros dispositivos remotos.",
+   "alts": [
+    "Storage Area Network (SAN).",
+    "Virtual Desktop Infrastructure (VDI).",
+    "Network Attached Storage (NAS).",
+    "Software Defined Networking (SDN).",
+    "Hypervisor Tipo 2."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 77,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "A equipe de desenvolvimento da Assembleia que usa a Google Cloud Platform (GCP) precisa de um serviço PaaS para hospedar aplicações web e APIs com escalabilidade automática, sem gerenciar a infraestrutura. O serviço da Google Cloud Platform, que é o seu principal componente de PaaS, que permite os desenvolvedores implementarem e dimensionarem aplicações em um ambiente totalmente gerenciado, é denominado",
+   "enun_raw": "A equipe de desenvolvimento da Assembleia que usa a Google\nCloud Platform (GCP) precisa de um serviço PaaS para hospedar\naplicações web e APIs com escalabilidade automática, sem\ngerenciar a infraestrutura.\nO serviço da Google Cloud Platform, que é o seu principal\ncomponente de PaaS, que permite os desenvolvedores\nimplementarem e dimensionarem aplicações em um ambiente\ntotalmente gerenciado, é denominado",
+   "alts": [
+    "Compute Engine.",
+    "Cloud Storage.",
+    "App Engine.",
+    "Cloud Functions.",
+    "Cloud CDN."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 78,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Um banco de dados da Assembleia, responsável pelo armazenamento de informações legislativas, apresentou crescimento significativo, tornando inviável sua administração e processamento em um único servidor. Para aprimorar o desempenho das consultas e a escalabilidade do sistema, tornouse necessária a distribuição dos dados entre múltiplos servidores independentes. Nesse contexto, assinale a alternativa que identifica o processo de particionamento de um banco de dados ou conjunto de dados em partes menores e gerenciáveis, passíveis de serem distribuídas e armazenadas em diferentes nós de um cluster ou sistema distribuído.",
+   "enun_raw": "Um banco de dados da Assembleia, responsável pelo\narmazenamento de informações legislativas, apresentou\ncrescimento significativo, tornando inviável sua administração e\nprocessamento em um único servidor. Para aprimorar o\ndesempenho das consultas e a escalabilidade do sistema, tornou-\nse necessária a distribuição dos dados entre múltiplos servidores\nindependentes.\nNesse contexto, assinale a alternativa que identifica o processo de\nparticionamento de um banco de dados ou conjunto de dados em\npartes menores e gerenciáveis, passíveis de serem distribuídas e\narmazenadas em diferentes nós de um cluster ou sistema\ndistribuído.",
+   "alts": [
+    "Normalização.",
+    "Indexação.",
+    "Balanceamento de Carga.",
+    "Sharding.",
+    "Alta Disponibilidade."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 79,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "Ao adotar uma solução de SaaS em um software de RH na Assembleia, é importante que o Analista de Redes entenda a divisão de responsabilidades entre o provedor de nuvem e a Assembleia, conforme o modelo de responsabilidade compartilhada. No modelo Software as a Service (SaaS), a principal responsabilidade de segurança que permanece com o cliente, enquanto o provedor é o responsável pela infraestrutura, sistema operacional e aplicação, é denominada",
+   "enun_raw": "Ao adotar uma solução de SaaS em um software de RH na\nAssembleia, é importante que o Analista de Redes entenda a\ndivisão de responsabilidades entre o provedor de nuvem e a\nAssembleia, conforme o modelo de responsabilidade\ncompartilhada.\nNo modelo Software as a Service (SaaS), a principal\nresponsabilidade de segurança que permanece com o cliente,\nenquanto o provedor é o responsável pela infraestrutura, sistema\noperacional e aplicação, é denominada",
+   "alts": [
+    "Gerenciamento do Sistema Operacional.",
+    "Segurança da Infraestrutura Física.",
+    "Gerenciamento de Rede e Firewall.",
+    "Gerenciamento e Controle de Acesso de Usuários.",
+    "Configuração e Manutenção da Aplicação."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 80,
+   "disciplina": "Conhecimentos Específicos",
+   "enunciado": "O analista de redes pretende adotar um modelo de virtualização com vistas à melhoria do desempenho das máquinas virtuais, o qual requer a adaptação do sistema operacional convidado (guest operating system) para uma interação mais eficiente com o Hypervisor. Nesse contexto, assinale a alternativa que identifica o tipo de virtualização que demanda modificações no núcleo (kernel) do sistema operacional convidado, permitindo o uso de interfaces otimizadas (hypercalls) para a comunicação direta com o Hypervisor, resultando em maior eficiência operacional.",
+   "enun_raw": "O analista de redes pretende adotar um modelo de virtualização\ncom vistas à melhoria do desempenho das máquinas virtuais, o\nqual requer a adaptação do sistema operacional convidado (guest\noperating system) para uma interação mais eficiente com o\nHypervisor.\nNesse contexto, assinale a alternativa que identifica o tipo de\nvirtualização que demanda modificações no núcleo (kernel) do\nsistema operacional convidado, permitindo o uso de interfaces\notimizadas (hypercalls) para a comunicação direta com o\nHypervisor, resultando em maior eficiência operacional.",
+   "alts": [
+    "Virtualização de Containers.",
+    "Virtualização Completa.",
+    "Virtual Desktop Infrastructure.",
+    "Paravirtualização.",
+    "Virtualização de Aplicações."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  }
+ ]
+}

@@ -1,0 +1,1185 @@
+{
+ "meta": {
+  "orgao": "ALERO",
+  "ano": 2026,
+  "banca": "FGV",
+  "cargo": "Analista Legislativo – Engenharia da Computação",
+  "ti": true,
+  "nalts": 5
+ },
+ "textos": {
+  "T1": "MÓDULO I\nLíngua Portuguesa\nATENÇÃO: o texto a seguir, que é a última página do livro\nOs Sertões, de Euclides da Cunha, refere-se às próximas\n10 questões.\nCanudos não se rendeu\nFechemos este livro.\nCanudos não se rendeu. Exemplo único em toda a história,\nresistiu até ao esgotamento completo. Expugnado palmo a palmo,\nna precisão integral do termo, caiu no dia 5, ao entardecer, quando\ncaíram os seus últimos defensores, que todos morreram. Eram\nquatro apenas: um velho, dois homens feitos e uma criança, na\nfrente dos quais rugiam raivosamente 5 mil soldados.\nForremo-nos à tarefa de descrever os seus últimos momentos.\nNem poderíamos fazê-lo. Esta página, imaginamo-la sempre\nprofundamente emocionante e trágica; mas cerramo-la vacilante\ne sem brilhos.\nVimos como quem vinga uma montanha altíssima. No alto, a\npar de uma perspectiva maior, a vertigem...\nAdemais, não desafiaria a incredulidade do futuro a narrativa\nde pormenores em que se amostrassem mulheres precipitando-se\nnas fogueiras dos próprios lares, abraçadas aos filhos\npequeninos...\n[...] Caiu o arraial a 5. No dia 6 acabaram de o destruir\ndesmanchando-lhe as casas, 5.200, cuidadosamente contadas."
+ },
+ "questoes": [
+  {
+   "num": 1,
+   "enunciado": "A primeira frase do texto – “Fechemos este livro” – aparece escrita na primeira pessoa do plural porque",
+   "enun_raw": "A primeira frase do texto – “Fechemos este livro” – aparece escrita\nna primeira pessoa do plural porque",
+   "alts": [
+    "se refere ao autor e aos seus possíveis leitores.",
+    "está ligada à pessoa do autor e ao grupo de pessoas que o auxiliavam.",
+    "se trata de um plural enfático, já que se trata de uma ação praticada pelo autor do livro.",
+    "se liga às pessoas do autor e do editor do texto.",
+    "se prende a todos os futuros leitores da obra."
+   ],
+   "texto": "T1",
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 2,
+   "enunciado": "“Eram quatro apenas: um velho, dois homens feitos e uma criança, na frente dos quais rugiam raivosamente 5 mil soldados.” Com esse segmento, o autor pretende",
+   "enun_raw": "“Eram quatro apenas: um velho, dois homens feitos e uma criança,\nna frente dos quais rugiam raivosamente 5 mil soldados.”\nCom esse segmento, o autor pretende",
+   "alts": [
+    "indicar o despreparo dos habitantes de Canudos diante de um poderoso inimigo.",
+    "demonstrar o heroísmo dos defensores do povoado de Canudos diante da tropa do Exército brasileiro.",
+    "mostrar o fanatismo dos moradores de Canudos, já que não havia a menor chance de resistência.",
+    "destacar a crueldade das tropas, já que os adversários não tinham a menor chance de enfrentá-los.",
+    "comprovar a veracidade de sua narrativa, dando pormenores da situação narrada."
+   ],
+   "texto": "T1",
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 3,
+   "enunciado": "“Forremo-nos à tarefa de descrever os seus últimos momentos. Nem poderíamos fazê-lo. Esta página, imaginamo-la sempre profundamente emocionante e trágica; mas cerramo-la vacilante e sem brilhos. “ Assinale a afirmativa incorreta sobre esse segmento do texto.",
+   "enun_raw": "“Forremo-nos à tarefa de descrever os seus últimos momentos.\nNem poderíamos fazê-lo. Esta página, imaginamo-la sempre\nprofundamente emocionante e trágica; mas cerramo-la vacilante\ne sem brilhos. “\nAssinale a afirmativa incorreta sobre esse segmento do texto.",
+   "alts": [
+    "O autor se nega a relatar os últimos acontecimentos pela impossibilidade de fazê-lo.",
+    "O verbo “descrever” está empregado em lugar de “narrar”, já que se trata de uma sequência de acontecimentos.",
+    "O narrador mostra sua decepção diante dos acontecimentos que ele imaginara grandiosos.",
+    "O escritor mostra a impossibilidade de descrever os fatos por sua exagerada crueldade.",
+    "O texto indica a limitação do autor do texto diante de alguns."
+   ],
+   "texto": "T1",
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 4,
+   "enunciado": "“Ademais, não desafiaria a incredulidade do futuro a narrativa de pormenores em que se amostrassem mulheres precipitando-se nas fogueiras dos próprios lares, abraçadas aos filhos pequeninos... “ A incredulidade dos leitores futuros se deve",
+   "enun_raw": "“Ademais, não desafiaria a incredulidade do futuro a narrativa de\npormenores em que se amostrassem mulheres precipitando-se\nnas fogueiras dos próprios lares, abraçadas aos filhos\npequeninos... “\nA incredulidade dos leitores futuros se deve",
+   "alts": [
+    "à presença de ações humanamente inimagináveis.",
+    "à falta de documentos que comprovem os fatos narrados.",
+    "à ausência de outros depoimentos que confirmem o que é relatado.",
+    "ao fato de as ações narradas não terem sido presenciadas pelo autor, mas somente contadas a ele.",
+    "ao exagero das histórias contadas sobre esse episódio da história nacional."
+   ],
+   "texto": "T1",
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 5,
+   "enunciado": "“Eram quatro apenas: um velho, dois homens feitos e uma criança, na frente dos quais rugiam raivosamente 5 mil soldados.” Nesse segmento o termo “dos quais” retoma um termo anterior – “um velho, dois homens feitos e uma criança”. Nas opções a seguir, de citações diversas, há termos destacados que são referidos na continuidade da frase. Assinale aquela em que essa segunda referência é feita por um termo cognato.",
+   "enun_raw": "“Eram quatro apenas: um velho, dois homens feitos e uma criança,\nna frente dos quais rugiam raivosamente 5 mil soldados.”\nNesse segmento o termo “dos quais” retoma um termo anterior –\n“um velho, dois homens feitos e uma criança”.\nNas opções a seguir, de citações diversas, há termos destacados\nque são referidos na continuidade da frase. Assinale aquela em\nque essa segunda referência é feita por um termo cognato.",
+   "alts": [
+    "“Muitos julgam cumprir o seu dever pronunciando aforismos abstratos para uso alheio em vez de pregar por meio de exemplo.” (Ibsen)",
+    "“Qualquer coisa que faças, faze-o com prudência e considera o fim.” (Gesta Romanorum)",
+    "“Nunca fazemos bem alguma coisa enquanto não paramos de pensar na maneira de fazê-la.” (W. Hazlitt)",
+    "“Viver é raciocinar. E o raciocínio é o supremo bem da vida. Quem raciocina não sofre.” (Joracy Camargo)",
+    "“Água, água por toda a parte, e nenhuma gota para beber.” (Coleridge) ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA FGV CONHECIMENTO ANALISTA LEGISLATIVO (ENGENHARIA DE COMPUTAÇÃO) – TARDE TIPO 1 BRANCA – PÁGINA 3"
+   ],
+   "texto": "T1",
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 6,
+   "enunciado": "O texto traz uma série de vocábulos cultos, próprios da época do livro. Assinale a frase em que a substituição de um termo abrangente por um mais simples foi feita de forma inadequada.",
+   "enun_raw": "O texto traz uma série de vocábulos cultos, próprios da época do\nlivro.\nAssinale a frase em que a substituição de um termo abrangente\npor um mais simples foi feita de forma inadequada.",
+   "alts": [
+    "“O absurdo é o mistério dos incrédulos/descrentes.” (Mário da Silva Brito)",
+    "“A finalidade/O término da humanidade é produzir grandes homens.” (Renan)",
+    "“O irreligioso/O ateu é como o enjeitado que não conhece o seu pai, é como o animal bruto, comensal do banquete da natureza, que não cuida nem pergunta pelo seu benfeitor.” (Marquês de Maricá)",
+    "“A vida é cheia de obrigatoriedades/obrigações que a gente cumpre por mais vontade que tenha de as infringir deslavadamente.” (Machado de Assis)",
+    "“Os mortos param no cemitério, e lá vai ter a afeição dos vivos, com as suas flores e recordações/lembranças.” (Memorial de Aires, Machado de Assis)"
+   ],
+   "texto": "T1",
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 7,
+   "enunciado": "“Ademais, não desafiaria a incredulidade do futuro a narrativa de pormenores em que se amostrassem mulheres precipitando-se nas fogueiras...”. Nessa frase, o vocábulo “amostrassem” equivale a “mostrassem”. Assinale a frase em que houve troca indevida entre parônimos, com relação às palavras sublinhadas.",
+   "enun_raw": "“Ademais, não desafiaria a incredulidade do futuro a narrativa de\npormenores em que se amostrassem mulheres precipitando-se\nnas fogueiras...”.\nNessa frase, o vocábulo “amostrassem” equivale a “mostrassem”.\nAssinale a frase em que houve troca indevida entre parônimos,\ncom relação às palavras sublinhadas.",
+   "alts": [
+    "“Pode-se precisar espiar não somente más ações, mas erros da própria natureza.” (Marquês de Custine) / espiar / expiar.",
+    "“É de altos espíritos aspirar a coisas altas.” (Cervantes) / aspirar / expirar.",
+    "“A descrença é fenômeno alheio à vontade do eleitor; a abstenção é propósito.” (A Semana, Machado de Assis) / abstenção / abstração.",
+    "“A ternura não embarga a discrição nem esta diminui aquela.” (Memorial de Aires, Machado de Assis) / descrição / discrição.",
+    "“Era esperto e arguto: entendia as coisas sem largo dispêndio de palavras.” (Papéis Avulsos, Machado de Assis) / esperto / experto."
+   ],
+   "texto": "T1",
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 8,
+   "enunciado": "“Caiu o arraial a 5. No dia 6 acabaram de o destruir desmanchando-lhe as casas, 5.200, cuidadosamente contadas.” Nesse último parágrafo do texto, o termo “arraial” foi substituído, na continuidade do texto, pelo pronome pessoal “o”. Assinale a frase abaixo em que o termo sublinhado não é repetido na sequência da frase por um pronome pessoal.",
+   "enun_raw": "“Caiu o arraial a 5. No dia 6 acabaram de o destruir\ndesmanchando-lhe as casas, 5.200, cuidadosamente contadas.”\nNesse último parágrafo do texto, o termo “arraial” foi substituído,\nna continuidade do texto, pelo pronome pessoal “o”.\nAssinale a frase abaixo em que o termo sublinhado não é repetido\nna sequência da frase por um pronome pessoal.",
+   "alts": [
+    "“A natureza nunca traiu o coração que a amou.” (William Wordsworth)",
+    "“Ponha o pé com cuidado sobre a crosta terrestre – ela é fina.” (Edna St. Vicente Milley)",
+    "“A vida que a gente vive não deixa a gente viver.” (Álvaro Pacheco)",
+    "“Qual pode ser a vida que começa pelos gritos da mãe, que a dá, e o choro do filho que a recebe?” (Baltasar Gracián)",
+    "“Não penso na idade, ela cuida de si.” (Tatiana Belinky)"
+   ],
+   "texto": "T1",
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 9,
+   "enunciado": "“Esta página, imaginamo-la sempre profundamente emocionante e trágica; mas cerramo-la vacilante e sem brilhos.” Nessa frase, o autor evitou usar expressões negativas ou agressivas, substituindo-as por “vacilante e sem brilhos”. As frases abaixo mostram processos de atenuar expressões consideradas agressivas, prejudiciais ou desagradáveis. Assinale a opção em que esse processo foi realizado de forma adequada.",
+   "enun_raw": "“Esta página, imaginamo-la sempre profundamente emocionante\ne trágica; mas cerramo-la vacilante e sem brilhos.” Nessa frase, o\nautor evitou usar expressões negativas ou agressivas,\nsubstituindo-as por “vacilante e sem brilhos”.\nAs frases abaixo mostram processos de atenuar expressões\nconsideradas agressivas, prejudiciais ou desagradáveis.\nAssinale a opção em que esse processo foi realizado de forma\nadequada.",
+   "alts": [
+    "O jogador, quando criança, morava num bairro miserável. / numa área socioeconômica baixa.",
+    "O horário dos coletores de lixo no bairro estava marcado às 9 horas / lixeiros.",
+    "A empresa reconhece problemas na nova distribuição de empregos / de desemprego.",
+    "A indústria reconhece estar falida / com fluxo de caixa altamente positivo.",
+    "O foguete lançado chocou-se prematuramente contra o solo / despencou."
+   ],
+   "texto": "T1",
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 10,
+   "enunciado": "Um texto, às vezes, perde leitores por ser mal construído, o que não ocorre com o texto. Assinale a frase a seguir, mal-estruturada, que mostra seu problema de escrita perfeitamente identificado.",
+   "enun_raw": "Um texto, às vezes, perde leitores por ser mal construído, o que\nnão ocorre com o texto.\nAssinale a frase a seguir, mal-estruturada, que mostra seu\nproblema de escrita perfeitamente identificado.",
+   "alts": [
+    "Sabemos todos que você comprou um carro novo e, por isso, pode estacionar teu carro no meu prédio. / Mistura de pessoas pronominais.",
+    "Você e sua esposa estão convidados para a festa na minha casa de praia. / Ambiguidade.",
+    "Embora a chuva tenha durado pouco tempo, foi o suficiente para encher algumas ruas. / Uso inadequado de conectivos.",
+    "Todos os moradores da cidade requereram mais policiamento nas ruas. / Mau emprego de formas verbais.",
+    "Como havia tempestade, o avião teve que aterrissar em outro aeroporto do estado. / A segunda frase não é uma sequência lógica da primeira."
+   ],
+   "texto": "T1",
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 11,
+   "enunciado": "Entre as frases abaixo, assinale aquela que mostra uma construção correta e adequada no uso do pronome relativo.",
+   "enun_raw": "Entre as frases abaixo, assinale aquela que mostra uma construção\ncorreta e adequada no uso do pronome relativo.",
+   "alts": [
+    "O operário o qual ficou ferido no desabamento está fora de perigo, segundo os médicos.",
+    "Os romancistas de quem falaram muito bem no Congresso, enviaram agradecimentos.",
+    "O cantor afirmou que o momento que conheceu sua atual esposa, foi mágico.",
+    "Há canções que sua fama continua viva.",
+    "Roberto Bach, muitos quadros do qual são expostos em museus mineiros, viajou definitivamente para a Europa. ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA FGV CONHECIMENTO ANALISTA LEGISLATIVO (ENGENHARIA DE COMPUTAÇÃO) – TARDE TIPO 1 BRANCA – PÁGINA 4"
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 12,
+   "enunciado": "As opções a seguir mostram frases de Graça Aranha, com o emprego do verbo abaixar. A frase em que deveria ser empregado o verbo baixar, por ser mais adequado, é:",
+   "enun_raw": "As opções a seguir mostram frases de Graça Aranha, com o\nemprego do verbo abaixar.\nA frase em que deveria ser empregado o verbo baixar, por ser mais\nadequado, é:",
+   "alts": [
+    "“O agrimensor calou-se ainda mais solene e entregou-se todo ao instrumento; mirava na objetiva, abaixava-se, erguia-se para espiar por cima...”",
+    "“Todos os moradores do povoado ficaram contentes porque todos os preços tinham abaixado.”",
+    "“Com a presença dos estranhos, o jovem abaixou a cabeça enleado, disfarçando a remexer nos gravetos esparsos no chão.”",
+    "“Ela não respondeu e ligeiramente abaixou os olhos; quando logo depois os ergueu, mudou de assunto.”",
+    "“Por contágio e por instintivo sinal de respeito dos humildes colonos, as saudações propagavam-se e daí só se viam as cabeças abaixando-se na direção dos magistrados, que correspondiam desdenhosos.”"
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 13,
+   "enunciado": "Alberto comprou um carro por 50.000 reais e o vendeu com lucro de 40%. Em seguida, comprou outro carro por 75.000 reais e o vendeu com lucro de 10%. O lucro total de Alberto nessas duas transações foi de",
+   "enun_raw": "Alberto comprou um carro por 50.000 reais e o vendeu com lucro\nde 40%. Em seguida, comprou outro carro por 75.000 reais e o\nvendeu com lucro de 10%.\nO lucro total de Alberto nessas duas transações foi de",
+   "alts": [
+    "22%.",
+    "25%.",
+    "28%.",
+    "36%.",
+    "50%."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 14,
+   "enunciado": "João e Manoel estão em uma fila. Há 17 pessoas antes de João, 22 pessoas entre João e Manoel e 14 pessoas depois de Manoel. Eles percebem que Francisco, um amigo comum é a pessoa central da fila, ou seja, há tantas pessoas antes de Francisco quantas depois dele. O número de pessoas entre Francisco e Manoel é",
+   "enun_raw": "João e Manoel estão em uma fila. Há 17 pessoas antes de João, 22\npessoas entre João e Manoel e 14 pessoas depois de Manoel. Eles\npercebem que Francisco, um amigo comum é a pessoa central da\nfila, ou seja, há tantas pessoas antes de Francisco quantas depois\ndele.\nO número de pessoas entre Francisco e Manoel é",
+   "alts": [
+    "11.",
+    "12.",
+    "13.",
+    "14.",
+    "15."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 15,
+   "enunciado": "Considere verdadeiras as afirmações: • Se o cão não ladra, Maria dorme. • Se o cão ladra, Joana não sai de casa. Considere também como verdadeira que: Joana sai de casa. É correto concluir que",
+   "enun_raw": "Considere verdadeiras as afirmações:\n• Se o cão não ladra, Maria dorme.\n• Se o cão ladra, Joana não sai de casa.\nConsidere também como verdadeira que: Joana sai de casa.\nÉ correto concluir que",
+   "alts": [
+    "o cão ladra e Maria dorme.",
+    "o cão ladra e Maria não dorme.",
+    "o cão não ladra e Maria dorme.",
+    "o cão não ladra e Maria não dorme.",
+    "se Joana sai de casa então Maria não dorme."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 16,
+   "enunciado": "Em julho de 2025 o Brasil atingiu a produção de 5 milhões de barris de petróleo por dia (Fonte: Agência Brasil em 01/09/2025). Considere que 1 barril de petróleo seja equivalente a 160 litros. A produção diária de petróleo nesse mês em metros cúbicos foi de",
+   "enun_raw": "Em julho de 2025 o Brasil atingiu a produção de 5 milhões de barris\nde petróleo por dia (Fonte: Agência Brasil em 01/09/2025).\nConsidere que 1 barril de petróleo seja equivalente a 160 litros.\nA produção diária de petróleo nesse mês em metros cúbicos foi de",
+   "alts": [
+    "80.000.",
+    "800.000.",
+    "8.000.000.",
+    "80.000.000.",
+    "800.000.000."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 17,
+   "enunciado": "Ana, Bernardo, César e Débora vão ocupar 4 poltronas vizinhas de uma fila do cinema. O lugar de cada um será decidido por sorteio. Entretanto, Ana deseja ficar ao lado de Bernardo e não gostaria de ficar ao lado de César. Nesse sorteio, a probabilidade de que os desejos de Ana sejam atendidos é",
+   "enun_raw": "Ana, Bernardo, César e Débora vão ocupar 4 poltronas vizinhas de\numa fila do cinema. O lugar de cada um será decidido por sorteio.\nEntretanto, Ana deseja ficar ao lado de Bernardo e não gostaria de\nficar ao lado de César.\nNesse sorteio, a probabilidade de que os desejos de Ana sejam\natendidos é",
+   "alts": [
+    "1/2.",
+    "1/3.",
+    "2/3.",
+    "1/4.",
+    "3/4."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 18,
+   "enunciado": "Os números inteiros 1, 2, 3, ..., 19 são escritos nessa ordem em volta de um círculo no sentido anti-horário. Uma borracha está sobre o número 1. A borracha inicia seu movimento, também no sentido anti-horário, apagando o número onde está, pulando os dois números seguintes e apagando o próximo. A borracha continua seu movimento em volta do círculo, repetindo o mesmo procedimento, volta após volta, até que sobrem apenas dois números. A soma desses dois números é",
+   "enun_raw": "Os números inteiros 1, 2, 3, ..., 19 são escritos nessa ordem em\nvolta de um círculo no sentido anti-horário. Uma borracha está\nsobre o número 1. A borracha inicia seu movimento, também no\nsentido anti-horário, apagando o número onde está, pulando os\ndois números seguintes e apagando o próximo. A borracha\ncontinua seu movimento em volta do círculo, repetindo o mesmo\nprocedimento, volta após volta, até que sobrem apenas dois\nnúmeros.\nA soma desses dois números é",
+   "alts": [
+    "17.",
+    "19.",
+    "21.",
+    "23.",
+    "25."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 19,
+   "enunciado": "Um grupo de crianças em bicicletas e triciclos passou em frente à casa de Joana. Em cada veículo havia uma única criança. Joana contou 11 crianças e 28 rodas. O número de triciclos que passou em frente à casa de Joana foi",
+   "enun_raw": "Um grupo de crianças em bicicletas e triciclos passou em frente à\ncasa de Joana. Em cada veículo havia uma única criança. Joana\ncontou 11 crianças e 28 rodas.\nO número de triciclos que passou em frente à casa de Joana foi",
+   "alts": [
+    "4.",
+    "5.",
+    "6.",
+    "7.",
+    "8."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 20,
+   "enunciado": "Para caminhar 1,2 quilômetro em seu quintal retangular, Mariana tem que caminhar 30 vezes o comprimento ou 10 vezes o perímetro do quintal. A área do quintal de Mariana, em metros quadrados, é",
+   "enun_raw": "Para caminhar 1,2 quilômetro em seu quintal retangular, Mariana\ntem que caminhar 30 vezes o comprimento ou 10 vezes o\nperímetro do quintal.\nA área do quintal de Mariana, em metros quadrados, é",
+   "alts": [
+    "600.",
+    "800.",
+    "900.",
+    "1000.",
+    "1200. ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA FGV CONHECIMENTO ANALISTA LEGISLATIVO (ENGENHARIA DE COMPUTAÇÃO) – TARDE TIPO 1 BRANCA – PÁGINA 5"
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 21,
+   "enunciado": "Márcia pagou um certo valor por 3 picolés e 5 bombons. Bruno pagou o dobro do valor pago por Márcia por 5 picolés e 13 bombons. A razão entre o valor de 1 picolé e o valor de 1 bombom é igual a",
+   "enun_raw": "Márcia pagou um certo valor por 3 picolés e 5 bombons. Bruno\npagou o dobro do valor pago por Márcia por 5 picolés e 13\nbombons.\nA razão entre o valor de 1 picolé e o valor de 1 bombom é igual a",
+   "alts": [
+    "1.",
+    "3/2.",
+    "2.",
+    "5/2.",
+    "3."
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 22,
+   "enunciado": "Para quaisquer números reais 𝑥 e 𝑦, com 𝑦 ≠ 0, pode-se definir 𝑟𝑒𝑠𝑡𝑜(𝑥, 𝑦) = 𝑥 − 𝑦 ⌊𝑥 𝑦 ⌋, onde ⌊𝑥 𝑦 ⌋ representa o maior número inteiro que é menor ou igual a 𝑥 𝑦 . O valor de 𝑟𝑒𝑠𝑡𝑜 (3 5 , − 2 7 ) é:",
+   "enun_raw": "Para quaisquer números reais 𝑥 e 𝑦, com 𝑦 ≠ 0, pode-se definir\n𝑟𝑒𝑠𝑡𝑜(𝑥, 𝑦) = 𝑥 − 𝑦 ⌊𝑥\n𝑦\n⌋, onde ⌊𝑥\n𝑦\n⌋ representa o maior número\ninteiro que é menor ou igual a\n𝑥\n𝑦\n.\nO valor de 𝑟𝑒𝑠𝑡𝑜 (3\n5\n, − 2\n7\n) é:",
+   "alts": [
+    "−9/35.",
+    "−6/35.",
+    "−21/10.",
+    "14/15.",
+    "5/12."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 23,
+   "enunciado": "Cecília leu 21 livros, um de cada vez. O primeiro livro ela leu em 1 dia, o segundo em 2 dias, o terceiro em 3 dias, e assim por diante, cada livro demorando mais 1 dia do que o anterior. Cecília terminou o primeiro livro em uma terça-feira e o segundo, em uma quinta-feira. O dia da semana em que Cecília terminou de ler o 21º livro foi:",
+   "enun_raw": "Cecília leu 21 livros, um de cada vez. O primeiro livro ela leu em 1\ndia, o segundo em 2 dias, o terceiro em 3 dias, e assim por diante,\ncada livro demorando mais 1 dia do que o anterior.\nCecília terminou o primeiro livro em uma terça-feira e o segundo,\nem uma quinta-feira.\nO dia da semana em que Cecília terminou de ler o 21º livro foi:",
+   "alts": [
+    "domingo.",
+    "segunda-feira.",
+    "terça-feira.",
+    "quarta-feira.",
+    "quinta-feira."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 24,
+   "enunciado": "Luiza, Maria e Nair estavam andando de bicicleta e se perguntaram a que distância estava a cidade mais próxima. Luiza disse: “a cidade mais próxima está no mínimo a 11 km de distância”. Maria discordou: “a cidade mais próxima está no máximo a 7 km de distância”. Por último, Nair completou: “a cidade mais próxima está no máximo a 8 km de distância. Na realidade, as 3 estavam erradas. Sendo D a distância da cidade mais próxima a elas, o intervalo que contém todos os possíveis valores de D é:",
+   "enun_raw": "Luiza, Maria e Nair estavam andando de bicicleta e se perguntaram\na que distância estava a cidade mais próxima.\nLuiza disse: “a cidade mais próxima está no mínimo a 11 km de\ndistância”. Maria discordou: “a cidade mais próxima está no\nmáximo a 7 km de distância”. Por último, Nair completou: “a\ncidade mais próxima está no máximo a 8 km de distância.\nNa realidade, as 3 estavam erradas.\nSendo D a distância da cidade mais próxima a elas, o intervalo que\ncontém todos os possíveis valores de D é:",
+   "alts": [
+    "(0, 7).",
+    "(6, 7).",
+    "(7, 8).",
+    "(8, 11).",
+    "(11, 26)."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 25,
+   "enunciado": "Foi solicitada, a uma Secretaria do Poder Executivo do Estado de Rondônia, a cedência de João, servidor ocupante de cargo de provimento efetivo no âmbito da referida estrutura orgânica. Ao ser consultado em relação ao requerimento apresentado, João analisou o Regime Jurídico dos Servidores Públicos Civis do Estado de Rondônia, tendo concluído corretamente que",
+   "enun_raw": "Foi solicitada, a uma Secretaria do Poder Executivo do Estado de\nRondônia, a cedência de João, servidor ocupante de cargo de\nprovimento efetivo no âmbito da referida estrutura orgânica.\nAo ser consultado em relação ao requerimento apresentado, João\nanalisou o Regime Jurídico dos Servidores Públicos Civis do Estado\nde Rondônia, tendo concluído corretamente que",
+   "alts": [
+    "não poderá progredir na carreira durante o período de cedência.",
+    "somente pode vir a ser cedido a outro poder, entidade ou órgão de âmbito estadual.",
+    "deve ser considerado o tempo de cedência como tempo cumprido no próprio órgão cedente.",
+    "cabe ao órgão cedente, conforme informações do órgão para o qual João seja cedido, a realização das avaliações necessárias à progressão funcional.",
+    "deve ser observado o teto remuneratório em vigor no órgão ao qual João seja cedido, sendo exigida a aquiescência desse último, com a cessão, caso haja decréscimo remuneratório."
+   ],
+   "gabarito": "*",
+   "anulada": true,
+   "dup": true
+  },
+  {
+   "num": 26,
+   "enunciado": "Maria, servidora ocupante de cargo de provimento efetivo na Assembleia Legislativa do Estado de Rondônia, decidiu requerer a percepção do adicional de responsabilidade técnica (ADRT), por ter preenchido os requisitos exigidos pela Lei Complementar nº 731/2013. À luz dos balizamentos estabelecidos pela sistemática legal, é correto afirmar que Maria",
+   "enun_raw": "Maria, servidora ocupante de cargo de provimento efetivo na\nAssembleia Legislativa do Estado de Rondônia, decidiu requerer a\npercepção do adicional de responsabilidade técnica (ADRT), por\nter preenchido os requisitos exigidos pela Lei Complementar\nnº 731/2013.\nÀ luz dos balizamentos estabelecidos pela sistemática legal, é\ncorreto afirmar que Maria",
+   "alts": [
+    "deve exercer a atividade técnica de Engenharia.",
+    "pode ser ocupante de cargo de provimento efetivo ou em comissão.",
+    "pode ser ocupante do cargo de analista legislativo, especialidade de Arquitetura.",
+    "deve ter atuado, por no mínimo dez anos contínuos, como responsável técnica de projetos estruturais.",
+    "fará jus ao ADTR no percentual de 25% do vencimento básico da Referência 1, Classe 1, do grupo ocupacional \"atividades de suporte\"."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 27,
+   "enunciado": "Em um processo administrativo que tramitou no âmbito da Assembleia Legislativa do Estado de Rondônia, o legítimo interessado obteve êxito em sua pretensão, no plano recursal, após percorrer o número máximo de instâncias previsto na Lei nº 3.830/2016, manejando os instrumentos legais cabíveis. Na situação descrita, considerando a sistemática legal vigente, é correto afirmar que",
+   "enun_raw": "Em um processo administrativo que tramitou no âmbito da\nAssembleia Legislativa do Estado de Rondônia, o legítimo\ninteressado obteve êxito em sua pretensão, no plano recursal,\napós percorrer o número máximo de instâncias previsto na\nLei nº 3.830/2016, manejando os instrumentos legais cabíveis.\nNa situação descrita, considerando a sistemática legal vigente, é\ncorreto afirmar que",
+   "alts": [
+    "o recurso administrativo teve efeito suspensivo, salvo disposição legal ou regulamentar em contrário.",
+    "o recurso administrativo tramitou por, no máximo, de três instâncias administrativas, salvo disposição legal diversa.",
+    "a desistência de recurso, condicionada à anuência da Administração, embora cabível, não foi manejada pelo legítimo interessado.",
+    "o referido interessado observou o prazo máximo de 10 dias na interposição de recurso administrativo, contados da ciência ou divulgação oficial da decisão recorrida.",
+    "a decisão de recurso administrativo deve ter sido proferida no prazo máximo e improrrogável de 30 dias, contados do recebimento dos autos pela autoridade competente. ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA FGV CONHECIMENTO ANALISTA LEGISLATIVO (ENGENHARIA DE COMPUTAÇÃO) – TARDE TIPO 1 BRANCA – PÁGINA 6"
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 28,
+   "enunciado": "Determinada estrutura orgânica da Assembleia Legislativa do Estado de Rondônia, ao identificar a necessidade de serem adquiridos materiais de escritório, constatou a existência de ata de registro de preços, no âmbito de certa estrutura federal, que apresentava condições vantajosas, admitia adesões e abrangia a integralidade dos materiais a serem adquiridos. Nesse caso, à luz da sistemática estabelecida na Resolução ALE/RO nº 593/2024, é correto afirmar que",
+   "enun_raw": "Determinada estrutura orgânica da Assembleia Legislativa do\nEstado de Rondônia, ao identificar a necessidade de serem\nadquiridos materiais de escritório, constatou a existência de ata de\nregistro de preços, no âmbito de certa estrutura federal, que\napresentava condições vantajosas, admitia adesões e abrangia a\nintegralidade dos materiais a serem adquiridos.\nNesse caso, à luz da sistemática estabelecida na Resolução ALE/RO\nnº 593/2024, é correto afirmar que",
+   "alts": [
+    "é necessária a elaboração de termo de referência pelo setor requisitante, detalhando os materiais a serem adquiridos, seu valor de mercado e as razões da vantajosidade da adesão.",
+    "é necessária a elaboração de estudo técnico preliminar, contendo informações que bem caracterizem a contratação, como o quantitativo demandado e o local de entrega do bem ou de prestação do serviço.",
+    "deve ser adotada a totalidade dos procedimentos exigidos para a realização de uma licitação, sendo que o desfecho consistirá na autorização, pela autoridade competente, da adesão à ata de registro de preços.",
+    "deve ser requerida a adesão à ata de registro de preços, pelo setor requisitante, acompanhada de documento de oficialização de demanda, documentos utilizados para obtenção do valor estimado, projeto básico e matriz de riscos.",
+    "é dispensada a apresentação de estudo técnico preliminar e de projeto básico, desde que apresentada planilha com os materiais a serem adquiridos, elaborada pelo órgão requisitante, acompanhada de pesquisa de preços e aquiescência, com a adesão, pela estrutura federal."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 29,
+   "enunciado": "Foi instaurado, no âmbito da Assembleia Legislativa do Estado de Rondônia, expediente cujo objetivo é o de instar a iniciativa privada a propor uma solução inovadora que contribua para a resolução de determinada demanda de relevância pública, o que permitirá a melhor instrução da etapa de planejamento da contratação. À luz da sistemática estabelecida na Resolução ALE/RO nº 593/2024, é correto afirmar que esse procedimento",
+   "enun_raw": "Foi instaurado, no âmbito da Assembleia Legislativa do Estado de\nRondônia, expediente cujo objetivo é o de instar a iniciativa\nprivada a propor uma solução inovadora que contribua para a\nresolução de determinada demanda de relevância pública, o que\npermitirá a melhor instrução da etapa de planejamento da\ncontratação.\nÀ luz da sistemática estabelecida na Resolução ALE/RO\nnº 593/2024, é correto afirmar que esse procedimento",
+   "alts": [
+    "é o credenciamento.",
+    "é o registro cadastral.",
+    "é o procedimento de pré-qualificação.",
+    "deve ser regulado por meio de edital de chamamento público.",
+    "deve ser antecedido de audiência pública, sendo admitido o direcionamento dos convites aos participantes escolhidos."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 30,
+   "enunciado": "Determinada estrutura administrativa da Administração Pública estadual começou a adotar as medidas necessárias com o objetivo de realizar licitação visando à contratação de obra pública. Nesse momento, foi concluído o documento que contém os levantamentos topográficos e o conjunto de elementos necessários e suficientes para definir e dimensionar a obra, de modo a assegurar a sua viabilidade técnica, o tratamento do impacto ambiental, a avaliação do custo e o prazo de execução, mas não a identificação de serviços, materiais e equipamentos a serem incorporados à obra, com suas especificações técnicas. O documento referido é o",
+   "enun_raw": "Determinada estrutura administrativa da Administração Pública\nestadual começou a adotar as medidas necessárias com o objetivo\nde realizar licitação visando à contratação de obra pública. Nesse\nmomento, foi concluído o documento que contém os\nlevantamentos topográficos e o conjunto de elementos\nnecessários e suficientes para definir e dimensionar a obra, de\nmodo a assegurar a sua viabilidade técnica, o tratamento do\nimpacto ambiental, a avaliação do custo e o prazo de execução,\nmas não a identificação de serviços, materiais e equipamentos a\nserem incorporados à obra, com suas especificações técnicas.\nO documento referido é o",
+   "alts": [
+    "anteprojeto.",
+    "projeto básico.",
+    "projeto executivo.",
+    "termo de referência.",
+    "estudo técnico preliminar."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 31,
+   "enunciado": "Pedro, servidor público ocupante de cargo efetivo na Administração Pública do Estado de Rondônia, foi condenado, no início do corrente mês, em sentença proferida por juízo monocrático, pela prática de ato de improbidade administrativa tipificado no Art. 11 da Lei nº 8.429/1992. Na situação descrita, é correto afirmar que",
+   "enun_raw": "Pedro, servidor público ocupante de cargo efetivo na\nAdministração Pública do Estado de Rondônia, foi condenado, no\ninício do corrente mês, em sentença proferida por juízo\nmonocrático, pela prática de ato de improbidade administrativa\ntipificado no Art. 11 da Lei nº 8.429/1992.\nNa situação descrita, é correto afirmar que",
+   "alts": [
+    "a conduta de Pedro pode ter sido praticada com dolo ou culpa.",
+    "a sanção de perda da função pública pode ter sido aplicada a Pedro.",
+    "a conduta de Pedro foi enquadrada na tipologia exemplificativa prevista no referido preceito legal.",
+    "o enriquecimento ilícito de Pedro deve ter sido superado com a perda dos bens ou valores adquiridos ilicitamente.",
+    "a conduta de Pedro foi praticada para obter proveito ou benefício indevido pra si ou para outra pessoa ou entidade."
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 32,
+   "enunciado": "Foi constatado que determinada estrutura de poder da Administração Pública estadual promoveu o tratamento de informações afetas a certo grupo de pessoas naturais e jurídicas, com total inobservância da sistemática estabelecida na legislação de regência. Considerando os balizamentos estabelecidos pela Lei nº 12.257/2011, é correto afirmar que esse diploma normativo",
+   "enun_raw": "Foi constatado que determinada estrutura de poder da\nAdministração Pública estadual promoveu o tratamento de\ninformações afetas a certo grupo de pessoas naturais e jurídicas,\ncom total inobservância da sistemática estabelecida na legislação\nde regência.\nConsiderando os balizamentos estabelecidos pela Lei\nnº 12.257/2011, é correto afirmar que esse diploma normativo",
+   "alts": [
+    "somente dispõe sobre direitos e deveres, não incursionando na temática da responsabilização.",
+    "tipificou uma infração disciplinar para o servidor público que concorreu à prática do ilícito.",
+    "versa sobre a responsabilização pelos danos causados às pessoas naturais na situação descrita, não incursionando na temática das pessoas jurídicas.",
+    "consagra a possibilidade de responsabilização civil direta do servidor público que concorreu para a prática do ilícito, de modo solidário com a pessoa jurídica.",
+    "admite a responsabilização direta do órgão ou da entidade pública, reconhecendo a apuração da responsabilidade funcional em caso de dolo ou culpa, assegurando o direito de regresso. ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA FGV CONHECIMENTO ANALISTA LEGISLATIVO (ENGENHARIA DE COMPUTAÇÃO) – TARDE TIPO 1 BRANCA – PÁGINA 7 História e Geografia de Rondônia"
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 33,
+   "enunciado": "A ocupação colonial da Amazônia, nos séculos XVII e XVIII, articulou estratégias militares, administrativas, religiosas e econômicas, para afirmar a soberania portuguesa, explorar recursos e controlar populações indígenas, sendo os rios Amazonas, Madeira, Guaporé e Mamoré decisivos para a incorporação da região ao Império Português. Sobre as bases da ocupação colonial da Amazônia e seus desdobramentos na região que hoje corresponde ao estado de Rondônia, assinale a afirmativa correta.",
+   "enun_raw": "A ocupação colonial da Amazônia, nos séculos XVII e XVIII,\narticulou estratégias militares, administrativas, religiosas e\neconômicas, para afirmar a soberania portuguesa, explorar\nrecursos e controlar populações indígenas, sendo os rios\nAmazonas, Madeira, Guaporé e Mamoré decisivos para a\nincorporação da região ao Império Português.\nSobre as bases da ocupação colonial da Amazônia e seus\ndesdobramentos na região que hoje corresponde ao estado de\nRondônia, assinale a afirmativa correta.",
+   "alts": [
+    "Entre 1580-1640, a ocupação militar portuguesa concentrouse nas regiões de fronteira entre a América Portuguesa e a Espanhola, tal como delimitado pelo Tratado de Tordesilhas, o que retardou a presença lusa na Amazônia.",
+    "No século XVIII, para assegurar a posse do território, foram criadas novas unidades político-administrativas, como o Estado do Maranhão, com sede em São Luiz, e o Estado do Grão Pará e Maranhão, com sede em Belém.",
+    "Na primeira metade do século XVII, no contexto das ações para garantir a posse e estender o território conquistado pelos portugueses, foram organizadas expedições como a de Francisco de Melo Palheta, subindo o rio Amazonas até Quito, no Peru.",
+    "No período colonial, com o objetivo de assegurar a soberania portuguesa, foram construídos fortins nos locais de concentração da população indígena, como os fortes de São João da Barra e o do Príncipe da Beira.",
+    "No século XVIII, diversas freguesias foram fundadas a partir de missões e aldeias administradas por missionários, as quais, com a política pombalina, foram elevadas à condição de vilas com denominação de cidades portuguesas."
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 34,
+   "enunciado": "A Estrada de Ferro Madeira Mamoré (EFMM) foi o primeiro grandioso processo de desenvolvimento para a Amazônia Ocidental, potencializando um significativo fluxo humano para a região de Porto Velho e Guajará-Mirim. Por isso, é comum encontrar nos escritores regionais rondonienses a afirmativa de que a história de Rondônia se confunde, de tão próxima, com a própria história da EFMM. E eles têm razão ao fazerem isso. Adaptado de CAVALCANTE, Fábio Robson Casara. Formação Institucional e Desenvolvimento Regional no Estado do Rondônia. In: SILVA, Fábio Carlos e RAVENA, Nírvia. (Orgs.). Formação Institucional da Amazônia. Belém: Editora do NAEA, 2015, p 400-401. Ao analisar a formação histórica da região que corresponde ao atual estado de Rondônia, o autor enfatiza que a Estrada de Ferro Madeira-Mamoré (EFMM)",
+   "enun_raw": "A Estrada de Ferro Madeira Mamoré (EFMM) foi o primeiro\ngrandioso processo de desenvolvimento para a Amazônia\nOcidental, potencializando um significativo fluxo humano para a\nregião de Porto Velho e Guajará-Mirim. Por isso, é comum\nencontrar nos escritores regionais rondonienses a afirmativa de\nque a história de Rondônia se confunde, de tão próxima, com a\nprópria história da EFMM. E eles têm razão ao fazerem isso.\nAdaptado de CAVALCANTE, Fábio Robson Casara. Formação Institucional e\nDesenvolvimento Regional no Estado do Rondônia. In: SILVA, Fábio Carlos e\nRAVENA, Nírvia. (Orgs.). Formação Institucional da Amazônia. Belém: Editora do\nNAEA, 2015, p 400-401.\nAo analisar a formação histórica da região que corresponde ao\natual estado de Rondônia, o autor enfatiza que a Estrada de Ferro\nMadeira-Mamoré (EFMM)",
+   "alts": [
+    "teve impacto no escoamento da produção agrícola regional e na concentração populacional, sobretudo de trabalhadores africanos utilizados para construção da ferrovia.",
+    "representou um empreendimento de alcance limitado, em função de sua precoce desativação, sem impacto duradouro sobre a história regional.",
+    "foi um projeto de política migratória para povoar as regiões amazônicas fronteiriças, na Primeira República do território nacional, não estando associado a fluxos migratórios nem à formação de centros urbanos.",
+    "contribuiu para o desenvolvimento inicial da Amazônia Ocidental ao intensificar o fluxo populacional para Porto Velho e Guajará-Mirim, desencadeando novos processos institucionais e estruturantes para a região.",
+    "exerceu um papel importante na formação histórica de Rondônia, uma vez que alavancou a economia da borracha na primeira metade do século XX, motivo pelo qual é estimada pela historiografia de caráter regionalista. ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA FGV CONHECIMENTO ANALISTA LEGISLATIVO (ENGENHARIA DE COMPUTAÇÃO) – TARDE TIPO 1 BRANCA – PÁGINA 8"
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 35,
+   "enunciado": "Sem dúvida alguma, o número de negros escravos entrados na Amazônia colonial foi bem menor que aquele introduzido no Nordeste, contudo, a questão que se coloca não é a de inverter as cifras do tráfico negreiro ou a de se comprovar que a Amazônia, enquanto região cultural é tão ou mais africana do que o Nordeste Agrário do Litoral. Trata-se, isso sim, de se duvidar do “vazio humano” (no caso, a presença africana) com o qual sempre se caracterizou a região. Adaptado de VERGOLINO-HENRY, Anaíza; FIGUEIREDO, Napoleão. A presença africana na Amazônia colonial: uma notícia histórica, Belém: Arquivo Público do Pará, 1990. p. 31. A respeito da formação social da Amazônia colonial e da presença africana na região, é correto informar que a interpretação do autor, no trecho apresentado,",
+   "enun_raw": "Sem dúvida alguma, o número de negros escravos entrados na\nAmazônia colonial foi bem menor que aquele introduzido no\nNordeste, contudo, a questão que se coloca não é a de inverter as\ncifras do tráfico negreiro ou a de se comprovar que a Amazônia,\nenquanto região cultural é tão ou mais africana do que o Nordeste\nAgrário do Litoral. Trata-se, isso sim, de se duvidar do “vazio\nhumano” (no caso, a presença africana) com o qual sempre se\ncaracterizou a região.\nAdaptado de VERGOLINO-HENRY, Anaíza; FIGUEIREDO, Napoleão. A presença\nafricana na Amazônia colonial: uma notícia histórica, Belém: Arquivo Público do\nPará, 1990. p. 31.\nA respeito da formação social da Amazônia colonial e da presença\nafricana na região, é correto informar que a interpretação do\nautor, no trecho apresentado,",
+   "alts": [
+    "questiona a caracterização da sociedade colonial amazônica com base em dados quantitativos, pois esse procedimento oculta ou minimiza os papéis representados pela população de origem africana em solo Amazônico.",
+    "defende que as populações coloniais da região eram predominantemente compostas por nativos, tapuios e mamelucos (caboclos), que formaram, desde cedo, a base colonial de ocupação europeia da Amazônia.",
+    "sustenta que a reduzida presença numérica de africanos escravizados na Amazônia inviabilizou um impacto social, cultural ou econômico relevante dessa população na formação da região colonial.",
+    "argumenta que o debate historiográfico sobre a presença africana na Amazônia deve concentrar-se na comparação estatística com o Nordeste, a fim de redefinir a centralidade demográfica do tráfico negreiro na região.",
+    "valida a noção de “vazio humano” da Amazônia colonial, ao priorizar a análise das populações indígenas e mestiças e entendendo a presença africana como episódica no processo de ocupação portuguesa."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 36,
+   "enunciado": "Com base no processo de transformação econômica do Território Federal do Guaporé (atual Rondônia), no período posterior ao segundo ciclo da borracha, analise as afirmativas a seguir e assinale (V) para verdadeira e (F) para falsa. ( ) Após o segundo ciclo da borracha, impulsionado pela Segunda Guerra Mundial, a economia de Rondônia retornou a um padrão de relativa estagnação, sustentado principalmente por atividades extrativistas tradicionais, como a borracha, a castanha, a poaia, peles de animais e óleos vegetais. ( ) A descoberta de diamantes no rio Ji-Paraná, no início dos anos 1950, nas proximidades da antiga Vila de Rondônia, estimulou a chegada de aventureiros oriundos sobretudo da região Centro-Oeste, atraídos pela exploração mineral no Território do Guaporé. ( ) A cassiterita, conhecida na região desde os anos 1930, teve exploração limitada em Rondônia, em razão da retração da demanda internacional por estanho, ocorrida a partir da década de 1970, quando a China se consolidou como principal produtora mundial do minério. ( ) O fechamento da lavra manual da cassiterita, em 1971, esteve associado principalmente à crescente preocupação do Estado com os impactos ambientais do garimpo, levando à adoção de medidas de proteção ecológica e de ordenamento sustentável da atividade mineradora em Rondônia. As afirmativas são, respectivamente,",
+   "enun_raw": "Com base no processo de transformação econômica do Território\nFederal do Guaporé (atual Rondônia), no período posterior ao\nsegundo ciclo da borracha, analise as afirmativas a seguir e\nassinale (V) para verdadeira e (F) para falsa.\n( ) Após o segundo ciclo da borracha, impulsionado pela Segunda\nGuerra Mundial, a economia de Rondônia retornou a um\npadrão de relativa estagnação, sustentado principalmente por\natividades extrativistas tradicionais, como a borracha, a\ncastanha, a poaia, peles de animais e óleos vegetais.\n( ) A descoberta de diamantes no rio Ji-Paraná, no início dos anos\n1950, nas proximidades da antiga Vila de Rondônia, estimulou\na chegada de aventureiros oriundos sobretudo da região\nCentro-Oeste, atraídos pela exploração mineral no Território\ndo Guaporé.\n( ) A cassiterita, conhecida na região desde os anos 1930, teve\nexploração limitada em Rondônia, em razão da retração da\ndemanda internacional por estanho, ocorrida a partir da\ndécada de 1970, quando a China se consolidou como principal\nprodutora mundial do minério.\n( ) O fechamento da lavra manual da cassiterita, em 1971, esteve\nassociado principalmente à crescente preocupação do Estado\ncom os impactos ambientais do garimpo, levando à adoção de\nmedidas de proteção ecológica e de ordenamento sustentável\nda atividade mineradora em Rondônia.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – V – F – F.",
+    "V – F – F – V.",
+    "F – V – V – F.",
+    "V – V – V – F.",
+    "F – F – V – V."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 37,
+   "enunciado": "A rede hidrográfica de Rondônia faz parte, num contexto mais amplo, da grande Bacia do Rio Madeira e é, localmente, formada pelas bacias tributárias dos rios Guaporé, Mamoré, Alto Madeira, Abunã, Jamari, Machado ou Ji-Paraná, e Roosevelt. Considerando a geografia de Rondônia e a organização da rede hidrográfica integrante da Bacia do rio Madeira, assinale a afirmativa correta.",
+   "enun_raw": "A rede hidrográfica de Rondônia faz parte, num contexto mais\namplo, da grande Bacia do Rio Madeira e é, localmente, formada\npelas bacias tributárias dos rios Guaporé, Mamoré, Alto Madeira,\nAbunã, Jamari, Machado ou Ji-Paraná, e Roosevelt.\nConsiderando a geografia de Rondônia e a organização da rede\nhidrográfica integrante da Bacia do rio Madeira, assinale a\nafirmativa correta.",
+   "alts": [
+    "O rio Guaporé nasce na Chapada dos Parecis (Mato Grosso) e deságua no rio Mamoré, (Rondônia) e, a partir de seu médio curso, ele representa a fronteira entre o Brasil e a Bolívia.",
+    "O rio Mamoré nasce na Serra dos Pacaás Novos, no município de Governador Jorge Teixeira, e deságua no Madeira a jusante da cidade de Porto Velho.",
+    "O rio Jamari tem sua nascente na vizinha, Bolívia, e se junta ao Beni no oeste rondoniano, para formar o rio Madeira.",
+    "O rio Machado ou Ji-Paraná, assim como o Jamari, tem sua nascente no município de Vilhena, em Rondônia, passa pelo Mato Grosso e vai até o Amazonas onde deságua no rio Aripuanã.",
+    "O rio Roosevelt tem seu curso inteiramente localizado dentro do estado de Rondônia e é considerado um importante afluente do rio Madeira nesse estado. ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA FGV CONHECIMENTO ANALISTA LEGISLATIVO (ENGENHARIA DE COMPUTAÇÃO) – TARDE TIPO 1 BRANCA – PÁGINA 9"
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 38,
+   "enunciado": "Segundo o IBGE, os povos e comunidades tradicionais são grupos culturalmente diferenciados, que possuem próprias formas próprias de organização social e mantêm relação direta e histórica com territórios e recursos naturais, indispensáveis à sua reprodução cultural, social, religiosa, ancestral e econômica, com base em conhecimentos, práticas e saberes transmitidos pela tradição. Em Rondônia, dentre esses grupos etnicamente diferenciados, destacam-se: (1) os que vivem às margens dos rios Madeira, Guaporé, Mamoré, Ji-Paraná, Jamari e seus afluentes, cujo modo de vida está associado à pesca artesanal, à agricultura de várzea, ao extrativismo vegetal e ao uso dos rios como principal via de transporte e sociabilidade; (2) os descendentes de migrantes nordestinos e amazônicos, que se fixaram na região durante os ciclos da borracha, atuam na extração de látex, castanha-do-brasil, óleos vegetais (andiroba, copaíba) e outros produtos florestais não madeireiros, especialmente em reservas extrativistas. Os grupos descritos nos itens (1) e (2) exemplificam, respectivamente,",
+   "enun_raw": "Segundo o IBGE, os povos e comunidades tradicionais são grupos\nculturalmente diferenciados, que possuem próprias formas\npróprias de organização social e mantêm relação direta e histórica\ncom territórios e recursos naturais, indispensáveis à sua\nreprodução cultural, social, religiosa, ancestral e econômica, com\nbase em conhecimentos, práticas e saberes transmitidos pela\ntradição.\nEm Rondônia, dentre esses grupos etnicamente diferenciados,\ndestacam-se:\n(1) os que vivem às margens dos rios Madeira, Guaporé, Mamoré,\nJi-Paraná, Jamari e seus afluentes, cujo modo de vida está\nassociado à pesca artesanal, à agricultura de várzea, ao\nextrativismo vegetal e ao uso dos rios como principal via de\ntransporte e sociabilidade;\n(2) os descendentes de migrantes nordestinos e amazônicos, que\nse fixaram na região durante os ciclos da borracha, atuam na\nextração de látex, castanha-do-brasil, óleos vegetais\n(andiroba, copaíba) e outros produtos florestais não\nmadeireiros, especialmente em reservas extrativistas.\nOs grupos descritos nos itens (1) e (2) exemplificam,\nrespectivamente,",
+   "alts": [
+    "povos indígenas e ribeirinhos.",
+    "ribeirinhos e seringueiros e extrativistas.",
+    "quilombolas e coletores tradicionais.",
+    "seringueiros e castanheiros.",
+    "quilombolas e povos indígenas."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 39,
+   "enunciado": "O processo de instalação da Assembleia Legislativa de Rondônia (ALE-RO) por meio da promulgação da Constituição de 1983 foi fundamental na transição de antigo Território Federal para a condição de estado-membro da Federação brasileira. A respeito da conjuntura política relativa à criação da ALE-RO, avalie as afirmativas a seguir. I. A Lei Complementar nº 41/1981 foi o instrumento jurídico que elevou o antigo Território Federal à categoria de Estado e foi sancionada pelo então presidente, João Figueiredo. O governo militar buscava garantir maior representatividade no Congresso Nacional. A criação de Rondônia permitiria a eleição de três senadores e oito deputados federais, com a expectativa de que o PDS, partido de sustentação do regime, vencesse o pleito de 1982. II. Apesar do esforço do PDS na criação do novo Estado e de sua Assembleia Legislativa, o partido saiu derrotado nas eleições executivas e legislativas estaduais de 1982 em Rondônia, sobretudo em função do movimento pela reconquista da democracia, com forte atuação da oposição organizada ao redor do PMDB e do PDT. III. A nova dinâmica da competição eleitoral no recém-criado estado de Rondônia alterou a composição das elites políticas e a própria configuração do sistema partidário, entre as décadas de 1980 e 1990, com a substituição da antiga elite política territorial, com bases na capital Porto Velho, para uma nova classe política dominante, oriunda majoritariamente do interior do estado, especificamente no eixo da BR-364 e associada ao PMDB. Está correto o que se afirma em",
+   "enun_raw": "O processo de instalação da Assembleia Legislativa de Rondônia\n(ALE-RO) por meio da promulgação da Constituição de 1983 foi\nfundamental na transição de antigo Território Federal para a\ncondição de estado-membro da Federação brasileira.\nA respeito da conjuntura política relativa à criação da ALE-RO,\navalie as afirmativas a seguir.\nI. A Lei Complementar nº 41/1981 foi o instrumento jurídico que\nelevou o antigo Território Federal à categoria de Estado e foi\nsancionada pelo então presidente, João Figueiredo.\nO governo militar buscava garantir maior representatividade\nno Congresso Nacional. A criação de Rondônia permitiria a\neleição de três senadores e oito deputados federais, com a\nexpectativa de que o PDS, partido de sustentação do regime,\nvencesse o pleito de 1982.\nII. Apesar do esforço do PDS na criação do novo Estado e de sua\nAssembleia Legislativa, o partido saiu derrotado nas eleições\nexecutivas e legislativas estaduais de 1982 em Rondônia,\nsobretudo em função do movimento pela reconquista da\ndemocracia, com forte atuação da oposição organizada ao\nredor do PMDB e do PDT.\nIII. A nova dinâmica da competição eleitoral no recém-criado\nestado de Rondônia alterou a composição das elites políticas e\na própria configuração do sistema partidário, entre as décadas\nde 1980 e 1990, com a substituição da antiga elite política\nterritorial, com bases na capital Porto Velho, para uma nova\nclasse política dominante, oriunda majoritariamente do\ninterior do estado, especificamente no eixo da BR-364 e\nassociada ao PMDB.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 40,
+   "enunciado": "Sobre o processo de formação histórica e político-administrativa do atual estado de Rondônia ao longo do século XX, assinale a afirmativa incorreta.",
+   "enun_raw": "Sobre o processo de formação histórica e político-administrativa\ndo atual estado de Rondônia ao longo do século XX, assinale a\nafirmativa incorreta.",
+   "alts": [
+    "A região onde hoje se localiza Rondônia foi marcada por sucessivos processos de colonização e povoamento ao longo do século XX, intensificados por políticas estatais de ocupação e integração territorial.",
+    "O Território Federal do Guaporé foi criado em 1943, durante o Estado Novo, incorporando áreas que anteriormente pertenciam aos estados do Mato Grosso e do Amazonas.",
+    "Em 1956, o Território Federal do Guaporé passou a denominarse Território Federal de Rondônia, em homenagem ao Marechal Cândido Mariano da Silva Rondon.",
+    "A transformação de Rondônia em estado ocorreu em 1982, no contexto final do regime militar, encerrando um período de quase quatro décadas como território federal.",
+    "O surgimento de Porto Velho como município se deu em função de sua elevação a capital do Território Federal do Guaporé, no segundo Governo Vargas. MÓDULO II"
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 41,
+   "enunciado": "Um projeto de desenvolvimento de firmware para um novo dispositivo IoT possui requisitos estáticos e bem definidos. A equipe de Engenharia de Computação optou por um modelo de processo que exige que a fase anterior seja totalmente concluída e documentada antes de iniciar a próxima, minimizando o risco de mudanças de escopo tardias. Assinale a opção que identifica o modelo de desenvolvimento de software descrito.",
+   "enun_raw": "Um projeto de desenvolvimento de firmware para um novo\ndispositivo IoT possui requisitos estáticos e bem definidos. A\nequipe de Engenharia de Computação optou por um modelo de\nprocesso que exige que a fase anterior seja totalmente concluída\ne documentada antes de iniciar a próxima, minimizando o risco de\nmudanças de escopo tardias.\nAssinale a opção que identifica o modelo de desenvolvimento de\nsoftware descrito.",
+   "alts": [
+    "Scrum",
+    "Interativo e Incremental",
+    "Prototipagem",
+    "Cascata",
+    "Espiral"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 42,
+   "enunciado": "No desenvolvimento de um sistema de controle de tráfego aéreo, a equipe de Engenharia de Computação adotou o método Scrum. O objetivo é entregar valor continuamente e se adaptar rapidamente às mudanças nas especificações regulatórias. Um princípio fundamental do manifesto ágil, contrastando com modelos tradicionais, é priorizar",
+   "enun_raw": "No desenvolvimento de um sistema de controle de tráfego aéreo,\na equipe de Engenharia de Computação adotou o método Scrum.\nO objetivo é entregar valor continuamente e se adaptar\nrapidamente às mudanças nas especificações regulatórias.\nUm princípio fundamental do manifesto ágil, contrastando com\nmodelos tradicionais, é priorizar",
+   "alts": [
+    "a documentação abrangente sobre o software em funcionamento.",
+    "negociação de contrato sobre a colaboração com o cliente.",
+    "o seguimento de um plano sobre a resposta a mudanças.",
+    "o software em funcionamento sobre a documentação abrangente.",
+    "o processo rígido sobre a adaptabilidade. ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA FGV CONHECIMENTO ANALISTA LEGISLATIVO (ENGENHARIA DE COMPUTAÇÃO) – TARDE TIPO 1 BRANCA – PÁGINA 10"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 43,
+   "enunciado": "Um engenheiro está desenvolvendo um driver de comunicação para um novo módulo de hardware. O teste deve verificar se cada linha de código do driver funciona corretamente de acordo com o projeto de baixo nível, isolando as funções individuais. O nível de teste focado em verificar as unidades mínimas de código e que é tipicamente executado pelo próprio desenvolvedor é o",
+   "enun_raw": "Um engenheiro está desenvolvendo um driver de comunicação\npara um novo módulo de hardware. O teste deve verificar se cada\nlinha de código do driver funciona corretamente de acordo com o\nprojeto de baixo nível, isolando as funções individuais.\nO nível de teste focado em verificar as unidades mínimas de código\ne que é tipicamente executado pelo próprio desenvolvedor é o",
+   "alts": [
+    "Teste de Sistema.",
+    "Teste de Aceitação.",
+    "Teste de Unidade.",
+    "Teste de Integração.",
+    "Teste Beta."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 44,
+   "enunciado": "A equipe de Engenharia de Computação precisa avaliar a complexidade de um módulo de software antes de alocar recursos para sua manutenção. Uma métrica deve ser usada para quantificar o número de caminhos logicamente independentes através do código. Assinale a métrica de software que mede a complexidade da lógica de controle de um programa.",
+   "enun_raw": "A equipe de Engenharia de Computação precisa avaliar a\ncomplexidade de um módulo de software antes de alocar recursos\npara sua manutenção. Uma métrica deve ser usada para\nquantificar o número de caminhos logicamente independentes\natravés do código.\nAssinale a métrica de software que mede a complexidade da lógica\nde controle de um programa.",
+   "alts": [
+    "Pontos de Função",
+    "Cobertura de Testes",
+    "Métrica de defeitos por KLOC",
+    "Complexidade Ciclomática",
+    "Cobertura de Caminho"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 45,
+   "enunciado": "No desenvolvimento de um app bancário que deve ter as suas funcionalidades liberadas em etapas, a equipe de desenvolvimento as organiza conforme apresentado a seguir. Etapa 1: o acesso à conta. Etapa 2: o pagamento de contas. Etapa 3: investimento financeiro. Esta equipe utiliza um modelo que entrega partes operacionais do sistema em cada ciclo. Em relação à característica principal do Modelo Incremental, assinale a afirmativa correta.",
+   "enun_raw": "No desenvolvimento de um app bancário que deve ter as suas\nfuncionalidades liberadas em etapas, a equipe de\ndesenvolvimento as organiza conforme apresentado a seguir.\nEtapa 1: o acesso à conta.\nEtapa 2: o pagamento de contas.\nEtapa 3: investimento financeiro.\nEsta equipe utiliza um modelo que entrega partes operacionais do\nsistema em cada ciclo.\nEm relação à característica principal do Modelo Incremental,\nassinale a afirmativa correta.",
+   "alts": [
+    "É um modelo sequencial e rígido, idêntico ao Modelo em Cascata.",
+    "O sistema é construído por meio de uma série de versões parciais e operacionais, cada uma adicionando mais funcionalidades.",
+    "O risco é mitigado pela análise detalhada de todos os riscos em cada iteração, tipicamente usada em sistemas de defesa.",
+    "O foco principal é a entrega contínua de protótipos descartáveis para elicitação de requisitos.",
+    "A iteração é aplicada somente para o refinamento de requisitos, não para o desenvolvimento de código."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 46,
+   "enunciado": "Um engenheiro está na fase de análise, criando um modelo para representar o fluxo de dados entre diferentes processos de um sistema de aquisição de dados de sensores. Este modelo ignora aspectos de controle e tempo. A técnica de modelagem estruturada que foca em como os dados são transformados e movidos entre processos é o Diagrama",
+   "enun_raw": "Um engenheiro está na fase de análise, criando um modelo para\nrepresentar o fluxo de dados entre diferentes processos de um\nsistema de aquisição de dados de sensores. Este modelo ignora\naspectos de controle e tempo.\nA técnica de modelagem estruturada que foca em como os dados\nsão transformados e movidos entre processos é o Diagrama",
+   "alts": [
+    "de Classes.",
+    "de Sequência.",
+    "de Fluxo de Dados.",
+    "de Máquina de Estados.",
+    "de Componentes."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 47,
+   "enunciado": "Uma tabela de cadastro de projetos possui os seguintes atributos: ID_PROJETO (PK), NOME_PROJETO, ID_DEPARTAMENTO, NOME_DEPARTAMENTO. O engenheiro percebe que NOME_DEPARTAMENTO depende de ID_DEPARTAMENTO, e ID_DEPARTAMENTO não é chave primária, mas depende de ID_PROJETO. Assinale a opção que identifica a violação e a Forma Normal que exige a eliminação dessa dependência.",
+   "enun_raw": "Uma tabela de cadastro de projetos possui os seguintes atributos:\nID_PROJETO (PK), NOME_PROJETO,\nID_DEPARTAMENTO, NOME_DEPARTAMENTO. O\nengenheiro percebe que NOME_DEPARTAMENTO depende de\nID_DEPARTAMENTO, e ID_DEPARTAMENTO não é chave\nprimária, mas depende de ID_PROJETO.\nAssinale a opção que identifica a violação e a Forma Normal que\nexige a eliminação dessa dependência.",
+   "alts": [
+    "Violação de 1FN - Atributo multivalorado",
+    "Violação de 2FN - Dependência parcial",
+    "Violação de 3FN - Dependência funcional transitiva",
+    "Violação de 4FN - Dependência multivalorada",
+    "Violação de BCNF - Determinante não-chave"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 48,
+   "enunciado": "Um relacionamento 1:N entre as entidades DEPARTAMENTO (lado 1) e FUNCIONARIO (lado N) deve ser mapeado para o Modelo Relacional. A técnica padrão de mapeamento desse relacionamento é",
+   "enun_raw": "Um relacionamento 1:N entre as entidades DEPARTAMENTO (lado\n1) e FUNCIONARIO (lado N) deve ser mapeado para o Modelo\nRelacional.\nA técnica padrão de mapeamento desse relacionamento é",
+   "alts": [
+    "criar uma tabela separada para o relacionamento, contendo as chaves primárias de ambas as entidades.",
+    "criar uma tabela separada e usar as chaves primárias de ambas as entidades como chave primária composta.",
+    "colocar a chave primária de DEPARTAMENTO como chave estrangeira na tabela FUNCIONARIO (lado N).",
+    "colocar a chave primária de FUNCIONARIO como chave estrangeira na tabela DEPARTAMENTO (lado 1).",
+    "absorver os atributos de FUNCIONARIO na tabela DEPARTAMENTO."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 49,
+   "enunciado": "Em um sistema, o engenheiro precisa consultar todos os CLIENTES e, se houver, os PEDIDOS que cada um fez. Clientes sem pedidos também devem ser listados. Assinale a opção que identifica o tipo de junção SQL que garante que todas as linhas da tabela da esquerda (CLIENTE) sejam incluídas no resultado, independentemente de haver correspondência na tabela da direita (PEDIDO).",
+   "enun_raw": "Em um sistema, o engenheiro precisa consultar todos os CLIENTES\ne, se houver, os PEDIDOS que cada um fez. Clientes sem pedidos\ntambém devem ser listados.\nAssinale a opção que identifica o tipo de junção SQL que garante\nque todas as linhas da tabela da esquerda (CLIENTE) sejam\nincluídas no resultado, independentemente de haver\ncorrespondência na tabela da direita (PEDIDO).",
+   "alts": [
+    "INNER JOIN",
+    "RIGHT JOIN",
+    "FULL OUTER JOIN",
+    "LEFT OUTER JOIN",
+    "CROSS JOIN"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 50,
+   "enunciado": "Um engenheiro de computação está otimizando uma consulta lenta em um SGBD. Ele percebe que o plano de execução mostra uma varredura completa da tabela em uma tabela de milhões de tuplas. A ação de tunning mais provável para forçar o SGBD a usar um método de busca mais eficiente é",
+   "enun_raw": "Um engenheiro de computação está otimizando uma consulta\nlenta em um SGBD. Ele percebe que o plano de execução mostra\numa varredura completa da tabela em uma tabela de milhões de\ntuplas.\nA ação de tunning mais provável para forçar o SGBD a usar um\nmétodo de busca mais eficiente é",
+   "alts": [
+    "desfragmentar o disco rígido.",
+    "desativar o Buffer Pool do SGBD.",
+    "criar um índice na coluna utilizada na cláusula WHERE da consulta.",
+    "aumentar o nível de isolamento da transação para SERIALIZABLE.",
+    "mudar a codificação de caracteres do banco de dados. ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA FGV CONHECIMENTO ANALISTA LEGISLATIVO (ENGENHARIA DE COMPUTAÇÃO) – TARDE TIPO 1 BRANCA – PÁGINA 11"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 51,
+   "enunciado": "Como Engenheiro de Computação, você está projetando a arquitetura básica de um novo sistema de controle embarcado para veículos autônomos. A equipe optou pelo Modelo de Von Neumann devido à sua simplicidade e facilidade de implementação. Assinale a opção que descreve a característica fundamental da arquitetura de Von Neumann em relação ao armazenamento de dados e instruções.",
+   "enun_raw": "Como Engenheiro de Computação, você está projetando a\narquitetura básica de um novo sistema de controle embarcado\npara veículos autônomos. A equipe optou pelo Modelo de Von\nNeumann devido à sua simplicidade e facilidade de\nimplementação.\nAssinale a opção que descreve a característica fundamental da\narquitetura de Von Neumann em relação ao armazenamento de\ndados e instruções.",
+   "alts": [
+    "Utiliza memórias separadas para dados e para instruções, permitindo que ambas sejam acessadas simultaneamente.",
+    "As instruções e os dados são armazenados em um único espaço de endereçamento de memória compartilhado, o que simplifica a Unidade de Controle.",
+    "A arquitetura impede o uso de dispositivos de Entrada/Saída (E/S) controlados pela CPU. O que simplifica a Unidade de Controle.",
+    "O pipeline de instruções é de profundidade fixa e o tempo de execução de cada instrução é sempre de um ciclo de clock, o que estabiliza a CPU.",
+    "O acesso à memória é sempre feito em modo estritamente sequencial, proibindo o acesso aleatório."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 52,
+   "enunciado": "Um Engenheiro de Computação faz parte de uma equipe que desenvolve um algoritmo de inteligência artificial para diagnóstico médico automático. Um erro de projeto resulta em um viés algorítmico que consistentemente subestima a gravidade de doenças em pacientes de um determinado grupo demográfico, levando a diagnósticos tardios e prejuízos à saúde. Em relação à responsabilidade ética primária do Engenheiro perante este cenário, conforme os códigos de ética profissional na Engenharia da Computação, assinale a afirmativa correta.",
+   "enun_raw": "Um Engenheiro de Computação faz parte de uma equipe que\ndesenvolve um algoritmo de inteligência artificial para diagnóstico\nmédico automático. Um erro de projeto resulta em um viés\nalgorítmico que consistentemente subestima a gravidade de\ndoenças em pacientes de um determinado grupo demográfico,\nlevando a diagnósticos tardios e prejuízos à saúde.\nEm relação à responsabilidade ética primária do Engenheiro\nperante este cenário, conforme os códigos de ética profissional na\nEngenharia da Computação, assinale a afirmativa correta.",
+   "alts": [
+    "A responsabilidade é exclusiva do usuário final ou do médico, que deve validar o diagnóstico do sistema.",
+    "A responsabilidade é diluída, pois o sistema é autônomo, e a falha é um problema estatístico inerente ao Machine Learning.",
+    "A responsabilidade técnica e social exige que o Engenheiro mitigue o viés, assegure a equidade do sistema e priorize o bem-estar público acima de qualquer outro interesse.",
+    "O Engenheiro deve apenas garantir a integridade do código, sendo o viés um problema de qualidade de dados que deve ser corrigido por cientistas de dados.",
+    "A responsabilidade se limita ao cumprimento das especificações contratuais do projeto, independentemente do impacto social."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 53,
+   "enunciado": "Em uma motherboard de servidor, a Unidade Central de Processamento e o chipset Northbridge coordenam o tráfego de dados. A comunicação entre a CPU, a Memória RAM e os dispositivos de alta velocidade é importante para o desempenho do SGBD. Assinale a afirmativa correta sobre o papel dos barramentos de sistema na comunicação entre a CPU e a Memória Principal.",
+   "enun_raw": "Em uma motherboard de servidor, a Unidade Central de\nProcessamento e o chipset Northbridge coordenam o tráfego de\ndados. A comunicação entre a CPU, a Memória RAM e os\ndispositivos de alta velocidade é importante para o desempenho\ndo SGBD.\nAssinale a afirmativa correta sobre o papel dos barramentos de\nsistema na comunicação entre a CPU e a Memória Principal.",
+   "alts": [
+    "O Barramento de Dados é unidirecional e determina o tamanho máximo da memória que pode ser endereçada pela CPU.",
+    "O Barramento de Endereço é bidirecional e transporta informações como instruções e dados entre a CPU e a RAM.",
+    "O Barramento de Endereço é unidirecional da CPU para a RAM, e o seu número de linhas determina a capacidade máxima de memória que pode ser acessada pela CPU.",
+    "O Barramento de Controle transporta os dados reais de instruções e resultados, e é o único barramento a operar em modo bidirecional.",
+    "O Barramento de Sistema é totalmente controlado pelo Sistema Operacional, que deve compilar o código antes de ser transmitido."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 54,
+   "enunciado": "Um Engenheiro de Computação, trabalhando para uma empresa de capital aberto, tem acesso a dados internos que indicam uma vulnerabilidade crítica na segurança dos produtos, o que, se tornado público, poderia causar uma queda no preço das ações da empresa. O Engenheiro considera usar esta informação para vender suas ações antes da divulgação. Assinale a afirmativa correta a respeito da conduta do Engenheiro à luz dos princípios de ética profissional.",
+   "enun_raw": "Um Engenheiro de Computação, trabalhando para uma empresa\nde capital aberto, tem acesso a dados internos que indicam uma\nvulnerabilidade crítica na segurança dos produtos, o que, se\ntornado público, poderia causar uma queda no preço das ações da\nempresa. O Engenheiro considera usar esta informação para\nvender suas ações antes da divulgação.\nAssinale a afirmativa correta a respeito da conduta do Engenheiro\nà luz dos princípios de ética profissional.",
+   "alts": [
+    "A venda das ações é aceitável, pois o Engenheiro tem o direito de proteger seus ativos financeiros.",
+    "O Engenheiro deve divulgar a vulnerabilidade ao público imediatamente, priorizando a segurança do usuário sobre a estabilidade financeira da empresa.",
+    "A conduta é antiética, pois o uso de informação privilegiada para ganho pessoal, obtida através de sua posição profissional, viola o dever de honestidade e lealdade para com o empregador e a sociedade.",
+    "O Engenheiro só deve reportar a vulnerabilidade aos seus superiores se for legalmente obrigado a fazê-lo, caso contrário, deve permanecer em silêncio.",
+    "Não há conflito ético, desde que o Engenheiro não tenha causado a vulnerabilidade. ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA FGV CONHECIMENTO ANALISTA LEGISLATIVO (ENGENHARIA DE COMPUTAÇÃO) – TARDE TIPO 1 BRANCA – PÁGINA 12"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 55,
+   "enunciado": "Uma prefeitura contrata uma equipe de Engenharia de Computação para desenvolver um novo portal de serviços públicos. A equipe propõe um design que exige o uso de navegadores modernos e conexões de banda larga estáveis, o que exclui uma parcela significativa da população de baixa renda com acesso limitado à tecnologia. Assinale a afirmativa que melhor define o conceito de Inclusão Digital e a Responsabilidade Social da Engenharia de Computação nesse projeto.",
+   "enun_raw": "Uma prefeitura contrata uma equipe de Engenharia de\nComputação para desenvolver um novo portal de serviços\npúblicos. A equipe propõe um design que exige o uso de\nnavegadores modernos e conexões de banda larga estáveis, o que\nexclui uma parcela significativa da população de baixa renda com\nacesso limitado à tecnologia.\nAssinale a afirmativa que melhor define o conceito de Inclusão\nDigital e a Responsabilidade Social da Engenharia de Computação\nnesse projeto.",
+   "alts": [
+    "Inclusão Digital é apenas fornecer acesso físico à internet; enquanto a Responsabilidade Social do engenheiro é estritamente técnica.",
+    "O engenheiro deve priorizar a tecnologia de ponta para otimizar o desempenho, sendo a acessibilidade um problema secundário do governo.",
+    "Inclusão Digital abrange o acesso, a usabilidade e a apropriação dos recursos digitais; enquanto a Responsabilidade Social exige que o projeto priorize a acessibilidade para não aprofundar a exclusão.",
+    "A Responsabilidade Social e a Inclusão Digital do Engenheiro se limitam a evitar a disseminação de fake news no portal.",
+    "A melhor prática de ambos os conceitos visa desenvolver o portal apenas para o sistema operacional dominante no mercado."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 56,
+   "enunciado": "Um Engenheiro de Computação, responsável pelo banco de dados de um aplicativo de saúde, coleta o histórico de exercícios dos usuários para monitoramento de performance. Posteriormente, a empresa decide vender esses dados anonimizados para uma seguradora com a finalidade de calcular o risco de seguro, sem informar os usuários no termo original. Em relação ao tratamento dos dados pessoais para a nova finalidade, à luz da Lei Geral de Proteção de Dados (LGPD), assinale a afirmativa correta.",
+   "enun_raw": "Um Engenheiro de Computação, responsável pelo banco de dados\nde um aplicativo de saúde, coleta o histórico de exercícios dos\nusuários para monitoramento de performance. Posteriormente, a\nempresa decide vender esses dados anonimizados para uma\nseguradora com a finalidade de calcular o risco de seguro, sem\ninformar os usuários no termo original.\nEm relação ao tratamento dos dados pessoais para a nova\nfinalidade, à luz da Lei Geral de Proteção de Dados (LGPD), assinale\na afirmativa correta.",
+   "alts": [
+    "A venda é permitida se os dados estiverem anonimizados, pois dados anonimizados não são considerados dados pessoais.",
+    "A Nova Finalidade não pode ser executada, pois a anonimização é irrelevante; a finalidade inicial de coleta foi alterada e a LGPD exige compatibilidade das finalidades ou a obtenção de novo consentimento.",
+    "A venda é permitida se o Engenheiro obtiver o consentimento explícito da Autoridade Nacional de Proteção de Dados (ANPD).",
+    "O tratamento de dados para a Nova Finalidade é permitido sob a base legal de legítimo interesse da empresa, sem necessidade de aviso ao titular.",
+    "A LGPD só se aplica se a empresa for um órgão público, o que não é o caso de um aplicativo privado."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 57,
+   "enunciado": "Um usuário solicita a um provedor de serviços de e-commerce que seus dados pessoais como histórico de compras, endereço, e email sejam fornecidos em um formato interoperável para que ele possa migrar para um concorrente. Assinale a opção que identifica e descreve o direito do titular aplicado a esta situação.",
+   "enun_raw": "Um usuário solicita a um provedor de serviços de e-commerce que\nseus dados pessoais como histórico de compras, endereço, e e-\nmail sejam fornecidos em um formato interoperável para que ele\npossa migrar para um concorrente.\nAssinale a opção que identifica e descreve o direito do titular\naplicado a esta situação.",
+   "alts": [
+    "Direito à Anonimização, pois os dados devem ser apagados da base do e-commerce.",
+    "Direito à Portabilidade, que exige que o controlador forneça os dados pessoais a outro fornecedor de serviços ou produtos, mediante requisição expressa, em formato interoperável.",
+    "Direito à Retificação, que exige apenas a correção de dados incompletos ou inexatos.",
+    "Direito de Oposição, que permite ao titular bloquear qualquer uso futuro de seus dados.",
+    "Direito de Acesso, que permite ao titular visualizar os dados em qualquer formato, inclusive não estruturado."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 58,
+   "enunciado": "O Engenheiro de Redes de um provedor de acesso está projetando um plano para priorizar pacotes de dados de serviços de vídeo próprios da empresa em detrimento de serviços concorrentes, a fim de otimizar a experiência do usuário e reduzir custos de tráfego. Assinale a opção que descreve o princípio do Marco Civil da Internet que proíbe essa prática, e suas exceções legais.",
+   "enun_raw": "O Engenheiro de Redes de um provedor de acesso está projetando\num plano para priorizar pacotes de dados de serviços de vídeo\npróprios da empresa em detrimento de serviços concorrentes, a\nfim de otimizar a experiência do usuário e reduzir custos de\ntráfego.\nAssinale a opção que descreve o princípio do Marco Civil da\nInternet que proíbe essa prática, e suas exceções legais.",
+   "alts": [
+    "Princípio da Privacidade.",
+    "Princípio da Função Social da Rede.",
+    "Princípio da Neutralidade de Rede.",
+    "Princípio da Liberdade de Expressão.",
+    "Princípio da Limitação da Responsabilidade dos Provedores."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 59,
+   "enunciado": "Um provedor de conexão à internet recebe uma ordem judicial para fornecer os registros de conexão como dados de logs de IP, data e hora de início e fim da conexão de um determinado usuário. Em relação ao requisito legal imposto pelo Marco Civil da Internet para a guarda desses registros pelo provedor, assinale a afirmativa correta.",
+   "enun_raw": "Um provedor de conexão à internet recebe uma ordem judicial\npara fornecer os registros de conexão como dados de logs de IP,\ndata e hora de início e fim da conexão de um determinado usuário.\nEm relação ao requisito legal imposto pelo Marco Civil da Internet\npara a guarda desses registros pelo provedor, assinale a afirmativa\ncorreta.",
+   "alts": [
+    "Os provedores de conexão são obrigados a guardar os registros por 3 anos, devendo ser fornecidos mediante solicitação administrativa.",
+    "A guarda dos registros de conexão é obrigatória pelo prazo de um ano, e seu fornecimento a terceiros depende de autorização judicial.",
+    "A guarda é opcional e depende do consentimento do usuário.",
+    "Os provedores de conexão só podem guardar os registros por 6 meses, de acordo com à LGPD.",
+    "O provedor é obrigado a guardar os registros de acesso a aplicações, mas não os registros de conexão. ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA FGV CONHECIMENTO ANALISTA LEGISLATIVO (ENGENHARIA DE COMPUTAÇÃO) – TARDE TIPO 1 BRANCA – PÁGINA 13"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 60,
+   "enunciado": "Um Engenheiro de Computação trabalha na área de TI de uma autarquia federal e recebe um pedido de informação via Lei de Acesso à Informação (LAI) sobre os critérios de performance e o código-fonte de um algoritmo de classificação de processos. Assinale a afirmativa que delimita corretamente o escopo de aplicação da Lei de Acesso à Informação.",
+   "enun_raw": "Um Engenheiro de Computação trabalha na área de TI de uma\nautarquia federal e recebe um pedido de informação via Lei de\nAcesso à Informação (LAI) sobre os critérios de performance e o\ncódigo-fonte de um algoritmo de classificação de processos.\nAssinale a afirmativa que delimita corretamente o escopo de\naplicação da Lei de Acesso à Informação.",
+   "alts": [
+    "A LAI se aplica apenas à esfera municipal e estadual, excluindo órgãos federais.",
+    "A LAI se aplica apenas a informações em formato papel, não alcançando sistemas digitais ou códigos-fonte dos órgãos públicos.",
+    "A LAI garante o acesso a informações públicas, aplicável aos órgãos dos Poderes da União, Estados, DF e Municípios, com exceção de informações sigilosas ou pessoais legalmente protegidas.",
+    "O código-fonte de um algoritmo público é sempre considerado informação sigilosa e não pode ser divulgado sob a LAI.",
+    "A LAI exige que a informação seja fornecida no formato exato em que foi solicitada, mesmo que exija a criação de um novo documento."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 61,
+   "enunciado": "O Engenheiro de Sistemas de uma empresa de logística identifica que os dados vitais da empresa foram criptografados por um atacante, que exige um pagamento em bitcoin para liberar a chave de descriptografia. O tipo de malware ou ataque que exige um resgate para restabelecer o acesso aos dados é o",
+   "enun_raw": "O Engenheiro de Sistemas de uma empresa de logística identifica\nque os dados vitais da empresa foram criptografados por um\natacante, que exige um pagamento em bitcoin para liberar a chave\nde descriptografia.\nO tipo de malware ou ataque que exige um resgate para\nrestabelecer o acesso aos dados é o",
+   "alts": [
+    "Phishing.",
+    "Distributed Denial of Service.",
+    "Spyware.",
+    "Ransomware.",
+    "Trojan Horse."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 62,
+   "enunciado": "Um Engenheiro de Computação está desenvolvendo um sistema de segurança para monitorar uma fábrica. O sistema precisa identificar, em tempo real, se os funcionários estão utilizando o equipamento de proteção individual (EPI). Assinale a opção que identifica a tarefa fundamental de Visão Computacional que o sistema deve executar para determinar a presença ou ausência de um EPI em uma imagem.",
+   "enun_raw": "Um Engenheiro de Computação está desenvolvendo um sistema\nde segurança para monitorar uma fábrica. O sistema precisa\nidentificar, em tempo real, se os funcionários estão utilizando o\nequipamento de proteção individual (EPI).\nAssinale a opção que identifica a tarefa fundamental de Visão\nComputacional que o sistema deve executar para determinar a\npresença ou ausência de um EPI em uma imagem.",
+   "alts": [
+    "Classificação de Imagens",
+    "Geração de Imagens",
+    "Segmentação Semântica",
+    "Reconstrução 3D",
+    "Processamento de Linguagem Natural"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 63,
+   "enunciado": "Uma equipe de Engenharia de Computação está pré-processando textos de relatórios de falhas de software para análise automática de tendências em processamento de linguagem natural. O primeiro passo no pré-processamento é dividir a frase em unidades menores para que o modelo possa analisá-las individualmente. O processo inicial de PLN que consiste em dividir uma sequência de texto em unidades menores, como palavras, subpalavras ou sentenças é o(a)",
+   "enun_raw": "Uma equipe de Engenharia de Computação está pré-processando\ntextos de relatórios de falhas de software para análise automática\nde tendências em processamento de linguagem natural. O\nprimeiro passo no pré-processamento é dividir a frase em\nunidades menores para que o modelo possa analisá-las\nindividualmente.\nO processo inicial de PLN que consiste em dividir uma sequência\nde texto em unidades menores, como palavras, subpalavras ou\nsentenças é o(a)",
+   "alts": [
+    "Stemming.",
+    "Lemmatization.",
+    "Normalização.",
+    "Classificação de Texto.",
+    "Tokenização."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 64,
+   "enunciado": "No projeto de um sistema de reconhecimento facial para controle de acesso, a Engenharia de Computação utiliza Redes Neurais Convolucionais (CNNs). O papel principal da camada convolucional em uma CNN na análise de imagens é",
+   "enun_raw": "No projeto de um sistema de reconhecimento facial para controle\nde acesso, a Engenharia de Computação utiliza Redes Neurais\nConvolucionais (CNNs).\nO papel principal da camada convolucional em uma CNN na análise\nde imagens é",
+   "alts": [
+    "aplicar funções de ativação não lineares a todo o input.",
+    "reduzir a dimensionalidade da imagem por amostragem",
+    "gerar texto descritivo a partir da imagem.",
+    "calcular a soma ponderada das entradas, tratando a imagem como um vetor plano.",
+    "extrair características locais e espaciais da imagem usando filtros."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 65,
+   "enunciado": "Uma equipe de Engenharia de Computação está projetando uma blockchain privada para rastreamento da cadeia de suprimentos, onde as partes envolvidas como fornecedores e fabricantes já são confiáveis e conhecidas em ambiente permissionado. O objetivo é garantir a imutabilidade do registro de transações, mas minimizando o consumo excessivo de energia elétrica. Assinale a opção que identifica o mecanismo de consenso que seria mais eficiente em termos de energia para validar transações em uma blockchain permissionada, em comparação com o Proofof-Work (PoW).",
+   "enun_raw": "Uma equipe de Engenharia de Computação está projetando uma\nblockchain privada para rastreamento da cadeia de suprimentos,\nonde as partes envolvidas como fornecedores e fabricantes já são\nconfiáveis e conhecidas em ambiente permissionado. O objetivo é\ngarantir a imutabilidade do registro de transações, mas\nminimizando o consumo excessivo de energia elétrica.\nAssinale a opção que identifica o mecanismo de consenso que\nseria mais eficiente em termos de energia para validar transações\nem uma blockchain permissionada, em comparação com o Proof-\nof-Work (PoW).",
+   "alts": [
+    "Hashing simples (SHA-256)",
+    "Merkle Tree Validation",
+    "Proof-of-Authority (PoA)",
+    "Criptografia Assimétrica",
+    "Mining por Força Bruta"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 66,
+   "enunciado": "Uma agência governamental de Engenharia de Computação precisa migrar seus dados de cidadãos para a cloud. As regulamentações de segurança e soberania de dados proíbem o armazenamento de informações sensíveis em infraestruturas compartilhadas ou fora de data centers específicos do governo. Assinale a opção que identifica o modelo de implantação de cloud que deve ser priorizado, garantindo o controle exclusivo sobre o hardware e a infraestrutura, dentro dos limites regulatórios.",
+   "enun_raw": "Uma agência governamental de Engenharia de Computação\nprecisa migrar seus dados de cidadãos para a cloud. As\nregulamentações de segurança e soberania de dados proíbem o\narmazenamento de informações sensíveis em infraestruturas\ncompartilhadas ou fora de data centers específicos do governo.\nAssinale a opção que identifica o modelo de implantação de cloud\nque deve ser priorizado, garantindo o controle exclusivo sobre o\nhardware e a infraestrutura, dentro dos limites regulatórios.",
+   "alts": [
+    "Public Cloud",
+    "Hybrid Cloud",
+    "Private Cloud",
+    "Edge Cloud",
+    "Software as a Service ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA FGV CONHECIMENTO ANALISTA LEGISLATIVO (ENGENHARIA DE COMPUTAÇÃO) – TARDE TIPO 1 BRANCA – PÁGINA 14"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 67,
+   "enunciado": "O Analista de Suporte de TI para o Congresso estabeleceu um RPO - Recovery Point Objective de 15 minutos para os dados de votação e um RTO - Recovery Time Objective de 4 horas. Para atender ao RPO de 15 minutos, o DBA configura Full Backups diários e Transaction Log Backups contínuos a cada 15 minutos. Assinale a afirmativa correta em relação ao papel dos Transaction Log Backups na recuperação e o conceito de Point-in-Time Recovery (PITR).",
+   "enun_raw": "O Analista de Suporte de TI para o Congresso estabeleceu um RPO\n- Recovery Point Objective de 15 minutos para os dados de votação\ne um RTO - Recovery Time Objective de 4 horas. Para atender ao\nRPO de 15 minutos, o DBA configura Full Backups diários e\nTransaction Log Backups contínuos a cada 15 minutos.\nAssinale a afirmativa correta em relação ao papel dos Transaction\nLog Backups na recuperação e o conceito de Point-in-Time\nRecovery (PITR).",
+   "alts": [
+    "Os logs de transação são opcionais e só servem para auditoria, sendo o Full Backup suficiente para o PITR.",
+    "Os Transaction Log Backups são necessários apenas para o REDO, mas não para o UNDO.",
+    "O PITR exige a restauração do último Full Backup, e então a aplicação sequencial de todos os Transaction Log Backups desde o Full Backup até o ponto exato.",
+    "Para um RPO de 15 minutos, é suficiente aplicar o último Transaction Log Backup de 15 minutos antes da falha.",
+    "O PITR é inviável em bancos de dados OLTP, sendo utilizado apenas em Data Warehouses."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 68,
+   "enunciado": "Para monitorar um servidor de votação via porta serial, o Engenheiro de Computação utiliza o protocolo UART. O sistema está configurado com 9600 bauds, 8 bits de dados, sem paridade e 1 bit de parada. Assinale a opção que apresenta corretamente a taxa de transmissão de dados em bits por segundo para cada byte transmitido neste setup e o total de bits enviados por caractere.",
+   "enun_raw": "Para monitorar um servidor de votação via porta serial, o\nEngenheiro de Computação utiliza o protocolo UART. O sistema\nestá configurado com 9600 bauds, 8 bits de dados, sem paridade\ne 1 bit de parada.\nAssinale a opção que apresenta corretamente a taxa de\ntransmissão de dados em bits por segundo para cada byte\ntransmitido neste setup e o total de bits enviados por caractere.",
+   "alts": [
+    "A taxa de transmissão de dados é 9600 bps, e são enviados 10 bits por caractere.",
+    "A taxa de transmissão de dados é de 9600 bps, e são enviados 8 bits por caractere.",
+    "A taxa de transmissão de dados é de 76800 bps, e são enviados 9 bits por caractere.",
+    "A taxa de transmissão de dados é de 9600 bauds, e são enviados 11 bits por caractere.",
+    "A taxa de transmissão de dados é de 86400 bps, sendo a taxa de baud a taxa de bits de dados."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 69,
+   "enunciado": "Um Engenheiro de Computação precisa desenvolver um Sistema Especialista para auxiliar o Analista Legislativo a classificar a constitucionalidade de novos projetos de lei, com base em centenas de regras e precedentes definidos por especialistas jurídicos. O método primário de Representação do Conhecimento em Sistemas Especialistas que armazena o conhecimento na forma de declarações condicionais é o de",
+   "enun_raw": "Um Engenheiro de Computação precisa desenvolver um Sistema\nEspecialista para auxiliar o Analista Legislativo a classificar a\nconstitucionalidade de novos projetos de lei, com base em\ncentenas de regras e precedentes definidos por especialistas\njurídicos.\nO método primário de Representação do Conhecimento em\nSistemas Especialistas que armazena o conhecimento na forma de\ndeclarações condicionais é o de",
+   "alts": [
+    "Redes Bayesianas.",
+    "Redes Semânticas.",
+    "Regras de Produção.",
+    "Árvores de Decisão.",
+    "Lógica Difusa."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 70,
+   "enunciado": "Após treinar um modelo de Deep Learning para classificar documentos sigilosos versus documentos públicos, o Engenheiro da Computação precisa avaliar o desempenho do modelo. O custo de classificar erroneamente um documento sigiloso como público (Falso Negativo) é muito maior do que o custo de classificar um documento público como sigiloso (Falso Positivo). A métrica de classificação mais crítica a ser maximizada nesse cenário de alto custo de Falsos Negativos é a(o)",
+   "enun_raw": "Após treinar um modelo de Deep Learning para classificar\ndocumentos sigilosos versus documentos públicos, o Engenheiro\nda Computação precisa avaliar o desempenho do modelo. O custo\nde classificar erroneamente um documento sigiloso como público\n(Falso Negativo) é muito maior do que o custo de classificar um\ndocumento público como sigiloso (Falso Positivo).\nA métrica de classificação mais crítica a ser maximizada nesse\ncenário de alto custo de Falsos Negativos é a(o)",
+   "alts": [
+    "Accuracy.",
+    "Recall.",
+    "Especificidade.",
+    "F1-Score.",
+    "Precision."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 71,
+   "enunciado": "O Engenheiro de Segurança identifica que um atacante está enviando e-mails altamente personalizados a membros-chave da equipe de TI da Assembleia, fazendo-se passar por um fornecedor de software de votação e solicitando credenciais. Assinale a opção que identifica essa técnica de Engenharia Social.",
+   "enun_raw": "O Engenheiro de Segurança identifica que um atacante está\nenviando e-mails altamente personalizados a membros-chave da\nequipe de TI da Assembleia, fazendo-se passar por um fornecedor\nde software de votação e solicitando credenciais.\nAssinale a opção que identifica essa técnica de Engenharia Social.",
+   "alts": [
+    "Whaling",
+    "Smishing",
+    "Vishing",
+    "Spear Phishing",
+    "Drive-by Download"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 72,
+   "enunciado": "A Assembleia Legislativa decide desenvolver um novo sistema de controle de orçamento que deve ser liberado em incrementos funcionais. A cada 6 meses, um novo incremento operacional e utilizável deve ser entregue, mas o projeto geral é planejado em uma fase inicial. O modelo de desenvolvimento que combina as características de planejamento inicial do Modelo em Cascata com a entrega e feedback em etapas é o",
+   "enun_raw": "A Assembleia Legislativa decide desenvolver um novo sistema de\ncontrole de orçamento que deve ser liberado em incrementos\nfuncionais. A cada 6 meses, um novo incremento operacional e\nutilizável deve ser entregue, mas o projeto geral é planejado em\numa fase inicial.\nO modelo de desenvolvimento que combina as características de\nplanejamento inicial do Modelo em Cascata com a entrega e\nfeedback em etapas é o",
+   "alts": [
+    "Modelo de Prototipagem.",
+    "Modelo Incremental.",
+    "Modelo Ágil.",
+    "Modelo V.",
+    "Modelo Espiral."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 73,
+   "enunciado": "Ao diagnosticar problemas de conectividade na rede da Assembleia, o Engenheiro utiliza os Modelos OSI e TCP/IP como referência conceitual. Assinale a afirmativa correta em relação à correspondência entre as camadas do Modelo OSI (7 camadas) e do Modelo TCP/IP (4 camadas).",
+   "enun_raw": "Ao diagnosticar problemas de conectividade na rede da\nAssembleia, o Engenheiro utiliza os Modelos OSI e TCP/IP como\nreferência conceitual.\nAssinale a afirmativa correta em relação à correspondência entre\nas camadas do Modelo OSI (7 camadas) e do Modelo TCP/IP (4\ncamadas).",
+   "alts": [
+    "A camada de Transporte do OSI corresponde à camada de Acesso à Rede do TCP/IP.",
+    "A camada de Apresentação e a camada de Sessão do OSI correspondem à camada de Internet do TCP/IP.",
+    "A camada de Rede do OSI corresponde à camada de Transporte do TCP/IP.",
+    "As camadas de Sessão, Apresentação e Aplicação do OSI são combinadas em uma única camada de Aplicação no Modelo TCP/IP.",
+    "A camada Física do OSI corresponde à camada de Aplicação do TCP/IP. ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA FGV CONHECIMENTO ANALISTA LEGISLATIVO (ENGENHARIA DE COMPUTAÇÃO) – TARDE TIPO 1 BRANCA – PÁGINA 15"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 74,
+   "enunciado": "O Engenheiro está analisando um ataque de rede. Ele identifica que o endereço de origem do atacante é 192.168.10.50. Assinale a opção que classifica esse endereço IP (versão 4) em termos de classe tradicional e seu escopo de utilização.",
+   "enun_raw": "O Engenheiro está analisando um ataque de rede. Ele identifica\nque o endereço de origem do atacante é 192.168.10.50.\nAssinale a opção que classifica esse endereço IP (versão 4) em\ntermos de classe tradicional e seu escopo de utilização.",
+   "alts": [
+    "Classe A, Endereço Público.",
+    "Classe B, Endereço Público.",
+    "Classe C, Endereço Público.",
+    "Classe B, Endereço Privado.",
+    "Classe C, Endereço Privado."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 75,
+   "enunciado": "O Modelo V de desenvolvimento de software é uma variação do Cascata que é fundamentalmente utilizado em projetos críticos, como sistemas de controle de voo ou firmware de segurança, devido à sua ênfase na qualidade. Assinale a afirmativa correta acerca do princípio central do Modelo V em relação às fases de teste.",
+   "enun_raw": "O Modelo V de desenvolvimento de software é uma variação do\nCascata que é fundamentalmente utilizado em projetos críticos,\ncomo sistemas de controle de voo ou firmware de segurança,\ndevido à sua ênfase na qualidade.\nAssinale a afirmativa correta acerca do princípio central do Modelo\nV em relação às fases de teste.",
+   "alts": [
+    "Apenas a fase de codificação é essencial, sendo o teste opcional.",
+    "O modelo V é simétrico e as fases de teste são realizadas apenas ao final do ciclo.",
+    "As atividades de verificação e validação são estritamente planejadas em paralelo e correspondem às fases de desenvolvimento.",
+    "O Modelo V é um modelo de desenvolvimento ágil, sem documentação formal.",
+    "O foco está apenas na detecção de ciclos de dependência."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 76,
+   "enunciado": "Um Engenheiro da Computação atua como um consultor sênior em um projeto de lei que exige o desenvolvimento de um sistema de inteligência artificial para prever o impacto fiscal de novas emendas constitucionais. O projeto é de alto risco, alta visibilidade política e tem requisitos evolutivos. Esse Engenheiro está revisando um módulo que viola o princípio de Responsabilidade Única (SRP) do SOLID. O módulo ManipuladorDeVotos é responsável por persistir o voto e por gerar o relatório estatístico do voto. Assinale a afirmativa correta em relação ao efeito arquitetural primário da violação do SRP nesse cenário.",
+   "enun_raw": "Um Engenheiro da Computação atua como um consultor sênior\nem um projeto de lei que exige o desenvolvimento de um sistema\nde inteligência artificial para prever o impacto fiscal de novas\nemendas constitucionais. O projeto é de alto risco, alta visibilidade\npolítica e tem requisitos evolutivos.\nEsse Engenheiro está revisando um módulo que viola o princípio\nde Responsabilidade Única (SRP) do SOLID. O módulo\nManipuladorDeVotos é responsável por persistir o voto e\npor gerar o relatório estatístico do voto.\nAssinale a afirmativa correta em relação ao efeito arquitetural\nprimário da violação do SRP nesse cenário.",
+   "alts": [
+    "A violação do SRP aumenta a Coesão Lógica do módulo.",
+    "A violação do SRP facilita a reutilização do módulo em contextos diferentes.",
+    "A violação do SRP leva a um Alto Acoplamento.",
+    "O SRP é irrelevante para acoplamento e coesão.",
+    "A violação leva a uma complexidade ciclomática baixa."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 77,
+   "enunciado": "O Rational Unified Process (RUP) é uma abordagem de desenvolvimento de software indicada para a construção de projetos críticos e de alto rigor. A fase do RUP cujo objetivo primário é a definição da linha de base da arquitetura estável e a mitigação dos riscos de maior prioridade é a de",
+   "enun_raw": "O Rational Unified Process (RUP) é uma abordagem de\ndesenvolvimento de software indicada para a construção de\nprojetos críticos e de alto rigor.\nA fase do RUP cujo objetivo primário é a definição da linha de base\nda arquitetura estável e a mitigação dos riscos de maior prioridade\né a de",
+   "alts": [
+    "concepção.",
+    "elaboração.",
+    "construção.",
+    "transição.",
+    "implantação."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 78,
+   "enunciado": "O Engenheiro precisa escolher um modelo para um projeto de desenvolvimento de uma biblioteca de criptografia de baixo nível para urnas eletrônicas. Os requisitos são estáveis, bem definidos, e a segurança crítica exige verificação e validação extensivas em cada fase. O modelo de desenvolvimento mais adequado, por minimizar o risco de falhas de segurança tardias, é o de",
+   "enun_raw": "O Engenheiro precisa escolher um modelo para um projeto de\ndesenvolvimento de uma biblioteca de criptografia de baixo nível\npara urnas eletrônicas. Os requisitos são estáveis, bem definidos,\ne a segurança crítica exige verificação e validação extensivas em\ncada fase.\nO modelo de desenvolvimento mais adequado, por minimizar o\nrisco de falhas de segurança tardias, é o de",
+   "alts": [
+    "Scrum.",
+    "Prototipagem.",
+    "Modelo V.",
+    "Feature-Driven Development (FDD).",
+    "Extreme Programming (XP)."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 79,
+   "enunciado": "Um Analista está debugando a conexão entre um cliente e o servidor web da Assembleia. Antes que os dados de aplicação possam ser trocados, a conexão TCP deve ser estabelecida. Assinale a opção que indica o mecanismo utilizado pelo TCP para o estabelecimento de uma conexão confiável.",
+   "enun_raw": "Um Analista está debugando a conexão entre um cliente e o\nservidor web da Assembleia. Antes que os dados de aplicação\npossam ser trocados, a conexão TCP deve ser estabelecida.\nAssinale a opção que indica o mecanismo utilizado pelo TCP para\no estabelecimento de uma conexão confiável.",
+   "alts": [
+    "Sliding Window e Go-Back-N.",
+    "Checksum e Timeouts.",
+    "Handshake de Três Vias.",
+    "Utilização do campo TTL.",
+    "Explicit Congestion Notification (ECN)."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 80,
+   "enunciado": "O endereço IP da rede da Assembleia é 172.16.0.0/16. O Engenheiro precisa determinar o endereço de broadcast para a sub-rede 172.16.10.0/24. O endereço de broadcast para essa sub-rede é:",
+   "enun_raw": "O endereço IP da rede da Assembleia é 172.16.0.0/16. O\nEngenheiro precisa determinar o endereço de broadcast para a\nsub-rede 172.16.10.0/24.\nO endereço de broadcast para essa sub-rede é:",
+   "alts": [
+    "172.16.0.255",
+    "172.16.10.0",
+    "172.16.255.255",
+    "172.16.10.255",
+    "172.16.10.1"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  }
+ ]
+}

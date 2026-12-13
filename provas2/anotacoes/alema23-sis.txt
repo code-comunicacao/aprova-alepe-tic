@@ -1,0 +1,61 @@
+# FGV · ALEMA 2023 · Técnico de Gestão Administrativa – Analista de Sistemas
+1|port|Inferência|De “criança mimada nunca ama sua mãe” infere-se que educar bem os filhos é indispensável (B). As demais inferências contradizem ou extrapolam a frase.
+2|port|Tipologia textual|O texto começa narrando (Dvorak se aproxima), passa à descrição da caverna e termina com a reflexão do personagem sobre a proteção do grupo (C).
+3|port|Gênero — conselho × aforismo|“Não devemos acreditar em tudo...” é um conselho (injuntivo) (D). As demais são aforismos/definições sobre a ciência e o mal.
+4|port|Pergunta retórica|“Quem pode dizer que dessa água eu não beberei?” já contém a resposta (ninguém): é uma afirmação disfarçada (D).
+5|port|Preposição “para” — valor semântico|Em (C), “para o ministro” indica opinião/ponto de vista (= segundo o ministro). Nas demais, “para” indica direção ou finalidade.
+6|port|Artigo definido — anáfora|“O restaurante” leva artigo definido porque o referente já foi introduzido (“um restaurante”) (B).
+7|port|Redundância|(D) não tem pleonasmo. Redundantes: “só... seu próprio”, “primeira inauguração”, “sonharam o sonho” e “abrigo protegido”.
+8|port|Metalinguagem|(A) distingue o sentido das palavras “casa” e “lar”: o tema é a própria linguagem.
+9|port|Verbo “ficar” — ligação|“A justiça pode ficar (= tornar-se) cega” é ficar como verbo de ligação com mudança de estado (E). Nas demais, ficar = permanecer ou localizar-se.
+10|port|Se não × senão|Em (E) deveria ser “senão” (= exceto, a não ser): “Ninguém, senão ela”. Em (C), “senão” = caso contrário, está correto.
+11|port|Relações lógicas entre períodos|“Assim” introduz a conclusão (C). Erros: em (B) não há causa; em (D), a relação é de oposição (mas); em (E), comparação.
+12|port|Parônimos — evocar × invocar|Para a banca houve troca indevida em (B): o contexto pediria “invocar” (apelar ao heroísmo dos comandados). Gabarito discutível, porque “evocar” (trazer à memória) também é aceitável. As demais estão corretas.
+13|port|“É que” expletivo × estrutural|Em “A resposta é que todos devem colaborar”, “é” é verbo de ligação e “que” introduz uma oração predicativa: não há valor enfático (C). Nas outras, retirar “é que” não altera a frase.
+14|port|Relação entre períodos — concessão|É inadequado dizer que o segundo período argumenta a favor do primeiro (B): o “mas” opõe as ideias, o primeiro período tem valor concessivo.
+15|SKIP|Depende de palavras sublinhadas no caderno.
+16|port|Adjetivação por oração desenvolvida|“Que se vende” é uma oração adjetiva desenvolvida (com verbo finito) (A). (B) e (D) são orações reduzidas de particípio ou de infinitivo; (C) é locução adjetiva.
+17|port|Nominalização de adjetivo|O substantivo de “categórico” é “categoricidade”. “Categorização” vem de “categorizar” e muda o sentido (A).
+18|port|Ideia central — provérbio|O ouro muda a aparência, mas não a essência do asno (D).
+19|SKIP|Gabarito oficial controverso (há outras opções sem oposição).
+20|port|Informação explícita|“Um delírio coletivo toma conta deles – a sede de ouro” e “é assim que todos os europeus... têm se mostrado” dizem explicitamente que todos buscam enriquecer (A). As demais são inferências ou juízos alheios ao texto.
+21|port|Ideia central|O texto discute a etimologia provável de “aborígine” (ab origine ou nome de povo) (B).
+22|port|Ideia central|Nietzsche distingue como jovens, espíritos maduros e cabeças amadurecidas se relacionam com a verdade (C).
+23|port|Informação implícita|A consciência social do autor (retribuir à sociedade que pagou seus estudos) não é dita com essas palavras: é inferida (D). As demais estão explícitas.
+24|port|Funções do “se”|“Preocupar-se” é verbo pronominal, e o “se” é parte integrante do verbo (C). Erros: (A) “se” causal/condicional retórico; (B) “confessa-se” é reflexivo; (D) “faça-se justiça” é apassivador; (E) “crer-se” é reflexivo.
+25|SKIP|Depende de preposição sublinhada no caderno.
+26|leg|Regimento ALEMA — prazos das comissões|No Regimento da ALEMA, a comissão tem 8 dias para matéria em regime de prioridade (B). Compare: urgência é mais curto, e tramitação ordinária é mais longo.
+27|leg|Iniciativa popular — Regimento ALEMA|V: entidades civis podem patrocinar o projeto e colher assinaturas. F: carreira do MP é de iniciativa reservada. V: são 1% do eleitorado, em 18% dos municípios, com 0,3% dos eleitores de cada um (C).
+28|leg|PEC estadual — Regimento ALEMA|A PEC pode ser proposta por mais da metade das Câmaras Municipais, cada uma por maioria relativa (E). São dois turnos e 3/5 dos votos, e a matéria rejeitada não volta na mesma sessão legislativa.
+29|leg|Sessões plenárias — bancadas|Segundo o Regimento, convidados do Presidente podem ocupar as bancadas (A). Funcionários permanecem no plenário sem ocupá-las, e ex-parlamentares não têm essa prerrogativa.
+30|adm|Estatuto dos servidores do MA — advertência|Referir-se de modo depreciativo a autoridade em ato do serviço é falta punível com advertência por escrito (D).
+31|SKIP|Depende da figura BPMN.
+32|engsw|Elicitação — arqueologia de sistemas|Extrair requisitos do código de um sistema legado é arqueologia de sistemas (A).
+33|engsw|APF — ALI|Um grupo de dados lógico, reconhecido pelo usuário e mantido dentro da fronteira, é um Arquivo Lógico Interno (D). Se fosse mantido fora da fronteira, seria AIE.
+34|engsw|GoF — Bridge|O Bridge (estrutural) desacopla a abstração da implementação, que podem variar de forma independente (A). (B) é Memento, (C) Singleton, (D) Abstract Factory, (E) Iterator.
+35|engsw|UML — diagrama de atividades|O diagrama de atividades modela fluxo de trabalho, lógica procedural e processos de negócio (D). (A) é diagrama de tempo, (B) de implantação, (C) de objetos, (E) de estrutura composta.
+36|engsw|Processo Unificado — fases|Concepção, elaboração, construção e transição (C). Análise, projeto, implementação e teste são disciplinas, não fases.
+37|gov|COBIT 2019 — fatores de design|Perfil de risco é um dos 11 fatores de design (E). Cultura, estrutura organizacional e pessoas são componentes do sistema de governança.
+38|arq|SOA — UDDI|O UDDI é o registro/diretório de serviços web: dá visibilidade, descoberta e reutilização (D).
+39|gov|ITIL 4 — quatro dimensões|“Fluxos de valor e processos” define atividades, controles e procedimentos (A). As outras dimensões são organizações e pessoas, informação e tecnologia, e parceiros e fornecedores.
+40|SKIP|O código Java do caderno não foi extraído.
+41|dev|Servlet — ciclo de vida|O container só chama service() depois de concluído init() (D). destroy() libera recursos, e done() não existe.
+42|gov|PMBOK 6 — estrutura matricial|Na estrutura matricial, o gerente de projeto divide a autoridade com os gerentes funcionais (B).
+43|dev|XML — comentários|O comentário XML é <!-- ... --> (E).
+44|dev|Java — final|Um atributo final recebe valor uma única vez e não pode ser reatribuído (C).
+45|redes|SNMP — agente|O agente roda no dispositivo e responde a GET/SET do gerente, enviando traps (E). (B) descreve a MIB.
+46|seg|IPsec|O IPsec atua na camada de rede, com autenticação (AH), integridade e criptografia (ESP) (D). O TLS atua acima do transporte.
+47|seg|DDoS — flood|DDoS é um ataque de inundação (flood) vindo de muitas origens (B).
+48|seg|Blowfish|O Blowfish é uma cifra simétrica de bloco (64 bits) com chave variável de 32 a 448 bits (A). MD5 e SHA-2 são hashes; Paillier e Cramer-Shoup são assimétricos.
+49|so|Linux — top|O top mostra os processos e o uso de CPU e memória em tempo real (E).
+50|so|DAS/NAS/SAN|A SAN transporta blocos via Fibre Channel ou iSCSI (E). O NAS trabalha em nível de arquivo, e o DAS aceita vários discos.
+51|so|RAID 1|Espelhamento em dois discos é o RAID 1 (B).
+52|seg|ISO 27002:2022 — controles organizacionais|A classificação da informação (5.12) é controle organizacional (B). A criptografia é tecnológico; o vazamento de dados, tecnológico; o NDA, de pessoas; o descarte de equipamentos, físico.
+53|seg|ISO 27005 — análise de risco|O nível de risco deve ser determinado para todos os cenários de incidentes relevantes (A). O impacto pode ser qualitativo.
+54|adm|Licitações — sequência do art. 7º (Lei 8.666)|Projeto básico, depois projeto executivo, depois execução (C). Hoje vale a Lei 14.133/2021, que mantém anteprojeto, projeto básico e projeto executivo.
+55|adm|Modalidades — concorrência|Concorrência: quaisquer interessados que comprovem a habilitação na fase inicial (D). A Lei 14.133 manteve concorrência, pregão, concurso, leilão e diálogo competitivo.
+56|aces|eMAG — três passos|I é V (padrões W3C). II é F: o WCAG foi criado pela WAI, e não o contrário. III é F: o eMAG recomenda, sim, validadores automáticos (B).
+57|dev|Portlet 3.0 (JSR 362)|Os pacotes são javax.portlet, javax.portlet.annotations e javax.portlet.filter (B).
+58|bd|Custo de consulta|I está correto. II descreve o “custo de computação” (nome trocado). III descreve o custo de comunicação, não o de memória (A).
+59|bi|DW × data mart|II está correto: o data mart atende a um departamento. I trata DW como visões materializadas (DW virtual); III descreve o DW empresarial, não o data mart virtual (B).
+60|bi|OLAP — roll-up, drill-down, slice|Roll-up agrega (menos detalhe) e drill-down detalha: I e II estão trocados. Slice-and-dice faz projeções nas dimensões (C).

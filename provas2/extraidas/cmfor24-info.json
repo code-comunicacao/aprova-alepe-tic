@@ -1,0 +1,994 @@
+{
+ "meta": {
+  "orgao": "Câmara de Fortaleza",
+  "ano": 2024,
+  "banca": "FGV",
+  "cargo": "Analista de Informática",
+  "ti": true,
+  "nalts": 5
+ },
+ "textos": {},
+ "questoes": [
+  {
+   "num": 1,
+   "enunciado": "Uma carta (traduzida) de Van Gogh a seu irmão Théo, diz o seguinte: A respeito do Meerestille de Heine, que eu tinha copiado no teu caderno, não é? Há algum tempo atrás eu vi um quadro de Thijs Maris que me fez pensar nele. Uma velha cidade da Holanda, com fileiras de casas num castanho avermelhado com oitões em escadinha e patamares nas portas, telhados cinzas, e portas brancas ou amarelas, vãos e cornijas, canais com barcos e uma grande ponte levadiça branca sob a qual se encontra uma chata com um homem ao leme, a casinha do guarda da ponte que se vê pela janela sentado em sua pequena escrivaninha. Um pouco mais longe no canal, uma ponte de pedra sobre a qual passam pessoas e uma charrete com cavalos brancos. É movimento por toda parte; um homem com um carrinho de mão, um outro apoiado no parapeito, olhando para a água, mulheres de preto com toucas brancas. No primeiro plano, um cais com lajotas e um parapeito preto. Assinale a afirmação correta sobre esse fragmento textual.",
+   "enun_raw": "Uma carta (traduzida) de Van Gogh a seu irmão Théo, diz o\nseguinte:\nA respeito do Meerestille de Heine, que eu tinha copiado no teu\ncaderno, não é? Há algum tempo atrás eu vi um quadro de Thijs\nMaris que me fez pensar nele.\nUma velha cidade da Holanda, com fileiras de casas num\ncastanho avermelhado com oitões em escadinha e patamares nas\nportas, telhados cinzas, e portas brancas ou amarelas, vãos e\ncornijas, canais com barcos e uma grande ponte levadiça branca\nsob a qual se encontra uma chata com um homem ao leme, a\ncasinha do guarda da ponte que se vê pela janela sentado em sua\npequena escrivaninha.\nUm pouco mais longe no canal, uma ponte de pedra sobre a qual\npassam pessoas e uma charrete com cavalos brancos.\nÉ movimento por toda parte; um homem com um carrinho de\nmão, um outro apoiado no parapeito, olhando para a água,\nmulheres de preto com toucas brancas.\nNo primeiro plano, um cais com lajotas e um parapeito preto.\nAssinale a afirmação correta sobre esse fragmento textual.",
+   "alts": [
+    "Trata-se de texto basicamente descritivo, com exceção do penúltimo parágrafo, de tipo narrativo.",
+    "Há possíveis problemas na tradução do texto, como a ambiguidade no emprego de “nele”, no primeiro parágrafo.",
+    "Ocorre nítida incoerência no segmento “portas brancas ou amarelas”, no segundo parágrafo.",
+    "Há emprego indevido da preposição “sob” em lugar de “sobre” no segundo parágrafo.",
+    "A expressão “Um pouco mais longe no canal”, no terceiro parágrafo, mostra ilogicidade, pois um quadro, sendo um plano, não tem profundidade."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 2,
+   "enunciado": "Observe a seguinte reflexão: A abelha vive fazendo cera. Sempre. E com tudo isto acontecendo, como é que a abelha consegue ser a imagem do labor incessante? Sobre a estrutura e a composição desse pensamento, assinale a afirmativa inadequada.",
+   "enun_raw": "Observe a seguinte reflexão:\nA abelha vive fazendo cera. Sempre. E com tudo isto acontecendo,\ncomo é que a abelha consegue ser a imagem do labor incessante?\nSobre a estrutura e a composição desse pensamento, assinale a\nafirmativa inadequada.",
+   "alts": [
+    "O advérbio “Sempre” é redundante, pois o verbo “viver” já indica uma ação interminável.",
+    "A expressão “fazendo cera” aparece nesse pensamento com duplo sentido.",
+    "O segmento “tudo isto” traz a ideia de uma grande quantidade de ações, sentido adequado ao contexto.",
+    "A forma do pronome demonstrativo “isto” deveria ser substituída por “isso”, por referir-se a um termo anterior.",
+    "A expressão “é que” é empregada enfaticamente, sem ligações sintáticas com os outros termos."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 3,
+   "enunciado": "Um escritor americano deu a seguinte opinião sobre os aborígenes, ou seja, os primitivos habitantes de um país: Gente de valor escasso que atravanca o solo de um país recémdescoberto. Mas logo deixa de atravancar, e passa a fertilizá-lo. Sobre a estrutura e a significação desse pensamento, assinale a afirmativa adequada.",
+   "enun_raw": "Um escritor americano deu a seguinte opinião sobre os\naborígenes, ou seja, os primitivos habitantes de um país:\nGente de valor escasso que atravanca o solo de um país recém-\ndescoberto. Mas logo deixa de atravancar, e passa a fertilizá-lo.\nSobre a estrutura e a significação desse pensamento, assinale a\nafirmativa adequada.",
+   "alts": [
+    "O texto mostra uma visão positiva dos aborígenes, por seu eficiente trabalho com a terra.",
+    "O fragmento textual mostra o desenvolvimento agrícola dos aborígenes, que aprendem novas técnicas de fertilização com os descobridores.",
+    "O autor do texto critica a utilização de técnicas agrícolas antiquadas por parte dos aborígenes.",
+    "O texto faz uma referência irônico-trágica ao fato de os descobridores matarem os aborígenes.",
+    "O enunciador do texto faz referência à tentativa europeia de “civilizar” os aborígenes de países recém-descobertos."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 4,
+   "enunciado": "Um folheto de conteúdo religioso trazia o seguinte fragmento textual, retirado do Velho Testamento: Por isso se chamou o seu nome Babel, porque ali confundiu o Senhor a linguagem de toda a terra, e dali os dispersou por toda a superfície dela. Há uma série de marcas que indicam claramente que esse fragmento textual foi retirado de um texto de maior extensão; entre essas marcas, assinale a única que foi incorretamente indicada.",
+   "enun_raw": "Um folheto de conteúdo religioso trazia o seguinte fragmento\ntextual, retirado do Velho Testamento:\nPor isso se chamou o seu nome Babel, porque ali confundiu o\nSenhor a linguagem de toda a terra, e dali os dispersou por toda a\nsuperfície dela.\nHá uma série de marcas que indicam claramente que esse\nfragmento textual foi retirado de um texto de maior extensão;\nentre essas marcas, assinale a única que foi incorretamente\nindicada.",
+   "alts": [
+    "A expressão inicial “Por isso” se prende logicamente a motivos anteriormente citados.",
+    "O possessivo “seu” também deve referir-se a um termo que não está presente neste segmento do texto.",
+    "Os vocábulos “ali” e “dali” se referem a um lugar que não está indicado anteriormente neste segmento.",
+    "O pronome pessoal “os” também não mostra o seu antecedente neste fragmento textual.",
+    "O pronome pessoal “dela” não mostra neste segmento, como outros já citados, o antecedente a que se refere."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 5,
+   "enunciado": "As frases a seguir mostram uma palavra ou expressão com duplo sentido, à exceção de uma. Assinale-a.",
+   "enun_raw": "As frases a seguir mostram uma palavra ou expressão com duplo\nsentido, à exceção de uma. Assinale-a.",
+   "alts": [
+    "Não ligue para os problemas da vida: eles não têm telefone.",
+    "Neste ônibus o motorista é o único a ter assento permanente; o resto é passageiro.",
+    "Se as abelhas vivem fazendo cera, como é que elas podem ser o símbolo do trabalho incessante?",
+    "Problemas que vão embora sozinhos voltam sozinhos.",
+    "Eles cortaram as relações, mas como a faca estava cega, reataram logo depois. CÂMARA MUNICIPAL DE FORTALEZA FGV CONHECIMENTO"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 6,
+   "enunciado": "Assinale a frase em que a modificação de uma oração reduzida para uma desenvolvida tenha sido feita de forma inadequada.",
+   "enun_raw": "Assinale a frase em que a modificação de uma oração reduzida\npara uma desenvolvida tenha sido feita de forma inadequada.",
+   "alts": [
+    "Os estrangeiros terão de comer muito feijão para chegar à posição de maior banco do mundo. / para que cheguem.",
+    "Não existe política cultural no Brasil. Existem pessoas que têm talento para captar dinheiro. / para que captem dinheiro.",
+    "Negócios são negócios: alguns pagam para fazermos, outros nós pagamos para fazer. / para que façamos, para que façam.",
+    "Falência é um procedimento da lei que permite pôr o dinheiro nos bolsos das calças e entregar o paletó aos credores. / que se ponha, que se entregue.",
+    "A protelação é como um cartão de crédito: é muito divertido até você receber a conta. / até o recebimento da conta."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 7,
+   "enunciado": "Assinale a frase que se mostra inteiramente coerente.",
+   "enun_raw": "Assinale a frase que se mostra inteiramente coerente.",
+   "alts": [
+    "No México que é bom. Lá a gente recebe semanalmente, de 15 em 15 dias.",
+    "Vou me aposentar cinco ou dez anos depois de morto.",
+    "Há ocasiões em que a melhor decisão é não fazer nada.",
+    "Você tem de prestar muita atenção se não souber para onde está indo, porque você pode não chegar lá.",
+    "Se você não tem o que dizer, diga assim mesmo."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 8,
+   "enunciado": "Observe o seguinte texto: A felicidade depende da habilidade que tenhamos naquelas atividades que consideramos importantes: somente se lhes damos um real valor aos pequenos detalhes cotidianos, poderemos ter instantes felizes. A felicidade absoluta não existe, e já que só podemos acessar os pequenos detalhes daquilo que nos interessa, devemos contentar-nos com isso. Por isso, a infelicidade é um sinal claro de nossa incompetência na arte de viver. Sobre a estrutura e a significação desse texto, assinale a afirmação inadequada.",
+   "enun_raw": "Observe o seguinte texto:\nA felicidade depende da habilidade que tenhamos naquelas\natividades que consideramos importantes: somente se lhes damos\num real valor aos pequenos detalhes cotidianos, poderemos ter\ninstantes felizes. A felicidade absoluta não existe, e já que só\npodemos acessar os pequenos detalhes daquilo que nos interessa,\ndevemos contentar-nos com isso. Por isso, a infelicidade é um\nsinal claro de nossa incompetência na arte de viver.\nSobre a estrutura e a significação desse texto, assinale a\nafirmação inadequada.",
+   "alts": [
+    "O tema do texto gira em torno do que consiste a felicidade e o que viria a ser o seu oposto.",
+    "A afirmação de que “A felicidade absoluta não existe” é de cunho pessoal do autor do texto, representando uma opinião.",
+    "O raciocínio utilizado na estruturação argumentativa é do tipo dedutivo.",
+    "O conector “Por isso” mostra a preocupação com o caráter lógico da argumentação.",
+    "A tese do texto é a de que a infelicidade é fruto de nossa incompetência na arte de viver."
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 9,
+   "enunciado": "Observe o seguinte fragmento textual: Era a primeira vez que viajava sozinha, mas não estava assustada; ao contrário, me parecia uma aventura agradável aquela profunda liberdade na noite. O sangue, depois daquela longa viagem, começava a circular nas pernas entumecidas e com um sorriso de assombro olhava aquela grande estação e os grupos que aguardavam o expresso e os que chegávamos com três horas de atraso. O cheiro especial, o grande rumor das pessoas, as luzes sempre tristes tinham para mim um grande encanto, já que envolvia todas as minhas impressões na maravilha de haver chegado finalmente a uma cidade grande, adorada em meus sonhos por ser desconhecida. Comecei a seguir – uma gota numa corrente – o rumo da massa humana que, carregada de maletas, se aglomerava na saída. Minha bagagem era uma maleta pesada – porque estava cheia de livros – e a levava eu mesma com toda a força de minha juventude e de minha ansiosa expectativa. Sobre a estrutura e a significação desse texto, assinale a afirmativa inadequada.",
+   "enun_raw": "Observe o seguinte fragmento textual:\nEra a primeira vez que viajava sozinha, mas não estava\nassustada; ao contrário, me parecia uma aventura agradável\naquela profunda liberdade na noite. O sangue, depois daquela\nlonga viagem, começava a circular nas pernas entumecidas e com\num sorriso de assombro olhava aquela grande estação e os\ngrupos que aguardavam o expresso e os que chegávamos com\ntrês horas de atraso.\nO cheiro especial, o grande rumor das pessoas, as luzes sempre\ntristes tinham para mim um grande encanto, já que envolvia\ntodas as minhas impressões na maravilha de haver chegado\nfinalmente a uma cidade grande, adorada em meus sonhos por\nser desconhecida.\nComecei a seguir – uma gota numa corrente – o rumo da massa\nhumana que, carregada de maletas, se aglomerava na saída.\nMinha bagagem era uma maleta pesada – porque estava cheia\nde livros – e a levava eu mesma com toda a força de minha\njuventude e de minha ansiosa expectativa.\nSobre a estrutura e a significação desse texto, assinale a\nafirmativa inadequada.",
+   "alts": [
+    "O texto está narrado na primeira pessoa do singular e emprega preferencialmente o pretérito imperfeito do indicativo.",
+    "O último período do texto é de tipo narrativo, mostrando a última ação de uma sequência.",
+    "O narrador do texto é também o seu protagonista, com ponto de vista interno.",
+    "Trata-se de uma narrativa linear, pois segue uma ordem cronologicamente temporal lógica.",
+    "O último parágrafo começa por uma forma verbal no pretérito perfeito do indicativo, indicando uma ação que só acontece uma vez."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 10,
+   "enunciado": "Observe o seguinte fragmento textual: O desaparecimento dos dinossauros. Há atualmente duas teorias para tentar explicar a extinção dos dinossauros no fim do Cretáceo. A primeira alude à possibilidade de uma catástrofe cósmica, a propósito da qual foram feitas diversas opiniões: uma estrela teria explodido perto de nosso sistema solar e teria contaminado a Terra com radiações mortais; um meteorito gigante, com 10 quilômetros de diâmetro, que teria colidido com nosso planeta, causando uma gigantesca explosão que teria projetado uma grande quantidade de poeira e de vapor d’água na atmosfera, formando uma capa espessa que escondeu o Sol durante meses ou menos. O resultado teria sido o desaparecimento completo das plantas e da vida animal, de tudo o que depende da luz solar. Para apoiar essa tese, descobriu-se um elemento muito raro, o irídio, concentrado em sedimentos calcários nos últimos tempos do Cretáceo. Sobre esse fragmento textual é correto observar que",
+   "enun_raw": "Observe o seguinte fragmento textual:\nO desaparecimento dos dinossauros. Há atualmente duas teorias\npara tentar explicar a extinção dos dinossauros no fim do\nCretáceo. A primeira alude à possibilidade de uma catástrofe\ncósmica, a propósito da qual foram feitas diversas opiniões: uma\nestrela teria explodido perto de nosso sistema solar e teria\ncontaminado a Terra com radiações mortais; um meteorito\ngigante, com 10 quilômetros de diâmetro, que teria colidido com\nnosso planeta, causando uma gigantesca explosão que teria\nprojetado uma grande quantidade de poeira e de vapor d’água\nna atmosfera, formando uma capa espessa que escondeu o Sol\ndurante meses ou menos. O resultado teria sido o\ndesaparecimento completo das plantas e da vida animal, de tudo\no que depende da luz solar. Para apoiar essa tese, descobriu-se\num elemento muito raro, o irídio, concentrado em sedimentos\ncalcários nos últimos tempos do Cretáceo.\nSobre esse fragmento textual é correto observar que",
+   "alts": [
+    "apesar de o início do texto falar de duas teorias, na verdade há três suposições explicativas para o desaparecimento dos dinossauros.",
+    "o autor do texto interfere no que informa, mostrando claramente sua preferência por uma teoria.",
+    "o texto se desenvolve na relação causa / consequência, mostrando uma teoria explicativa e as consequências encadeadas dela advindas.",
+    "todas as ideias apresentadas no texto se apoiam na autoridade de quem o enuncia.",
+    "não há qualquer preocupação em dar um caráter científico ao que é exposto. CÂMARA MUNICIPAL DE FORTALEZA FGV CONHECIMENTO"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 11,
+   "enunciado": "No estojo de Alessandra há somente seis itens: três lápis idênticos, duas canetas azuis idênticas e uma caneta vermelha. Três desses itens serão retirados aleatoriamente e de maneira sucessiva de dentro do estojo. Se os itens retirados não serão colocados de volta no estojo, a probabilidade de que, entre os três itens retirados, não haja canetas de cores diferentes é",
+   "enun_raw": "No estojo de Alessandra há somente seis itens: três lápis\nidênticos, duas canetas azuis idênticas e uma caneta vermelha.\nTrês desses itens serão retirados aleatoriamente e de maneira\nsucessiva de dentro do estojo.\nSe os itens retirados não serão colocados de volta no estojo, a\nprobabilidade de que, entre os três itens retirados, não haja\ncanetas de cores diferentes é",
+   "alts": [
+    "50%.",
+    "52%.",
+    "54%.",
+    "60%.",
+    "65%."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 12,
+   "enunciado": "Em um copo, há certa quantidade de café com leite. Sabe-se que essa mistura é formada na proporção de quatro partes de leite para uma parte de café. A essa mistura, acrescenta-se mais uma parte de leite e mais uma de café. Em seguida, a mistura é diluída pelo acréscimo de 10mL de água, fazendo com que, por fim, haja 500mL no copo. Se todas as partes mencionadas têm o mesmo volume, após a diluição, a quantidade de leite no copo corresponde à seguinte porcentagem do volume total da mistura:",
+   "enun_raw": "Em um copo, há certa quantidade de café com leite. Sabe-se que\nessa mistura é formada na proporção de quatro partes de leite\npara uma parte de café.\nA essa mistura, acrescenta-se mais uma parte de leite e mais uma\nde café. Em seguida, a mistura é diluída pelo acréscimo de 10mL\nde água, fazendo com que, por fim, haja 500mL no copo.\nSe todas as partes mencionadas têm o mesmo volume, após a\ndiluição, a quantidade de leite no copo corresponde à seguinte\nporcentagem do volume total da mistura:",
+   "alts": [
+    "70%.",
+    "75%.",
+    "80%.",
+    "85%.",
+    "90%."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 13,
+   "enunciado": "Considere dois números reais positivos representados por 𝑥 e 𝑦. É certo que 3 é menor do que 𝑥 e que 5 é maior do que 𝑦. Se 𝑥 < 𝑦, então",
+   "enun_raw": "Considere dois números reais positivos representados por 𝑥 e 𝑦.\nÉ certo que 3 é menor do que 𝑥 e que 5 é maior do que 𝑦.\nSe 𝑥 < 𝑦, então",
+   "alts": [
+    "𝑥 + 𝑦 é maior do que 8.",
+    "𝑥 + 𝑦 é menor do que 8.",
+    "𝑥𝑦 é igual a 16.",
+    "𝑦 − 𝑥 é menor do que 2.",
+    "𝑦 − 𝑥 é menor do que 1."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 14,
+   "enunciado": "Considere uma operação matemática representada por &, definida no conjunto dos números inteiros positivos, tal que 𝑎&𝑏 = (𝑎 − 𝑏)2 – (𝑎 – 𝑏) Com respeito a essa operação, pode-se afirmar que",
+   "enun_raw": "Considere uma operação matemática representada por &,\ndefinida no conjunto dos números inteiros positivos, tal que\n𝑎&𝑏 = (𝑎 − 𝑏)2 – (𝑎 – 𝑏)\nCom respeito a essa operação, pode-se afirmar que",
+   "alts": [
+    "se 𝑎&𝑏 = 0, então 𝑎 = 𝑏.",
+    "se 𝑎&𝑏 = 0, então 𝑎 e 𝑏 são números consecutivos com 𝑏 menor que 𝑎.",
+    "se 𝑎&𝑏 = 0, então 𝑎 e 𝑏 são números consecutivos com 𝑎 menor que 𝑏.",
+    "se 𝑎 e 𝑏 são números consecutivos com 𝑏 menor que 𝑎, então 𝑎&𝑏 = 0.",
+    "se 𝑎 e 𝑏 são números consecutivos com 𝑎 menor que 𝑏, então 𝑎&𝑏 = 0."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 15,
+   "enunciado": "Todos os dias, de segunda a sexta, João faz exatamente 20 flexões de braço como parte de um treinamento físico. Aos sábados e domingos, o treinamento continua, mas ele faz apenas 10 flexões a cada dia. Esse treinamento acaba quando ele fizer, ao todo, 3200 flexões. Se o treinamento começa em uma segunda-feira, o último dia de treinamento cairá em",
+   "enun_raw": "Todos os dias, de segunda a sexta, João faz exatamente\n20 flexões de braço como parte de um treinamento físico. Aos\nsábados e domingos, o treinamento continua, mas ele faz apenas\n10 flexões a cada dia.\nEsse treinamento acaba quando ele fizer, ao todo, 3200 flexões.\nSe o treinamento começa em uma segunda-feira, o último dia de\ntreinamento cairá em",
+   "alts": [
+    "uma quarta-feira.",
+    "uma quinta-feira.",
+    "uma sexta-feira.",
+    "um sábado.",
+    "um domingo."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 16,
+   "enunciado": "João, que atua na área de cerimonial da Câmara Municipal de Fortaleza, estava oferecendo o suporte necessário para a realização da sessão solene de instalação da legislatura, e tinha dúvidas em relação a três atos, mais especificamente se integrariam, ou não a ordem dos trabalhos, quais sejam: I. posse dos vereadores presentes; II. eleição dos membros da Mesa Diretora; III. entrega de declaração de bens pelo Prefeito e pelo Vice- Prefeito. Após analisar o Regimento Interno da Câmara Municipal de Fortaleza, João concluiu corretamente, em relação aos atos referidos em I, II e III, que",
+   "enun_raw": "João, que atua na área de cerimonial da Câmara Municipal de\nFortaleza, estava oferecendo o suporte necessário para a\nrealização da sessão solene de instalação da legislatura, e tinha\ndúvidas em relação a três atos, mais especificamente se\nintegrariam, ou não a ordem dos trabalhos, quais sejam:\nI. posse dos vereadores presentes;\nII. eleição dos membros da Mesa Diretora;\nIII. entrega de declaração de bens pelo Prefeito e pelo Vice-\nPrefeito.\nApós analisar o Regimento Interno da Câmara Municipal de\nFortaleza, João concluiu corretamente, em relação aos atos\nreferidos em I, II e III, que",
+   "alts": [
+    "apenas o ato II integra a ordem dos trabalhos.",
+    "apenas o ato III integra a ordem dos trabalhos.",
+    "todos os atos integram a ordem dos trabalhos.",
+    "apenas os atos I e II integram a ordem dos trabalhos.",
+    "apenas os atos I e III integram a ordem dos trabalhos."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 17,
+   "enunciado": "Maria, filiada ao Partido Político Alfa e única vereadora da Câmara Municipal de Fortaleza no início de determinada legislatura, almejava integrar a Mesa Diretora. De acordo com o Regimento Interno da Câmara Municipal de Fortaleza, é correto afirmar que Maria",
+   "enun_raw": "Maria, filiada ao Partido Político Alfa e única vereadora da\nCâmara Municipal de Fortaleza no início de determinada\nlegislatura, almejava integrar a Mesa Diretora.\nDe acordo com o Regimento Interno da Câmara Municipal de\nFortaleza, é correto afirmar que Maria",
+   "alts": [
+    "embora seja do sexo feminino, não pode receber tratamento diferenciado por força do princípio geral de isonomia entre os vereadores.",
+    "tem o direito subjetivo de integrar a Mesa Diretora, a exemplo do que se verifica com os representantes das demais minorias que integram a Casa Legislativa.",
+    "somente pode integrar a Mesa Diretora com observância da representação proporcional dos partidos ou blocos parlamentares que participem da Casa Legislativa.",
+    "todas as mulheres que sejam indicadas pelos líderes dos seus partidos ou blocos parlamentares têm o direito, por força de ação afirmativa de cunho regimental, de integrar a Mesa Diretora.",
+    "independente da representação proporcional dos partidos ou blocos parlamentares que participem da Casa Legislativa, tem garantida, tanto quanto possível, sua participação na Mesa Diretora. CÂMARA MUNICIPAL DE FORTALEZA FGV CONHECIMENTO"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 18,
+   "enunciado": "Ana, recém-empossada servidora da Câmara Municipal de Fortaleza, com o objetivo de melhor se preparar para as demandas que receberia, indagou de uma colega quais seriam as características básicas das sessões legislativas ordinárias, mais especificamente em relação à sua periodicidade, convocação e possível interrupção. Foi corretamente esclarecido a Ana que as referidas sessões",
+   "enun_raw": "Ana, recém-empossada servidora da Câmara Municipal de\nFortaleza, com o objetivo de melhor se preparar para as\ndemandas que receberia, indagou de uma colega quais seriam as\ncaracterísticas básicas das sessões legislativas ordinárias, mais\nespecificamente em relação à sua periodicidade, convocação e\npossível interrupção.\nFoi corretamente esclarecido a Ana que as referidas sessões",
+   "alts": [
+    "são divididas em no máximo dezesseis períodos mensais.",
+    "têm o início dos seus períodos independentemente de prévia convocação.",
+    "não podem ser interrompidas sem aprovação do projeto de lei orçamentária anual.",
+    "podem ser interrompidas ainda que não haja a conclusão da votação de proposições legislativas.",
+    "somente podem ser instaladas se a respectiva convocação for realizada com antecedência mínima de dois dias."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 19,
+   "enunciado": "A Câmara Municipal de Fortaleza foi convidada a encaminhar representantes para participar de um fórum de discussão, envolvendo autoridades federais, estaduais e municipais, com o objetivo de aprimorar a atividade turística nas localidades que tivessem potencial para esse fim. Para tanto, deveriam ser designados vereadores para a missão oficial de representação da Câmara. Os vereadores que participarão dessa missão devem ser designados",
+   "enun_raw": "A Câmara Municipal de Fortaleza foi convidada a encaminhar\nrepresentantes para participar de um fórum de discussão,\nenvolvendo autoridades federais, estaduais e municipais, com o\nobjetivo de aprimorar a atividade turística nas localidades que\ntivessem potencial para esse fim. Para tanto, deveriam ser\ndesignados vereadores para a missão oficial de representação da\nCâmara.\nOs vereadores que participarão dessa missão devem ser\ndesignados",
+   "alts": [
+    "pela Mesa Diretora.",
+    "pelo Colégio de Líderes.",
+    "pelo Plenário da Câmara Municipal.",
+    "pelo Presidente da Câmara Municipal.",
+    "pelo líder de cada Partido Político com representação na Câmara Municipal."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 20,
+   "enunciado": "Maria, vereadora da Câmara Municipal de Fortaleza, entrou em gozo de licença não remunerada, pelo prazo de cem dias, para tratar de interesse particular. Após o decurso de noventa dias, por entender que os seus problemas particulares não mais subsistiam, bem como com o objetivo de participar da votação de proposição legislativa que seria inserida na ordem do dia na próxima semana, Maria decidiu antecipar o seu retorno. À luz do Regimento Interno da Câmara Municipal de Fortaleza, é correto afirmar que o retorno antecipado de Maria",
+   "enun_raw": "Maria, vereadora da Câmara Municipal de Fortaleza, entrou em\ngozo de licença não remunerada, pelo prazo de cem dias, para\ntratar de interesse particular. Após o decurso de noventa dias,\npor entender que os seus problemas particulares não mais\nsubsistiam, bem como com o objetivo de participar da votação de\nproposição legislativa que seria inserida na ordem do dia na\npróxima semana, Maria decidiu antecipar o seu retorno.\nÀ luz do Regimento Interno da Câmara Municipal de Fortaleza, é\ncorreto afirmar que o retorno antecipado de Maria",
+   "alts": [
+    "não é admitido, pois violaria o ato jurídico perfeito.",
+    "configura um direito subjetivo, sendo assegurada a Maria a imediata reassunção do seu mandato.",
+    "não é admitido, pois afrontaria o exercício do mandato pelo suplente convocado para substituir Maria.",
+    "depende de requerimento escrito, que só produzirá efeitos após a leitura em Plenário, com registro em ata, na primeira sessão após o seu recebimento.",
+    "deve ser requerido à Mesa Diretora, que o submeterá ao plenário na primeira sessão após o seu recebimento, produzindo efeitos após a publicação da decisão."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 21,
+   "enunciado": "XX, alguns meses após a posse, em razão de um grave problema familiar, decidiu renunciar ao mandato de vereador da Câmara Municipal de Fortaleza. Ao analisar o Regimento Interno da Câmara Municipal de Fortaleza, em relação às possibilidades de efetivar o seu desiderato, XX concluiu corretamente que o ato",
+   "enun_raw": "XX, alguns meses após a posse, em razão de um grave problema\nfamiliar, decidiu renunciar ao mandato de vereador da Câmara\nMunicipal de Fortaleza.\nAo analisar o Regimento Interno da Câmara Municipal de\nFortaleza, em relação às possibilidades de efetivar o seu\ndesiderato, XX concluiu corretamente que o ato",
+   "alts": [
+    "pode ser expresso ou tácito.",
+    "somente pode ser expresso e deve ter como destinatário o Presidente da Câmara.",
+    "deve ser apresentado por escrito, perante a Mesa Diretora, e registrado em ata, tornando-se irretratável.",
+    "se torna irretratável desde o momento em que é exteriorizado em pronunciamento perante o Plenário.",
+    "pode ser condicionado ou incondicionado, tornando-se eficaz, neste último caso, com o implemento da condição."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 22,
+   "enunciado": "XX, vereador da Câmara Municipal de Fortaleza, almejava que a estrutura orgânica competente, no âmbito dessa Casa Legislativa, analisasse uma proposição visando à criação de novo bairro. Acresça-se que a criação desse novo bairro era reivindicada por considerável parcela da população. O Presidente da Câmara, ao receber a proposição, entendeu corretamente que, por imposição regimental, ela deve ser apreciada",
+   "enun_raw": "XX, vereador da Câmara Municipal de Fortaleza, almejava que a\nestrutura orgânica competente, no âmbito dessa Casa Legislativa,\nanalisasse uma proposição visando à criação de novo bairro.\nAcresça-se que a criação desse novo bairro era reivindicada por\nconsiderável parcela da população.\nO Presidente da Câmara, ao receber a proposição, entendeu\ncorretamente que, por imposição regimental, ela deve ser\napreciada",
+   "alts": [
+    "pela Comissão de Política Urbana e Meio Ambiente.",
+    "pela Comissão de Constituição e Justiça.",
+    "pela Comissão de Participação Popular.",
+    "diretamente pelo Plenário.",
+    "pela Mesa Diretora."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 23,
+   "enunciado": "João e Maria, vereadores da Câmara Municipal de Fortaleza, almejavam criar uma Frente Parlamentar com o objetivo de promover, em conjunto com órgãos públicos e representantes da sociedade civil, a discussão e o aprimoramento da política pública de saúde preventiva no território municipal. Após analisarem o Regimento Interno da Câmara Municipal de Fortaleza, João e Maria concluíram corretamente que a referida estrutura",
+   "enun_raw": "João e Maria, vereadores da Câmara Municipal de Fortaleza,\nalmejavam criar uma Frente Parlamentar com o objetivo de\npromover, em conjunto com órgãos públicos e representantes da\nsociedade civil, a discussão e o aprimoramento da política pública\nde saúde preventiva no território municipal.\nApós analisarem o Regimento Interno da Câmara Municipal de\nFortaleza, João e Maria concluíram corretamente que a referida\nestrutura",
+   "alts": [
+    "não tem previsão regimental, devendo ser criada a partir de iniciativa dos partidos políticos.",
+    "uma vez criada e instalada, não pode receber a adesão de novos vereadores no curso dos seus trabalhos.",
+    "após a aprovação de sua criação pelo órgão competente, terá os seus membros designados pelo Presidente da Câmara.",
+    "não pode ser criada enquanto estiverem funcionando, simultaneamente, pelo menos seis Frentes Parlamentares na Câmara.",
+    "somente pode ser criada a partir de requerimento subscrito por, no mínimo, um terço dos membros da Câmara, devendo ser submetido à aprovação da Mesa Diretora. CÂMARA MUNICIPAL DE FORTALEZA FGV CONHECIMENTO"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 24,
+   "enunciado": "XX, vereador da Câmara Municipal de Fortaleza, e integrante da Comissão de Direitos Humanos e Cidadania, vinha apresentando diversas faltas às reuniões deste colegiado. Esse estado de coisas suscitou sua preocupação em relação à possível perda do seu lugar na Comissão. Ao analisar o Regimento Interno da Câmara Municipal de Fortaleza, XX concluiu corretamente que a perda do lugar",
+   "enun_raw": "XX, vereador da Câmara Municipal de Fortaleza, e integrante da\nComissão de Direitos Humanos e Cidadania, vinha apresentando\ndiversas faltas às reuniões deste colegiado. Esse estado de coisas\nsuscitou sua preocupação em relação à possível perda do seu\nlugar na Comissão.\nAo analisar o Regimento Interno da Câmara Municipal de\nFortaleza, XX concluiu corretamente que a perda do lugar",
+   "alts": [
+    "não pode decorrer de faltas, mas apenas de infrações administrativas.",
+    "embora possa decorrer de faltas, pressupõe deliberação do Plenário nesse sentido.",
+    "caso ocorra em razão das faltas, impedirá que XX retorne à Comissão no mesmo biênio.",
+    "pode decorrer de faltas, devendo ser declarada pelo Presidente da Câmara a partir de comunicação da Mesa Diretora.",
+    "pressupõe a tramitação de processo administrativo perante a Comissão de Ética e Decoro Parlamentar, obstando a participação de XX em outra Comissão na mesma legislatura."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 25,
+   "enunciado": "O Partido Político Alfa conta com um vereador na Câmara Municipal de Fortaleza, que é o seu líder. Esse líder cumula a função de Segundo Secretário da Casa Legislativa e atua como intermediário credenciado nas relações entre o referido parlamentar e os órgãos da Câmara, sendo o porta-voz do seu partido. À luz do Regimento Interno da Câmara Municipal de Fortaleza, é correto afirmar que essa narrativa",
+   "enun_raw": "O Partido Político Alfa conta com um vereador na Câmara\nMunicipal de Fortaleza, que é o seu líder. Esse líder cumula a\nfunção de Segundo Secretário da Casa Legislativa e atua como\nintermediário credenciado nas relações entre o referido\nparlamentar e os órgãos da Câmara, sendo o porta-voz do seu\npartido.\nÀ luz do Regimento Interno da Câmara Municipal de Fortaleza, é\ncorreto afirmar que essa narrativa",
+   "alts": [
+    "não apresenta qualquer irregularidade.",
+    "somente apresenta irregularidade em relação à possibilidade de o líder atuar como Segundo Secretário.",
+    "apresenta irregularidade ao admitir que Alfa, com um único vereador, conte com líder na Câmara Municipal.",
+    "apresenta irregularidades ao admitir que um partido político, não um bloco parlamentar, o governo ou a oposição, conte com líder.",
+    "somente apresenta irregularidade em relação à atuação do líder como porta-voz de Alfa, munus que recai sobre o presidente do diretório municipal. Lei Orgânica Municipal"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 26,
+   "enunciado": "A sociedade empresária X pretendia obter a permissão de uso de bem público pertencente ao Município de Fortaleza, em situação na qual o interesse social o exigia. Ao consultar sua assessoria a respeito dos requisitos exigidos pela Lei Orgânica do Município de Fortaleza para que a permissão seja obtida, foi corretamente esclarecido ao Diretor-Presidente da sociedade empresária X que ela",
+   "enun_raw": "A sociedade empresária X pretendia obter a permissão de uso de\nbem público pertencente ao Município de Fortaleza, em situação\nna qual o interesse social o exigia.\nAo consultar sua assessoria a respeito dos requisitos exigidos pela\nLei Orgânica do Município de Fortaleza para que a permissão seja\nobtida, foi corretamente esclarecido ao Diretor-Presidente da\nsociedade empresária X que ela",
+   "alts": [
+    "depende de autorização legislativa e de licitação, devendo ser formalizada mediante contrato administrativo.",
+    "sempre depende de licitação e será formalizada mediante contrato administrativo, não carecendo de autorização legislativa.",
+    "pressupõe a realização de oferta pública do bem, de caráter simplificado, com posterior celebração de termo administrativo.",
+    "pressupõe o uso específico e transitório do bem, sendo formalizada por termo administrativo, e terá a duração máxima de doze meses.",
+    "depende de licitação, ressalvadas as exceções legais, sempre que houver mais de um interessado, e será formalizada mediante termo administrativo."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 27,
+   "enunciado": "Quinze vereadores da Câmara Municipal de Fortaleza apresentaram proposta de emenda da Lei Orgânica Municipal. Essa proposta foi aprovada e discutida em dois turnos, com interstício de quinze dias entre eles, sendo aprovada, em ambos, pelo voto de vinte e nove vereadores. Por fim, a emenda foi promulgada pelo Prefeito do Município de Fortaleza. À luz da sistemática estabelecida pela Lei Orgânica do Município de Fortaleza, é correto afirmar que essa narrativa",
+   "enun_raw": "Quinze vereadores da Câmara Municipal de Fortaleza\napresentaram proposta de emenda da Lei Orgânica Municipal.\nEssa proposta foi aprovada e discutida em dois turnos, com\ninterstício de quinze dias entre eles, sendo aprovada, em ambos,\npelo voto de vinte e nove vereadores. Por fim, a emenda foi\npromulgada pelo Prefeito do Município de Fortaleza.\nÀ luz da sistemática estabelecida pela Lei Orgânica do Município\nde Fortaleza, é correto afirmar que essa narrativa",
+   "alts": [
+    "não apresenta nenhuma irregularidade.",
+    "somente apresenta irregularidade em relação à autoridade que promulgou a emenda.",
+    "somente apresenta irregularidade em relação ao interstício entre os turnos de votação.",
+    "apresenta irregularidade em relação ao número de vereadores que aprovou a proposta de emenda.",
+    "apresenta irregularidade em relação ao número de vereadores que apresentou a proposta de emenda."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 28,
+   "enunciado": "João, vereador na Câmara Municipal de Fortaleza, com o objetivo de atender aos anseios da coletividade, almejava apresentar projetos de lei disciplinando alguns aspectos afetos à prestação dos seguintes serviços públicos: I. fornecimento de água potável; II. serviço local de gás canalizado; III. iluminação pública. Ao analisar a Lei Orgânica do Município de Fortaleza, João concluiu corretamente que o Município tem competência para organizar e prestar",
+   "enun_raw": "João, vereador na Câmara Municipal de Fortaleza, com o objetivo\nde atender aos anseios da coletividade, almejava apresentar\nprojetos de lei disciplinando alguns aspectos afetos à prestação\ndos seguintes serviços públicos:\nI. fornecimento de água potável;\nII. serviço local de gás canalizado;\nIII. iluminação pública.\nAo analisar a Lei Orgânica do Município de Fortaleza, João\nconcluiu corretamente que o Município tem competência para\norganizar e prestar",
+   "alts": [
+    "apenas o serviço referido em I.",
+    "apenas o serviço referido em II.",
+    "apenas os serviços referidos em I e II.",
+    "apenas os serviços referidos em I e III.",
+    "todos os serviços referidos em I, II e III. CÂMARA MUNICIPAL DE FORTALEZA FGV CONHECIMENTO"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 29,
+   "enunciado": "Joana, sacerdotisa da religião X, almejava montar um templo religioso no Município de Fortaleza. Ao se inteirar dos requisitos previstos exclusivamente na Lei Orgânica desse ente federativo, concluiu corretamente que",
+   "enun_raw": "Joana, sacerdotisa da religião X, almejava montar um templo\nreligioso no Município de Fortaleza.\nAo se inteirar dos requisitos previstos exclusivamente na\nLei Orgânica desse ente federativo, concluiu corretamente que",
+   "alts": [
+    "é dispensada a exigência de alvará de funcionamento para o templo religioso.",
+    "deve requerer autorização, ao Poder Executivo, para a criação da associação religiosa que irá operar o templo.",
+    "deve observar, por força do princípio da isonomia, os requisitos a serem cumpridos pela generalidade das associações.",
+    "apenas deve solicitar alvará de funcionamento para o templo religioso, sendo dispensada a autorização para a criação da associação religiosa.",
+    "deve obter certificação, junto à secretaria municipal competente, atestando a compatibilidade da prática religiosa com os interesses locais."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 30,
+   "enunciado": "Em determinada legislatura, a vereadora Maria, da Câmara Municipal de Fortaleza, constatou que o Município deixou de pagar, por dois anos consecutivos, a dívida pública referente a obrigações para amortização em prazo superior a um ano. Por entender que situação era grave, especialmente em relação às sociedades empresárias que prestavam serviços ao Município, já que muitas delas estavam encerrando suas atividades, o que gerava grande impacto na economia local e no aumento do índice de desemprego, Maria cogitou a possibilidade de ser requerida, pela Câmara Municipal, a decretação da intervenção do Estado no Município. À luz da sistemática estabelecida pela Lei Orgânica do Município de Fortaleza, Maria concluiu corretamente que o requerimento alvitrado",
+   "enun_raw": "Em determinada legislatura, a vereadora Maria, da Câmara\nMunicipal de Fortaleza, constatou que o Município deixou de\npagar, por dois anos consecutivos, a dívida pública referente a\nobrigações para amortização em prazo superior a um ano. Por\nentender que situação era grave, especialmente em relação às\nsociedades empresárias que prestavam serviços ao Município, já\nque muitas delas estavam encerrando suas atividades, o que\ngerava grande impacto na economia local e no aumento do índice\nde desemprego, Maria cogitou a possibilidade de ser requerida,\npela Câmara Municipal, a decretação da intervenção do Estado\nno Município.\nÀ luz da sistemática estabelecida pela Lei Orgânica do Município\nde Fortaleza, Maria concluiu corretamente que o requerimento\nalvitrado",
+   "alts": [
+    "é descabido, considerando a inexistência de causa que o justifique.",
+    "pode ser apresentado apenas pelo Ministério Público Estadual.",
+    "deve ser apresentado pelo Prefeito Municipal, após aprovação de dois terços dos vereadores.",
+    "deve ser formulado pelo Presidente da Câmara Municipal, com base em decisão proferida pela maioria absoluta dessa Casa Legislativa.",
+    "pressupõe que a Comissão de Negociação tenha esgotado, junto ao Poder Executivo municipal, a possibilidade de pagamento espontâneo da dívida."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 31,
+   "enunciado": "Frederick Brooks, Prêmio Turing em 1999, e um pioneiro na área de Engenharia de Software destacou em seu ensaio Não Existe Bala de Prata: Essência e Acidentes em Engenharia de Software uma distinção crucial entre o desenvolvimento de software e de hardware. Ele identificou dois tipos de dificuldades: essenciais e acidentais. A analogia com a bala de prata se refere às dificuldades essenciais, aquelas que são intrínsecas e difíceis de serem superadas por novas tecnologias ou métodos. Assinale a opção que apresenta uma das dificuldades essenciais, segundo Brooks.",
+   "enun_raw": "Frederick Brooks, Prêmio Turing em 1999, e um pioneiro na área\nde Engenharia de Software destacou em seu ensaio Não Existe\nBala de Prata: Essência e Acidentes em Engenharia de Software\numa distinção crucial entre o desenvolvimento de software e de\nhardware.\nEle identificou dois tipos de dificuldades: essenciais e acidentais.\nA analogia com a bala de prata se refere às dificuldades\nessenciais, aquelas que são intrínsecas e difíceis de serem\nsuperadas por novas tecnologias ou métodos.\nAssinale a opção que apresenta uma das dificuldades essenciais,\nsegundo Brooks.",
+   "alts": [
+    "A comunicação entre desenvolvedores e cliente.",
+    "A necessidade de documentação detalhada do código.",
+    "As restrições de recursos de hardware.",
+    "A complexidade inerente da arquitetura de software.",
+    "A falta de ferramentas de desenvolvimento eficazes."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 32,
+   "enunciado": "O modelo de desenvolvimento de software que possui ênfase na documentação extensiva e planejamento detalhado que é caracterizado por uma abordagem sequencial e linear, no qual cada fase deve ser concluída antes que a próxima seja iniciada, é conhecido como",
+   "enun_raw": "O modelo de desenvolvimento de software que possui ênfase na\ndocumentação extensiva e planejamento detalhado que é\ncaracterizado por uma abordagem sequencial e linear, no qual\ncada fase deve ser concluída antes que a próxima seja iniciada, é\nconhecido como",
+   "alts": [
+    "Modelo Espiral.",
+    "Desenvolvimento Orientado a Testes (TDD).",
+    "Modelo Lean.",
+    "Modelo em Cascata.",
+    "Desenvolvimento Ágil."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 33,
+   "enunciado": "No contexto de requisitos de software, analise os itens a seguir. I. “O sistema deve cadastrar um usuário” é um tipo de Requisito Funcional. II. “O sistema deve ficar no ar em 99,9% do tempo” é um tipo de Requisito Funcional de Desempenho. III. “O sistema deve ser capaz de armazenar dados de 100 mil clientes” é um tipo de Requisito Não-Funcional de Escalabilidade. Está correto o que se afirma em",
+   "enun_raw": "No contexto de requisitos de software, analise os itens a seguir.\nI. “O sistema deve cadastrar um usuário” é um tipo de\nRequisito Funcional.\nII. “O sistema deve ficar no ar em 99,9% do tempo” é um tipo de\nRequisito Funcional de Desempenho.\nIII. “O sistema deve ser capaz de armazenar dados de 100 mil\nclientes” é um tipo de Requisito Não-Funcional de\nEscalabilidade.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 34,
+   "enunciado": "No scrum, o artefato que é uma representação visual do trabalho restante durante um sprint é",
+   "enun_raw": "No scrum, o artefato que é uma representação visual do trabalho\nrestante durante um sprint é",
+   "alts": [
+    "Product Backlog (Backlog do Produto).",
+    "Sprint Backlog (Backlog da Sprint).",
+    "Burn-Down Chart (Gráfico de Burndown do Sprint).",
+    "Product Increment (Incremento do Produto).",
+    "Definition of Done (Definição de Pronto). CÂMARA MUNICIPAL DE FORTALEZA FGV CONHECIMENTO"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 35,
+   "enunciado": "Sobre modelagem e desenvolvimento de sistemas, analise as afirmativas a seguir. I. Na modelagem de processos (BPM), a utilização de linguagens de programação é fundamental para a representação gráfica dos processos de negócio. II. A UML (Unified Modeling Language) permite representar sistemas complexos por meio de conceitos como classes, objetos, herança e polimorfismo. III. Análise de Pontos de Função é aplicada para avaliar a performance de sistemas já implementados, medindo a eficiência do código e a velocidade de execução. Está correto o que se afirma em",
+   "enun_raw": "Sobre modelagem e desenvolvimento de sistemas, analise as\nafirmativas a seguir.\nI. Na modelagem de processos (BPM), a utilização de\nlinguagens de programação é fundamental para a\nrepresentação gráfica dos processos de negócio.\nII. A UML (Unified Modeling Language) permite representar\nsistemas complexos por meio de conceitos como classes,\nobjetos, herança e polimorfismo.\nIII. Análise de Pontos de Função é aplicada para avaliar a\nperformance de sistemas já implementados, medindo a\neficiência do código e a velocidade de execução.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 36,
+   "enunciado": "Uma startup de tecnologia em crescimento precisa expandir sua infraestrutura de TI para suportar novos serviços. Para isso, a startup precisa de uma solução que permita flexibilidade e escalabilidade, permitindo o rápido provisionamento de recursos computacionais adicionais, como máquinas virtuais, armazenamento e redes, sem a complexidade de adquirir e gerenciar hardware físico. Além disso, a empresa busca otimizar seus custos operacionais, pagando apenas pelos recursos que efetivamente irá utilizar. Nesse contexto, a opção mais adequada para atender às necessidades da startup, oferecendo máxima flexibilidade e controle sobre o ambiente de computação é",
+   "enun_raw": "Uma startup de tecnologia em crescimento precisa expandir sua\ninfraestrutura de TI para suportar novos serviços. Para isso, a\nstartup precisa de uma solução que permita flexibilidade e\nescalabilidade, permitindo o rápido provisionamento de recursos\ncomputacionais adicionais, como máquinas virtuais,\narmazenamento e redes, sem a complexidade de adquirir e\ngerenciar hardware físico.\nAlém disso, a empresa busca otimizar seus custos operacionais,\npagando apenas pelos recursos que efetivamente irá utilizar.\nNesse contexto, a opção mais adequada para atender às\nnecessidades da startup, oferecendo máxima flexibilidade e\ncontrole sobre o ambiente de computação é",
+   "alts": [
+    "Software como Serviço (SaaS).",
+    "Infraestrutura como Serviço (IaaS).",
+    "Plataforma como Serviço (Paas).",
+    "Hospedagem dedicada, alugando servidores físicos em um data center.",
+    "Virtualização On-Premises."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 37,
+   "enunciado": "No contexto de estrutura de dados, um grafo que consiste em um conjunto de vértices e um conjunto de arestas relacionadas entre esses vértices, onde não há nenhum ciclo direcionado, é um",
+   "enun_raw": "No contexto de estrutura de dados, um grafo que consiste em um\nconjunto de vértices e um conjunto de arestas relacionadas entre\nesses vértices, onde não há nenhum ciclo direcionado, é um",
+   "alts": [
+    "grafo acíclico direcionado.",
+    "grafo simples.",
+    "grafo ponderado.",
+    "grafo desconexo.",
+    "grafo cíclico."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 38,
+   "enunciado": "Considere o trecho de código em JavaScript a seguir: function testeComplexidade(n) { let soma = 0; for (let i = 0; i < n; i++) { for (let j = 0; j < n; j++) { soma += i + j; } } return soma; } Com base no código, a complexidade de tempo do algoritmo em notação O-Grande (Big-O) é:",
+   "enun_raw": "Considere o trecho de código em JavaScript a seguir:\nfunction testeComplexidade(n) {\nlet soma = 0;\nfor (let i = 0; i < n; i++) {\nfor (let j = 0; j < n; j++) {\nsoma += i + j;\n}\n}\nreturn soma;\n}\nCom base no código, a complexidade de tempo do algoritmo em\nnotação O-Grande (Big-O) é:",
+   "alts": [
+    "O(1)",
+    "O(n)",
+    "O(n log (n))",
+    "O(n²)",
+    "O(n!)"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 39,
+   "enunciado": "No HTML5, o elemento especificamente projetado para definir uma área dentro de um documento web que pode ser utilizada para desenhar gráficos bitmap, utilizando linguagens de script como o JavaScript é",
+   "enun_raw": "No HTML5, o elemento especificamente projetado para definir\numa área dentro de um documento web que pode ser utilizada\npara desenhar gráficos bitmap, utilizando linguagens de script\ncomo o JavaScript é",
+   "alts": [
+    "<figure>",
+    "<canvas>",
+    "<picture>",
+    "<svg>",
+    "<data> CÂMARA MUNICIPAL DE FORTALEZA FGV CONHECIMENTO"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 40,
+   "enunciado": "Considere o seguinte trecho de código ainda em desenvolvimento Node.js: const express = require('express'); const app = express(); app.get('/users', (req, res) => { // A FAZER: Implementar a lógica. }); app.post('/users', (req, res) => { // A FAZER: Implementar a lógica. }); app.put('/users/:id', (req, res) => { // A FAZER: Implementar a lógica. }); app.delete('/users/:id', (req, res) => { // A FAZER: Implementar a lógica. }); app.listen(3000, () => { console.log('Servidor ON’); }); Com base no código acima, assinale a afirmativa incorreta.",
+   "enun_raw": "Considere o seguinte trecho de código ainda em\ndesenvolvimento Node.js:\nconst express = require('express');\nconst app = express();\napp.get('/users', (req, res) => {\n// A FAZER: Implementar a lógica.\n});\napp.post('/users', (req, res) => {\n// A FAZER: Implementar a lógica.\n});\napp.put('/users/:id', (req, res) => {\n// A FAZER: Implementar a lógica.\n});\napp.delete('/users/:id', (req, res) => {\n// A FAZER: Implementar a lógica.\n});\napp.listen(3000, () => {\nconsole.log('Servidor ON’);\n});\nCom base no código acima, assinale a afirmativa incorreta.",
+   "alts": [
+    "O trecho de código demonstra a estrutura inicial para a criação de uma API RESTful com Node.js e Express, mas necessita da implementação detalhada das funcionalidades específicas dentro de cada rota.",
+    "O servidor está configurado para ouvir na porta 3000, indicando que as requisições devem ser enviadas para essa porta.",
+    "O código estabelece as rotas básicas para a implementação de um CRUD de usuários em uma aplicação Express, mas ainda não implementou a lógica de negócios para cada operação.",
+    "O trecho de código ilustra a implementação de um sistema de autenticação de usuários, com rotas específicas para login e logout.",
+    "O uso de parâmetros de rota, como em '/users/:id' para as operações PUT e DELETE, indica a intenção de manipular usuários específicos, embora a implementação ainda esteja pendente."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 41,
+   "enunciado": "Considere a seguinte representação em JSON enviada de um dispositivo IoT para um servidor, a fim de reportar as leituras de temperatura e umidade de um Data Center: { \"sensorId\": \"ABC123\", \"data\": [ { \"medida\": \"Temperatura\", \"valor\": 25.6, \"unidade\": \"C\" }, { \"medida\": \"Umidade\", \"valor\": 67.8, \"unidade\": \"%\" } ], \"timestamp\": \"2024-03-05T10:10:00Z\" } Com base no código acima, assinale a afirmativa correta.",
+   "enun_raw": "Considere a seguinte representação em JSON enviada de um\ndispositivo IoT para um servidor, a fim de reportar as leituras de\ntemperatura e umidade de um Data Center:\n{\n\"sensorId\": \"ABC123\",\n\"data\": [\n{\n\"medida\": \"Temperatura\",\n\"valor\": 25.6,\n\"unidade\": \"C\"\n},\n{\n\"medida\": \"Umidade\",\n\"valor\": 67.8,\n\"unidade\": \"%\"\n}\n],\n\"timestamp\": \"2024-03-05T10:10:00Z\"\n}\nCom base no código acima, assinale a afirmativa correta.",
+   "alts": [
+    "O dispositivo ABC123 está enviando somente os dados de Temperatura.",
+    "O dispositivo ABC123 está enviando somente os dados de Umidade.",
+    "O JSON está em um formato inválido.",
+    "Os dados de Temperatura e Umidade estão declarados como string.",
+    "O JSON mostra que a leitura foi feita em 5 de março de 2024 às 10:10 no horário Zulu (UTC), no formato ISSO 8601."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 42,
+   "enunciado": "A automação de testes desempenha um papel fundamental em pipelines de Integração Contínua (CI) e Entrega Contínua (CD), ao permitir que equipes de desenvolvimento detectem e corrijam problemas rapidamente, mantendo a qualidade do software em níveis adequados. Uma característica importante da automação de testes CI/CD é a capacidade de executar testes automaticamente a cada novo commit no repositório, garantindo que alterações recentes não quebrem funcionalidades existentes. Com base nesse contexto, assinale a opção que descreve corretamente a importância da automação de testes em ambientes CI/CD.",
+   "enun_raw": "A automação de testes desempenha um papel fundamental em\npipelines de Integração Contínua (CI) e Entrega Contínua (CD), ao\npermitir que equipes de desenvolvimento detectem e corrijam\nproblemas rapidamente, mantendo a qualidade do software em\nníveis adequados. Uma característica importante da automação\nde testes CI/CD é a capacidade de executar testes\nautomaticamente a cada novo commit no repositório, garantindo\nque alterações recentes não quebrem funcionalidades existentes.\nCom base nesse contexto, assinale a opção que descreve\ncorretamente a importância da automação de testes em\nambientes CI/CD.",
+   "alts": [
+    "A automação de testes em CI/CD é opcional, visto que testes manuais podem ser eficientemente agendados para cobrir todas as mudanças de código.",
+    "A principal vantagem da automação de testes em CI/CD é reduzir o custo dos testes ao eliminar a necessidade de ferramentas de automação.",
+    "A automação de testes em CI/CD permite a execução frequente de testes, ajudando a identificar e corrigir defeitos rapidamente, o que é essencial para manter a qualidade do software.",
+    "Em ambientes de CI/CD, a automação de testes é usada apenas para testes de performance e carga, enquanto testes funcionais devem ser realizados manualmente.",
+    "A automação de testes em CI/CD foca exclusivamente em testes de segurança, deixando outros tipos de testes para serem executados em ambientes de teste dedicados. CÂMARA MUNICIPAL DE FORTALEZA FGV CONHECIMENTO"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 43,
+   "enunciado": "No contexto das linguagens de manipulação de dados, relacione as linguagens com seus respectivos comandos: 1. DDL 2. DML 3. DQL 4. DTL 5. DCL ( ) GRANT ( ) TRANSACTION ( ) SELECT ( ) INSERT ( ) DROP Assinale a opção que indica a relação correta na ordem apresentada.",
+   "enun_raw": "No contexto das linguagens de manipulação de dados, relacione\nas linguagens com seus respectivos comandos:\n1. DDL\n2. DML\n3. DQL\n4. DTL\n5. DCL\n( ) GRANT\n( ) TRANSACTION\n( ) SELECT\n( ) INSERT\n( ) DROP\nAssinale a opção que indica a relação correta na ordem\napresentada.",
+   "alts": [
+    "1 – 2 – 3 – 4 – 5.",
+    "2 – 1 – 5 – 3 – 4.",
+    "3 – 4 – 1 – 5 – 2.",
+    "4 – 3 – 2 – 1 – 5.",
+    "5 – 4 – 3 – 2 – 1."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 44,
+   "enunciado": "Em um banco de dados relacional, considere a tabela a seguir, que possui informações sobre diferentes tipos de produtos, incluindo eletrônicos, roupas, eletrodomésticos, entre outros: Produto (ID, Nome, Tipo, Preço, Fabricante) Assinale a alternativa que corresponde à consulta que retornará o nome e o preço dos produtos que possuem a palavra “Smart” em seu tipo, somente do fabricante “Banana Inc.” e preço abaixo de R$2000,00.",
+   "enun_raw": "Em um banco de dados relacional, considere a tabela a seguir,\nque possui informações sobre diferentes tipos de produtos,\nincluindo eletrônicos, roupas, eletrodomésticos, entre outros:\nProduto (ID, Nome, Tipo, Preço, Fabricante)\nAssinale a alternativa que corresponde à consulta que retornará\no nome e o preço dos produtos que possuem a palavra “Smart”\nem seu tipo, somente do fabricante “Banana Inc.” e preço abaixo\nde R$2000,00.",
+   "alts": [
+    "SELECT Nome FROM Produto WHERE Fabricante = 'Banana Inc.' AND Nome = 'Smart' AND Preço < 2000;",
+    "SELECT Nome, Preço FROM Produto WHERE Tipo = 'Smart' AND Fabricante = 'Banana Inc.' AND Preço < 2000;",
+    "SELECT Nome, Preço FROM Produto WHERE Tipo LIKE '%Smart%' AND Fabricante = 'Banana Inc.' AND Preço < 2000;",
+    "SELECT Fabricante, Preço FROM Produto WHERE Fabricante = 'Banana Inc.' AND Tipo = 'Smart' AND Preço < 2000;",
+    "SELECT Tipo, Preço FROM Produto WHERE Tipo LIKE '%Smart%' AND Fabricante = 'Banana Inc.' AND Preço > 2000;"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 45,
+   "enunciado": "Em uma empresa XPTO, havia um sistema corporativo interno cujos servidores de aplicação e banco de dados eram hospedados localmente (on-premises). Os usuários reclamavam da demora em uma consulta específica do sistema ao banco, que durava cerca de 10 a 15 segundos, impactando a produtividade. Para abordar essa questão, a empresa contratou Joselito, um DBA, com a tarefa de otimizar o desempenho do banco de dados. Ansioso para demonstrar suas habilidades, ele implementou rapidamente uma mudança, esperando melhorar o tempo de resposta. No entanto, o resultado foi o oposto do esperado: o tempo de resposta da consulta, em vez de diminuir, aumentou para cerca de 300 segundos. Assinale a opção que representa o comando que foi utilizado por Joselito.",
+   "enun_raw": "Em uma empresa XPTO, havia um sistema corporativo interno\ncujos servidores de aplicação e banco de dados eram hospedados\nlocalmente (on-premises).\nOs usuários reclamavam da demora em uma consulta específica\ndo sistema ao banco, que durava cerca de 10 a 15 segundos,\nimpactando a produtividade.\nPara abordar essa questão, a empresa contratou Joselito, um\nDBA, com a tarefa de otimizar o desempenho do banco de dados.\nAnsioso para demonstrar suas habilidades, ele implementou\nrapidamente uma mudança, esperando melhorar o tempo de\nresposta.\nNo entanto, o resultado foi o oposto do esperado: o tempo de\nresposta da consulta, em vez de diminuir, aumentou para cerca\nde 300 segundos.\nAssinale a opção que representa o comando que foi utilizado por\nJoselito.",
+   "alts": [
+    "DROP TABLE",
+    "DROP INDEX",
+    "REBUILD INDEX",
+    "VACUUM TABLE",
+    "OPTIMIZE TABLE"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 46,
+   "enunciado": "A principal função de um Data Warehouse é",
+   "enun_raw": "A principal função de um Data Warehouse é",
+   "alts": [
+    "criptografar dados sensíveis de negócios para garantir a segurança da informação.",
+    "integrar e armazenar grandes volumes de dados de diversas fontes de forma organizada para suportar a tomada de decisão.",
+    "processar transações online em tempo real para e-commerce e aplicações web.",
+    "analisar e prever tendências futuras de mercado utilizando algoritmos de inteligência artificial.",
+    "facilitar operações de negócios do dia a dia, como transações financeiras e registros de clientes."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 47,
+   "enunciado": "No contexto de sistemas operacionais, o conjunto de padrões definidos pelo IEEE para manter a compatibilidade entre sistemas operacionais é",
+   "enun_raw": "No contexto de sistemas operacionais, o conjunto de padrões\ndefinidos pelo IEEE para manter a compatibilidade entre sistemas\noperacionais é",
+   "alts": [
+    "BSD.",
+    "POSIX.",
+    "ANSI.",
+    "Common LISP.",
+    "Virtual Machine. CÂMARA MUNICIPAL DE FORTALEZA FGV CONHECIMENTO"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 48,
+   "enunciado": "Em relação aos sistemas operacionais em tempo real (RTOS), analise as afirmativas a seguir. I. O isolamento e proteção de tarefas em um RTOS é realizado exclusivamente por meio do uso de containers e máquinas virtuais, garantindo a segurança e a estabilidade do sistema. II. São sistemas operacionais que garantem a execução de tarefas dentro de limites de tempo estritamente definidos, adequando-se a aplicações onde o tempo de resposta é crítico. III. A latência de interrupção em um RTOS refere-se apenas ao tempo necessário para o sistema operacional começar a tratar uma interrupção, sem considerar o tempo de execução do manipulador de interrupção. Está correto o que se afirma em",
+   "enun_raw": "Em relação aos sistemas operacionais em tempo real (RTOS),\nanalise as afirmativas a seguir.\nI. O isolamento e proteção de tarefas em um RTOS é realizado\nexclusivamente por meio do uso de containers e máquinas\nvirtuais, garantindo a segurança e a estabilidade do sistema.\nII. São sistemas operacionais que garantem a execução de\ntarefas dentro de limites de tempo estritamente definidos,\nadequando-se a aplicações onde o tempo de resposta é\ncrítico.\nIII. A latência de interrupção em um RTOS refere-se apenas ao\ntempo necessário para o sistema operacional começar a\ntratar uma interrupção, sem considerar o tempo de execução\ndo manipulador de interrupção.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 49,
+   "enunciado": "Considerando a arquitetura de computadores modernos, assinale a opção que descreve corretamente a relação e diferença funcional entre a Unidade Central de Processamento (CPU) e a Unidade de Processamento Gráfico (GPU).",
+   "enun_raw": "Considerando a arquitetura de computadores modernos, assinale\na opção que descreve corretamente a relação e diferença\nfuncional entre a Unidade Central de Processamento (CPU) e a\nUnidade de Processamento Gráfico (GPU).",
+   "alts": [
+    "A GPU substitui completamente a CPU em sistemas avançados, com a primeira realizando todas as funções computacionais, desde o processamento básico até gráficos intensivos.",
+    "A CPU lida com todas as operações do computador, incluindo gráficos, com a GPU agindo meramente como uma reserva de memória adicional para aumentar a capacidade.",
+    "A GPU é uma extensão da CPU, dedicada a otimizar o desempenho do sistema operacional e software de aplicação, sem envolvimento em processamento gráfico.",
+    "Enquanto a CPU executa cálculos e operações lógicas de forma sequencial para tarefas gerais, a GPU é especializada em processamento paralelo.",
+    "A CPU foca em tarefas gerais de computação e executa operações complexas sequencialmente, enquanto a GPU é especializada em melhorar a qualidade do áudio do sistema."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 50,
+   "enunciado": "Em relação aos sistemas RAID, o arranjo que combina o uso do RAID 0 e o RAID 5 para ter a velocidade do RAID 0 e a tolerância à falhas do RAID 5 é conhecido como RAID 50 (ou RAID 5+0). Nesse contexto, assinale a opção que corresponde ao número mínimo de discos em um arranjo RAID 50.",
+   "enun_raw": "Em relação aos sistemas RAID, o arranjo que combina o uso do\nRAID 0 e o RAID 5 para ter a velocidade do RAID 0 e a tolerância à\nfalhas do RAID 5 é conhecido como RAID 50 (ou RAID 5+0).\nNesse contexto, assinale a opção que corresponde ao número\nmínimo de discos em um arranjo RAID 50.",
+   "alts": [
+    "1.",
+    "2.",
+    "4.",
+    "5.",
+    "6."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 51,
+   "enunciado": "Em redes de computadores, os dispositivos de interconexão desempenham um papel fundamental na transmissão de dados, conectando diferentes segmentos de rede, gerenciando o tráfego e mantendo a qualidade da comunicação até os dispositivos finais. Entre os elementos de interconexão, o dispositivo que é responsável por encaminhar pacotes em uma WAN é denominado",
+   "enun_raw": "Em redes de computadores, os dispositivos de interconexão\ndesempenham um papel fundamental na transmissão de dados,\nconectando diferentes segmentos de rede, gerenciando o tráfego\ne mantendo a qualidade da comunicação até os dispositivos\nfinais.\nEntre os elementos de interconexão, o dispositivo que é\nresponsável por encaminhar pacotes em uma WAN é\ndenominado",
+   "alts": [
+    "hub.",
+    "repetidor.",
+    "switch.",
+    "roteador.",
+    "bridge."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 52,
+   "enunciado": "Considere a tabela abaixo, que apresenta a configuração de VLANs em um switch. Porta do Switch VLAN ID Descrição 1 10 TI 2 20 Financeiro 3 10 TI 4 20 Financeiro 5 30 RH 6 30 RH 7 40 Visitantes Considerando a tabela apresentada, analise as afirmativas e assinale a afirmativa correta.",
+   "enun_raw": "Considere a tabela abaixo, que apresenta a configuração de\nVLANs em um switch.\nPorta do Switch VLAN ID Descrição\n1 10 TI\n2 20 Financeiro\n3 10 TI\n4 20 Financeiro\n5 30 RH\n6 30 RH\n7 40 Visitantes\nConsiderando a tabela apresentada, analise as afirmativas e\nassinale a afirmativa correta.",
+   "alts": [
+    "As portas 1 e 3, configuradas com a VLAN 10, não podem comunicar-se com as portas 2 e 4 da VLAN 20 sem a intervenção de um dispositivo de roteamento.",
+    "A VLAN 40 está configurada incorretamente, pois VLANs destinadas a Visitantes devem ter um ID abaixo de 10 para garantir acesso à internet.",
+    "A configuração permite que todos os departamentos, incluindo Visitantes na VLAN 40, compartilhem recursos como impressoras e servidores de arquivos sem restrições de acesso.",
+    "As VLANS 10 e 20 apresentam uma configuração inválida, já que IDs de VLANS devem ser atribuídas de maneira sequencial em relação às portas.",
+    "A VLAN de RH está configurada de forma a permitir que apenas a porta 5 tenha acesso a recursos compartilhados, enquanto a porta 6 é isolada dentro da mesma VLAN, indicando um erro de configuração."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 53,
+   "enunciado": "No contexto da segmentação e endereçamento IPv4, uma rede classe C cuja máscara é 255.255.255.128 possui a seguinte quantidade de hosts utilizáveis:",
+   "enun_raw": "No contexto da segmentação e endereçamento IPv4, uma rede\nclasse C cuja máscara é 255.255.255.128 possui a seguinte\nquantidade de hosts utilizáveis:",
+   "alts": [
+    "254.",
+    "126.",
+    "62.",
+    "30.",
+    "14. CÂMARA MUNICIPAL DE FORTALEZA FGV CONHECIMENTO"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 54,
+   "enunciado": "Considere uma rede MPLS que utiliza LDP (Label Distribution Protocol) para a distribuição de rótulos e engenharia de tráfego para otimizar o fluxo de dados entre diversos pontos de extremidade. Essa rede é projetada para suportar aplicações críticas que exigem QoS (Quality of Service) diferenciada, incluindo VoIP (Voice over IP) e streaming de vídeo. Com base nesta configuração, assinale a opção que descreve corretamente a aplicação de políticas de engenharia de tráfego e a seleção de caminhos em um ambiente MPLS, considerando os objetivos de desempenho e a eficiência da rede.",
+   "enun_raw": "Considere uma rede MPLS que utiliza LDP (Label Distribution\nProtocol) para a distribuição de rótulos e engenharia de tráfego\npara otimizar o fluxo de dados entre diversos pontos de\nextremidade.\nEssa rede é projetada para suportar aplicações críticas que\nexigem QoS (Quality of Service) diferenciada, incluindo VoIP\n(Voice over IP) e streaming de vídeo.\nCom base nesta configuração, assinale a opção que descreve\ncorretamente a aplicação de políticas de engenharia de tráfego e\na seleção de caminhos em um ambiente MPLS, considerando os\nobjetivos de desempenho e a eficiência da rede.",
+   "alts": [
+    "A engenharia de tráfego em MPLS não afeta a QoS, já que o LDP foca apenas na distribuição de rótulos, ignorando a latência ou perda de pacotes.",
+    "MPLS utiliza engenharia de tráfego para priorizar aplicações como VoIP, usando LSPs para assegurar QoS e otimizar a largura de banda.",
+    "O LDP em MPLS automaticamente escolhe caminhos de menor latência para todas as aplicações, eliminando a necessidade de engenharia de tráfego extra.",
+    "A seleção de caminhos por LDP em MPLS é aleatória, com engenharia de tráfego aplicada apenas para pequenos ajustes, sem grande impacto na QoS.",
+    "Engenharia de tráfego em MPLS cria LSPs com QoS única, direcionando todo o tráfego pelo mesmo caminho, independentemente de sua sensibilidade à latência ou perda de pacotes, otimizando apenas a largura de banda."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 55,
+   "enunciado": "No contexto das redes sem fio de longa distância voltadas para a Internet das Coisas (IoT), diversas tecnologias foram desenvolvidas para atender às demandas específicas de comunicação entre dispositivos com requisitos de baixo consumo de energia e capacidade de transmissão de dados a grandes distâncias. Entre estas, uma tecnologia se destaca por ser padronizada pela 3GPP (3rd Generation Partnership Project), focada em otimizar a penetração de sinal em ambientes internos e alcançar uma ampla cobertura geográfica. Essa tecnologia é especialmente projetada para suportar conexões de dispositivos IoT em rede celular, promovendo eficiência energética e conectividade confiável mesmo em locais remotos ou de difícil acesso. Com base nessa descrição, assinale a opção que corresponde à tecnologia mencionada.",
+   "enun_raw": "No contexto das redes sem fio de longa distância voltadas para a\nInternet das Coisas (IoT), diversas tecnologias foram\ndesenvolvidas para atender às demandas específicas de\ncomunicação entre dispositivos com requisitos de baixo consumo\nde energia e capacidade de transmissão de dados a grandes\ndistâncias.\nEntre estas, uma tecnologia se destaca por ser padronizada pela\n3GPP (3rd Generation Partnership Project), focada em otimizar a\npenetração de sinal em ambientes internos e alcançar uma ampla\ncobertura geográfica. Essa tecnologia é especialmente projetada\npara suportar conexões de dispositivos IoT em rede celular,\npromovendo eficiência energética e conectividade confiável\nmesmo em locais remotos ou de difícil acesso.\nCom base nessa descrição, assinale a opção que corresponde à\ntecnologia mencionada.",
+   "alts": [
+    "LoRaWAN.",
+    "Zigbee.",
+    "Sigfox.",
+    "NB-IoT.",
+    "Starlink."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 56,
+   "enunciado": "Em relação aos protocolos Rapid Spanning Tree (IEEE 802.1w) e o Protocolo Spanning Tree (IEEE 802.1d), é correto afirmar que",
+   "enun_raw": "Em relação aos protocolos Rapid Spanning Tree (IEEE 802.1w) e o\nProtocolo Spanning Tree (IEEE 802.1d), é correto afirmar que",
+   "alts": [
+    "o Rapid Spannning Tree é mais eficiente em termos de utilização da largura de banda, enquanto o Spanning Tree não.",
+    "o Rapid Spanning Tree converge em menos de 1 segundo, enquanto o Spanning Tree converge em torno de 30 a 50 segundos em caso de falha de link",
+    "o Rapid Spanning Tree é um protocolo de camada 3, enquanto o Spanning Tree é um protocolo de camada 2.",
+    "o Rapid Spanning Tree automatiza a otimização da topologia, enquanto o Spanning Tree requer intervenção manual.",
+    "o Rapid Spanning Tree permite a criação de links redundantes, mas o Spanning Tree não."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 57,
+   "enunciado": "No passado, a empresa XPTO enfrentou uma série de desafios de segurança cibernética que abalaram sua confiança e reputação. Entre esses desafios estavam os ataques sofisticados de cache poisoning em seu sistema de nomes de domínio (DNS), que resultaram na interrupção dos serviços online e na exposição de dados sensíveis dos clientes. Para aprimorar a integridade e autenticidade de seu sistema de nomes de domínio (DNS), mitigando potenciais ameaças de falsificação de cache e reforçando a segurança da infraestrutura de rede, a empresa deve adotar",
+   "enun_raw": "No passado, a empresa XPTO enfrentou uma série de desafios de\nsegurança cibernética que abalaram sua confiança e reputação.\nEntre esses desafios estavam os ataques sofisticados de cache\npoisoning em seu sistema de nomes de domínio (DNS), que\nresultaram na interrupção dos serviços online e na exposição de\ndados sensíveis dos clientes.\nPara aprimorar a integridade e autenticidade de seu sistema de\nnomes de domínio (DNS), mitigando potenciais ameaças de\nfalsificação de cache e reforçando a segurança da infraestrutura\nde rede, a empresa deve adotar",
+   "alts": [
+    "SPF (Sender Policy Framework).",
+    "DMARC (Domain-based Message Authentication, Reporting and Conformance).",
+    "DKIM (DomainKeys Identified Mail).",
+    "DNSSEC (Domain Name System Security Extensions).",
+    "HTTPS (Hypertext Transfer Protocol Secure)."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 58,
+   "enunciado": "Após a inauguração do novo website da empresa Banana Inc. usuários relatam que a tentativa de acesso ao endereço https://www.bananainc.com.br/bananaphone tem resulta em um erro 404. A nova localização da página do produto é https://www.bananainc.com.br/produtos/bananaphone Considerando que o site está hospedado em um servidor Apache versão 2.4, assinale a alternativa que representa a solução adequada para redirecionar os acessos de forma correta, diretamente no servidor, sem que haja a necessidade de alterações ou adições ao conteúdo do website:",
+   "enun_raw": "Após a inauguração do novo website da empresa Banana Inc.\nusuários relatam que a tentativa de acesso ao endereço\nhttps://www.bananainc.com.br/bananaphone tem resulta em\num erro 404.\nA nova localização da página do produto é\nhttps://www.bananainc.com.br/produtos/bananaphone\nConsiderando que o site está hospedado em um servidor Apache\nversão 2.4, assinale a alternativa que representa a solução\nadequada para redirecionar os acessos de forma correta,\ndiretamente no servidor, sem que haja a necessidade de\nalterações ou adições ao conteúdo do website:",
+   "alts": [
+    "Utilizar o módulo mod_rewrite para redirecionar permanentemente os acessos",
+    "Atualizar o DNS para apontar o subdomínio bananaphone.bananainc.com.br para a página atualizada",
+    "Atualizar o servidor Apache para uma nova versão",
+    "Criar uma página personalizada de erro 404 que inclua um redirecionamento para a nova localização do produto.",
+    "Criar um VirtualHost específico para o subdiretório /bananaphone e configurar um redirecionamento. CÂMARA MUNICIPAL DE FORTALEZA FGV CONHECIMENTO"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 59,
+   "enunciado": "No contexto do serviço Microsoft Active Directory (AD), assinale a opção que descreve corretamente o conceito de uma floresta.",
+   "enun_raw": "No contexto do serviço Microsoft Active Directory (AD), assinale a\nopção que descreve corretamente o conceito de uma floresta.",
+   "alts": [
+    "Uma floresta é um único domínio dentro do AD, com um único namespace e um único conjunto de objetos.",
+    "Uma floresta é um conjunto de árvores AD que não estão interligadas ou confiáveis entre si.",
+    "Uma floresta é um conjunto de árvores AD que compartilham um namespace global e um esquema comum, mas possuem diferentes conjuntos de objetos e políticas.",
+    "Uma floresta é um conjunto de árvores AD que compartilham um namespace global e um esquema comum, além de objetos e políticas, permitindo a autenticação e o acesso a recursos entre domínios.",
+    "Uma floresta é um conjunto de árvores AD que não possuem nenhuma relação entre si e operam de forma independente."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 60,
+   "enunciado": "Um administrador de TI está migrando o sistema de diretório de Active Directory (AD) para LDAP. Considerando os padrões de compatibilidade e a necessidade de manter a integridade dos dados, o formato de arquivo recomendado para essa operação de migração é",
+   "enun_raw": "Um administrador de TI está migrando o sistema de diretório de\nActive Directory (AD) para LDAP.\nConsiderando os padrões de compatibilidade e a necessidade de\nmanter a integridade dos dados, o formato de arquivo\nrecomendado para essa operação de migração é",
+   "alts": [
+    "CSV.",
+    "LDIF.",
+    "XML.",
+    "JSON.",
+    "YAML."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 61,
+   "enunciado": "No contexto da criação de usuários em Sistemas Operacionais Linux, há dois comandos possíveis: adduser e useradd. Escolha a alternativa que corretamente representa a diferença entre os dois comandos.",
+   "enun_raw": "No contexto da criação de usuários em Sistemas Operacionais\nLinux, há dois comandos possíveis: adduser e useradd. Escolha a\nalternativa que corretamente representa a diferença entre os\ndois comandos.",
+   "alts": [
+    "adduser é uma interface interativa que simplifica a criação de usuários, enquanto useradd é um comando de linha de comando usado para criar usuários diretamente, exigindo opções adicionais.",
+    "adduser e useradd têm a mesma função, mas são usados em diferentes distribuições Linux por questões de preferência de nomenclatura.",
+    "adduser é exclusivamente usado para criar usuários comuns, enquanto useradd é destinado a criar usuários com privilégios de administrador.",
+    "adduser é um comando mais antigo e obsoleto, enquanto useradd é a opção mais moderna e preferida para a criação de usuários em ambientes Linux.",
+    "adduser e useradd são sinônimos e podem ser usados de forma intercambiável para criar usuários em sistemas Linux."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 62,
+   "enunciado": "Assinale a opção que apresenta o comando utilizado em sistemas Linux para verificar os registros de logs de forma contínua e em tempo real.",
+   "enun_raw": "Assinale a opção que apresenta o comando utilizado em sistemas\nLinux para verificar os registros de logs de forma contínua e em\ntempo real.",
+   "alts": [
+    "tail -f",
+    "grep -r",
+    "ls -l",
+    "cat /var/log",
+    "ps -ax"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 63,
+   "enunciado": "Em um cenário de segurança da informação, uma determinada vulnerabilidade permite que um atacante force um usuário final a executar ações indesejadas em uma aplicação web na qual ele está autenticado. Isso é feito por meio de solicitações HTTP forjadas vindas de um site controlado pelo atacante. Esta técnica explora a confiança que uma aplicação web tem no usuário, permitindo o ataque sem que o usuário esteja ciente de sua ação. Esta vulnerabilidade pode ser explorada em diversos contextos, incluindo hardware, software, sistemas operacionais, aplicações, bancos de dados, redes, pessoas e ambientes físicos, uma vez que depende da interação do usuário com uma aplicação web através de um navegador. Nesse contexto, a vulnerabilidade de segurança descrita é chamada",
+   "enun_raw": "Em um cenário de segurança da informação, uma determinada\nvulnerabilidade permite que um atacante force um usuário final a\nexecutar ações indesejadas em uma aplicação web na qual ele\nestá autenticado.\nIsso é feito por meio de solicitações HTTP forjadas vindas de um\nsite controlado pelo atacante. Esta técnica explora a confiança\nque uma aplicação web tem no usuário, permitindo o ataque sem\nque o usuário esteja ciente de sua ação.\nEsta vulnerabilidade pode ser explorada em diversos contextos,\nincluindo hardware, software, sistemas operacionais, aplicações,\nbancos de dados, redes, pessoas e ambientes físicos, uma vez\nque depende da interação do usuário com uma aplicação web\natravés de um navegador.\nNesse contexto, a vulnerabilidade de segurança descrita é\nchamada",
+   "alts": [
+    "SQL Injection.",
+    "Cross-Site Scripting (XSS).",
+    "Cross-Site Request Forgery (CSRF).",
+    "Man-in-the-Middle (MitM).",
+    "Spoofing."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 64,
+   "enunciado": "No contexto da gerência de riscos, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F). ( ) Vulnerabilidade refere-se a qualquer fraqueza em um sistema que possa ser explorada por uma ameaça para causar dano ou acesso não autorizado, independentemente da intenção da fonte de ameaça. ( ) Uma ameaça precisa ser ativa e intencional para que um risco seja considerado válido; fenômenos naturais ou falhas sistêmicas não são categorizados como ameaças na gerência de riscos. ( ) O risco é considerado irrelevante se a organização possuir um plano de resposta a incidentes, pois a existência do plano elimina a necessidade de avaliação ou mitigação de riscos futuros. As afirmativas são, respectivamente,",
+   "enun_raw": "No contexto da gerência de riscos, avalie se as afirmativas a\nseguir são verdadeiras (V) ou falsas (F).\n( ) Vulnerabilidade refere-se a qualquer fraqueza em um sistema\nque possa ser explorada por uma ameaça para causar dano\nou acesso não autorizado, independentemente da intenção\nda fonte de ameaça.\n( ) Uma ameaça precisa ser ativa e intencional para que um risco\nseja considerado válido; fenômenos naturais ou falhas\nsistêmicas não são categorizados como ameaças na gerência\nde riscos.\n( ) O risco é considerado irrelevante se a organização possuir um\nplano de resposta a incidentes, pois a existência do plano\nelimina a necessidade de avaliação ou mitigação de riscos\nfuturos.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – F – F.",
+    "V – V – F.",
+    "F – V – V.",
+    "F – F – V.",
+    "V – V – V."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 65,
+   "enunciado": "Apesar de ser considerado um protocolo robusto para Redes Wi- Fi, o WPA2 ainda apresenta algumas vulnerabilidades. O ataque que explora uma vulnerabilidade na autenticação da chave de grupo do WPA2, possibilitando que um invasor intercepte e manipule o tráfego de dados entre um dispositivo cliente e um ponto de acesso sem fio, é denominado",
+   "enun_raw": "Apesar de ser considerado um protocolo robusto para Redes Wi-\nFi, o WPA2 ainda apresenta algumas vulnerabilidades.\nO ataque que explora uma vulnerabilidade na autenticação da\nchave de grupo do WPA2, possibilitando que um invasor\nintercepte e manipule o tráfego de dados entre um dispositivo\ncliente e um ponto de acesso sem fio, é denominado",
+   "alts": [
+    "DDoS.",
+    "KRACK.",
+    "MiTM.",
+    "Rogue AP.",
+    "Poison ARP. CÂMARA MUNICIPAL DE FORTALEZA FGV CONHECIMENTO"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 66,
+   "enunciado": "No contexto da criptografia, analise as afirmativas a seguir. I. A criptografia homomórfica permite realizar cálculos em dados cifrados sem a necessidade de descriptografá-los primeiro. II. O protocolo SSL/TLS é frequentemente usado para garantir a segurança nas comunicações via internet, incluindo o tráfego de dados entre navegadores da web e servidores. III. A criptografia de chave simétrica utiliza um par de chaves para cifrar e decifrar dados. Está correto o que se afirma em",
+   "enun_raw": "No contexto da criptografia, analise as afirmativas a seguir.\nI. A criptografia homomórfica permite realizar cálculos em\ndados cifrados sem a necessidade de descriptografá-los\nprimeiro.\nII. O protocolo SSL/TLS é frequentemente usado para garantir a\nsegurança nas comunicações via internet, incluindo o tráfego\nde dados entre navegadores da web e servidores.\nIII. A criptografia de chave simétrica utiliza um par de chaves\npara cifrar e decifrar dados.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 67,
+   "enunciado": "O COBIT 2019 introduziu uma série de mudanças estruturais, como o conceito de Áreas de Foco (Focus Areas) e Fatores de Desenho (Design Factors). Nesse contexto, analise as afirmativas a seguir. I. O COBIT 2019 elimina a necessidade de conformidade regulatória e legal dentro das Áreas de Foco, concentrando-se apenas na otimização de processos e inovação tecnológica. II. Entre os Fatores de Desenho do COBIT 2019, encontram-se o perfil de risco, metas corporativas e requisitos de conformidade. III. As Áreas de Foco no COBIT 2019 são temas específicos, identificados para ajudar as organizações a abordar aspectos particulares de governança e gestão de TI que são críticos para o sucesso empresarial. Está correto o que se afirma em",
+   "enun_raw": "O COBIT 2019 introduziu uma série de mudanças estruturais,\ncomo o conceito de Áreas de Foco (Focus Areas) e Fatores de\nDesenho (Design Factors).\nNesse contexto, analise as afirmativas a seguir.\nI. O COBIT 2019 elimina a necessidade de conformidade\nregulatória e legal dentro das Áreas de Foco, concentrando-se\napenas na otimização de processos e inovação tecnológica.\nII. Entre os Fatores de Desenho do COBIT 2019, encontram-se o\nperfil de risco, metas corporativas e requisitos de\nconformidade.\nIII. As Áreas de Foco no COBIT 2019 são temas específicos,\nidentificados para ajudar as organizações a abordar aspectos\nparticulares de governança e gestão de TI que são críticos\npara o sucesso empresarial.\nEstá correto o que se afirma em",
+   "alts": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 68,
+   "enunciado": "Com relação aos processos previstos no ITIL (Information Technology Infrastructure Library), avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F). ( ) O Gerenciamento de Incidentes se concentra em identificar e resolver as causas raiz dos incidentes, prevenindo a ocorrência de incidentes futuros. ( ) O Gerenciamento de Problemas é responsável por restaurar o serviço normal de operação o mais rápido possível e minimizar o impacto adverso nos negócios. ( ) O Gerenciamento de Mudanças é responsável por identificar, registrar, documentar e implementar mudanças em um ambiente controlado As afirmativas são, respectivamente,",
+   "enun_raw": "Com relação aos processos previstos no ITIL (Information\nTechnology Infrastructure Library), avalie se as afirmativas a\nseguir são verdadeiras (V) ou falsas (F).\n( ) O Gerenciamento de Incidentes se concentra em identificar e\nresolver as causas raiz dos incidentes, prevenindo a\nocorrência de incidentes futuros.\n( ) O Gerenciamento de Problemas é responsável por restaurar o\nserviço normal de operação o mais rápido possível e\nminimizar o impacto adverso nos negócios.\n( ) O Gerenciamento de Mudanças é responsável por identificar,\nregistrar, documentar e implementar mudanças em um\nambiente controlado\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – F – F.",
+    "V – V – F.",
+    "F – V – V.",
+    "F – F – V.",
+    "V – V – V."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 69,
+   "enunciado": "À luz do modelo de referência CMMI, uma empresa que tem seus processos caracterizados por projeto e ações frequentemente reativas encontra-se no nível de maturidade",
+   "enun_raw": "À luz do modelo de referência CMMI, uma empresa que tem seus\nprocessos caracterizados por projeto e ações frequentemente\nreativas encontra-se no nível de maturidade",
+   "alts": [
+    "em otimização.",
+    "quantitativamente gerenciado.",
+    "definido.",
+    "gerenciado.",
+    "inicial."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 70,
+   "enunciado": "O PMBOK 7 incorporou mudanças significativas em sua estrutura ao introduzir um novo conceito que representa um grupo de atividades interligadas e cruciais para o sucesso do projeto. Este conceito substitui as tradicionais Áreas de Conhecimento e oferece uma visão holística da gestão de projetos. Assinale a opção que corresponde a essa nova estrutura.",
+   "enun_raw": "O PMBOK 7 incorporou mudanças significativas em sua estrutura\nao introduzir um novo conceito que representa um grupo de\natividades interligadas e cruciais para o sucesso do projeto.\nEste conceito substitui as tradicionais Áreas de Conhecimento e\noferece uma visão holística da gestão de projetos.\nAssinale a opção que corresponde a essa nova estrutura.",
+   "alts": [
+    "Pilares do Ciclo de Vida.",
+    "Domínios de Desempenho do Projeto.",
+    "Biblioteca de Ferramentas.",
+    "Blocos de Construção.",
+    "Eixos de Atuação. CÂMARA MUNICIPAL DE FORTALEZA FGV CONHECIMENTO REDAÇÃO Todos os países preservam seus documentos. Já pararam para pensar como seria se não tivéssemos registros do passado? Como conheceríamos nossas raízes, nossa cultura e nossas tradições? Acredito que todos nós temos um fascínio pelo passado, por aquilo que já aconteceu e que moldou o mundo em que vivemos hoje. Mas como podemos garantir que essas histórias não se percam com o tempo? Qual é a importância de preservar os registros do passado? Com base no texto acima, produza um texto dissertativo-argumentativo, com no mínimo 20 e no máximo 30 linhas, em que expresse a sua opinião, dando especial destaque aos argumentos apresentados na defesa de suas opiniões. 1 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 2 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 3 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 4 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 5 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 6 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 7 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 8 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 9 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 10 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 11 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 12 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 13 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 14 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 15 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 16 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 17 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 18 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 19 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 20 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 21 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 22 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 23 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 24 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 25 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 26 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 27 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 28 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 29 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 30 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  }
+ ]
+}

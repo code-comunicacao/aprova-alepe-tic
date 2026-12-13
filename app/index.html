@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aprova ALEPE TIC</title>
+<meta name="description" content="Resolvedor de questões para o concurso de Analista Legislativo de TI da ALEPE, baseado nos editais de Assembleias Legislativas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topo">
+  <a href="#/" class="marca" aria-label="Aprova ALEPE TIC — painel">Aprova<sup>°</sup><span class="marca-sub">ALEPE · TIC</span></a>
+  <nav id="nav" aria-label="Seções">
+    <a href="#/" data-r="painel">Painel</a>
+    <a href="#/trilha" data-r="trilha">Trilha</a>
+    <a href="#/provas" data-r="provas">Provas reais</a>
+    <a href="#/simulado" data-r="simulado">Simulado</a>
+    <a href="#/semana" data-r="semana">Atualidades</a>
+    <a href="#/discursivas" data-r="discursivas">Discursivas</a>
+    <a href="#/revisao" data-r="revisao">Revisão <span id="badgeRev" class="badge" hidden></span></a>
+    <a href="#/editais" data-r="editais">Editais</a>
+    <a href="#/questoes" data-r="questoes" class="so-menu">Resolver questões</a>
+    <a href="#/config" data-r="config" class="so-menu">Configurações</a>
+  </nav>
+  <div class="topo-acoes">
+    <a href="#/config" data-r="config" class="icone-btn" title="Configurações" aria-label="Configurações"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 15.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4Z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="m19.4 13.5.9.7-1.6 2.8-1.1-.4a7.4 7.4 0 0 1-1.9 1.1l-.2 1.2h-3.2l-.2-1.2a7.4 7.4 0 0 1-1.9-1.1l-1.1.4-1.6-2.8.9-.7a7.4 7.4 0 0 1 0-2.2l-.9-.7 1.6-2.8 1.1.4a7.4 7.4 0 0 1 1.9-1.1l.2-1.2h3.2l.2 1.2a7.4 7.4 0 0 1 1.9 1.1l1.1-.4 1.6 2.8-.9.7a7.4 7.4 0 0 1 0 2.2Z"/></svg></a>
+    <a href="#/questoes" data-r="questoes" class="cta">Resolver questões <span aria-hidden="true">↗</span></a>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" id="menuBtn"><span></span><span></span></button>
+  </div>
+</header>
+<div id="cronoBar" class="crono" hidden></div>
+<main id="app" tabindex="-1"></main>
+<footer class="rodape"><span class="estrela" aria-hidden="true">✦</span>Questões reais de provas legislativas de TI (FGV, FCC, VUNESP, FUMARC, IDECAN e IBGP — 2020 a 2026) com gabarito oficial, um simulado preparatório da ALEPE e questões inéditas, incluindo atualidades de TIC da semana. Comentários elaborados para este app. Seu progresso fica salvo neste navegador.</footer>
+
+<script src="js/data/topicos.js"></script>
+<script src="js/data/topicos-gerais.js"></script>
+<script src="js/data/questoes-1.js"></script>
+<script src="js/data/questoes-2.js"></script>
+<script src="js/data/questoes-3.js"></script>
+<script src="js/data/questoes-4.js"></script>
+<script src="js/data/questoes-gerais.js"></script>
+<script src="js/data/questoes-reais.js"></script>
+<script src="js/data/questoes-reais-2.js"></script>
+<script src="js/data/questoes-semana.js"></script>
+<script src="js/data/discursivas.js"></script>
+<script src="js/data/discursivas-reais.js"></script>
+<script src="js/data/editais.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

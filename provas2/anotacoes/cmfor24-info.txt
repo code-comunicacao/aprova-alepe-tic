@@ -1,0 +1,68 @@
+# FGV · Câmara Municipal de Fortaleza 2024 · Analista Legislativo – Analista de Informática
+2|port|Interpretação — afirmativa inadequada|“Tudo isto” não indica grande quantidade de ações: retoma o “fazer cera” (enrolar). Por isso (C) é inadequada. O humor está no duplo sentido de “fazer cera”.
+3|port|Ironia|“Deixa de atravancar e passa a fertilizá-lo” alude, com ironia trágica, à morte dos aborígenes pelos colonizadores (D).
+4|port|Coesão — referentes|“Dela” se refere a “toda a terra”, que está no próprio fragmento. Por isso (E) foi indicada incorretamente.
+5|port|Duplo sentido|(D) não tem ambiguidade. As demais jogam com “ligar”, “passageiro”, “fazer cera” e “cortar relações”.
+6|port|Oração reduzida → desenvolvida|“Até você receber a conta” → “até que você receba a conta”. “Até o recebimento” é nominalização, não oração desenvolvida (E).
+7|port|Coerência|(C) é coerente. As demais têm contradições: “semanalmente, de 15 em 15 dias”, “depois de morto”, “se não tem o que dizer, diga”.
+9|port|Tipologia — inadequada|O último parágrafo (“Minha bagagem era uma maleta pesada...”) é descritivo, não narrativo, por isso (B) é inadequada.
+10|port|Estrutura expositiva|O texto apresenta a hipótese (catástrofe) e encadeia suas consequências (poeira → sem sol → extinção) (C).
+11|rlm|Probabilidade|Dos C(6,3) = 20 trios, os que têm a caneta vermelha somam C(5,2) = 10, dos quais 3 não têm azul. Logo, 7 trios têm cores diferentes, e P = 1 − 7/20 = 65% (E).
+12|rlm|Misturas|São 5 partes de leite e 2 de café, ou seja, 7 partes = 490 mL e cada parte = 70 mL. Leite = 350 de 500 = 70% (A).
+13|rlm|Desigualdades|3 < x < y < 5, então y − x < 2 (D).
+14|rlm|Operações definidas|a&b = (a − b)(a − b − 1). Se a = b + 1, o resultado é 0 (D). Ele também é 0 quando a = b, por isso (B) e (C) não são garantidas.
+15|rlm|Calendário|Cada semana soma 5 × 20 + 2 × 10 = 120, e 26 semanas dão 3120. Faltam 80 = 4 dias úteis: termina na quinta (B).
+16|legest|Regimento CMFor — sessão de instalação|A posse, a eleição da Mesa e a entrega da declaração de bens integram a ordem dos trabalhos da sessão solene (C).
+17|legest|Regimento CMFor — participação feminina na Mesa|O Regimento assegura, tanto quanto possível, a participação feminina na Mesa, independentemente da proporcionalidade (E).
+18|legest|Regimento CMFor — sessões legislativas|Os períodos da sessão legislativa iniciam-se independentemente de convocação (B).
+19|legest|Regimento CMFor — missão de representação|Os vereadores em missão de representação são designados pela Mesa Diretora (A).
+20|legest|Regimento CMFor — retorno da licença|O retorno antecipado depende de requerimento escrito, com efeitos após a leitura em Plenário e o registro em ata (D).
+21|legest|Regimento CMFor — renúncia|A renúncia é sempre expressa e dirigida ao Presidente da Câmara (B).
+22|legest|Regimento CMFor — criação de bairro|Proposição de criação de bairro deve ser apreciada pela CCJ (B).
+23|legest|Regimento CMFor — frentes parlamentares|Aprovada a criação, os membros da frente são designados pelo Presidente (C).
+24|legest|Regimento CMFor — perda de lugar em comissão|Quem perde o lugar por faltas não pode retornar à mesma comissão no biênio (C).
+25|legest|Regimento CMFor — líder|A irregularidade é o líder acumular cargo na Mesa (Segundo Secretário) (B).
+26|legest|LOM Fortaleza — permissão de uso|A permissão depende de licitação, ressalvadas as exceções legais, quando houver mais de um interessado, e é formalizada por termo administrativo (E).
+27|legest|LOM Fortaleza — emenda|A emenda à LOM é promulgada pela Mesa da Câmara, não pelo Prefeito (B).
+28|legest|LOM Fortaleza — serviços públicos|Água e iluminação pública são serviços locais. O gás canalizado é estadual (CF, art. 25, §2º) (D).
+29|legest|LOM Fortaleza — templos|A LOM dispensa alvará de funcionamento para templos religiosos (A).
+30|legest|LOM — intervenção estadual|O pedido de intervenção por falta de pagamento da dívida é formulado pelo Presidente da Câmara, com base em decisão da maioria absoluta (D).
+31|engsw|No Silver Bullet — dificuldades essenciais|Para Brooks, as dificuldades essenciais são complexidade, conformidade, mutabilidade e invisibilidade (D). Ferramentas e hardware são acidentais.
+32|engsw|Cascata|Sequencial, linear, com documentação extensa: modelo em cascata (D).
+33|engsw|Requisitos|I e III estão corretas (C). Disponibilidade de 99,9% é requisito não funcional.
+34|agil|Burndown chart|O gráfico de burndown mostra o trabalho restante na sprint (C).
+36|devops|IaaS|VMs, armazenamento e rede sob demanda, pagos pelo uso, são IaaS (B).
+37|alg|Grafos — DAG|Grafo direcionado sem ciclos é DAG (A).
+38|alg|Complexidade — laços aninhados|Dois laços de n aninhados dão O(n²) (D).
+39|dev|HTML5 — canvas|<canvas> é a área de desenho bitmap via JavaScript (B). SVG é vetorial.
+40|dev|Express — API REST|A incorreta é (D): não há autenticação nem rotas de login e logout, só o esqueleto do CRUD de /users.
+41|dev|JSON e ISO 8601|O timestamp “2024-03-05T10:10:00Z” está em ISO 8601, em UTC (Zulu) (E). Os valores são numéricos.
+42|devops|Testes automatizados em CI/CD|Executar testes a cada commit detecta regressões cedo (C).
+43|bd|Sublinguagens SQL|GRANT = DCL, TRANSACTION = DTL, SELECT = DQL, INSERT = DML, DROP = DDL (5-4-3-2-1) (E).
+44|bd|LIKE|Tipo LIKE '%Smart%', fabricante igual e preço < 2000, projetando nome e preço (C).
+45|bd|Índices|O DBA removeu um índice (DROP INDEX), e a consulta passou a fazer full scan (B).
+46|bi|Data warehouse|O DW integra e armazena dados históricos de várias fontes para apoiar decisões (B).
+47|so|POSIX|POSIX é o padrão IEEE de compatibilidade entre sistemas Unix-like (B).
+48|so|RTOS|Só II está correta (B). O isolamento não depende de containers, e a latência de interrupção inclui mais que o tempo até o início do tratamento.
+49|so|CPU × GPU|A CPU otimiza tarefas gerais e sequenciais. A GPU, o processamento massivamente paralelo (D).
+50|so|RAID 50|São dois grupos RAID 5 (mínimo 3 discos cada) em stripe: mínimo de 6 discos (E).
+51|redes|Roteador|O roteador encaminha pacotes entre redes e na WAN (D).
+52|redes|VLANs|Entre VLANs é preciso roteamento (roteador ou switch L3) (A).
+53|redes|Máscara /25|/25 dá 2⁷ − 2 = 126 hosts (B).
+54|redes|MPLS-TE|A engenharia de tráfego cria LSPs para priorizar VoIP e vídeo e otimizar a banda (B).
+55|redes|NB-IoT|O LPWAN padronizado pelo 3GPP, com boa penetração indoor, é o NB-IoT (D). LoRaWAN e Sigfox não são 3GPP.
+56|redes|STP × RSTP|O RSTP converge em segundos (ou menos), contra 30 a 50 s do STP clássico (B).
+57|seg|DNSSEC|O DNSSEC assina as respostas DNS, contra cache poisoning (D). SPF, DKIM e DMARC protegem e-mail.
+58|devops|Apache — mod_rewrite|Um redirect 301 com mod_rewrite (ou Redirect permanent) resolve no servidor (A).
+59|so|AD — floresta|A floresta reúne árvores com esquema e catálogo global comuns e relações de confiança entre os domínios (D).
+60|so|LDIF|O LDIF é o formato padrão de importação e exportação LDAP (B).
+61|so|adduser × useradd|adduser é o script interativo (Debian), e useradd é o utilitário de baixo nível, com opções (A).
+62|so|tail -f|tail -f acompanha o log em tempo real (A).
+63|seg|CSRF|Requisições forjadas executadas com a sessão autenticada da vítima são CSRF (C).
+64|seg|Gestão de riscos|V, F, F (A). Ameaças incluem eventos naturais e falhas, e ter um plano de resposta não elimina a gestão de riscos.
+65|seg|KRACK|O KRACK explora a reinstalação de chaves no handshake do WPA2 (B).
+66|seg|Criptografia|I e II estão corretas (C). A criptografia simétrica usa uma única chave.
+67|gov|COBIT 2019|II e III estão corretas (D). A conformidade continua no modelo.
+68|gov|ITIL — processos|F, F, V (D). As definições de incidente (restaurar) e de problema (causa raiz) estão trocadas.
+69|agil|CMMI — nível 2|Processos por projeto e frequentemente reativos caracterizam o nível 2 (Gerenciado) (D). No nível 3, os processos são da organização e proativos.
+70|gov|PMBOK 7|O PMBOK 7 tem 8 domínios de desempenho do projeto e 12 princípios (B).

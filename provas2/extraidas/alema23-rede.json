@@ -1,0 +1,883 @@
+{
+ "meta": {
+  "orgao": "ALEMA",
+  "ano": 2023,
+  "banca": "FGV",
+  "cargo": "Técnico de Gestão Administrativa – Analista de Suporte de Rede",
+  "ti": true,
+  "nalts": 5
+ },
+ "textos": {},
+ "questoes": [
+  {
+   "num": 1,
+   "enunciado": "Em todas as opções abaixo há uma frase, da qual foi retirada uma informação implícita (uma inferência). Assinale a opção em que a inferência apontada está adequada à frase.",
+   "enun_raw": "Em todas as opções abaixo há uma frase, da qual foi retirada uma\ninformação implícita (uma inferência).\nAssinale a opção em que a inferência apontada está adequada à\nfrase.",
+   "alts": [
+    "Quando se é velho, é preciso ser mais ativo do que quando jovem / os velhos trabalham mais que os jovens, por isso precisam de energia.",
+    "Uma criança mimada nunca ama sua mãe / é indispensável saber educar os filhos.",
+    "Nunca faças hoje o que podes deixar para amanhã / a pressa é amiga da perfeição.",
+    "Em toda iniciativa, pensa bem aonde queres chegar / em toda atividade, a disciplina financeira é indispensável.",
+    "Morrer gloriosamente é melhor do que salvar-se / a disciplina militar ajuda bastante na trajetória da vida."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 2,
+   "enunciado": "Observe o texto a seguir. “Dvorak aproximou-se da entrada da caverna e procurou observar o seu interior. Havia alguns restos de fogueiras e ossos de animais espalhados. Nas paredes, alguns desenhos ininteligíveis, em cores pálidas. O teto mostrava alguns buracos por onde penetrava a luz do sol. Dvorak aprofundou-se na gruta e notou que ela era muito mais funda do que aparentava. Certamente o grupo que conduzia poderia proteger-se ali, já que havia uma só entrada e algumas saídas poderiam ser arranjadas”. Sobre os diferentes gêneros textuais presentes nesse segmento, é correto afirmar que",
+   "enun_raw": "Observe o texto a seguir.\n“Dvorak aproximou-se da entrada da caverna e procurou observar\no seu interior. Havia alguns restos de fogueiras e ossos de animais\nespalhados. Nas paredes, alguns desenhos ininteligíveis, em cores\npálidas. O teto mostrava alguns buracos por onde penetrava a luz\ndo sol. Dvorak aprofundou-se na gruta e notou que ela era muito\nmais funda do que aparentava. Certamente o grupo que conduzia\npoderia proteger-se ali, já que havia uma só entrada e algumas\nsaídas poderiam ser arranjadas”.\nSobre os diferentes gêneros textuais presentes nesse segmento, é\ncorreto afirmar que",
+   "alts": [
+    "os segmentos do texto mostram estruturação narrativa, com sua básica evolução cronológica.",
+    "o texto é integralmente descritivo, tendo por objeto os aspectos visuais do interior da caverna.",
+    "o texto, após um início narrativo, desvia para a estruturação descritiva, terminando com uma reflexão do personagem.",
+    "o texto, de caráter dissertativo-expositivo, tenta mostrar as dificuldades de encontrar-se um lugar seguro para morar, na época pré-histórica.",
+    "o segmento final do texto mostra que sua finalidade é argumentativa."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 3,
+   "enunciado": "Assinale a opção que exemplifica um gênero textual diferente dos demais.",
+   "enun_raw": "Assinale a opção que exemplifica um gênero textual diferente dos\ndemais.",
+   "alts": [
+    "A ciência comete suicídio quando adota um credo.",
+    "Não é possível que exista uma moral científica; mas também não é possível que haja uma ciência imoral.",
+    "Conhecer é um ato. A ciência pertence, portanto, ao âmbito da moral.",
+    "Não devemos acreditar em tudo que nos contam.",
+    "Não há nenhum mal no átomo, apenas na alma dos homens."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 4,
+   "enunciado": "Há frases interrogativas que são na verdade afirmações, pois a resposta já está contida implicitamente na pergunta, como no seguinte caso:",
+   "enun_raw": "Há frases interrogativas que são na verdade afirmações, pois a\nresposta já está contida implicitamente na pergunta, como no\nseguinte caso:",
+   "alts": [
+    "Onde você acha que eu moro?",
+    "Pode-me mostrar tua carteira, por favor?",
+    "Gostaria de comer sobremesa?",
+    "Quem pode dizer que dessa água eu não beberei?",
+    "Onde está o meu celular?"
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 5,
+   "enunciado": "Assinale a frase em que a preposição para tem valor semântico diferente do das demais frases.",
+   "enun_raw": "Assinale a frase em que a preposição para tem valor semântico\ndiferente do das demais frases.",
+   "alts": [
+    "Eu gosto do trabalho. Ele me fascina. Posso sentar e olhar para ele por horas.",
+    "Os turistas caminharam para a catedral da cidade, famosa por suas pinturas.",
+    "Para o ministro, a luta contra as injustiças sociais deve ser o principal do programa presidencial.",
+    "A solução para resolver os problemas da pesquisa era ir para a biblioteca.",
+    "Um casal deve caminhar sempre para a mesma meta."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 6,
+   "enunciado": "Observe o início de uma descrição, em que alguns artigos estão destacados. “Um casal dirigia-se a um restaurante do centro da cidade para comemorar 20 anos de casados; o restaurante estava repleto, mas havia ainda algumas mesas disponíveis; logo que se sentaram numa delas, um garçom aproximou-se e entregou-lhes o cardápio”. Sobre um desses artigos, assinale a afirmativa correta.",
+   "enun_raw": "Observe o início de uma descrição, em que alguns artigos estão\ndestacados.\n“Um casal dirigia-se a um restaurante do centro da cidade para\ncomemorar 20 anos de casados; o restaurante estava repleto, mas\nhavia ainda algumas mesas disponíveis; logo que se sentaram\nnuma delas, um garçom aproximou-se e entregou-lhes o\ncardápio”.\nSobre um desses artigos, assinale a afirmativa correta.",
+   "alts": [
+    "“Um casal” mostra o artigo indefinido para indicar nenhuma importância narrativa.",
+    "o termo “o restaurante” mostra o artigo definido por já haver sido citado anteriormente.",
+    "o elemento “um restaurante” mostra o artigo indefinido para mostrar que se trata de um restaurante qualquer, sem sofisticação.",
+    "“um garçom” mostra um emprego inadequado do artigo indefinido.",
+    "“o cardápio” traz um artigo definido por ser um elemento inesperado na situação narrada."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 7,
+   "enunciado": "Assinale a frase que é expressa sem qualquer redundância, ou seja, emprego desnecessário de palavras.",
+   "enun_raw": "Assinale a frase que é expressa sem qualquer redundância, ou seja,\nemprego desnecessário de palavras.",
+   "alts": [
+    "Existe um só sucesso: ser capaz de viver a sua vida do seu próprio jeito.",
+    "A loja fora montada com esforço e sua primeira inauguração se daria brevemente.",
+    "Entre todas as nações foram os gregos aqueles que de forma mais bela sonharam o sonho da vida.",
+    "Quem é tão firme de caráter que não pode ser seduzido?",
+    "Os caçadores, em função do perigo, tinham conseguido um abrigo protegido contra as feras. ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Suporte de Rede  Tipo Branca – Página 3"
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 8,
+   "enunciado": "Assinale a frase cujo tema é a própria linguagem.",
+   "enun_raw": "Assinale a frase cujo tema é a própria linguagem.",
+   "alts": [
+    "Uma casa é feita de tijolo e pedra. Um lar é feito apenas de amor.",
+    "O destino normal das novas verdades é começar como heresias e terminar como superstições.",
+    "Se um homem não descobriu nada pelo que morreria, não está pronto para viver.",
+    "Tantas cabeças, quantas sentenças: cada um tem o seu modo de ver.",
+    "O medo segue o crime e é seu castigo."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 9,
+   "enunciado": "O verbo ficar pode ser empregado como verbo de ligação, com o sentido de “mudança de estado”, equivalente a “tornar-se”. Assinale a frase que serve de exemplo para esse emprego.",
+   "enun_raw": "O verbo ficar pode ser empregado como verbo de ligação, com o\nsentido de “mudança de estado”, equivalente a “tornar-se”.\nAssinale a frase que serve de exemplo para esse emprego.",
+   "alts": [
+    "Nossos corpos são onde nós ficamos, nossos espíritos são o que nós somos.",
+    "Os homens não podem ficar parados no mesmo lugar.",
+    "Onde fica o bairro da Prainha nesta cidade?",
+    "Os livros mais caros ficam nas prateleiras mais altas.",
+    "A justiça pode ficar cega, mas tem dispositivos de escuta muito sofisticados."
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 10,
+   "enunciado": "Assinale a frase em que houve troca indevida entre se não / senão.",
+   "enun_raw": "Assinale a frase em que houve troca indevida entre se não / senão.",
+   "alts": [
+    "O único senão da prova era a presença de textos muito longos.",
+    "Só ocorrerá a prova de ciclismo se não chover.",
+    "Fará a prova senão ficará arrependido.",
+    "Comprará um carro novo se não tiver problemas econômicos.",
+    "Ninguém, se não ela, para fazer esse trabalho."
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 11,
+   "enunciado": "Todas as frases abaixo são compostas de dois períodos. A ligação lógica entre eles que está corretamente identificada, é:",
+   "enun_raw": "Todas as frases abaixo são compostas de dois períodos.\nA ligação lógica entre eles que está corretamente identificada, é:",
+   "alts": [
+    "Faz parte da natureza dos mortais pisar ainda mais em quem já caiu. / os dois períodos estão em comparação.",
+    "Quando se tem tudo para temer, não se deve temer nada. / o segundo período é a causa do primeiro.",
+    "Eu não podia esperar pelo sucesso. Assim eu fui em frente sem ele. / o segundo período é uma conclusão do primeiro.",
+    "A vitória tem mil pais, mas a derrota é órfã. / o segundo período é cronologicamente posterior ao primeiro.",
+    "É melhor reinar no inferno do que servir no céu. / os períodos mostram uma relação de alternância."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 12,
+   "enunciado": "Assinale a frase em que houve troca indevida entre os parônimos colocados entre parênteses.",
+   "enun_raw": "Assinale a frase em que houve troca indevida entre os parônimos\ncolocados entre parênteses.",
+   "alts": [
+    "Durante a conversa, ele não pôde deixar de fazer alusão à sua vida difícil (alusão / ilusão).",
+    "Ele evocou o heroísmo de seus comandados (evocou / invocou).",
+    "Diante daquela proposta inepta ele se limitou a bocejar (inepta / inapta).",
+    "A família perpetuava a memória do general, levando flores ao túmulo (perpetuava / perpetrava).",
+    "Pensando no futuro, o presidente se perdia em toda espécie de conjecturas (conjecturas / conjunturas)."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 13,
+   "enunciado": "Assinale a frase em que a expressão “é que” não mostra valor enfático, fazendo parte da estrutura sintática da frase.",
+   "enun_raw": "Assinale a frase em que a expressão “é que” não mostra valor\nenfático, fazendo parte da estrutura sintática da frase.",
+   "alts": [
+    "É o uniforme que faz esquecer aquele que o veste.",
+    "O hábito é que torna suportáveis até as coisas assustadoras.",
+    "A resposta é que todos devem colaborar.",
+    "A leitura é que nos torna mais cultos.",
+    "Não sabemos quando é que custa a vida."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 14,
+   "enunciado": "“O modo de se vestir é uma preocupação ridícula. Mas é muito ridículo para um homem não estar bem-vestido”. Sobre os componentes e o sentido desse pensamento de um estadista inglês, assinale a afirmação inadequada.",
+   "enun_raw": "“O modo de se vestir é uma preocupação ridícula. Mas é muito\nridículo para um homem não estar bem-vestido”.\nSobre os componentes e o sentido desse pensamento de um\nestadista inglês, assinale a afirmação inadequada.",
+   "alts": [
+    "O segmento “O modo de se vestir” mostra uma forma impessoal.",
+    "O segundo período funciona como argumento a favor do anterior.",
+    "Há uma contradição clara entre os dois períodos da frase.",
+    "O primeiro período do texto contém valor concessivo.",
+    "O segmento “não estar bem-vestido” equivale a “estar malvestido”."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 15,
+   "enunciado": "Assinale a frase em que a substituição do adjetivo sublinhado por uma oração adjetiva de valor semântico equivalente foi feita de forma adequada.",
+   "enun_raw": "Assinale a frase em que a substituição do adjetivo sublinhado por\numa oração adjetiva de valor semântico equivalente foi feita de\nforma adequada.",
+   "alts": [
+    "O estilo é um modo muito simples de dizer coisas complicadas / que se complicam.",
+    "Serviço de emergência disponível só com 24 horas de antecedência / que se mostra disposto.",
+    "Meu animal favorito é o bife / que me favorece.",
+    "Moda, afinal, são apenas epidemias induzidas / que se induzem.",
+    "O poder não satisfaz, é como a droga que sempre exige doses maiores / que são mais perigosas."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 16,
+   "enunciado": "O adjetivo pode ser substituído por algumas outras palavras ou estruturas de valor equivalente. Assinale a frase em que a adjetivação relacionada ao substantivo sublinhado é realizada por meio de uma oração desenvolvida.",
+   "enun_raw": "O adjetivo pode ser substituído por algumas outras palavras ou\nestruturas de valor equivalente.\nAssinale a frase em que a adjetivação relacionada ao substantivo\nsublinhado é realizada por meio de uma oração desenvolvida.",
+   "alts": [
+    "O homem que se vende recebe sempre mais do que vale.",
+    "Os lutadores determinados a vencer são adversários difíceis.",
+    "Não confie nas mulheres de mais de quarenta anos.",
+    "Os livros escritos no Romantismo são sentimentais.",
+    "As frutas alimentam o corpo e a alma."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 17,
+   "enunciado": "Nas frases a seguir foram feitas modificações de modo a mudar o adjetivo da primeira frase para substantivo na segunda. Assinale a opção em que essa modificação é inadequada.",
+   "enun_raw": "Nas frases a seguir foram feitas modificações de modo a mudar o\nadjetivo da primeira frase para substantivo na segunda.\nAssinale a opção em que essa modificação é inadequada.",
+   "alts": [
+    "A afirmação categórica / a categorização da afirmação.",
+    "Uma frase prolixa / a prolixidade da frase.",
+    "Uma apresentação brilhante / o brilhantismo da apresentação.",
+    "A cor opaca / a opacidade da cor.",
+    "O céu escuro / a escuridão do céu. ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Suporte de Rede  Tipo Branca – Página 4"
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 18,
+   "enunciado": "“Um asno será sempre um asno, mesmo se o cobrires de ouro”. A ideia central dessa frase é a de que",
+   "enun_raw": "“Um asno será sempre um asno, mesmo se o cobrires de ouro”.\nA ideia central dessa frase é a de que",
+   "alts": [
+    "os animais nunca deixarão de ser animais.",
+    "os seres menores costumam apresentar-se como maiores.",
+    "a riqueza não deve ser desperdiçada.",
+    "muda-se a aparência, mas não a essência.",
+    "homens e animais se equiparam."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 19,
+   "enunciado": "As frases a seguir são construídas com dois segmentos. Assinale aquela em que não há oposição entre eles.",
+   "enun_raw": "As frases a seguir são construídas com dois segmentos. Assinale\naquela em que não há oposição entre eles.",
+   "alts": [
+    "Nos mortos eu sempre lia alguma coisa nova / e nos vivos ouvia repetir mil vezes mil coisas velhas.",
+    "Chama-se perseverança quando é por uma boa causa / e obstinação quando é por uma ruim.",
+    "O poder desgosta / quem não o possui.",
+    "O segredo de todo poder consiste em saber / que os outros são mais covardes do que nós.",
+    "Deus fez a fêmea / e os costureiros fizeram a mulher."
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 20,
+   "enunciado": "Observe o seguinte segmento textual, de autoria do célebre escritor francês Diderot: “Além do equador um homem não é inglês, holandês, francês, espanhol ou português. Ele se apega somente àqueles princípios e preconceitos de seu país de origem que justificam a sua conduta ou servem de desculpa para esta. Ele rasteja quando está fraco; ele é violento quando forte; ele tem pressa para adquirir, pressa para desfrutar, e é capaz de todo crime que o conduza mais rapidamente a seus objetivos. Ele é um tigre doméstico que retorna à selva; a sede de sangue toma conta dele outra vez. É assim que todos os europeus, cada um deles indistintamente, têm se mostrado nos países do Novo Mundo. Um delírio coletivo toma conta deles – a sede de ouro”. Todas as opções a seguir trazem informações explícitas ou implícitas contidas nesse texto. Assinale a opção que mostra uma informação explícita.",
+   "enun_raw": "Observe o seguinte segmento textual, de autoria do célebre\nescritor francês Diderot:\n“Além do equador um homem não é inglês, holandês, francês,\nespanhol ou português. Ele se apega somente àqueles princípios e\npreconceitos de seu país de origem que justificam a sua conduta\nou servem de desculpa para esta. Ele rasteja quando está fraco; ele\né violento quando forte; ele tem pressa para adquirir, pressa para\ndesfrutar, e é capaz de todo crime que o conduza mais\nrapidamente a seus objetivos. Ele é um tigre doméstico que retorna\nà selva; a sede de sangue toma conta dele outra vez. É assim que\ntodos os europeus, cada um deles indistintamente, têm se\nmostrado nos países do Novo Mundo. Um delírio coletivo toma\nconta deles – a sede de ouro”.\nTodas as opções a seguir trazem informações explícitas ou\nimplícitas contidas nesse texto.\nAssinale a opção que mostra uma informação explícita.",
+   "alts": [
+    "quando viajam para o Novo Mundo, todos os europeus pretendem enriquecer.",
+    "os europeus, quando no Novo Mundo, voltam a um estágio anterior primitivo, não respeitando as leis.",
+    "os europeus, culturalmente falando, são superiores aos povos do Novo Mundo.",
+    "os europeus, no Novo Mundo, apesar de diferentes países, se igualam em seu procedimento primitivo e ilegal.",
+    "os europeus procedem de forma irracional quando, no Novo Mundo, pretendem adquirir riqueza."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 21,
+   "enunciado": "Observe o texto a seguir. A palavra aborígine (ou aborígene) é com frequência empregada para designar autóctone de um país, nativo, indígena, principalmente em referência a populações originárias da Austrália. Sua origem está no latim aborígines, um, (os autóctones ou primeiros habitantes do Lácio e da Itália, cujos reis lendários são Latino, Saturno e Fauno). O vocábulo é geralmente explicado como derivado de ab origine (desde o princípio), se bem que seu emprego como etnônimo pelos historiadores romanos (entre eles Catão, Salústio e Tito Lívio) sugira tratar-se do nome de um povo. (Roosevelt Nogueira de Hollanda, Palavras – origens e curiosidades) A ideia central desse texto é a de",
+   "enun_raw": "Observe o texto a seguir.\nA palavra aborígine (ou aborígene) é com frequência empregada\npara designar autóctone de um país, nativo, indígena,\nprincipalmente em referência a populações originárias da\nAustrália. Sua origem está no latim aborígines, um, (os autóctones\nou primeiros habitantes do Lácio e da Itália, cujos reis lendários\nsão Latino, Saturno e Fauno). O vocábulo é geralmente explicado\ncomo derivado de ab origine (desde o princípio), se bem que seu\nemprego como etnônimo pelos historiadores romanos (entre eles\nCatão, Salústio e Tito Lívio) sugira tratar-se do nome de um povo.\n(Roosevelt Nogueira de Hollanda, Palavras – origens e curiosidades)\nA ideia central desse texto é a de",
+   "alts": [
+    "chamar a atenção do leitor para algumas curiosidades linguísticas.",
+    "indicar a provável origem etimológica de uma expressão.",
+    "justificar o significado do vocábulo aborígine.",
+    "documentar historicamente o surgimento de um vocábulo.",
+    "promover cientificamente o estudo das palavras."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 22,
+   "enunciado": "O filósofo Nietzsche escreveu: “Os jovens amam o que é interessante e peculiar, não importa até onde seja verdadeiro ou falso. Espíritos mais maduros amam na verdade aquilo que nela é interessante e peculiar. Por fim, cabeças totalmente amadurecidas amam a verdade também onde ela parece ingênua e simples e é enfadonha para o homem comum, porque notaram que a verdade costuma dizer com ar de simplicidade o que tem de mais alto em espírito”. (Eduardo Giannetti, O livro das citações) A ideia central desse texto é a de",
+   "enun_raw": "O filósofo Nietzsche escreveu:\n“Os jovens amam o que é interessante e peculiar, não importa até\nonde seja verdadeiro ou falso. Espíritos mais maduros amam na\nverdade aquilo que nela é interessante e peculiar. Por fim, cabeças\ntotalmente amadurecidas amam a verdade também onde ela\nparece ingênua e simples e é enfadonha para o homem comum,\nporque notaram que a verdade costuma dizer com ar de\nsimplicidade o que tem de mais alto em espírito”.\n(Eduardo Giannetti, O livro das citações)\nA ideia central desse texto é a de",
+   "alts": [
+    "mostrar que as verdades mais profundas são inalcançáveis.",
+    "indicar a causa de o homem comum não atingir a verdade.",
+    "distinguir interesses variados na observação da verdade.",
+    "demonstrar que as grandes verdades são simples na aparência.",
+    "criticar a forma superficial de algumas mentes."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 23,
+   "enunciado": "O projeto “Livro livre” publica uma explicação do responsável pela publicação digital de um romance de Adolfo Caminha: “O Projeto Livro Livre é uma iniciativa que propõe o compartilhamento, livre e gratuito, de obras literárias já em Domínio Público ou que tenham a sua divulgação devidamente autorizada, especialmente o livro em seu formato Digital. Sendo assim, não objetivamos fins comerciais ou promoção política. Tal qual o saudoso Nelson Jahr Garcia, pioneiro na divulgação do Livro Digital no idioma português, sempre estudei por conta do Estado, ou melhor, da Sociedade que paga impostos. Por isso, sinto-me também na obrigação de “retribuir ao menos uma gota do que ela me proporcionou”. Daí o nosso esforço que se resume na simplicidade e na solidariedade”. As informações contidas num texto podem ser explícitas ou implícitas. Entre as informações abaixo sobre o projeto citado, assinale aquela que se inclui entre as implícitas.",
+   "enun_raw": "O projeto “Livro livre” publica uma explicação do responsável pela\npublicação digital de um romance de Adolfo Caminha:\n“O Projeto Livro Livre é uma iniciativa que propõe o\ncompartilhamento, livre e gratuito, de obras literárias já em\nDomínio Público ou que tenham a sua divulgação devidamente\nautorizada, especialmente o livro em seu formato Digital. Sendo\nassim, não objetivamos fins comerciais ou promoção política. Tal\nqual o saudoso Nelson Jahr Garcia, pioneiro na divulgação do Livro\nDigital no idioma português, sempre estudei por conta do Estado,\nou melhor, da Sociedade que paga impostos. Por isso, sinto-me\ntambém na obrigação de “retribuir ao menos uma gota do que ela\nme proporcionou”. Daí o nosso esforço que se resume na\nsimplicidade e na solidariedade”.\nAs informações contidas num texto podem ser explícitas ou\nimplícitas. Entre as informações abaixo sobre o projeto citado,\nassinale aquela que se inclui entre as implícitas.",
+   "alts": [
+    "a ausência de interesses políticos na divulgação das obras.",
+    "a divulgação das obras segue exemplo anterior de Jahr Garcia.",
+    "as obras divulgadas são fruto da solidariedade dos responsáveis.",
+    "o projeto mostra a consciência social do seu criador.",
+    "a divulgação se restringe a obras literárias. ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Suporte de Rede  Tipo Branca – Página 5"
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 24,
+   "enunciado": "Assinale a frase em que o vocábulo SE está corretamente identificado.",
+   "enun_raw": "Assinale a frase em que o vocábulo SE está corretamente\nidentificado.",
+   "alts": [
+    "Se hoje não nos sentimos alegres, até quando esperaremos? / conjunção condicional.",
+    "O sorriso é o telégrafo sem fio com que a alma enamorada se confessa; / pronome recíproco.",
+    "Felicidade é ter uma família grande, amorosa, cuidadosa, que se preocupa com você, só que em outra cidade; / parte integrante do verbo.",
+    "Faça-se justiça, ainda que o mundo pereça / pronome indeterminador do sujeito.",
+    "Já sabes que crer-se feliz não é suficiente para sê-lo / pronome apassivador."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 25,
+   "enunciado": "Assinale a frase em que a preposição sublinhada é uma exigência de um termo anterior.",
+   "enun_raw": "Assinale a frase em que a preposição sublinhada é uma exigência\nde um termo anterior.",
+   "alts": [
+    "Não pergunte a um barbeiro se você precisa de um corte de cabelo.",
+    "Até paranoicos têm inimigos de verdade.",
+    "A imitação é a forma mais sincera de elogio.",
+    "Aqueles que vivem em casas de vidro não deveriam atirar pedras.",
+    "A mesma cerca que impede os outros de sair impede sua entrada."
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 26,
+   "enunciado": "Determinada Comissão da Assembleia Legislativa do Estado do Maranhão (ALEMA) terá de examinar uma proposição que veicula uma matéria em regime de prioridade. Assim, em regra, dita Comissão obedecerá ao seguinte prazo para exame dessa matéria:",
+   "enun_raw": "Determinada Comissão da Assembleia Legislativa do Estado do\nMaranhão (ALEMA) terá de examinar uma proposição que veicula\numa matéria em regime de prioridade.\nAssim, em regra, dita Comissão obedecerá ao seguinte prazo para\nexame dessa matéria:",
+   "alts": [
+    "cinco dias.",
+    "oito dias.",
+    "dez dias.",
+    "quinze dias.",
+    "trinta dias."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 27,
+   "enunciado": "A iniciativa popular de lei é um mecanismo singular de participação da sociedade civil nos rumos do governo. Por isso, é prevista também no Regimento Interno da Assembleia Legislativa do Estado do Maranhão (ALEMA), o qual veicula algumas regras para a tramitação de tais projetos de iniciativa popular. Acerca desse tema e à luz do referido Regimento Interno, avalie se as afirmativas a seguir são falsas (F) ou verdadeiras (V): ( ) Será lícito a entidade da sociedade civil patrocinar a apresentação de projeto de lei de iniciativa popular, responsabilizando-se inclusive pela coleta das assinaturas. ( ) Projeto de lei de iniciativa popular pode versar sobre o plano de carreiras do Ministério Público Estadual. ( ) O projeto de lei de iniciativa popular deve ser subscrito por, no mínimo, um por cento do eleitorado estadual, distribuído por pelo menos dezoito por cento dos municípios, com não menos de três décimos por cento dos eleitores de cada um deles. As afirmativas são, respectivamente,",
+   "enun_raw": "A iniciativa popular de lei é um mecanismo singular de participação\nda sociedade civil nos rumos do governo. Por isso, é prevista\ntambém no Regimento Interno da Assembleia Legislativa do\nEstado do Maranhão (ALEMA), o qual veicula algumas regras para\na tramitação de tais projetos de iniciativa popular.\nAcerca desse tema e à luz do referido Regimento Interno, avalie se\nas afirmativas a seguir são falsas (F) ou verdadeiras (V):\n( ) Será lícito a entidade da sociedade civil patrocinar a\napresentação de projeto de lei de iniciativa popular,\nresponsabilizando-se inclusive pela coleta das assinaturas.\n( ) Projeto de lei de iniciativa popular pode versar sobre o plano\nde carreiras do Ministério Público Estadual.\n( ) O projeto de lei de iniciativa popular deve ser subscrito por, no\nmínimo, um por cento do eleitorado estadual, distribuído por\npelo menos dezoito por cento dos municípios, com não menos\nde três décimos por cento dos eleitores de cada um deles.\nAs afirmativas são, respectivamente,",
+   "alts": [
+    "V – V – V.",
+    "V – V – F.",
+    "V – F – V.",
+    "F – V – F.",
+    "F – F – F."
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 28,
+   "enunciado": "A apreciação de Proposta de Emenda à Constituição do Estado do Maranhão está entre as atividades mais relevantes da Assembleia Legislativa do Estado do Maranhão (ALEMA) no exercício de seu poder constituinte decorrente. Acerca dessa competência no Regimento Interno da ALEMA, assinale a afirmativa correta.",
+   "enun_raw": "A apreciação de Proposta de Emenda à Constituição do Estado do\nMaranhão está entre as atividades mais relevantes da Assembleia\nLegislativa do Estado do Maranhão (ALEMA) no exercício de seu\npoder constituinte decorrente.\nAcerca dessa competência no Regimento Interno da ALEMA,\nassinale a afirmativa correta.",
+   "alts": [
+    "A proposta de Emenda à Constituição será submetida a três turnos de discussão e votação.",
+    "Será aprovada a proposta que obtiver, em todos os turnos de votação, o voto favorável da maioria absoluta dos membros da ALEMA, em votação nominal.",
+    "A matéria constante de proposta de Emenda à Constituição rejeitada ou havida por prejudicada pode ser objeto de nova proposta na mesma sessão legislativa se subscrita por maioria absoluta dos membros da ALEMA.",
+    "A Emenda à Constituição será promulgada pelo Presidente da ALEMA com o respectivo número de ordem e dela enviada cópia ao Governador do Estado e ao Presidente do Tribunal de Justiça.",
+    "A ALEMA apreciará proposta de Emenda à Constituição se for apresentada por mais da metade das Câmaras Municipais do Estado com a manifestação de cada uma delas, pela maioria relativa de seus membros. ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Suporte de Rede  Tipo Branca – Página 6"
+   ],
+   "gabarito": "E",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 29,
+   "enunciado": "Em determinada sessão plenária da Assembleia Legislativa do Estado do Maranhão (ALEMA), estavam presentes, ocupando as bancadas, deputados estaduais, convidados do Presidente, exparlamentares e funcionários da ALEMA cujas funções estavam diretamente ligadas à sessão plenária. Um dos deputados estaduais inscrito como orador solicitou ao Presidente para falar sentado e de sua bancada. Acerca dessa sessão, de acordo com o Regimento Interno da ALEMA, é correto afirmar que",
+   "enun_raw": "Em determinada sessão plenária da Assembleia Legislativa do\nEstado do Maranhão (ALEMA), estavam presentes, ocupando as\nbancadas, deputados estaduais, convidados do Presidente, ex-\nparlamentares e funcionários da ALEMA cujas funções estavam\ndiretamente ligadas à sessão plenária. Um dos deputados\nestaduais inscrito como orador solicitou ao Presidente para falar\nsentado e de sua bancada.\nAcerca dessa sessão, de acordo com o Regimento Interno da\nALEMA, é correto afirmar que",
+   "alts": [
+    "convidados do Presidente podem participar de sessão da ALEMA ocupando as bancadas.",
+    "funcionários da ALEMA que estejam a exercer funções diretamente ligadas à sessão podem permanecer no Plenário e, havendo vagas, inclusive ocupar bancadas.",
+    "em razão de já terem ocupado o cargo público no passado, exparlamentares possuem a prerrogativa regimental de, estando presentes às sessões, ocuparem bancadas que estejam vagas.",
+    "o orador deverá falar obrigatoriamente da tribuna, e não de sua bancada.",
+    "o orador deverá falar obrigatoriamente de pé, e não sentado."
+   ],
+   "gabarito": "A",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 30,
+   "enunciado": "José, servidor público da Assembleia Legislativa do Estado do Maranhão não reincidente em falta funcional, fez uma crítica ao Governador do Estado do Maranhão, com uso de palavras depreciativas, em determinado despacho em processo administrativo que estava sob sua condução. Sobre a conduta de José, à luz do Estatuto dos Servidores Públicos Civis do Estado do Maranhão, é correto afirmar que",
+   "enun_raw": "José, servidor público da Assembleia Legislativa do Estado do\nMaranhão não reincidente em falta funcional, fez uma crítica ao\nGovernador do Estado do Maranhão, com uso de palavras\ndepreciativas, em determinado despacho em processo\nadministrativo que estava sob sua condução.\nSobre a conduta de José, à luz do Estatuto dos Servidores Públicos\nCivis do Estado do Maranhão, é correto afirmar que",
+   "alts": [
+    "é lícito a José criticar autoridade pública em tal despacho, ainda que se utilize de palavras depreciativas, desde que seus atos não constituam crimes contra a honra.",
+    "José cometeu falta administrativa, sendo passível de punição com suspensão por até 15 (quinze) dias.",
+    "José cometeu falta administrativa, sendo passível de punição com multa correspondente a até 5 (cinco) dias de sua remuneração.",
+    "José cometeu falta administrativa, sendo passível de punição com pena de advertência por escrito.",
+    "José, por não ser reincidente, embora tenha cometido falta administrativa, é passível de punição com pena de advertência de forma oral."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "dup": true
+  },
+  {
+   "num": 31,
+   "enunciado": "Assinale a opção que corresponde ao valor binário resultante da conversão do endereço IP 192.168.10.50:",
+   "enun_raw": "Assinale a opção que corresponde ao valor binário resultante da\nconversão do endereço IP 192.168.10.50:",
+   "alts": [
+    "11000010.10101000.00001010.00110010",
+    "11000010.10101010.00001010.00110010",
+    "11000000.10101000.00001010.00110011",
+    "11000000.10101000.00001010.00110010",
+    "11000000.10101010.00001010.00110011"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 32,
+   "enunciado": "O prompt de comando (cmd.exe) no sistema operacional Windows (ou superior) é o meio pelo qual podemos executar tarefas sem o uso da interface gráfica. Assinale o comando utilizado para visualizar as configurações de rede.",
+   "enun_raw": "O prompt de comando (cmd.exe) no sistema operacional Windows\n(ou superior) é o meio pelo qual podemos executar tarefas sem o\nuso da interface gráfica.\nAssinale o comando utilizado para visualizar as configurações de\nrede.",
+   "alts": [
+    "ifconfig",
+    "netconfig",
+    "format",
+    "systeminfo",
+    "ipconfig"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 33,
+   "enunciado": "Um analista de suporte realiza a instalação do sistema operacional Windows ou superior, exceto a 11, em um computador com um processador de 64bits e 8Gb de memória RAM; ao fim da instalação notou-se que aproximadamente 4Gb de memória RAM foram reconhecidos pelo sistema operacional, considerando que não há nenhum problema de hardware. Assinale a opção que indica o procedimento que o analista de suporte deverá fazer para que o sistema operacional reconheça os 8Gb de memória RAM.",
+   "enun_raw": "Um analista de suporte realiza a instalação do sistema operacional\nWindows ou superior, exceto a 11, em um computador com um\nprocessador de 64bits e 8Gb de memória RAM; ao fim da\ninstalação notou-se que aproximadamente 4Gb de memória RAM\nforam reconhecidos pelo sistema operacional, considerando que\nnão há nenhum problema de hardware.\nAssinale a opção que indica o procedimento que o analista de\nsuporte deverá fazer para que o sistema operacional reconheça os\n8Gb de memória RAM.",
+   "alts": [
+    "Instalar novamente o sistema operacional Windows na versão 64 bits.",
+    "Realizar uma atualização do sistema operacional no Windows Update.",
+    "Realizar uma mudança de configuração no BIOS do computador.",
+    "Após uma mudança configuração no BIOS, reinstalar o sistema operacional.",
+    "Retirar a memória excedente para evitar problemas no funcionamento do Windows."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 34,
+   "enunciado": "Em um ambiente computacional com o sistema operacional Linux em funcionamento, a opção que caracteriza corretamente a função do comando sudo é",
+   "enun_raw": "Em um ambiente computacional com o sistema operacional Linux\nem funcionamento, a opção que caracteriza corretamente a\nfunção do comando sudo é",
+   "alts": [
+    "realizar o gerenciamento de permissões de contas de usuário.",
+    "efetuar elevação de privilégios para execução de comandos como super usuário, ou outro usuário.",
+    "remover arquivos de softwares após sua instalação.",
+    "configurar idiomas do teclado após a instalação do sistema operacional.",
+    "buscar atualizações do sistema operacional no repositório de softwares. ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Suporte de Rede  Tipo Branca – Página 7"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 35,
+   "enunciado": "No contexto da organização e arquitetura de computadores, está correto somente o que se afirma em",
+   "enun_raw": "No contexto da organização e arquitetura de computadores, está\ncorreto somente o que se afirma em",
+   "alts": [
+    "a arquitetura von Neumann é baseada no princípio da separação de dados e instruções em duas memórias distintas.",
+    "o protocolo MESI possui quatro estados: Modificada, Escrita, Sincronizada e Inválida.",
+    "a segmentação de instruções ou “pipelining” é uma técnica em que múltiplas instruções são sobrepostas na execução.",
+    "as GPUs (Graphics Processing Units) são exclusivamente utilizadas para processamento gráfico.",
+    "os processadores baseados na arquitetura ARM utilizam o conjunto de instruções CISC (Complete Instruction Set Computer)."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 36,
+   "enunciado": "No contexto dos dispositivos de armazenamento e sistemas de arquivo, assinale a opção que descreve corretamente a principal vantagem do alinhamento 4k.",
+   "enun_raw": "No contexto dos dispositivos de armazenamento e sistemas de\narquivo, assinale a opção que descreve corretamente a principal\nvantagem do alinhamento 4k.",
+   "alts": [
+    "O alinhamento 4K permite um acesso mais rápido aos dados armazenados, resultando em velocidades de leitura e gravação mais altas.",
+    "O alinhamento 4k aumenta a capacidade de armazenamento dos dispositivos.",
+    "O alinhamento 4K melhora a durabilidade e vida útil das unidades de armazenamento SSD, reduzindo o desgaste durante as operações de leitura e gravação.",
+    "O alinhamento 4K é uma técnica exclusiva dos discos rígidos mecânicos, não sendo aplicável às unidades de armazenamento SSD.",
+    "O alinhamento 4K é uma prática de segurança que protege os dados armazenados em unidades SSD contra acessos não autorizados."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 37,
+   "enunciado": "Considere um arquivo de texto chamado \"dados.txt\" com o seguinte conteúdo: Nome: Joselito Idade: 30 Profissão: Engenheiro Salário: 8000 Assinale o comando que irá procurar pela linha que contém “Salário” e, em seguida, imprimir o valor do salário somado a 1000:",
+   "enun_raw": "Considere um arquivo de texto chamado \"dados.txt\" com o\nseguinte conteúdo:\nNome: Joselito\nIdade: 30\nProfissão: Engenheiro\nSalário: 8000\nAssinale o comando que irá procurar pela linha que contém\n“Salário” e, em seguida, imprimir o valor do salário somado a 1000:",
+   "alts": [
+    "awk '/Salário:/ {s = $4} END {print s + 1000}' dados.txt",
+    "awk '/Salário:/ {s = $0} END {print s + 1000}' dados.txt",
+    "awk '/Salário:/ {print $2 + 1000}' dados.txt",
+    "awk '/Salário:/ {print $3 + 1000}' dados.txt",
+    "awk '/Salário:/ {print $4 + 1000}' < dados.txt"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 38,
+   "enunciado": "Acerca dos sistemas de numeração, assinale a opção que corresponde ao valor hexadecimal para o número decimal 4096.",
+   "enun_raw": "Acerca dos sistemas de numeração, assinale a opção que\ncorresponde ao valor hexadecimal para o número decimal 4096.",
+   "alts": [
+    "F100",
+    "F0",
+    "1F0",
+    "1000",
+    "FFF"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 39,
+   "enunciado": "A virtualização desempenha um papel fundamental na infraestrutura de TI moderna, oferecendo uma série de benefícios e vantagens. A importância da virtualização reside principalmente na capacidade de otimizar o uso de recursos de hardware, simplificar a administração de sistemas e fornecer maior flexibilidade e escalabilidade. Nesse contexto, assinale a opção que descreve corretamente a diferença entre um hipervisor tipo 1 e um hipervisor tipo 2.",
+   "enun_raw": "A virtualização desempenha um papel fundamental na\ninfraestrutura de TI moderna, oferecendo uma série de benefícios\ne vantagens. A importância da virtualização reside principalmente\nna capacidade de otimizar o uso de recursos de hardware,\nsimplificar a administração de sistemas e fornecer maior\nflexibilidade e escalabilidade.\nNesse contexto, assinale a opção que descreve corretamente a\ndiferença entre um hipervisor tipo 1 e um hipervisor tipo 2.",
+   "alts": [
+    "Um hipervisor tipo 1 é executado diretamente no hardware físico, enquanto um hipervisor tipo 2 é executado como um aplicativo em cima de um sistema operacional hospedeiro.",
+    "Um hipervisor tipo 2 é executado diretamente no hardware físico, enquanto um hipervisor tipo 1 é executado como um aplicativo em cima de um sistema operacional hospedeiro.",
+    "Um hipervisor tipo 1 é projetado exclusivamente para virtualizar servidores, enquanto um hipervisor tipo 2 é projetado para virtualizar desktops e laptops.",
+    "Um hipervisor tipo 1 suporta apenas virtualização completa, enquanto um hipervisor tipo 2 suporta apenas virtualização parcial.",
+    "Um hipervisor tipo 2 pode suportar paravirtualização enquanto o hipervisor tipo 1 não é capaz."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 40,
+   "enunciado": "O RAID (Redundant Array of Independent Disks) é uma tecnologia utilizada para melhorar o desempenho, confiabilidade e capacidade de armazenamento de sistemas de armazenamento de dados. Assinale a opção que contém o número mínimo de discos necessários para implementar um arranjo RAID 5.",
+   "enun_raw": "O RAID (Redundant Array of Independent Disks) é uma tecnologia\nutilizada para melhorar o desempenho, confiabilidade e\ncapacidade de armazenamento de sistemas de armazenamento de\ndados.\nAssinale a opção que contém o número mínimo de discos\nnecessários para implementar um arranjo RAID 5.",
+   "alts": [
+    "1 disco",
+    "2 discos",
+    "3 discos",
+    "4 discos",
+    "5 discos"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 41,
+   "enunciado": "O backup é a cópia de segurança dos dados, essencial para proteger informações contra perdas e garantir a recuperação em caso de falhas ou desastres. Nesse contexto, assinale a opção que representa corretamente a política de backup completo.",
+   "enun_raw": "O backup é a cópia de segurança dos dados, essencial para\nproteger informações contra perdas e garantir a recuperação em\ncaso de falhas ou desastres.\nNesse contexto, assinale a opção que representa corretamente a\npolítica de backup completo.",
+   "alts": [
+    "A política de backup completo copia apenas os arquivos modificados desde o último backup incremental.",
+    "A política de backup completo envolve a cópia de todos os dados selecionados em cada execução, independentemente de terem sido modificados ou não.",
+    "A política de backup completo copia apenas os arquivos modificados desde o último backup diferencial.",
+    "A política de backup completo copia apenas os arquivos mais recentes desde o último backup completo.",
+    "A política de backup completo copia apenas os arquivos mais antigos desde o último backup completo. ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Suporte de Rede  Tipo Branca – Página 8"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 42,
+   "enunciado": "Assinale a opção que representa o comando mais adequado para conceder permissão de execução às permissões existentes do arquivo “teste.sh” em um ambiente Linux.",
+   "enun_raw": "Assinale a opção que representa o comando mais adequado para\nconceder permissão de execução às permissões existentes do\narquivo “teste.sh” em um ambiente Linux.",
+   "alts": [
+    "chmod +x teste.sh",
+    "chmod 644 teste.sh",
+    "chmod +e teste.sh",
+    "chmod 664 teste.sh",
+    "chmod -c teste.sh"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 43,
+   "enunciado": "Um endereço IPv6 é formado por oito grupos de quatro dígitos hexadecimais. Com base nessa informação, assinale a opção que indica a quantidade em bits de um endereço IPv6.",
+   "enun_raw": "Um endereço IPv6 é formado por oito grupos de quatro dígitos\nhexadecimais. Com base nessa informação, assinale a opção que\nindica a quantidade em bits de um endereço IPv6.",
+   "alts": [
+    "128 bits",
+    "256 bits",
+    "32 bits",
+    "64 bits",
+    "16 bits"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 44,
+   "enunciado": "Um administrador de redes trabalha em uma corporação que possui em seu escritório sede, uma rede configurada com endereços IPv4 na sub-rede 192.168.10.0/24, sendo que os endereços 192.168.10.0 e 192.168.10.255 são reservados para identificação da rede e para broadcast, respectivamente. Nesse contexto, a forma correta de fornecer endereços IPv4 disponíveis de forma automática aos dispositivos conectados a esta rede é por meio de um servidor:",
+   "enun_raw": "Um administrador de redes trabalha em uma corporação que\npossui em seu escritório sede, uma rede configurada com\nendereços IPv4 na sub-rede 192.168.10.0/24, sendo que os\nendereços 192.168.10.0 e 192.168.10.255 são reservados para\nidentificação da rede e para broadcast, respectivamente.\nNesse contexto, a forma correta de fornecer endereços IPv4\ndisponíveis de forma automática aos dispositivos conectados a\nesta rede é por meio de um servidor:",
+   "alts": [
+    "NAT.",
+    "DNS.",
+    "FTP.",
+    "HTTP.",
+    "DHCP."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 45,
+   "enunciado": "Uma corporação possui uma rede local em funcionamento com a faixa de endereços IPv4 192.168.10.0/24 - 192.168.10.255/24, sendo fixado o endereço 192.168.10.1 para o endereço do gateway e servidor DHCP. Um analista de suporte precisa de 5 endereços de rede desse intervalo para dedicá-los a 3 impressoras de rede e 2 servidores, sendo um servidor de FTP e outro para DNS. A solução a ser adotada pelo analista de suporte de forma que os endereços IPv4 continuem sendo distribuídos de forma dinâmica é",
+   "enun_raw": "Uma corporação possui uma rede local em funcionamento com a\nfaixa de endereços IPv4 192.168.10.0/24 - 192.168.10.255/24,\nsendo fixado o endereço 192.168.10.1 para o endereço do\ngateway e servidor DHCP. Um analista de suporte precisa de 5\nendereços de rede desse intervalo para dedicá-los a 3 impressoras\nde rede e 2 servidores, sendo um servidor de FTP e outro para DNS.\nA solução a ser adotada pelo analista de suporte de forma que os\nendereços IPv4 continuem sendo distribuídos de forma dinâmica\né",
+   "alts": [
+    "reservar uma faixa de endereços IPv4 com o mínimo de 5 endereços na configuração do servidor DHCP, com intervalo entre 192.168.10.2/24 e 192.168.10.254/24.",
+    "reservar uma faixa de endereços IPv4 com o mínimo de 6 endereços na configuração do servidor DHCP, com intervalo entre 192.168.10.0/24 e 192.168.10.255/24.",
+    "não utilizar mais o serviço de DHCP e distribui-los de forma estática.",
+    "reservar uma faixa de endereços IPv4 com o mínimo de 5 endereços na configuração do servidor DHCP, utilizando somente endereços entre 192.168.10.240/24 e 192.168.10.254/24.",
+    "realizar a instalação e configuração de um servidor NAT para fazer a reserva de 5 endereços IPv4."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 46,
+   "enunciado": "O modelo OSI (Open System Interconnection) é um modelo de referência que descreve como os sistemas de rede devem se comunicar entre si. Ele define sete camadas que organizam as diferentes funções de comunicação em uma rede. Sua importância reside em fornecer uma estrutura padronizada que permite a interoperabilidade entre diferentes dispositivos e protocolos, facilitando o desenvolvimento, implementação e solução de problemas em redes de computadores. Nesse contexto, roteadores, hubs e switches são equipamentos que pertencem, respectivamente, às seguintes camadas do modelo OSI:",
+   "enun_raw": "O modelo OSI (Open System Interconnection) é um modelo de\nreferência que descreve como os sistemas de rede devem se\ncomunicar entre si. Ele define sete camadas que organizam as\ndiferentes funções de comunicação em uma rede. Sua importância\nreside em fornecer uma estrutura padronizada que permite a\ninteroperabilidade entre diferentes dispositivos e protocolos,\nfacilitando o desenvolvimento, implementação e solução de\nproblemas em redes de computadores.\nNesse contexto, roteadores, hubs e switches são equipamentos\nque pertencem, respectivamente, às seguintes camadas do\nmodelo OSI:",
+   "alts": [
+    "Camada 2, Camada 1, Camada 3.",
+    "Camada 1, Camada 2, Camada 3.",
+    "Camada 2, Camada 3, Camada 1.",
+    "Camada 3, Camada 2, Camada 1.",
+    "Camada 3, Camada 1, Camada 2."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 47,
+   "enunciado": "O Modelo TCP/IP é um conjunto de protocolos de comunicação usado para interconectar dispositivos em redes de computadores amplamente utilizado. Em comparação com o modelo de referência OSI, o modelo TCP/IP possui apenas 4 camadas. A camada do modelo TCP/IP que engloba as camadas de sessão, apresentação e aplicação do modelo OSI é a camada",
+   "enun_raw": "O Modelo TCP/IP é um conjunto de protocolos de comunicação\nusado para interconectar dispositivos em redes de computadores\namplamente utilizado. Em comparação com o modelo de\nreferência OSI, o modelo TCP/IP possui apenas 4 camadas.\nA camada do modelo TCP/IP que engloba as camadas de sessão,\napresentação e aplicação do modelo OSI é a camada",
+   "alts": [
+    "enlace.",
+    "transporte.",
+    "rede.",
+    "aplicação.",
+    "internet."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 48,
+   "enunciado": "As redes de computadores que possuem uma área geográfica extensa, como países ou até mesmo uma extensão global, são classificadas como",
+   "enun_raw": "As redes de computadores que possuem uma área geográfica\nextensa, como países ou até mesmo uma extensão global, são\nclassificadas como",
+   "alts": [
+    "LANs.",
+    "WANs.",
+    "PANs.",
+    "MANs.",
+    "SANs."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 49,
+   "enunciado": "De acordo com a norma NBR 14.565, o comprimento máximo admitido para o cabeamento metálico é de",
+   "enun_raw": "De acordo com a norma NBR 14.565, o comprimento máximo\nadmitido para o cabeamento metálico é de",
+   "alts": [
+    "100m.",
+    "200m.",
+    "400m.",
+    "90m.",
+    "2000m."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 50,
+   "enunciado": "Assinale a opção que indica um protocolo utilizado em aplicações de correio eletrônico que permite ao usuário acessar suas mensagens sem a necessidade de realizar o download das mensagens do servidor.",
+   "enun_raw": "Assinale a opção que indica um protocolo utilizado em aplicações\nde correio eletrônico que permite ao usuário acessar suas\nmensagens sem a necessidade de realizar o download das\nmensagens do servidor.",
+   "alts": [
+    "SMTP – Simple Mail Transfer Protocol.",
+    "TCP – Transmision Control Protocol.",
+    "IP – Internet Protocol.",
+    "POP3 – Post Office Protocol – versão 3.",
+    "IMAP – Internet Message Access Protocol ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Suporte de Rede  Tipo Branca – Página 9"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 51,
+   "enunciado": "As taxas de transmissão das redes Ethernet, Fast Ethernet e Gigabit Ethernet são, respectivamente,",
+   "enun_raw": "As taxas de transmissão das redes Ethernet, Fast Ethernet e Gigabit\nEthernet são, respectivamente,",
+   "alts": [
+    "100 Mbps; 1 Gbps; 10 Gbps.",
+    "100 Gbps; 1 Gbps; 100 Gbps.",
+    "10 Mbps; 100 Mbps; 1 Gbps.",
+    "1 Gbps; 10 Gbps; 100 Gbps.",
+    "10 Mbps; 10 Gbps; 10 Gbps."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 52,
+   "enunciado": "No contexto de roteamento em redes de computadores, assinale a opção que descreve a diferença fundamental entre roteamento estático e roteamento dinâmico.",
+   "enun_raw": "No contexto de roteamento em redes de computadores, assinale\na opção que descreve a diferença fundamental entre roteamento\nestático e roteamento dinâmico.",
+   "alts": [
+    "O roteamento estático utiliza tabelas de roteamento atualizadas automaticamente, enquanto o roteamento dinâmico requer atualizações manuais.",
+    "O roteamento estático possui a habilidade de se adaptar dinamicamente às mudanças na topologia da rede, ao passo que o roteamento dinâmico requer uma configuração fixa dos roteadores.",
+    "No roteamento estático, as rotas são configuradas manualmente pelos administradores de rede, enquanto no roteamento dinâmico, as rotas são aprendidas e ajustadas automaticamente por um protocolo de roteamento.",
+    "O roteamento estático utiliza algoritmos de roteamento avançados, enquanto o roteamento dinâmico é baseado em listas de endereços pré-configuradas.",
+    "O roteamento estático é exclusivamente empregado em redes de grande escala, enquanto o roteamento dinâmico é mais adequado para redes de pequena escala com topologia estável."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 53,
+   "enunciado": "Após configurar o IP 220.42.17.6/29 na interface do seu roteador, juntamente com o gateway padrão (default gateway) configurado como 220.42.17.7, você percebe que o roteador não consegue fazer ping para nenhum dispositivo remoto. Com base no cenário apresentado, assinale a opção que melhor descreve o que está impedindo o roteador de fazer ping em dispositivos remotos.",
+   "enun_raw": "Após configurar o IP 220.42.17.6/29 na interface do seu roteador,\njuntamente com o gateway padrão (default gateway) configurado\ncomo 220.42.17.7, você percebe que o roteador não consegue\nfazer ping para nenhum dispositivo remoto.\nCom base no cenário apresentado, assinale a opção que melhor\ndescreve o que está impedindo o roteador de fazer ping em\ndispositivos remotos.",
+   "alts": [
+    "O endereço IP da interface do roteador está incorreto.",
+    "O endereço IP do gateway padrão (default gateway) não faz parte da mesma sub-rede.",
+    "O endereço de IP do gateway padrão (default gateway) é o endereço de broadcast desta sub-rede.",
+    "O provedor de serviços de internet está bloqueando o tráfego de saída.",
+    "O roteador está com defeito e precisa ser substituído."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 54,
+   "enunciado": "José é administrador de um servidor web Apache e percebeu que os visitantes podem visualizar a lista de diretórios disponíveis ao acessar a URL raiz do site. Com base nesse contexto, a diretiva do Apache que deve ser configurada para desativar a exibição dos diretórios é:",
+   "enun_raw": "José é administrador de um servidor web Apache e percebeu que\nos visitantes podem visualizar a lista de diretórios disponíveis ao\nacessar a URL raiz do site.\nCom base nesse contexto, a diretiva do Apache que deve ser\nconfigurada para desativar a exibição dos diretórios é:",
+   "alts": [
+    "Options +Indexes",
+    "Options -Indexes",
+    "DisableIndexes ON",
+    "DisableIndexes OFF",
+    "DenyIndexes"
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 55,
+   "enunciado": "Assinale a opção que melhor descreve a função principal do protocolo ARP (Address Resolution Protocol) em uma rede de comunicação de dados.",
+   "enun_raw": "Assinale a opção que melhor descreve a função principal do\nprotocolo ARP (Address Resolution Protocol) em uma rede de\ncomunicação de dados.",
+   "alts": [
+    "Estabelecer conexões seguras entre redes locais (LANs) e redes de longa distância (WANs).",
+    "Gerenciar o tráfego de rede e otimizar o desempenho das transmissões de dados.",
+    "Fornecer serviços de compartilhamento de arquivos e impressoras em uma rede local (LAN).",
+    "Converter endereços IP em endereços físicos (MAC) para possibilitar a comunicação entre dispositivos na mesma rede local (LAN).",
+    "Controlar o acesso à Internet e proteger a rede contra ataques externos."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 56,
+   "enunciado": "O acesso remoto SSH permite conexões seguras e criptografadas entre sistemas, permitindo aos usuários controlar e administrar remotamente servidores e dispositivos de rede de forma eficiente e confiável. Assinale a opção que indica a finalidade do arquivo “known_hosts” no contexto do SSH.",
+   "enun_raw": "O acesso remoto SSH permite conexões seguras e criptografadas\nentre sistemas, permitindo aos usuários controlar e administrar\nremotamente servidores e dispositivos de rede de forma eficiente\ne confiável.\nAssinale a opção que indica a finalidade do arquivo “known_hosts”\nno contexto do SSH.",
+   "alts": [
+    "Armazenar as chaves públicas dos servidores remotos que o cliente SSH acessou.",
+    "Registrar os usuários permitidos a se conectar ao servidor ssh",
+    "Armazenamento dos logs de atividades realizadas através do SSH.",
+    "Manter uma lista dos servidores SSH disponíveis em uma rede local.",
+    "Armazenar as chaves privadas do servidor local."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 57,
+   "enunciado": "O banco de dados relacional de uma escola contém as tabelas denominadas TB_STUDENT_A e TB_STUDENT_B e ambas possuem apenas as colunas ID e NAME. O conteúdo dessas tabelas está detalhado a seguir: Analise a seguinte consulta em linguagem SQL: SELECT * FROM TB_STUDENT_A LEFT JOIN TB_STUDENT_B ON TB_STUDENT_A.NAME=TB_STUDENT_B.NAME. O número de linhas do resultado produzido pela execução deste comando SQL sobre o banco de dados desta escola, excetuada a linha de títulos, é:",
+   "enun_raw": "O banco de dados relacional de uma escola contém as tabelas\ndenominadas TB_STUDENT_A e TB_STUDENT_B e ambas possuem\napenas as colunas ID e NAME.\nO conteúdo dessas tabelas está detalhado a seguir:\nAnalise a seguinte consulta em linguagem SQL:\nSELECT *\nFROM TB_STUDENT_A\nLEFT JOIN TB_STUDENT_B\nON TB_STUDENT_A.NAME=TB_STUDENT_B.NAME.\nO número de linhas do resultado produzido pela execução deste\ncomando SQL sobre o banco de dados desta escola, excetuada a\nlinha de títulos, é:",
+   "alts": [
+    "2.",
+    "3.",
+    "4.",
+    "5.",
+    "6. ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Suporte de Rede  Tipo Branca – Página 10"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 58,
+   "enunciado": "Analise o código a seguir em linguagem Bash Script contido no arquivo calc.sh: Ao executar a linha de comando bash calc.sh X=10 Y=30 em um terminal, será escrito na saída padrão:",
+   "enun_raw": "Analise o código a seguir em linguagem Bash Script contido no\narquivo calc.sh:\nAo executar a linha de comando bash calc.sh X=10 Y=30 em um\nterminal, será escrito na saída padrão:",
+   "alts": [
+    "20;",
+    "30;",
+    "40;",
+    "50;",
+    "60."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 59,
+   "enunciado": "Na linguagem de programação HTML 5, o atributo que pode ser incluído no elemento <input> para indicar que o usuário não pode editar o conteúdo deste elemento é:",
+   "enun_raw": "Na linguagem de programação HTML 5, o atributo que pode ser\nincluído no elemento <input> para indicar que o usuário não pode\neditar o conteúdo deste elemento é:",
+   "alts": [
+    "autocomplete=“off”.",
+    "placeholder.",
+    "readonly.",
+    "required.",
+    "size=“0”."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 60,
+   "enunciado": "Analise o código a seguir de um documento HTML: Considerando as marcações presentes neste documento, é correto afirmar que as palavras Título, Subtítulo e Parágrafo serão apresentadas, respectivamente, nas cores",
+   "enun_raw": "Analise o código a seguir de um documento HTML:\nConsiderando as marcações presentes neste documento, é correto\nafirmar que as palavras Título, Subtítulo e Parágrafo serão\napresentadas, respectivamente, nas cores",
+   "alts": [
+    "azul, verde e preta.",
+    "azul, vermelha e verde.",
+    "preta, verde e preta.",
+    "vermelha, azul e verde.",
+    "vermelha, azul e preta. ASSEMBLEIA LEGISLATIVA DO ESTADO DO MARANHÃO - ALEMA FGV Técnico de Gestão Administrativa - Analista de Suporte de Rede  Tipo Branca – Página 11 Questão Discursiva Observe o seguinte texto do filósofo Friedrich Nietzsche: “Buscar trabalho pelo salário – nisso quase todos os homens dos países civilizados são iguais; para eles o trabalho é um meio, não um fim em si; e por isso são pouco refinados na escolha do trabalho, desde que proporcione uma boa renda. Mas existem seres raros, que preferem morrer a trabalhar sem ter prazer no trabalho: são aqueles seletivos, difíceis de satisfazer, aos quais não serve uma boa renda, se o trabalho mesmo não for a maior de todas as rendas. A essa rara espécie de homem pertencem os artistas e contemplativos de todos os gêneros, mas também os ociosos que passam a vida a caçar, em viagens, em atividades amorosas e aventuras. Todos estes querem o trabalho e a necessidade enquanto estejam associados ao prazer, e até o mais duro e difícil trabalho, se tiver de ser. De outro modo são de uma resoluta indolência, ainda que ela traga miséria, desonra, perigo para a saúde e a vida. Não é o tédio que eles tanto receiam, mas o trabalho sem prazer; necessitam mesmo de muito tédio, para serem bem-sucedidos no seu trabalho”. (1882) Esse texto trata das relações das pessoas com o trabalho no século XIX. E você, qual a sua visão acerca do trabalho em sua vida? Como você o encara? Diga o que pensa a respeito, num texto dissertativo-argumentativo, em linguagem culta, com no mínimo 15 e no máximo 20 linhas. 1 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 2 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 3 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 4 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 5 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 6 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 7 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 8 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 9 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 10 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 11 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 12 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 13 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 14 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 15 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 16 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 17 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 18 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 19 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 20 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  }
+ ]
+}

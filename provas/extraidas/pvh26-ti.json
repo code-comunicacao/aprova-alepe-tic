@@ -1,0 +1,723 @@
+{
+ "meta": {
+  "orgao": "Câmara de Porto Velho",
+  "ano": 2026,
+  "banca": "IBGP",
+  "cargo": "Analista de Tecnologia e Informática"
+ },
+ "textos": {
+  "T1": "Da arte de falar mal\nDurante anos, mantive no Correio da Manhã, num canto da capa do segundo caderno, um espaço assim\nintitulado: \"Da arte de falar mal\". Até hoje me perguntam a razão de uma rubrica que, entre outras coisas, me\nlevou para a prisão seis vezes por delito de opinião. Num dos interrogatórios a que fui submetido, o coronel\nque presidia o IPM (Inquérito Policial Militar) quis saber por que eu falava tão mal do regime militar que\nentão se instalava. Eu respondi que não podia mudar o título da minha coluna, falando bem de qualquer coisa.\nMas a ideia do título não foi minha. Devo-a a Maura Cançado Lopes, colega no suplemento dominical\ndo Jornal do Brasil, um caderno dedicado às artes, que, depois de algum tempo, já em sua fase terminal, saía\npontualmente aos sábados. Ela escrevia contos maravilhosos, chamou a atenção das editoras, teve dois livros\npublicados, que receberam crítica consagradora. Hospício É Deus foi colocado à altura de Clarice Lispector,\nque aliás a admirava. Escreveu também O Sofredor do Ver – um dos melhores que já li em minha vida.\nMaura namorava Luiz Reis, o Cabeleira, parceiro de Haroldo Barbosa em \"Cara de Palhaço\" e\n\"Momentos São\", dois sucessos absolutos daquela época, gravados por Elizeth Cardoso. Um dia, quis sair\ncomigo. Eu tinha uma Hudson conversível, ela me perguntou se eu era rico, se eu podia comprar um navio.\nRespondi que sim – e ela colocou essa cena em seu romance, com meu nome e tudo.\nMas foi nessa mesma tarde que ela me fez parar na Urca, diante da baía que entardecia, e me explicou:\n\"Chamei você para falarmos mal de todo mundo. Falar mal é uma arte\".\nNem lembro mais de quem falamos mal. Creio que não tenha escapado ninguém, a começar pelo\npessoal do JB: Décio Pignatari, Reynaldo Jardim, Ferreira Gullar, Oliveira Bastos, Walmir Ayala, Mário\nPedrosa, Carlinhos de Oliveira, os irmãos Campos, José Lino Grünewald, Assis Brasil, José Louzeiro, não\nabrimos exceção nem para o doce Mário Faustino, que havia morrido dias antes. Todos nossos amigos, amigos\nqueridos por sinal.\nMais ou menos na mesma época, recebi recado de um vizinho do Posto 6 que estava gripado, ardendo\nem febre, mas queria me ver. Ele não tinha carro e eu guardava o meu na vaga de sua garagem; nunca me\ncobrou aluguel nem carona, pois adorava andar de ônibus.\nFui. Encontrei-o na cama, lendo um troço complicado que depois vim a saber que era a gramática de\num dialeto do Vietnã. Embaixador aposentado, escritor de sucesso, ele gostava de aprender coisas inúteis e\ncom elas escrevia obras-primas.\n– Estou aqui – disse. – Algum recado?\n– Não. Há dias que não falo mal de ninguém. Chamei-o para isso.\nTrês horas depois, já sem febre, ele me levou até a porta de seu apartamento. Com os olhos de gato\nacesos, olhou-me severamente e, com o orgulho que lhe era próprio (referia-se a si mesmo sempre na terceira\npessoa), admitiu:\n– Puxa! Como falamos mal de todo mundo!\nMorreria em breve, poucas horas depois de um discurso que levou mais de três anos para ter coragem\nde fazer e no qual só falou bem dos outros. Acho que o sacrifício lhe custou a vida.\nFoi ele que me ensinou a regra fundamental da arte de falar mal: \"Só fale mal dos ausentes, nunca dos\npresentes\". Pode parecer uma obviedade. Mas o meu amigo e vizinho era também acusado de obviedades\ngeniais em sua obra literária. Uma de suas frases mais famosas ainda é citada: \"Viver é muito perigoso\".\nPulando no tempo que pulou sobre todos. Morreu o jornal em que trabalhava, morreu a Maura, morreu\no meu amigo ex-embaixador, morreu até o doce Mário Faustino num desastre de avião. Ninguém é imortal,\ncom exceção de uma amiga famosa, romancista histórica, que me quis tornar imortal como ela.\nHoje, não mais se fazem aquelas constrangedoras visitas aos imortais, antes que eles morram. Pelo\ncontrário, a afobação de um candidato à imortalidade é letal. Adoentada, sem poder sair de casa, ela me pediu\npela sobrinha e secretária que fosse à sua casa buscar o seu voto. É evidente que fui, pois muito queria vê-la.\nEla me recebeu nordestinamente afável. Sentada em sua cadeira de palhinha, com ares de senhora-de-\nengenho, esticou-me o envelope branco:\n\n– Toma. Aqui estão os meus votos. Agora não falemos mais em literatura. Vamos falar mal de todo\nmundo!\nTambém saí tarde de sua casa. Não deixamos pedra sobre pedra e, seguindo o conselho do ex-\nembaixador, só falamos mal dos ausentes, que era o restante da humanidade, pois em sua sala só havia a\nvisitada e o visitante.\nPor essas e outras, sempre admirei o Antônio Callado, que definia os personagens do nosso tempo em\nduas categorias: os que tinham boa presença e os que tinham péssima ausência. Boa presença era quando todos\nfalavam bem de um sujeito presente. Péssima ausência era quando, ausente, o sujeito monopolizava a\nconversa, cada qual juntando um graveto para queimar na alegre pira da maledicência.\nE, com aquele jeito de único inglês da vida real, Callado completava a sua frase: \"O mais gostoso de\ntudo isso é que o bom presente e o mau ausente são sempre a mesma pessoa\".\nCONY, Carlos Heitor. In: SANTOS, Joaquim Ferreira dos. As cem melhores crônicas brasileiras (org. e int.). Rio de Janeiro: Objetiva, 2007.\np. 332-334."
+ },
+ "questoes": [
+  {
+   "num": 1,
+   "enunciado": "No texto “Da arte de falar mal”, Carlos Heitor Cony reflete sobre a prática da maledicência a partir de experiências pessoais e de convivência intelectual. Considerando o texto como um todo, pode-se afirmar, EXCETO:",
+   "enun_raw": "No texto “Da arte de falar mal”, Carlos Heitor Cony reflete sobre a prática da maledicência a partir de\nexperiências pessoais e de convivência intelectual. Considerando o texto como um todo, pode-se afirmar,\nEXCETO:",
+   "alts": [
+    "O autor associa o ato de “falar mal” a uma forma de convivência social e intelectual marcada pela ironia e pela cumplicidade entre amigos.",
+    "O cronista utiliza episódios pessoais para construir uma crônica memorialística, mesclando humor, crítica e reflexão sobre a vida cultural brasileira.",
+    "Apresenta-se a maledicência como uma prática que deve ser exercida com certas regras implícitas, como a de evitar falar mal dos presentes.",
+    "No texto, defende-se explicitamente que falar mal dos outros é moralmente superior a falar bem, sendo essa a principal mensagem ética do texto.",
+    "O autor recorre a personagens reais do meio literário e jornalístico para reforçar o caráter verossímil e histórico de sua narrativa."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 2,
+   "enunciado": "A crônica de Carlos Heitor Cony articula memória pessoal, crítica cultural e ironia. Considerando os recursos discursivos e temáticos mobilizados pelo autor, assinale a alternativa que NÃO condiz com uma interpretação adequada do texto.",
+   "enun_raw": "A crônica de Carlos Heitor Cony articula memória pessoal, crítica cultural e ironia. Considerando os recursos\ndiscursivos e temáticos mobilizados pelo autor, assinale a alternativa que NÃO condiz com uma interpretação\nadequada do texto.",
+   "alts": [
+    "O título da crônica adquire sentido ambíguo, pois “falar mal” ultrapassa a simples maledicência e se transforma em prática social, estética e intelectual.",
+    "A enumeração de nomes próprios do meio literário e jornalístico contribui para a construção de um ethos autoral marcado pela convivência cultural e pela autoridade memorialística.",
+    "O texto constrói uma crítica indireta aos regimes autoritários, ao associar o “delito de opinião” à impossibilidade de “falar bem” sem falsear a própria identidade discursiva.",
+    "A crônica sustenta que a maledicência é uma virtude ética superior, defendendo-a como comportamento moralmente exemplar e universalmente desejável.",
+    "O humor do texto decorre, em grande parte, do contraste entre situações aparentemente triviais e reflexões profundas sobre vida, morte e relações humanas."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 3,
+   "enunciado": "A respeito da figura do ex-embaixador mencionada na crônica, é INCORRETO afirmar que:",
+   "enun_raw": "A respeito da figura do ex-embaixador mencionada na crônica, é INCORRETO afirmar que:",
+   "alts": [
+    "Ele é apresentado como alguém intelectualmente sofisticado, interessado em saberes considerados “inúteis”, mas capazes de gerar obras relevantes.",
+    "Sua relação com o narrador é marcada por cumplicidade afetiva e intelectual, evidenciada pelo prazer compartilhado em “falar mal de todo mundo”.",
+    "A melhora momentânea de seu estado de saúde após o encontro sugere, de forma irônica, um efeito terapêutico da maledicência.",
+    "Seu discurso final, no qual só fala bem dos outros, é apresentado como coerente com a “arte de falar mal” defendida ao longo do texto.",
+    "Ele é responsável por formular a regra fundamental da arte de falar mal: a de que se deve falar mal apenas dos ausentes."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 4,
+   "enunciado": "Considere as afirmativas a seguir, a respeito da construção de sentido no texto: I. A recorrência da morte de personagens e instituições reforça a ideia de transitoriedade da vida e da memória cultural. II. A noção de “imortalidade” é tratada de modo irônico, especialmente no contexto das academias e do desejo de consagração literária. III. O narrador assume postura distanciada e impessoal, evitando envolver-se emocionalmente com os episódios narrados. IV. A crônica sugere que falar mal pode funcionar como mecanismo de sociabilidade e de afirmação de laços afetivos. Assinale a alternativa que indica a(s) afirmativa(s) CORRETA(S):",
+   "enun_raw": "Considere as afirmativas a seguir, a respeito da\nconstrução de sentido no texto:\nI. A recorrência da morte de personagens e\ninstituições reforça a ideia de\ntransitoriedade da vida e da memória\ncultural.\nII. A noção de “imortalidade” é tratada de\nmodo irônico, especialmente no contexto\ndas academias e do desejo de consagração\nliterária.\nIII. O narrador assume postura distanciada e\nimpessoal, evitando envolver-se\nemocionalmente com os episódios\nnarrados.\nIV. A crônica sugere que falar mal pode\nfuncionar como mecanismo de\nsociabilidade e de afirmação de laços\nafetivos.\nAssinale a alternativa que indica a(s) afirmativa(s)\nCORRETA(S):",
+   "alts": [
+    "Apenas I e II.",
+    "Apenas I, II e IV.",
+    "Apenas III e IV.",
+    "Apenas II e III.",
+    "I, II, III e IV."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 5,
+   "enunciado": "No que se refere às estratégias narrativas e ao posicionamento do narrador em “Da arte de falar mal”, assinale a alternativa CORRETA:",
+   "enun_raw": "No que se refere às estratégias narrativas e ao\nposicionamento do narrador em “Da arte de falar\nmal”, assinale a alternativa CORRETA:",
+   "alts": [
+    "O narrador constrói uma imagem de si mesmo como vítima passiva dos acontecimentos históricos, eximindo-se de qualquer responsabilidade por suas escolhas discursivas.",
+    "A organização não linear do texto, marcada por saltos temporais e episódios aparentemente desconexos, contribui para reforçar o caráter memorialístico e reflexivo da crônica.",
+    "A ironia presente na crônica decorre exclusivamente da oposição entre vida privada e vida pública, sem relação com o universo literário evocado.",
+    "O uso recorrente do discurso direto tem como função principal conferir objetividade jornalística ao texto, neutralizando a subjetividade do narrador.",
+    "A crônica estabelece uma separação rígida entre amizade e crítica, sugerindo que a maledicência inviabiliza vínculos afetivos duradouros."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 6,
+   "enunciado": "Quanto ao trecho “Até hoje me perguntam a razão de uma rubrica que, entre outras coisas, me levou para a prisão seis vezes por delito de opinião”, é INCORRETO afirmar que:",
+   "enun_raw": "Quanto ao trecho “Até hoje me perguntam a razão\nde uma rubrica que, entre outras coisas, me levou\npara a prisão seis vezes por delito de opinião”, é\nINCORRETO afirmar que:",
+   "alts": [
+    "O pronome relativo “que” retoma o substantivo “rubrica” e introduz uma oração adjetiva restritiva.",
+    "A expressão “entre outras coisas” exerce função de adjunto adverbial de inclusão.",
+    "A vírgula após “que” é obrigatória, pois isola uma oração explicativa.",
+    "O verbo “levou” estabelece concordância com o núcleo do sujeito “rubrica”.",
+    "A locução “por delito de opinião” funciona sintaticamente como complemento nominal de “prisão”."
+   ],
+   "gabarito": "*",
+   "anulada": true,
+   "texto": "T1"
+  },
+  {
+   "num": 7,
+   "enunciado": "Considerando as regras de acentuação gráfica e o emprego efetivo dos acentos no texto “Da arte de falar mal”, de Carlos Heitor Cony, assinale a alternativa CORRETA:",
+   "enun_raw": "Considerando as regras de acentuação gráfica e o\nemprego efetivo dos acentos no texto “Da arte de\nfalar mal”, de Carlos Heitor Cony, assinale a\nalternativa CORRETA:",
+   "alts": [
+    "O acento em “até” justifica-se por se tratar de monossílabo tônico terminado em e.",
+    "O acento gráfico em “É”, no título “Hospício É Deus”, decorre da necessidade de diferenciar o verbo ser da conjunção e.",
+    "A forma “já” recebe acento por ser oxítona terminada em a.",
+    "O acento em “gramática” é explicado por se tratar de proparoxítona, assim como ocorre em “histórica” e “único”, todas acentuadas obrigatoriamente.",
+    "A ausência de acento em “ideia” decorre do fato de ser paroxítona terminada em ditongo aberto."
+   ],
+   "gabarito": "D",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 8,
+   "enunciado": "No trecho do texto: “Três horas depois, já sem febre, ele me levou até a porta de seu apartamento. Com os olhos de gato acesos, olhou-me severamente e, com o orgulho que lhe era próprio, admitiu: ‘Puxa! Como falamos mal de todo mundo!’”, analise as afirmativas a seguir sobre os verbos destacados: I. O verbo “levou” está na 3ª pessoa do singular do pretérito perfeito do indicativo e na voz ativa. II. O verbo “olhou” está na 3ª pessoa do singular do pretérito perfeito do indicativo e na voz ativa. III. O verbo “admitiu” está na 3ª pessoa do singular do pretérito perfeito do indicativo e na voz ativa. IV. O verbo “falamos” está na 1ª pessoa do plural do presente do indicativo. Assinale a alternativa que apresenta a(s) afirmativa(s) CORRETA(S):",
+   "enun_raw": "No trecho do texto: “Três horas depois, já sem\nfebre, ele me levou até a porta de seu apartamento.\nCom os olhos de gato acesos, olhou-me\nseveramente e, com o orgulho que lhe era próprio,\nadmitiu: ‘Puxa! Como falamos mal de todo\nmundo!’”, analise as afirmativas a seguir sobre os\nverbos destacados:\nI. O verbo “levou” está na 3ª pessoa do\nsingular do pretérito perfeito do indicativo\ne na voz ativa.\nII. O verbo “olhou” está na 3ª pessoa do\nsingular do pretérito perfeito do indicativo\ne na voz ativa.\nIII. O verbo “admitiu” está na 3ª pessoa do\nsingular do pretérito perfeito do indicativo\ne na voz ativa.\nIV. O verbo “falamos” está na 1ª pessoa do\nplural do presente do indicativo.\nAssinale a alternativa que apresenta a(s)\nafirmativa(s) CORRETA(S):",
+   "alts": [
+    "Apenas I e II.",
+    "Apenas I, II e III.",
+    "Apenas II e IV.",
+    "Apenas I, III e IV.",
+    "I, II, III e IV."
+   ],
+   "gabarito": "*",
+   "anulada": true,
+   "texto": "T1"
+  },
+  {
+   "num": 9,
+   "enunciado": "No que se refere aos sinais de pontuação em “Da arte de falar mal”, assinale a alternativa CORRETA:",
+   "enun_raw": "No que se refere aos sinais de pontuação em “Da\narte de falar mal”, assinale a alternativa\nCORRETA:",
+   "alts": [
+    "O uso da vírgula em “Mais ou menos na mesma época, recebi recado de um vizinho do Posto 6” está incorreto, pois separa indevidamente o adjunto adverbial do núcleo verbal.",
+    "O dois-pontos em “me explicou: ‘Chamei você para falarmos mal de todo mundo. Falar mal é uma arte’” está correto, pois introduz a fala direta da personagem.",
+    "A vírgula em “Com os olhos de gato acesos, olhou-me severamente” está incorreta, pois não se deve separar sujeito de predicado com vírgula.",
+    "O ponto final, em “Hospício É Deus foi colocado à altura de Clarice Lispector, que aliás a admirava.”, deveria ser substituído por ponto e vírgula para indicar continuação do período.",
+    "A ausência da vírgula em “Nem lembro mais de quem falamos mal” está incorreta, pois deve-se separar objeto indireto do verbo."
+   ],
+   "gabarito": "B",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 10,
+   "enunciado": "A respeito do trecho “os que tinham boa presença e os que tinham péssima ausência”, assinale a alternativa CORRETA:",
+   "enun_raw": "A respeito do trecho “os que tinham boa presença\ne os que tinham péssima ausência”, assinale a\nalternativa CORRETA:",
+   "alts": [
+    "O termo “os” exerce função de artigo definido, acompanhando substantivos expressos.",
+    "As expressões “boa presença” e “péssima ausência” funcionam como adjuntos adnominais.",
+    "O pronome relativo “que”, nas duas ocorrências, retoma “os” e introduz orações adjetivas restritivas.",
+    "Há elipse do verbo “ser”, o que compromete a correção sintática do período.",
+    "O paralelismo sintático é inadequado, pois os adjetivos estão em graus distintos. RACIOCÍNIO LÓGICO-MATEMÁTICO"
+   ],
+   "gabarito": "C",
+   "anulada": false,
+   "texto": "T1"
+  },
+  {
+   "num": 11,
+   "enunciado": "A linguagem formal, desenvolvida pelos lógicos, possui o objetivo de eliminar, sobretudo, três problemas causados pela linguagem comum. São eles: (1) ambiguidade; (2) vaguidade; (3) redundância. Considerando o que se afirmou anteriormente, a única alternativa equivalente, na linguagem da lógica proposicional, de forma CORRETA, para a afirmação de que não é fato que P assim como Q é:",
+   "enun_raw": "A linguagem formal, desenvolvida pelos lógicos,\npossui o objetivo de eliminar, sobretudo, três\nproblemas causados pela linguagem comum. São\neles:\n(1) ambiguidade;\n(2) vaguidade;\n(3) redundância.\nConsiderando o que se afirmou anteriormente, a\núnica alternativa equivalente, na linguagem da\nlógica proposicional, de forma CORRETA, para a\nafirmação de que não é fato que P assim como Q é:",
+   "alts": [
+    "¬(P ↔ Q)",
+    "¬(P ∨ ¬Q)",
+    "(¬P ∨ ¬Q)",
+    "¬(P ∧ Q)",
+    "¬(P → Q)"
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 12,
+   "enunciado": "Analise as fórmulas a seguir: I) A ∨ ¬B II) ((A → B) ∧ B) → A III) ((A ∨ B) ∧ ¬A) ∧ ¬A IV) ((A → B) ∧ (C → D)) ∧ ¬(A → D) V) P → ¬(P ∨ P) São tautologias:",
+   "enun_raw": "Analise as fórmulas a seguir:\nI) A ∨ ¬B\nII) ((A → B) ∧ B) → A\nIII) ((A ∨ B) ∧ ¬A) ∧ ¬A\nIV) ((A → B) ∧ (C → D)) ∧ ¬(A → D)\nV) P → ¬(P ∨ P)\nSão tautologias:",
+   "alts": [
+    "I e V",
+    "I e III",
+    "III e V",
+    "Apenas I",
+    "Nenhuma das anteriores"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 13,
+   "enunciado": "Dois irmãos gêmeos estudam na mesma escola. Embora sejam gêmeos idênticos, possuem personalidades muito distintas. O irmão mais jovem, que nasceu cinco minutos depois do irmão mais velho, é muito pontual. Portanto, para não se atrasar para a primeira aula, anda mais rápido e chega em apenas 20 minutos na escola. O irmão mais velho anda mais lentamente, chegando ao mesmo destino em 30 minutos. Um dia, os irmãos fizeram um desafio. Em quanto tempo o irmão mais jovem alcançaria o mais velho, caso este saia de casa com cinco minutos de vantagem? Em relação ao problema acima, a opção CORRETA é:",
+   "enun_raw": "Dois irmãos gêmeos estudam na mesma escola.\nEmbora sejam gêmeos idênticos, possuem\npersonalidades muito distintas. O irmão mais\njovem, que nasceu cinco minutos depois do irmão\nmais velho, é muito pontual. Portanto, para não se\natrasar para a primeira aula, anda mais rápido e\nchega em apenas 20 minutos na escola. O irmão\nmais velho anda mais lentamente, chegando ao\nmesmo destino em 30 minutos. Um dia, os irmãos\nfizeram um desafio. Em quanto tempo o irmão mais\njovem alcançaria o mais velho, caso este saia de\ncasa com cinco minutos de vantagem?\nEm relação ao problema acima, a opção\nCORRETA é:",
+   "alts": [
+    "5 minutos.",
+    "A sexta parte de uma hora.",
+    "Um quinto do tempo utilizado pelo irmão mais velho.",
+    "12 minutos.",
+    "Nenhuma das anteriores."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 14,
+   "enunciado": "Não levando em consideração qual o conteúdo das proposições que compõem o argumento a seguir, (J → K) ∧ (B → A), J ∨ B, (K ∨ A) → M a alternativa CORRETA sobre a sua conclusão é:",
+   "enun_raw": "Não levando em consideração qual o conteúdo das\nproposições que compõem o argumento a seguir,\n(J → K) ∧ (B → A), J ∨ B, (K ∨ A) → M\na alternativa CORRETA sobre a sua conclusão é:",
+   "alts": [
+    "¬(B ↔ A)",
+    "J",
+    "M",
+    "K ∨ A",
+    "Nenhuma das anteriores, pois o argumento é inválido."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 15,
+   "enunciado": "João trabalha numa floricultura. O responsável pelo estoque lhe informou que há exatamente 136 caixas de rosas no depósito. Cada caixa contém, pelo menos, 140 rosas. Nenhuma caixa contém mais de 166 rosas. Diante desses dados, João afirmou para o responsável pelo estoque que:",
+   "enun_raw": "João trabalha numa floricultura. O responsável pelo\nestoque lhe informou que há exatamente 136 caixas\nde rosas no depósito. Cada caixa contém, pelo\nmenos, 140 rosas. Nenhuma caixa contém mais de\n166 rosas. Diante desses dados, João afirmou para\no responsável pelo estoque que:",
+   "alts": [
+    "Há 6 caixas contendo o mesmo número de rosas.",
+    "Há 2 caixas contendo o mesmo número de rosas.",
+    "Há 12 caixas contendo o mesmo número de rosas.",
+    "Há 26 caixas contendo o mesmo número de rosas.",
+    "É impossível chegar a qualquer conclusão, pois faltam dados no problema. NOÇÕES DE INFORMÁTICA"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 16,
+   "enunciado": "A Câmara Municipal de Porto Velho possui um repositório digital com documentos críticos: processos administrativos, relatórios do controle interno, arquivos de prestação de contas e conjuntos de dados exportados do sistema de gestão. Em auditoria recente, identificou-se risco elevado de indisponibilidade por ransomware (sequestro de dados) e por eventos físicos (falha de storage, sinistro, furto). O setor de TI foi orientado a propor uma política de backup que reduza a probabilidade de perda total e permita recuperação em prazo compatível com as atividades legislativas, considerando que cópias conectadas permanentemente ao servidor podem ser criptografadas pelo ataque. Diante desse cenário, assinale a alternativa que descreve a estratégia MAIS adequada para compor um plano de contingência de backups, com foco em resiliência contra ransomware e desastres:",
+   "enun_raw": "A Câmara Municipal de Porto Velho possui um\nrepositório digital com documentos críticos:\nprocessos administrativos, relatórios do controle\ninterno, arquivos de prestação de contas e\nconjuntos de dados exportados do sistema de\ngestão. Em auditoria recente, identificou-se risco\nelevado de indisponibilidade por ransomware\n(sequestro de dados) e por eventos físicos (falha de\nstorage, sinistro, furto). O setor de TI foi orientado\na propor uma política de backup que reduza a\nprobabilidade de perda total e permita recuperação\nem prazo compatível com as atividades\nlegislativas, considerando que cópias conectadas\npermanentemente ao servidor podem ser\ncriptografadas pelo ataque.\nDiante desse cenário, assinale a alternativa que\ndescreve a estratégia MAIS adequada para compor\num plano de contingência de backups, com foco em\nresiliência contra ransomware e desastres:",
+   "alts": [
+    "Manter apenas um backup diário incremental em um HD externo conectado via USB ao servidor, pois a cópia incremental é mais rápida e, sendo diária, garante recuperação total do ambiente mesmo em caso de ataque.",
+    "Adotar a regra 3-2-1 (três cópias dos dados, em dois tipos de mídia, com uma cópia fora do ambiente), mantendo ao menos uma cópia offline/imutável (por exemplo, mídia desconectada ou armazenamento com bloqueio de alteração), combinando backup completo periódico + incrementais/diferenciais, com política de retenção e testes regulares de restauração.",
+    "Substituir backups por espelhamento (RAID) do storage principal, pois RAID elimina o risco de ransomware e dispensa cópias externas, uma vez que o espelho mantém sempre uma versão íntegra dos arquivos.",
+    "Utilizar somente sincronização em nuvem em tempo real (pastas sincronizadas), pois a nuvem garante versionamento ilimitado sem necessidade de retenção e o ransomware não consegue afetar arquivos já enviados.",
+    "Executar backups apenas quando houver atualização significativa (por demanda), já que o maior risco é o desperdício de espaço, e o excesso de cópias pode dificultar a localização do arquivo correto na restauração."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 17,
+   "enunciado": "Na rede da Câmara Municipal de Porto Velho, a pasta \\\\SERVIDOR\\Compras (compartilhamento de rede) armazena documentos de licitação e contratos em elaboração. Para reduzir riscos, a TI definiu as seguintes permissões: • Permissão de compartilhamento (Share): para o grupo “SetorCompras”, foi configurado Alterar (Change). • Permissão NTFS (na pasta): para o usuário “Ana” (membro do grupo “SetorCompras”), foi atribuído Ler e Executar; não há permissão NTFS adicional explícita para escrita. Em um dia de trabalho, Ana acessa a pasta via Explorador de Arquivos (Windows 10) e tenta salvar um arquivo novo (um .docx) dentro de \\\\SERVIDOR\\Compras. Considerando a forma como o Windows calcula permissões efetivas em acesso por rede, assinale a alternativa CORRETA:",
+   "enun_raw": "Na rede da Câmara Municipal de Porto Velho, a\npasta \\\\SERVIDOR\\Compras (compartilhamento\nde rede) armazena documentos de licitação e\ncontratos em elaboração. Para reduzir riscos, a TI\ndefiniu as seguintes permissões:\n• Permissão de compartilhamento (Share):\npara o grupo “SetorCompras”, foi\nconfigurado Alterar (Change).\n• Permissão NTFS (na pasta): para o usuário\n“Ana” (membro do grupo\n“SetorCompras”), foi atribuído Ler e\nExecutar; não há permissão NTFS adicional\nexplícita para escrita.\nEm um dia de trabalho, Ana acessa a pasta via\nExplorador de Arquivos (Windows 10) e tenta\nsalvar um arquivo novo (um .docx) dentro de\n\\\\SERVIDOR\\Compras. Considerando a forma\ncomo o Windows calcula permissões efetivas em\nacesso por rede, assinale a alternativa CORRETA:",
+   "alts": [
+    "Ana conseguirá criar e editar arquivos, pois a permissão de compartilhamento “Alterar” prevalece sobre NTFS quando o acesso é pela rede.",
+    "Ana conseguirá criar arquivos, mas não poderá excluí-los, pois exclusão depende apenas de permissões de compartilhamento.",
+    "Ana conseguirá salvar se utilizar “Salvar como” em vez de “Salvar”, pois a permissão NTFS limita apenas a edição, não a criação.",
+    "Ana conseguirá escrever arquivos porque é membro do grupo “SetorCompras”, e a associação ao grupo sempre concede escrita independentemente do NTFS.",
+    "Ana não conseguirá criar/salvar arquivos na pasta via rede, pois, no acesso remoto, a permissão efetiva resulta da combinação (mais restritiva) entre Share e NTFS, e o NTFS “Ler e Executar” não concede gravação/criação."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 18,
+   "enunciado": "Um Auditor de Controle Interno da Câmara Municipal de Porto Velho recebe uma planilha do Excel 2016 com lançamentos de diárias e passagens. A coluna B contém o “Tipo” (DIÁRIA, PASSAGEM, OUTROS) e a coluna E contém o “Valor”. O auditor precisa calcular, em uma célula única, o total de valores apenas das linhas cujo Tipo seja “DIÁRIA” e cujo Valor seja maior que 0 (linhas com valor zerado correspondem a lançamentos cancelados e não devem entrar no total). O arquivo será compartilhado com servidores que podem ordenar a tabela e inserir novas linhas; por isso, a solução deve ser robusta e baseada em critérios. Assinale a alternativa que apresenta a fórmula MAIS adequada no Excel 2016 para atender ao requisito:",
+   "enun_raw": "Um Auditor de Controle Interno da Câmara\nMunicipal de Porto Velho recebe uma planilha do\nExcel 2016 com lançamentos de diárias e\npassagens. A coluna B contém o “Tipo” (DIÁRIA,\nPASSAGEM, OUTROS) e a coluna E contém o\n“Valor”. O auditor precisa calcular, em uma célula\núnica, o total de valores apenas das linhas cujo Tipo\nseja “DIÁRIA” e cujo Valor seja maior que 0\n(linhas com valor zerado correspondem a\nlançamentos cancelados e não devem entrar no\ntotal). O arquivo será compartilhado com\nservidores que podem ordenar a tabela e inserir\nnovas linhas; por isso, a solução deve ser robusta e\nbaseada em critérios.\nAssinale a alternativa que apresenta a fórmula\nMAIS adequada no Excel 2016 para atender ao\nrequisito:",
+   "alts": [
+    "=SOMA(E:E) pois a soma geral pode ser filtrada visualmente e o Excel ignora automaticamente valores cancelados.",
+    "=CONT.SE(B:B;\"DIÁRIA\") pois essa função retorna a soma dos valores associados ao critério.",
+    "=SOMASES(E:E;B:B;\"DIÁRIA\";E:E;\">0 \") pois soma apenas os valores em E quando B é “DIÁRIA” e o valor em E é maior que zero.",
+    "=MÉDIASE(B:B;\"DIÁRIA\";E:E) pois a média, multiplicada pela quantidade de diárias, retorna o total independentemente dos valores zerados.",
+    "=PROCURAR(\"DIÁRIA\";B:B)+SOMA(E :E) pois a busca do texto “DIÁRIA” identifica as linhas relevantes e a soma completa a agregação."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 19,
+   "enunciado": "A Câmara Municipal de Porto Velho realizará uma audiência pública e o Analista de Comunicação preparou uma apresentação no PowerPoint 2016 com gráficos, imagens e tabelas. A apresentação será exibida em um computador do plenário e, simultaneamente, deve ser enviada por e-mail aos vereadores para leitura posterior. Em testes, observou-se que, ao abrir a apresentação em outro computador, algumas fontes foram substituídas, alterando o alinhamento e “quebrando” o layout. Além disso, a versão enviada por e-mail deve preservar o visual e ser facilmente visualizada mesmo por quem não tenha PowerPoint instalado. Nesse contexto, assinale a alternativa que apresenta a conduta MAIS adequada para preservar o layout e ampliar a compatibilidade de visualização:",
+   "enun_raw": "A Câmara Municipal de Porto Velho realizará uma\naudiência pública e o Analista de Comunicação\npreparou uma apresentação no PowerPoint 2016\ncom gráficos, imagens e tabelas. A apresentação\nserá exibida em um computador do plenário e,\nsimultaneamente, deve ser enviada por e-mail aos\nvereadores para leitura posterior. Em testes,\nobservou-se que, ao abrir a apresentação em outro\ncomputador, algumas fontes foram substituídas,\nalterando o alinhamento e “quebrando” o layout.\nAlém disso, a versão enviada por e-mail deve\npreservar o visual e ser facilmente visualizada\nmesmo por quem não tenha PowerPoint instalado.\nNesse contexto, assinale a alternativa que apresenta\na conduta MAIS adequada para preservar o layout\ne ampliar a compatibilidade de visualização:",
+   "alts": [
+    "Configurar a opção de incorporar (embed) fontes no arquivo do PowerPoint (quando permitido pela fonte) e, adicionalmente, exportar uma cópia em PDF para envio, garantindo preservação do layout e leitura ampla.",
+    "Converter todas as caixas de texto em imagens por “Print Screen”, pois isso é equivalente a incorporar fontes e mantém a editabilidade do conteúdo em qualquer computador.",
+    "Alterar o tema para “Office” padrão e remover todas as imagens, pois o PowerPoint preserva fontes apenas quando não há elementos gráficos no slide.",
+    "Enviar o arquivo apenas no formato .ppt (97-2003), pois esse formato é universal e impede substituição de fontes em versões modernas.",
+    "Copiar e colar os slides no Microsoft Word e enviar o .docx, porque o Word utiliza as mesmas fontes e garante que o layout dos slides será mantido sem alterações."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 20,
+   "enunciado": "Um Analista Administrativo da Câmara Municipal de Porto Velho relata um problema específico: ele consegue enviar e-mails pela conta institucional normalmente, mas não consegue receber mensagens no cliente de e-mail, que exibe erro de autenticação/tempo de conexão ao tentar “sincronizar” a caixa postal. A TI confirma que o servidor de envio (SMTP) está acessível e que a senha do usuário está correta. Em testes, verificouse que a rede do setor passou a bloquear conexões de entrada para portas antigas e não criptografadas, por política de segurança. O analista utiliza um cliente configurado com protocolo de recebimento “antigo” e sem criptografia. Com base em protocolos de e-mail e boas práticas de segurança, assinale a alternativa CORRETA:",
+   "enun_raw": "Um Analista Administrativo da Câmara Municipal\nde Porto Velho relata um problema específico: ele\nconsegue enviar e-mails pela conta institucional\nnormalmente, mas não consegue receber\nmensagens no cliente de e-mail, que exibe erro de\nautenticação/tempo de conexão ao tentar\n“sincronizar” a caixa postal. A TI confirma que o\nservidor de envio (SMTP) está acessível e que a\nsenha do usuário está correta. Em testes, verificou-\nse que a rede do setor passou a bloquear conexões\nde entrada para portas antigas e não criptografadas,\npor política de segurança. O analista utiliza um\ncliente configurado com protocolo de recebimento\n“antigo” e sem criptografia.\nCom base em protocolos de e-mail e boas práticas\nde segurança, assinale a alternativa CORRETA:",
+   "alts": [
+    "O envio e o recebimento utilizam o mesmo protocolo (SMTP). Portanto, se o envio funciona, o recebimento necessariamente deve funcionar, e o problema só pode estar no navegador.",
+    "Para receber mensagens, o cliente deve usar HTTP/HTTPS. IMAP e POP são protocolos obsoletos e não são utilizados em correio eletrônico corporativo.",
+    "A falha no recebimento indica que o DNS está indisponível. O e-mail sempre depende exclusivamente de DNS e, quando o DNS falha, o envio funciona, mas o recebimento não.",
+    "É provável que o recebimento esteja configurado com POP3/IMAP sem criptografia (por exemplo, portas tradicionais como 110/143) e esteja sendo bloqueado pela política. A correção adequada é reconfigurar para IMAP ou POP com TLS/SSL (portas seguras usuais) conforme o serviço institucional, mantendo SMTP seguro para envio.",
+    "O problema ocorre porque anexos bloqueiam a caixa postal. Para corrigir, deve-se desativar o antivírus e o firewall do computador do usuário e tentar novamente, pois isso desbloqueia a sincronização. CONHECIMENTOS SOBRE HISTÓRIA E GEOGRAFIA DE RONDÔNIA"
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 21,
+   "enunciado": "O estado de Rondônia apresenta uma economia fortemente vinculada às atividades do setor primário, com destaque para a agropecuária, o extrativismo e a piscicultura. Nos últimos anos, o estado tem se consolidado nacionalmente por sua expressiva participação em cadeias produtivas estratégicas, impulsionadas por condições naturais favoráveis, como abundância hídrica e clima adequado. Nesse contexto, é CORRETO afirmar que o estado de Rondônia se destaca nacionalmente pela maior produção de:",
+   "enun_raw": "O estado de Rondônia apresenta uma economia\nfortemente vinculada às atividades do setor\nprimário, com destaque para a agropecuária, o\nextrativismo e a piscicultura. Nos últimos anos, o\nestado tem se consolidado nacionalmente por sua\nexpressiva participação em cadeias produtivas\nestratégicas, impulsionadas por condições naturais\nfavoráveis, como abundância hídrica e clima\nadequado.\nNesse contexto, é CORRETO afirmar que o\nestado de Rondônia se destaca nacionalmente pela\nmaior produção de:",
+   "alts": [
+    "Soja destinada à exportação.",
+    "Carne ovina.",
+    "Peixes nativos.",
+    "Café arábica.",
+    "Algodão em pluma."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 22,
+   "enunciado": "O Território Federal do Guaporé foi a denominação utilizada para a área que atualmente corresponde ao Estado de Rondônia, antes de sua elevação à categoria de estado. Essa denominação histórica faz referência a um elemento natural existente no território rondoniense, que teve importância geográfica, histórica e estratégica no processo de ocupação e delimitação regional. Assinale a alternativa que representa CORRETAMENTE esse elemento natural:",
+   "enun_raw": "O Território Federal do Guaporé foi a denominação\nutilizada para a área que atualmente corresponde ao\nEstado de Rondônia, antes de sua elevação à\ncategoria de estado. Essa denominação histórica\nfaz referência a um elemento natural existente no\nterritório rondoniense, que teve importância\ngeográfica, histórica e estratégica no processo de\nocupação e delimitação regional.\nAssinale a alternativa que representa\nCORRETAMENTE esse elemento natural:",
+   "alts": [
+    "Um rio denominado Guaporé.",
+    "Uma serra existente no estado denominada Guaporé.",
+    "Um parque nacional conhecido como Guaporé.",
+    "Uma planície denominada Guaporé, com características alagadiças semelhantes a um pantanal.",
+    "Uma formação vegetal cuja espécie de árvore possui a denominação Guaporé."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 23,
+   "enunciado": "A Estrada de Ferro Madeira-Mamoré, inaugurada em 1º de agosto de 1912, foi um empreendimento estratégico na região Amazônica, cuja construção ocorreu em uma das áreas mais isoladas do planeta. Apesar de sua expressiva relevância histórica, a ferrovia não se encontra mais em operação nos dias atuais. Considerando o contexto histórico de sua construção, é CORRETO afirmar que a Estrada de Ferro Madeira-Mamoré:",
+   "enun_raw": "A Estrada de Ferro Madeira-Mamoré,\ninaugurada em 1º de agosto de 1912, foi um\nempreendimento estratégico na região\nAmazônica, cuja construção ocorreu em uma\ndas áreas mais isoladas do planeta. Apesar de\nsua expressiva relevância histórica, a ferrovia\nnão se encontra mais em operação nos dias\natuais. Considerando o contexto histórico de\nsua construção, é CORRETO afirmar que a\nEstrada de Ferro Madeira-Mamoré:",
+   "alts": [
+    "Representou um projeto essencialmente humanitário, voltado à preservação da vida dos trabalhadores e à integração social das populações indígenas da região.",
+    "Foi viabilizada principalmente por investimentos estadunidenses, interessados no controle do escoamento da borracha no vale amazônico.",
+    "Constituiu referência internacional em condições de trabalho no início do século XX, cujas práticas permanecem adotadas em grandes empreendimentos contemporâneos.",
+    "Teve sua construção realizada exclusivamente com capital nacional, contando com ampla participação do Exército Brasileiro na logística e execução do projeto.",
+    "Destinou-se prioritariamente ao transporte de passageiros, integrando de forma permanente as regiões Centro-Oeste e Norte do país diante da precariedade das rodovias existentes."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 24,
+   "enunciado": "O estado de Rondônia está localizado totalmente no Hemisfério Sul. Ao norte, faz fronteira com o estado do __________; no extremo oeste, limita-se em uma pequena extensão com o __________; na porção leste, faz limite com o __________; e, em sua porção oeste e sudoeste, estabelece fronteira internacional com a __________. Assinale a alternativa que preenche CORRETAMENTE as lacunas do texto:",
+   "enun_raw": "O estado de Rondônia está localizado totalmente no\nHemisfério Sul. Ao norte, faz fronteira com o\nestado do __________; no extremo oeste, limita-se\nem uma pequena extensão com o __________; na\nporção leste, faz limite com o __________; e, em\nsua porção oeste e sudoeste, estabelece fronteira\ninternacional com a __________.\nAssinale a alternativa que preenche\nCORRETAMENTE as lacunas do texto:",
+   "alts": [
+    "Amazonas – Acre – Mato Grosso – Bolívia",
+    "Acre – Amazonas – Mato Grosso – Colômbia",
+    "Amazonas – Mato Grosso – Acre – Bolívia",
+    "Pará – Acre – Mato Grosso – Bolívia",
+    "Amazonas – Acre – Pará – Bolívia"
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 25,
+   "enunciado": "O estado de Rondônia abriga uma expressiva diversidade de povos indígenas, muitos deles historicamente impactados por conflitos territoriais, processos de ocupação e redução populacional. De acordo com dados do Censo Demográfico 2022, do IBGE, e levantamentos do Instituto Socioambiental (ISA), o território rondoniense reúne dezenas de povos indígenas distintos, alguns entre os menores grupos étnicos do Brasil. Com base nesse contexto, todas as alternativas a seguir representam povos indígenas do estado de Rondônia, EXCETO:",
+   "enun_raw": "O estado de Rondônia abriga uma expressiva\ndiversidade de povos indígenas, muitos deles\nhistoricamente impactados por conflitos\nterritoriais, processos de ocupação e redução\npopulacional. De acordo com dados do Censo\nDemográfico 2022, do IBGE, e levantamentos do\nInstituto Socioambiental (ISA), o território\nrondoniense reúne dezenas de povos indígenas\ndistintos, alguns entre os menores grupos étnicos\ndo Brasil.\nCom base nesse contexto, todas as alternativas a\nseguir representam povos indígenas do estado de\nRondônia, EXCETO:",
+   "alts": [
+    "Suruí Paiter",
+    "Karitiana",
+    "Cinta Larga",
+    "Yanomami",
+    "Akuntsu LEGISLAÇÃO"
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 26,
+   "enunciado": "Com base no Regimento Interno da Câmara Municipal de Porto Velho/RO, assinale a alternativa INCORRETA:",
+   "enun_raw": "Com base no Regimento Interno da Câmara\nMunicipal de Porto Velho/RO, assinale a\nalternativa INCORRETA:",
+   "alts": [
+    "Na sessão de eleição da Mesa Diretora será procedida à eleição das Comissões Permanentes.",
+    "Em caso de renúncia ou destituição total da Mesa, proceder-se-á à nova eleição para completar o período do mandato, na sessão imediata àquela em que ocorrerá a renúncia ou a destituição, sob a presidência do Vereador mais votado dentre os presentes, o qual ficará investido na plenitude destas funções, desde o ato da extinção ou perda do mandato, até a posse da nova Mesa.",
+    "Sendo o Presidente o renunciante, a eleição será para o 1º Vice-Presidente.",
+    "Os membros da Mesa, isoladamente ou em conjunto, poderão ser destituídos de seus cargos, mediante resolução aprovada por 3/5 (três quintos), no mínimo, dos membros da Câmara, assegurando-se-lhes o direito à ampla defesa.",
+    "O Presidente é o representante da Câmara, em juízo ou fora dele."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 27,
+   "enunciado": "A Lei Orgânica do Município de Porto Velho/RO é a lei municipal fundamental, contemplando a garantia de direitos, o estabelecimento de princípios, diretrizes e direitos no âmbito deste território. Com base nos dispositivos desSa Lei, assinale a alternativa CORRETA:",
+   "enun_raw": "A Lei Orgânica do Município de Porto Velho/RO é\na lei municipal fundamental, contemplando a\ngarantia de direitos, o estabelecimento de\nprincípios, diretrizes e direitos no âmbito deste\nterritório. Com base nos dispositivos desSa Lei,\nassinale a alternativa CORRETA:",
+   "alts": [
+    "O transporte coletivo será oferecido por, no mínimo, 3 (três) empresas do ramo, assegurando-se, assim, a democratização do atendimento às necessidades da população.",
+    "O Município, com prévia autorização judiciária e mediante concessão de direito real de uso, poderá transferir áreas de seu patrimônio para implantação de indústrias ou formação de distritos industriais.",
+    "Nos concursos públicos será reservado percentual de no mínimo 30% (trinta por cento) dos cargos, empregos ou funções públicas para pessoas portadoras de deficiências compatíveis com atividade a ser exercida.",
+    "Os órgãos colegiados, autarquias, empresas públicas, sociedade de economia mista e fundações administradas pelo Município terão, obrigatoriamente, entre seus diretores 50% (cinquenta por cento) de representantes eleitos pelos servidores ou empregados.",
+    "Os cemitérios do Município terão caráter religioso ou secular e serão administrados pela autoridade Municipal. As associações religiosas e os particulares poderão, na forma da lei, manter cemitérios próprios, isentos de fiscalização pelo Município."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 28,
+   "enunciado": "A Lei Complementar n. 385/2010 do Município de Porto Velho/RO estabelece o Regime Jurídico dos Servidores Públicos municipais. Com base nesse diploma normativo, assinale a alternativa CORRETA:",
+   "enun_raw": "A Lei Complementar n. 385/2010 do Município de\nPorto Velho/RO estabelece o Regime Jurídico dos\nServidores Públicos municipais. Com base nesse\ndiploma normativo, assinale a alternativa\nCORRETA:",
+   "alts": [
+    "São competentes para dar posse ao servidor público municipal o Prefeito, o Secretário Municipal de Administração, mediante delegação, ou a chefia imediata do servidor, conforme o setor competente pela contratação.",
+    "Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até o seu adequado aproveitamento em outro cargo de atribuições e vencimentos compatíveis com o anteriormente ocupado.",
+    "É de 30 (trinta) dias o prazo para o servidor empossado em cargo público entrar em exercício, contados da data da posse.",
+    "Reintegração é a investidura do servidor em cargo de atribuições e responsabilidade compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental, verificada em inspeção médica.",
+    "Reversão é o retorno do servidor estável ao cargo anteriormente ocupado e decorrerá de inabilitação em estágio probatório relativo a outro cargo ou reintegração do anterior ocupante."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 29,
+   "enunciado": "A Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência), destinada a assegurar e a promover, em condições de igualdade, o exercício dos direitos e das liberdades fundamentais por pessoa com deficiência, visando à sua inclusão social e cidadania, estabelece importantes diretrizes sobre o tema e consolida direitos fundamentais desse grupo vulnerável. Sobre o tema, assinale a alternativa CORRETA:",
+   "enun_raw": "A Lei Brasileira de Inclusão da Pessoa com\nDeficiência (Estatuto da Pessoa com Deficiência),\ndestinada a assegurar e a promover, em condições\nde igualdade, o exercício dos direitos e das\nliberdades fundamentais por pessoa com\ndeficiência, visando à sua inclusão social e\ncidadania, estabelece importantes diretrizes sobre o\ntema e consolida direitos fundamentais desse grupo\nvulnerável. Sobre o tema, assinale a alternativa\nCORRETA:",
+   "alts": [
+    "O exame médico-pericial componente da avaliação biopsicossocial da deficiência de que trata a Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência) não poderá ser realizado com o uso de tecnologia de telemedicina ou por análise documental, sendo imprescindível a presença física do avaliado perante equipe técnica competente.",
+    "Considera-se pessoa com deficiência aquela que tem impedimento de longo ou curto prazo de natureza física, mental, intelectual ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas.",
+    "A deficiência não afeta a plena capacidade civil da pessoa, inclusive para casar-se e constituir união estável, exercer direitos sexuais e reprodutivos, exercer o direito de decidir sobre o número de filhos e de ter acesso a informações adequadas sobre reprodução e planejamento familiar, conservar sua fertilidade, sendo vedada a esterilização compulsória, exercer o direito à família e à convivência familiar e comunitária e exercer o direito à guarda, à tutela, à curatela e à adoção, como adotante ou adotando, em igualdade de oportunidades com as demais pessoas.",
+    "São absolutamente incapazes de exercer pessoalmente os atos da vida civil os menores de 16 (dezesseis) anos, os ébrios habituais e os viciados em tóxico e aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade, nos termos da lei.",
+    "A pessoa com deficiência está obrigada à fruição de benefícios decorrentes de ação afirmativa."
+   ],
+   "gabarito": "*",
+   "anulada": true
+  },
+  {
+   "num": 30,
+   "enunciado": "O art. 37, caput, da Constituição coloca a publicidade como um dos princípios norteadores da administração pública. O art. 5º, inciso XXXIII, do texto constitucional estabelece que “todos têm direito a receber dos órgãos públicos informações de seu interesse particular, ou de interesse coletivo ou geral, que serão prestadas no prazo da lei, sob pena de responsabilidade, ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado”. Com base no tema e na Lei n. 12.527/2011 (Lei de Acesso à Informação), assinale a alternativa INCORRETA:",
+   "enun_raw": "O art. 37, caput, da Constituição coloca a\npublicidade como um dos princípios norteadores da\nadministração pública. O art. 5º, inciso XXXIII, do\ntexto constitucional estabelece que “todos têm\ndireito a receber dos órgãos públicos informações\nde seu interesse particular, ou de interesse coletivo\nou geral, que serão prestadas no prazo da lei, sob\npena de responsabilidade, ressalvadas aquelas cujo\nsigilo seja imprescindível à segurança da sociedade\ne do Estado”. Com base no tema e na Lei n.\n12.527/2011 (Lei de Acesso à Informação),\nassinale a alternativa INCORRETA:",
+   "alts": [
+    "A informação em poder dos órgãos e entidades públicas, observado o seu teor e em razão de sua imprescindibilidade à segurança da sociedade ou do Estado, poderá ser classificada como ultrassecreta, secreta ou reservada.",
+    "As informações que puderem colocar em risco a segurança do Presidente e a do Vice- -Presidente da República e respectivos cônjuges e filhos(as) serão classificadas como reservadas e ficarão sob sigilo até o término do mandato em exercício ou do último mandato, em caso de reeleição.",
+    "Aplicam-se as disposições da Lei de Acesso à Informação, no que couber, às entidades privadas sem fins lucrativos que recebam, para realização de ações de interesse público, recursos públicos diretamente do orçamento ou mediante subvenções sociais, contrato de gestão, termo de parceria, convênios, acordo, ajustes ou outros instrumentos congêneres.",
+    "Para os efeitos da lei, considera-se autenticidade a qualidade da informação que tenha sido produzida, expedida, recebida ou modificada por determinado indivíduo, equipamento ou sistema e integridade a qualidade da informação não modificada, inclusive quanto à origem, trânsito e destino.",
+    "Os órgãos do Poder Judiciário e do Ministério Público informarão ao Supremo Tribunal Federal as decisões que, em grau de recurso, negarem acesso a informações de interesse público. CONHECIMENTOS ESPECÍFICOS"
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 31,
+   "enunciado": "Veja o domínio a seguir: https://www.portovelho.ro.gov.br Considerando o domínio apresentado, avalie as afirmações a seguir: I. HTTPS é o protocolo seguro sobre o qual é feita a transferência de dados entre cliente e servidor para o endereço indicado. II. WWW é o domínio de terceiro nível que indica que o site é acessível publicamente na Rede Mundial de Computadores (World Wide Web). III. PORTOVELHO é o domínio de quinto nível que identifica o nome do município dentro da estrutura hierárquica domínios no Brasil. IV. RO, posicionado imediatamente antes de GOV, funciona como domínio de terceiro nível que representa o estado federado brasileiro de Rondônia. V. GOV indica que o site pertence a uma entidade governamental, enquanto .BR é o domínio de código de país (ccTLD) que vincula o endereço ao Brasil. Está CORRETO o que se afirma em",
+   "enun_raw": "Veja o domínio a seguir:\nhttps://www.portovelho.ro.gov.br\nConsiderando o domínio apresentado, avalie as\nafirmações a seguir:\nI. HTTPS é o protocolo seguro sobre o qual é\nfeita a transferência de dados entre cliente e\nservidor para o endereço indicado.\nII. WWW é o domínio de terceiro nível que\nindica que o site é acessível publicamente\nna Rede Mundial de Computadores (World\nWide Web).\nIII. PORTOVELHO é o domínio de quinto\nnível que identifica o nome do município\ndentro da estrutura hierárquica domínios no\nBrasil.\nIV. RO, posicionado imediatamente antes de\nGOV, funciona como domínio de terceiro\nnível que representa o estado federado\nbrasileiro de Rondônia.\nV. GOV indica que o site pertence a uma\nentidade governamental, enquanto .BR é o\ndomínio de código de país (ccTLD) que\nvincula o endereço ao Brasil.\nEstá CORRETO o que se afirma em",
+   "alts": [
+    "I e V, apenas.",
+    "I, IV e V, apenas.",
+    "II, III e IV, apenas.",
+    "I, II, IV e V, apenas.",
+    "todas as afirmativas."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 32,
+   "enunciado": "Leia o fragmento de texto a seguir. Apesar de também ser capaz de criar imagens tridimensionais, trabalhando sozinho ele não é capaz de gerar imagens de qualidade a grandes velocidades (como as demandadas por jogos complexos), pois tais imagens exigem um número absurdo de cálculos. Ainda, trata-se de um componente que tem que, ao mesmo tempo, ocupar-se várias outras tarefas relacionadas com o aplicativo. Fonte: MORIMOTO, Carlos Eduardo. Hardware: um guia definitivo. [S. l.: s. n], [2007]. p. 22-23. (adaptado). O componente caracterizado no excerto apresentado é",
+   "enun_raw": "Leia o fragmento de texto a seguir.\nApesar de também ser capaz de criar imagens tridimensionais, trabalhando sozinho ele não é capaz de gerar\nimagens de qualidade a grandes velocidades (como as demandadas por jogos complexos), pois tais imagens\nexigem um número absurdo de cálculos. Ainda, trata-se de um componente que tem que, ao mesmo tempo,\nocupar-se várias outras tarefas relacionadas com o aplicativo.\nFonte: MORIMOTO, Carlos Eduardo. Hardware: um guia definitivo. [S. l.: s. n], [2007]. p. 22-23. (adaptado).\nO componente caracterizado no excerto apresentado é",
+   "alts": [
+    "a placa de vídeo, responsável pelo processamento de todo conteúdo de vídeo.",
+    "a memória principal, responsável pelo armazenamento de tarefas em execução.",
+    "o processador, responsável pelo processamento da maior parte das informações.",
+    "a unidade de processamento, responsável pela exibição das informações de vídeo.",
+    "a memória de vídeo, responsável pelo processamento de gráficos tridimensionais."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 33,
+   "enunciado": "Leia o fragmento de texto a seguir. A memória RAM é utilizada para o armazenamento de arquivos e de programas em execução, como uma espécie de mesa de trabalho. A disponibilidade de memória RAM afeta diretamente o desempenho, uma vez que sem memória RAM suficiente o sistema passa a usar memória swap, que é muito mais lenta. A principal característica da memória RAM é que ela é volátil, ou seja, os dados se perdem ao reiniciar a máquina. É por isso que, ao ligá-la, é necessário refazer todo o processo de carregamento, em que o sistema operacional e os aplicativos usados são transferidos do HD para a memória. Fonte: MORIMOTO, Carlos Eduardo. Hardware: um guia definitivo. [S. l.: s. n], [2007]. p. 14-15. (adaptado). Em relação à memória RAM, avalie as asserções a seguir e a relação proposta entre elas. I. As memórias RAM modernas apresentam tecnologia cache (L1/L2), o que as tornam tão eficientes quanto os processadores, aprimorando a execução de tarefas computacionais. PORQUE II. O cache L1 é extremamente rápido, trabalhando próximo à frequência nativa do processador, enquanto o cache L2 é mais lento em tempo de acesso e em largura de banda. A respeito dessas asserções, assinale a opção CORRETA.",
+   "enun_raw": "Leia o fragmento de texto a seguir.\nA memória RAM é utilizada para o armazenamento de arquivos e de programas em execução, como uma\nespécie de mesa de trabalho. A disponibilidade de memória RAM afeta diretamente o desempenho, uma vez\nque sem memória RAM suficiente o sistema passa a usar memória swap, que é muito mais lenta. A principal\ncaracterística da memória RAM é que ela é volátil, ou seja, os dados se perdem ao reiniciar a máquina. É por\nisso que, ao ligá-la, é necessário refazer todo o processo de carregamento, em que o sistema operacional e os\naplicativos usados são transferidos do HD para a memória.\nFonte: MORIMOTO, Carlos Eduardo. Hardware: um guia definitivo. [S. l.: s. n], [2007]. p. 14-15. (adaptado).\nEm relação à memória RAM, avalie as asserções a seguir e a relação proposta entre elas.\nI. As memórias RAM modernas apresentam tecnologia cache (L1/L2), o que as tornam tão eficientes quanto\nos processadores, aprimorando a execução de tarefas computacionais.\nPORQUE\nII. O cache L1 é extremamente rápido, trabalhando próximo à frequência nativa do processador, enquanto o\ncache L2 é mais lento em tempo de acesso e em largura de banda.\nA respeito dessas asserções, assinale a opção CORRETA.",
+   "alts": [
+    "As asserções I e II são proposições verdadeiras, e a II é uma justificativa correta da I.",
+    "As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.",
+    "A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.",
+    "A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.",
+    "As asserções I e II são proposições falsas."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 34,
+   "enunciado": "Considere uma partição de 16 GB em um disco rígido, utilizado em diferentes sistemas operacionais, formatado em FAT32 e com tamanho de cluster padrão de 4 KB. Nesse dispositivo, são gravados 12.000 arquivos de texto, cada um com 300 bytes, e, posteriormente, é copiado um único arquivo de vídeo de 4,3 GB. Considerando as características do sistema FAT32, a organização em clusters e as limitações do sistema de arquivos, concomitantemente, marque a alternativa CORRETA.",
+   "enun_raw": "Considere uma partição de 16 GB em um disco rígido, utilizado em diferentes sistemas operacionais,\nformatado em FAT32 e com tamanho de cluster padrão de 4 KB. Nesse dispositivo, são gravados 12.000\narquivos de texto, cada um com 300 bytes, e, posteriormente, é copiado um único arquivo de vídeo de 4,3 GB.\nConsiderando as características do sistema FAT32, a organização em clusters e as limitações do sistema de\narquivos, concomitantemente, marque a alternativa CORRETA.",
+   "alts": [
+    "O sistema FAT32 armazenará os arquivos de texto e o arquivo de vídeo, pois o uso de endereços de 32 bits supera as limitações relacionadas ao tamanho máximo de arquivos.",
+    "Os arquivos de texto ocuparão mais de 300 MB devido ao desperdício de espaço causado pelos clusters, e o arquivo de vídeo será armazenado em espaço livre suficiente.",
+    "Os arquivos de texto ocuparão, aproximadamente, 48 MB no total, e o arquivo de vídeo não poderá ser armazenado, devido à limitação de tamanho máximo de arquivo do FAT32.",
+    "O arquivo de vídeo poderá ser armazenado parcialmente, desde que o arquivo seja dividido nativamente pelo sistema operacional em clusters menores não contíguos.",
+    "A conversão do dispositivo de armazenamento de FAT32 para FAT16 permitiria o armazenamento do arquivo de vídeo, desde que o tamanho do cluster fosse ajustado para 32 KB."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 35,
+   "enunciado": "Observe a imagem a seguir. Fonte: RÉU JUNIOR, E. F. Redes de computadores. In: RÉU JUNIOR, E. F. Informática: redes e manutenção de computadores. São Paulo: Fundação Padre Anchieta; Centro Paula Souza, 2010. p. 162. O modo como os computadores estão ligados entre si, os equipamentos empregados e a maneira como os dados vão trafegar dentro da rede definem uma topologia. Considerando as características topológicas observadas na imagem do texto I, marque a alternativa que identifica CORRETAMENTE a topologia representada.",
+   "enun_raw": "Observe a imagem a seguir.\nFonte: RÉU JUNIOR, E. F. Redes de computadores. In: RÉU JUNIOR, E. F. Informática: redes e manutenção de computadores.\nSão Paulo: Fundação Padre Anchieta; Centro Paula Souza, 2010. p. 162.\nO modo como os computadores estão ligados entre si, os equipamentos empregados e a maneira como os\ndados vão trafegar dentro da rede definem uma topologia. Considerando as características topológicas\nobservadas na imagem do texto I, marque a alternativa que identifica CORRETAMENTE a topologia\nrepresentada.",
+   "alts": [
+    "Topologia de barramento bus.",
+    "Topologia de estrelas sobrepostas.",
+    "Topologia de barramento em anel.",
+    "Topologia em anel node-backbone.",
+    "Topologia de barramento em estrela."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 36,
+   "enunciado": "Leia os fragmentos de textos a seguir. TEXTO I O Departamento de Segurança da Informação e Comunicações, do Governo Federal do Brasil, estabelece o processo de GRSIC (Gestão de Riscos de Segurança da Informação e Comunicações) nos órgãos ou entidades da Administração Pública Federa. Assim sendo, o processo GRSIC baseia-se no ciclo PDCA (PlanDo-Check-Act / Planejar- Fazer-Verificar-Agir), uma sequência de passos utilizada para controlar qualquer processo definido. O uso dos ciclos pode ser assim relatado: 1 – planejar envolve definir como será feito (quem, o que, quando, onde, como) e as metas e os métodos para atingir o objetivo; 2 – fazer significa tomar a iniciativa, educar, treinar, implementar e executar o planejado conforme as metas e os métodos definidos; 3 – checar consiste em verificar os resultados que estão sendo obtidos e de forma contínua, para garantir a execução dos trabalhos programados; 4 – agir determina fazer as correções necessárias através de ações corretivas ou melhorias. Fonte: MASCARENHAS NETO, P. T.; ARAÚJO, W. J. Segurança da informação: uma versão sistêmica para a implantação em organizações. João Pessoa: Editora da UFPB, 2019. p. 69-70. (adaptado). TEXTO II Fonte: MASCARENHAS NETO, P. T.; ARAÚJO, W. J. Segurança da informação: uma versão sistêmica para a implantação em organizações. João Pessoa: Editora da UFPB, 2019. p. 69-70. (adaptado). Considerando as informações apresentadas no texto bem como as etapas que integram processo de Gestão de Riscos de Segurança da Informação e Comunicações (GRSIC), marque a alternativa em que os números estão CORRETAMENTE relacionados às respectivas etapas desse processo, numeradas de 1 a 6, conforme apresentado na imagem (Texto II).",
+   "enun_raw": "Leia os fragmentos de textos a seguir.\nTEXTO I\nO Departamento de Segurança da Informação e\nComunicações, do Governo Federal do Brasil,\nestabelece o processo de GRSIC (Gestão de Riscos\nde Segurança da Informação e Comunicações) nos\nórgãos ou entidades da Administração Pública\nFedera. Assim sendo, o processo GRSIC baseia-se\nno ciclo PDCA (PlanDo-Check-Act / Planejar-\nFazer-Verificar-Agir), uma sequência de passos\nutilizada para controlar qualquer processo definido.\nO uso dos ciclos pode ser assim relatado: 1 –\nplanejar envolve definir como será feito (quem, o\nque, quando, onde, como) e as metas e os métodos\npara atingir o objetivo; 2 – fazer significa tomar a\niniciativa, educar, treinar, implementar e executar\no planejado conforme as metas e os métodos\ndefinidos; 3 – checar consiste em verificar os\nresultados que estão sendo obtidos e de forma\ncontínua, para garantir a execução dos trabalhos\nprogramados; 4 – agir determina fazer as correções\nnecessárias através de ações corretivas ou\nmelhorias.\nFonte: MASCARENHAS NETO, P. T.; ARAÚJO, W. J.\nSegurança da informação: uma versão sistêmica para a\nimplantação em organizações. João Pessoa: Editora da\nUFPB, 2019. p. 69-70. (adaptado).\nTEXTO II\nFonte: MASCARENHAS NETO, P. T.; ARAÚJO, W. J.\nSegurança da informação: uma versão sistêmica para a\nimplantação em organizações. João Pessoa: Editora da\nUFPB, 2019. p. 69-70. (adaptado).\nConsiderando as informações apresentadas no texto bem como as etapas que integram processo de Gestão de\nRiscos de Segurança da Informação e Comunicações (GRSIC), marque a alternativa em que os números estão\nCORRETAMENTE relacionados às respectivas etapas desse processo, numeradas de 1 a 6, conforme\napresentado na imagem (Texto II).",
+   "alts": [
+    "1 – Definições preliminares; 2 – Análise/avaliação dos riscos; 3 – Aceitação dos riscos; 4 – Plano de tratamento dos riscos; 5 – Implementação do Plano de Tratamento dos Riscos; 6 – Monitoramento e análise crítica.",
+    "1 – Análise/avaliação dos riscos; 2 – Definições preliminares; 3 – Aceitação dos riscos; 4 – Plano de tratamento dos riscos; 5 – Implementação do Plano de Tratamento dos Riscos; 6 – Monitoramento e análise crítica.",
+    "1 – Definições preliminares; 2 – Análise/avaliação dos riscos; 3 – Plano de tratamento dos riscos; 4 – Monitoramento e análise crítica; 5 – Implementação do Plano de Tratamento dos Riscos; 6 – Aceitação dos riscos.",
+    "1 – Análise/avaliação dos riscos; 2 – Definições preliminares; 3 – Plano de tratamento dos riscos; 4 – Monitoramento e análise crítica; 5 – Implementação do Plano de Tratamento dos Riscos; 6 – Aceitação dos riscos.",
+    "1 – Definições preliminares; 2 – Análise/avaliação dos riscos; 3 – Plano de tratamento dos riscos; 4 – Aceitação dos riscos; 5 – Implementação do Plano de Tratamento dos Riscos; 6 – Monitoramento e análise crítica."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 37,
+   "enunciado": "Considere que um programa deva receba a altura e o peso de uma pessoa, que será classificada, a partir das entradas, conforme a tabela a seguir. Altura Peso Até 60 kg Entre 60 e 90 kg Acima de 90 kg Menores de 120 cm A D G De 120 cm a 170 cm B E H Maiores que 170 cm C F I A fim de atender aos requisitos do programa em questão, um Analista de Tecnologia e Informática da Câmara Municipal de Rondônia, propôs o seguinte pseudocódigo: ALGORITMO DECLARE altura, peso NUMERICO LEIA altura SE altura < 1.20 ENTAO INICIO SE peso < 60 ESCREVA \"A\" SE (peso > 60) OU (peso <= 90) ENTAO ESCREVA \"D\" SE peso >= 90 ENTAO ESCREVA \"G\" FIM SE (altura > 1.20) E (altura < 1.70) ENTAO SE peso <= 60 ENTAO ESCREVA \"B\" SENAO SE (peso > 60) E (peso <= 90) ESCREVA \"E\" SE peso > 90 ENTAO ESCREVA \"H\" SE altura > 1.70 ENTAO INICIO SE peso <= 60 ENTAO ESCREVA \"C\" SE (peso > 60) E (peso <= 90) ENTAO ESCREVA \"F\" SENAO ESCREVA \"I\" FIM_ALGORITMO Sobre o pseudocódigo em questão, é CORRETO afirmar que",
+   "enun_raw": "Considere que um programa deva receba a altura e o peso de uma pessoa, que será classificada, a partir das\nentradas, conforme a tabela a seguir.\nAltura\nPeso\nAté 60 kg Entre 60 e 90 kg Acima de 90 kg\nMenores de 120 cm A D G\nDe 120 cm a 170 cm B E H\nMaiores que 170 cm C F I\nA fim de atender aos requisitos do programa em questão, um Analista de Tecnologia e Informática da Câmara\nMunicipal de Rondônia, propôs o seguinte pseudocódigo:\nALGORITMO\nDECLARE altura, peso NUMERICO\nLEIA altura\nSE altura < 1.20\nENTAO INICIO\nSE peso < 60\nESCREVA \"A\"\nSE (peso > 60) OU (peso <= 90)\nENTAO ESCREVA \"D\"\nSE peso >= 90\nENTAO ESCREVA \"G\"\nFIM\nSE (altura > 1.20) E (altura < 1.70)\nENTAO\nSE peso <= 60\nENTAO ESCREVA \"B\"\nSENAO SE (peso > 60) E (peso <= 90)\nESCREVA \"E\"\nSE peso > 90\nENTAO ESCREVA \"H\"\nSE altura > 1.70\nENTAO INICIO\nSE peso <= 60\nENTAO ESCREVA \"C\"\nSE (peso > 60) E (peso <= 90)\nENTAO ESCREVA \"F\"\nSENAO\nESCREVA \"I\"\nFIM_ALGORITMO\nSobre o pseudocódigo em questão, é CORRETO afirmar que",
+   "alts": [
+    "o algoritmo não apresenta incongruências lógicas e/ou de sintaxe, podendo ser implementado.",
+    "o algoritmo apresenta incongruências lógicas, podendo ser implementado, quando corrigido.",
+    "o algoritmo apresenta incongruências de sintaxe, podendo ser implementado quando corrigido.",
+    "o algoritmo apresenta incongruências lógicas e de sintaxe, inviabilizando a implementação.",
+    "o algoritmo não apresenta incongruências lógicas e/ou de sintaxe, mas não resolve o problema."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 38,
+   "enunciado": "Considere que um sistema projetado para gerenciar diferentes tipos de contas bancárias foi desenvolvido considerando os princípios da programação orientada a objeto, e considerando as características a seguir: ▪ Uma classe abstrata Conta, que declara o método calcularTarifa(), sem implementação. ▪ Uma classe ContaCorrente, que herda de Conta e sobrescreve calcularTarifa(). ▪ Uma classe ContaPoupanca, que herda de Conta e não sobrescreve calcularTarifa(). ▪ Uma interface Tributavel, que declara o método calcularImposto(). ▪ A classe ContaCorrente implementa a interface Tributavel. ▪ O sistema utiliza polimorfismo para manipular objetos do tipo Conta por meio de referências da superclasse. Com base nos princípios da orientação a objetos, marque a alternativa CORRETA.",
+   "enun_raw": "Considere que um sistema projetado para gerenciar diferentes tipos de contas bancárias foi desenvolvido\nconsiderando os princípios da programação orientada a objeto, e considerando as características a seguir:\n▪ Uma classe abstrata Conta, que declara o método calcularTarifa(), sem implementação.\n▪ Uma classe ContaCorrente, que herda de Conta e sobrescreve calcularTarifa().\n▪ Uma classe ContaPoupanca, que herda de Conta e não sobrescreve calcularTarifa().\n▪ Uma interface Tributavel, que declara o método calcularImposto().\n▪ A classe ContaCorrente implementa a interface Tributavel.\n▪ O sistema utiliza polimorfismo para manipular objetos do tipo Conta por meio de referências da\nsuperclasse.\nCom base nos princípios da orientação a objetos, marque a alternativa CORRETA.",
+   "alts": [
+    "O sistema está corretamente modelado, pois uma classe concreta pode herdar métodos abstratos sem implementá-los, desde que esses métodos não sejam utilizados em tempo de execução.",
+    "A classe ContaPoupanca viola o princípio do polimorfismo, pois não implementa o método abstrato da superclasse, o que caracteriza erro de lógica, mas não de modelagem, conforme o paradigma da orientação a objetos.",
+    "A modelagem apresenta inconsistências conceituais, pois uma classe concreta, que herda de uma classe abstrata, deve implementar todos os métodos abstratos, e a implementação de uma interface estabelece um contrato obrigatório.",
+    "O uso de uma referência do tipo Conta para apontar para objetos de ContaCorrente elimina a necessidade de sobrescrita de métodos, uma vez que a vinculação ocorre em tempo de compilação, no instante em que é executado.",
+    "A implementação da interface Tributavel pela classe ContaCorrente impede que objetos dessa classe sejam tratados polimorficamente como instâncias de Conta, o que garante um nível primário de encapsulamento do código."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 39,
+   "enunciado": "Considerando um Sistemas Gerenciadores de Banco de Dados (SGBD) multiusuários, o processamento de transações on-line (OLTP) e as propriedades das transações, bem como os conceitos fundamentais da linguagem SQL e das operações realizadas em bancos de dados relacionais, avalie a afirmativas a seguir. I. Em um SGBD multiusuário, o mecanismo de controle de concorrência é essencial para assegurar que operações de atualização simultâneas sobre o mesmo dado resultem estados logicamente corretos do banco de dados, sendo essa uma característica das aplicações OLTP. II. O conceito de transação pressupõe que comandos SQL de inserção, de alteração e de exclusão possam ser executados de forma autônoma, ausente a necessidade de garantia de atomicidade, desde que o isolamento entre transações concorrentes seja preservado. III. A propriedade de isolamento garante que, mesmo com centenas de transações executadas simultaneamente, cada transação se comporte como se estivesse sendo executada sozinha, o que diferencia um SGBD de um sistema tradicional de processamento de arquivos. IV. A atomicidade assegura que todas as operações de manipulação de dados realizadas por uma transação, como comandos SQL de atualização em tabelas, sejam efetivadas integralmente ou totalmente desfeitas, caso ocorra alguma falha durante sua execução. Está CORRETO o que se afirma em",
+   "enun_raw": "Considerando um Sistemas Gerenciadores de Banco de Dados (SGBD) multiusuários, o processamento de\ntransações on-line (OLTP) e as propriedades das transações, bem como os conceitos fundamentais da\nlinguagem SQL e das operações realizadas em bancos de dados relacionais, avalie a afirmativas a seguir.\nI. Em um SGBD multiusuário, o mecanismo de controle de concorrência é essencial para assegurar que\noperações de atualização simultâneas sobre o mesmo dado resultem estados logicamente corretos do\nbanco de dados, sendo essa uma característica das aplicações OLTP.\nII. O conceito de transação pressupõe que comandos SQL de inserção, de alteração e de exclusão possam\nser executados de forma autônoma, ausente a necessidade de garantia de atomicidade, desde que o\nisolamento entre transações concorrentes seja preservado.\nIII. A propriedade de isolamento garante que, mesmo com centenas de transações executadas\nsimultaneamente, cada transação se comporte como se estivesse sendo executada sozinha, o que\ndiferencia um SGBD de um sistema tradicional de processamento de arquivos.\nIV. A atomicidade assegura que todas as operações de manipulação de dados realizadas por uma transação,\ncomo comandos SQL de atualização em tabelas, sejam efetivadas integralmente ou totalmente\ndesfeitas, caso ocorra alguma falha durante sua execução.\nEstá CORRETO o que se afirma em",
+   "alts": [
+    "I, II e III, apenas.",
+    "I, III e IV, apenas.",
+    "I, II e IV, apenas.",
+    "II, III e IV, apenas.",
+    "todas as afirmativas."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 40,
+   "enunciado": "Observe a imagem a seguir. Fonte: NISHIMURA, R. Y. Banco de dados II. Londrina: Editora e Distribuidora Educacional S.A., 2019. p. 98. A imagem apresentada ilustra uma estrutura hierárquica de dados organizada em árvore, na qual um nó raiz representa os Projetos Gerais da Empresa, que se ramificam em subconjuntos como Projetos de Engenharia e Projetos de TI, com múltiplos níveis de relacionamento entre os nós. Considerando a modelagem de dados em bancos de dados não relacionais, especialmente bancos de dados de grafos, modelos agregados e bancos de documentos, avalie as afirmativas a seguir. I. A estrutura apresentada pode ser modelada de forma natural em um banco de dados de grafos, no qual cada elemento (A, B, C, etc.) corresponde a um vértice, e as relações hierárquicas entre projetos são representadas por arestas direcionadas. II. Em um banco de dados de documentos, a hierarquia exibida poderia ser representada por meio de documentos aninhados, mas consultas que envolvam navegação em múltiplos níveis da estrutura tendem a exigir maior processamento quando comparadas a bancos de grafos. III. Caso essa estrutura seja armazenada em um banco de dados chave-valor, a navegação eficiente entre os diferentes níveis hierárquicos exigiria o uso de chaves compostas ou a duplicação de referências, uma vez que esse modelo explicita relacionamentos. IV. A modelagem dessa estrutura em um banco de dados de famílias de colunas é especialmente adequada para operações de travessia hierárquica complexa, pois esse tipo de banco é otimizado para consultas recursivas e relacionamentos profundos entre registros. Está CORRETO o que se afirma em",
+   "enun_raw": "Observe a imagem a seguir.\nFonte: NISHIMURA, R. Y. Banco de dados II. Londrina: Editora e Distribuidora Educacional S.A., 2019. p. 98.\nA imagem apresentada ilustra uma estrutura hierárquica de dados organizada em árvore, na qual um nó raiz\nrepresenta os Projetos Gerais da Empresa, que se ramificam em subconjuntos como Projetos de Engenharia e\nProjetos de TI, com múltiplos níveis de relacionamento entre os nós.\nConsiderando a modelagem de dados em bancos de dados não relacionais, especialmente bancos de dados\nde grafos, modelos agregados e bancos de documentos, avalie as afirmativas a seguir.\nI. A estrutura apresentada pode ser modelada de forma natural em um banco de dados de grafos, no qual\ncada elemento (A, B, C, etc.) corresponde a um vértice, e as relações hierárquicas entre projetos são\nrepresentadas por arestas direcionadas.\nII. Em um banco de dados de documentos, a hierarquia exibida poderia ser representada por meio de\ndocumentos aninhados, mas consultas que envolvam navegação em múltiplos níveis da estrutura\ntendem a exigir maior processamento quando comparadas a bancos de grafos.\nIII. Caso essa estrutura seja armazenada em um banco de dados chave-valor, a navegação eficiente entre\nos diferentes níveis hierárquicos exigiria o uso de chaves compostas ou a duplicação de referências,\numa vez que esse modelo explicita relacionamentos.\nIV. A modelagem dessa estrutura em um banco de dados de famílias de colunas é especialmente adequada\npara operações de travessia hierárquica complexa, pois esse tipo de banco é otimizado para consultas\nrecursivas e relacionamentos profundos entre registros.\nEstá CORRETO o que se afirma em",
+   "alts": [
+    "I, II e III, apenas.",
+    "I, III e IV, apenas.",
+    "I, II e IV, apenas.",
+    "II, III e IV, apenas.",
+    "Todas as afirmativas."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 41,
+   "enunciado": "Leia o fragmento de texto a seguir. Protocolo é um conjunto de regras que define o modo como se dará a comunicação entre as partes envolvidas, que pode ser por hardware ou software. Alguns exemplos de protocolos: NetBeui (Redes Microsoft), IPX/SPX (Redes Netware), muito usados nas redes internas, mas em fase de descontinuidade, pois o TCP/IP está cada vez mais presente em qualquer tipo de rede. Fonte: MORAIS, C. T. Q.; DE LIMA, J. V.; FRANCO, S. R. K. Conceitos sobre Internet e Web. Porto Alegre: Editora da UFRGS, 2012. p. 31. Em relação aos protocolos de comunicação para a internet, avalie as asserções a seguir e a relação proposta entre elas. I. O TCP o principal protocolo para as comunicações da Internet desde o começo das redes, pois a maior parte dos protocolos de aplicação necessita de transmissões segura PORQUE II. O HTTP, por sua vez, e um protocolo da camada de aplicação do modelo OSI utilizado para transferência de dados na rede mundial de computadores. A respeito dessas asserções, assinale a opção CORRETA.",
+   "enun_raw": "Leia o fragmento de texto a seguir.\nProtocolo é um conjunto de regras que define o modo como se dará a comunicação entre as partes envolvidas,\nque pode ser por hardware ou software. Alguns exemplos de protocolos: NetBeui (Redes Microsoft), IPX/SPX\n(Redes Netware), muito usados nas redes internas, mas em fase de descontinuidade, pois o TCP/IP está cada\nvez mais presente em qualquer tipo de rede.\nFonte: MORAIS, C. T. Q.; DE LIMA, J. V.; FRANCO, S. R. K. Conceitos sobre Internet e Web. Porto Alegre: Editora da\nUFRGS, 2012. p. 31.\nEm relação aos protocolos de comunicação para a internet, avalie as asserções a seguir e a relação proposta\nentre elas.\nI. O TCP o principal protocolo para as comunicações da Internet desde o começo das redes, pois a maior parte\ndos protocolos de aplicação necessita de transmissões segura\nPORQUE\nII. O HTTP, por sua vez, e um protocolo da camada de aplicação do modelo OSI utilizado para transferência\nde dados na rede mundial de computadores.\nA respeito dessas asserções, assinale a opção CORRETA.",
+   "alts": [
+    "As asserções I e II são proposições verdadeiras, e a II é uma justificativa correta da I.",
+    "As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.",
+    "A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.",
+    "A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.",
+    "As asserções I e II são proposições falsas."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 42,
+   "enunciado": "Leia o fragmento de texto a seguir. É importante ressaltar que o RAID 1 é um sistema dedicado a aumentar a disponibilidade, evitando que você tenha que desligar seu micro de trabalho ou servidor para restaurar um backup quando o HD falha. Assim que os arquivos são apagados no primeiro, a alteração é automaticamente replicada no segundo, fazendo com que ambas as cópias sejam perdidas. Também não existe proteção contra roubo, contra falhas causadas por raios (os dois HDs podem ser danificados simultaneamente) e outras intercorrências. Fonte: MORIMOTO, Carlos Eduardo. Hardware: um guia definitivo. [S. l.: s. n], [2007]. p. 465. (adaptado). Acerca da afirmação sobre a tecnologia e sobre o componente descritos no excerto apresentado, é CORRETO afirmar que:",
+   "enun_raw": "Leia o fragmento de texto a seguir.\nÉ importante ressaltar que o RAID 1 é um sistema dedicado a aumentar a disponibilidade, evitando que você\ntenha que desligar seu micro de trabalho ou servidor para restaurar um backup quando o HD falha. Assim que\nos arquivos são apagados no primeiro, a alteração é automaticamente replicada no segundo, fazendo com que\nambas as cópias sejam perdidas. Também não existe proteção contra roubo, contra falhas causadas por raios\n(os dois HDs podem ser danificados simultaneamente) e outras intercorrências.\nFonte: MORIMOTO, Carlos Eduardo. Hardware: um guia definitivo. [S. l.: s. n], [2007]. p. 465. (adaptado).\nAcerca da afirmação sobre a tecnologia e sobre o componente descritos no excerto apresentado, é CORRETO\nafirmar que:",
+   "alts": [
+    "está totalmente correta, com afirmações coerentes sobre o componente e sobre a tecnologia.",
+    "está parcialmente correta, com afirmações coerentes apenas sobre o componente descrito.",
+    "está parcialmente correta, com afirmações coerentes apenas sobre a tecnologia descrita.",
+    "está totalmente incorreta, com afirmações incoerentes sobre o componente e sobre a tecnologia.",
+    "não tem relação com a tecnologia e com o componente descritos no excerto apresentado."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 43,
+   "enunciado": "Considere que um determinado programa deva receber o código do estado de origem da carga de um caminhão, o peso da carga do caminhão em toneladas e o código da carga. Para o código do estado, suponha que a entrada sempre válida, ou seja, um número inteiro entre 1 e 5, assim como a digitação do código da carga, um número inteiro entre 10 e 40. Assim, o código do programa deve calcular e exibir: o peso da carga do caminhão em quilos; o preço da carga do caminhão; o valor do imposto, tendo em vista que o imposto é cobrado sobre o preço da carga do caminhão, e que depende do estado de origem; e o valor total transportado pelo caminhão, carga mais imposto. Considere as tabelas a seguir: Código do estado Imposto Código da carga Preço por quilo 1 35% 10 a 20 R$ 100,00 2 25% 21 a 30 R$ 250,00 3 15% 31 a 04 R$ 340,00 4 5% 5 Isento A fim de atender aos requisitos do programa em questão, um Analista de Tecnologia e Informática da Câmara Municipal de Rondônia, propôs o seguinte pseudocódigo: ALGORITMO DECLARE cod_est, cod_carga, peso_toneladas, peso_quilos NUMERICO DECLARE preco_unitario, preco_carga, imposto, valor_total NUMERICO LEIA cod_est, peso_toneladas, cod_carga peso_quilos <- peso_toneladas * 1000 ESCREVA peso_quilos SE (cod_carga >= 10) E (cod_carga <= 20) ENTAO preco_unitario <- 100 FIM_SE SE (cod_carga >= 21) E (cod_carga <= 30) ENTAO preco_unitario <- 250 FIM_SE SE (cod_carga >= 31) E (cod_carga <= 40) ENTAO preco_unitario <- 340 FIM_SE preco_carga <- preco_unitario * peso_quilos ESCREVA preco_carga imposto <- 0 valor_total <- preco_carga + imposto ESCREVA imposto ESCREVA valor_total FIM_ALGORITMO Sobre o pseudocódigo em questão, é CORRETO afirmar que",
+   "enun_raw": "Considere que um determinado programa deva receber o código do estado de origem da carga de um\ncaminhão, o peso da carga do caminhão em toneladas e o código da carga. Para o código do estado, suponha\nque a entrada sempre válida, ou seja, um número inteiro entre 1 e 5, assim como a digitação do código da\ncarga, um número inteiro entre 10 e 40. Assim, o código do programa deve calcular e exibir: o peso da carga\ndo caminhão em quilos; o preço da carga do caminhão; o valor do imposto, tendo em vista que o imposto é\ncobrado sobre o preço da carga do caminhão, e que depende do estado de origem; e o valor total transportado\npelo caminhão, carga mais imposto. Considere as tabelas a seguir:\nCódigo do estado Imposto Código da carga Preço por quilo\n1 35% 10 a 20 R$ 100,00\n2 25% 21 a 30 R$ 250,00\n3 15% 31 a 04 R$ 340,00\n4 5%\n5 Isento\nA fim de atender aos requisitos do programa em questão, um Analista de Tecnologia e Informática da Câmara\nMunicipal de Rondônia, propôs o seguinte pseudocódigo:\nALGORITMO\nDECLARE cod_est, cod_carga, peso_toneladas, peso_quilos NUMERICO\nDECLARE preco_unitario, preco_carga, imposto, valor_total NUMERICO\nLEIA cod_est, peso_toneladas, cod_carga\npeso_quilos <- peso_toneladas * 1000\nESCREVA peso_quilos\nSE (cod_carga >= 10) E (cod_carga <= 20)\nENTAO\npreco_unitario <- 100\nFIM_SE\nSE (cod_carga >= 21) E (cod_carga <= 30)\nENTAO\npreco_unitario <- 250\nFIM_SE\nSE (cod_carga >= 31) E (cod_carga <= 40)\nENTAO\npreco_unitario <- 340\nFIM_SE\npreco_carga <- preco_unitario * peso_quilos\nESCREVA preco_carga\nimposto <- 0\nvalor_total <- preco_carga + imposto\nESCREVA imposto\nESCREVA valor_total\nFIM_ALGORITMO\nSobre o pseudocódigo em questão, é CORRETO afirmar que",
+   "alts": [
+    "o algoritmo não apresenta incongruências lógicas e/ou de sintaxe, podendo ser implementado.",
+    "o algoritmo apresenta incongruências lógicas, podendo ser implementado, quando corrigido.",
+    "o algoritmo apresenta incongruências de sintaxe, podendo ser implementado quando corrigido.",
+    "o algoritmo apresenta incongruências lógicas e de sintaxe, inviabilizando a implementação.",
+    "o algoritmo não apresenta incongruências lógicas e/ou de sintaxe, mas não resolve o problema."
+   ],
+   "gabarito": "E",
+   "anulada": false
+  },
+  {
+   "num": 44,
+   "enunciado": "Leia o fragmento do texto a seguir. Segundo Peltier (2010), o FRAAP é um processo de análise e avaliação de riscos qualitativos que tem sido utilizado mundialmente durante os últimos quinze anos. É uma metodologia eficiente e disciplinada para garantir que os riscos sejam identificados, examinados e documentados. As conclusões dos participantes do FRAAP sobre a existência de ameaças, o nível de risco e controles necessários são documentadas por meio de seus instrumentos de coleta que serviram para elaborar o plano de ação a ser executado pela organização. Fonte: MASCARENHAS NETO, P. T.; ARAÚJO, W. J. Segurança da informação: uma versão sistêmica para a implantação em organizações. João Pessoa: Editora da UFPB, 2019. p. 62. Em relação à abordagem metodológica Facilitated Risk Analysis Process (FRAAP) para a análise e a avaliação de riscos, avalie as asserções a seguir e a relação proposta entre elas. I. O FRAAP se caracteriza como um processo estruturado de análise e de avaliação de riscos e que é implementado em três etapas, quais sejam: (1) Pré-FRAAP; (2) Sessão FRAAP; e (3) Pós-FRAAP. PORQUE II. A etapa (1) Pré-FRAAP, é o momento em que os membros do FRAAP analisam e avaliam os riscos e identificam os controles para sua mitigação, a partir de requisitos e de atributos definidos. A respeito dessas asserções, assinale a opção CORRETA.",
+   "enun_raw": "Leia o fragmento do texto a seguir.\nSegundo Peltier (2010), o FRAAP é um processo de análise e avaliação de riscos qualitativos que tem sido\nutilizado mundialmente durante os últimos quinze anos. É uma metodologia eficiente e disciplinada para\ngarantir que os riscos sejam identificados, examinados e documentados. As conclusões dos participantes do\nFRAAP sobre a existência de ameaças, o nível de risco e controles necessários são documentadas por meio\nde seus instrumentos de coleta que serviram para elaborar o plano de ação a ser executado pela organização.\nFonte: MASCARENHAS NETO, P. T.; ARAÚJO, W. J. Segurança da informação: uma versão sistêmica para a implantação em\norganizações. João Pessoa: Editora da UFPB, 2019. p. 62.\nEm relação à abordagem metodológica Facilitated Risk Analysis Process (FRAAP) para a análise e a avaliação\nde riscos, avalie as asserções a seguir e a relação proposta entre elas.\nI. O FRAAP se caracteriza como um processo estruturado de análise e de avaliação de riscos e que é\nimplementado em três etapas, quais sejam: (1) Pré-FRAAP; (2) Sessão FRAAP; e (3) Pós-FRAAP.\nPORQUE\nII. A etapa (1) Pré-FRAAP, é o momento em que os membros do FRAAP analisam e avaliam os riscos e\nidentificam os controles para sua mitigação, a partir de requisitos e de atributos definidos.\nA respeito dessas asserções, assinale a opção CORRETA.",
+   "alts": [
+    "As asserções I e II são proposições verdadeiras, e a II é uma justificativa correta da I.",
+    "As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.",
+    "A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.",
+    "A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.",
+    "As asserções I e II são proposições falsas."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 45,
+   "enunciado": "Leia o fragmento de texto a seguir e complete as lacunas. 1[__________] é a presença de todo evento potencial que causa um impacto indesejável na organização. Já 2[__________] é um recurso, processo, produto ou infraestrutura que uma organização determinou que deve ser protegido, pois sua perda pode afetar a confidencialidade, a integridade ou a disponibilidade. Quando um mecanismo da segurança pode ser contornado por uma ameaça, ocorre uma 3[__________], que, ao ser combinada com um ataque, pode resultar em uma invasão. 4[__________] corresponde à possibilidade de que uma ameaça específica explore uma vulnerabilidade específica e cause dano a um ativo. Por fim, 5[__________] representa a falta ou a fraqueza de uma proteção, permitindo que uma ameaça mínima se transforme em uma grande ameaça. Fonte: MASCARENHAS NETO, P. T.; ARAÚJO, W. J. Segurança da informação: uma versão sistêmica para a implantação em organizações. João Pessoa: Editora da UFPB, 2019. p. 45. (adaptado). A alternativa que contém a ordem CORRETA das palavras que preenchem as lacunas do texto, da esquerda para a direita e de cima para baixo, é:",
+   "enun_raw": "Leia o fragmento de texto a seguir e complete as lacunas.\n1[__________] é a presença de todo evento potencial que causa um impacto indesejável na organização. Já\n2[__________] é um recurso, processo, produto ou infraestrutura que uma organização determinou que deve\nser protegido, pois sua perda pode afetar a confidencialidade, a integridade ou a disponibilidade. Quando um\nmecanismo da segurança pode ser contornado por uma ameaça, ocorre uma 3[__________], que, ao ser\ncombinada com um ataque, pode resultar em uma invasão. 4[__________] corresponde à possibilidade de que\numa ameaça específica explore uma vulnerabilidade específica e cause dano a um ativo. Por fim,\n5[__________] representa a falta ou a fraqueza de uma proteção, permitindo que uma ameaça mínima se\ntransforme em uma grande ameaça.\nFonte: MASCARENHAS NETO, P. T.; ARAÚJO, W. J. Segurança da informação: uma versão sistêmica para a implantação em\norganizações. João Pessoa: Editora da UFPB, 2019. p. 45. (adaptado).\nA alternativa que contém a ordem CORRETA das palavras que preenchem as lacunas do texto, da esquerda\npara a direita e de cima para baixo, é:",
+   "alts": [
+    "vulnerabilidade – ameaça – exposição – risco – proteção.",
+    "ameaça – ativo – brecha – risco – vulnerabilidade.",
+    "risco – ativo – invasão – exposição – vulnerabilidade.",
+    "ameaça – proteção – brecha – exposição – risco.",
+    "vulnerabilidade – ativo – brecha – risco – ameaça."
+   ],
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "num": 46,
+   "enunciado": "Observe a imagem a seguir. Fonte: MENDES, D. R. Redes de Computadores: teoria e prática. 2. ed. São Paulo: Novatec, 2016. p. 374-375. Considerando a estruturação e a manutenção de redes modernas de computadores bem como a atuação do Domain Name System (DNS) no processo de resolução de nomes, sua integração com a pilha TCP/IP, os mecanismos de roteamento e a independência em relação à topologia, à arquitetura e ao meio de transmissão da rede, assinale a alternativa INCORRETA.",
+   "enun_raw": "Observe a imagem a seguir.\nFonte: MENDES, D. R. Redes de Computadores: teoria e prática. 2. ed. São Paulo: Novatec, 2016. p. 374-375.\nConsiderando a estruturação e a manutenção de redes modernas de computadores bem como a atuação do\nDomain Name System (DNS) no processo de resolução de nomes, sua integração com a pilha TCP/IP, os\nmecanismos de roteamento e a independência em relação à topologia, à arquitetura e ao meio de transmissão\nda rede, assinale a alternativa INCORRETA.",
+   "alts": [
+    "O DNS pode ser compreendido, de forma conceitual, como um “arquivo hosts remoto”, cuja função principal é mapear nomes Internet para endereços IP, evitando a necessidade de memorização de endereços numéricos pelos usuários e aplicações.",
+    "Durante uma consulta DNS, é gerado um pacote IP cujo endereço de destino corresponde ao servidor DNS configurado no sistema operacional da máquina solicitante, independentemente da extensão geográfica, topologia ou meio físico da rede subjacente.",
+    "Caso o servidor DNS configurado localmente não consiga resolver o nome requisitado, a consulta é redirecionada para servidores DNS pertencentes à InterNIC, que informam o endereço IP do recurso final solicitado diretamente à máquina cliente.",
+    "O funcionamento do DNS está integrado ao modelo TCP/IP, permitindo que aplicações em redes locais, redes wireless ou redes de longa distância localizem recursos de forma lógica, sem dependência direta da arquitetura física ou da tecnologia de transmissão utilizada.",
+    "A resolução de nomes provida pelo DNS é essencial para o gerenciamento de redes, pois viabiliza a comunicação entre máquinas em uma infraestrutura TCP/IP, atuando de forma complementar a serviços como roteamento, DHCP e mecanismos de acesso a recursos de rede."
+   ],
+   "gabarito": "C",
+   "anulada": false
+  },
+  {
+   "num": 47,
+   "enunciado": "Considere um programa que preencha dois vetores, A e B, com vinte caracteres cada. Na sequência, troque o 1º elemento de A com o 20º de B, o 2º de A com o 19º de B, e assim por diante, até trocar o 20º de A com o 1º de B, exibindo os vetores antes e depois da troca. A fim de atender aos requisitos do programa em questão, um Analista de Tecnologia e Informática da Câmara Municipal de Rondônia, propôs o seguinte pseudocódigo: ALGORITMO DECLARE vet1[20], vet2[20] LITERAL DECLARE aux LITERAL DECLARE i, j NUMÉRICO PARA i <- 1 ATÉ 20 FAÇA INÍCIO LEIA vet1[i] FIM FIMPARA PARA i <- 1 ATÉ 20 FAÇA INÍCIO LEIA vet2[i] FIM FIMPARA PARA i <- 1 ATÉ 20 FAÇA INÍCIO ESCREVA vet1[i] FIM FIMPARA PARA i <- 1 ATÉ 20 FAÇA INÍCIO ESCREVA vet2[i] FIM FIMPARA j <- 20 PARA i <- 1 ATÉ 20 FAÇA INÍCIO aux <- vet1[i] vet1[i] <- vet2[j] vet2[j] <- aux j <- j – 1 FIM FIMPARA PARA i <- 1 ATÉ 20 FAÇA INÍCIO ESCREVA vet1[i] FIM FIMPARA PARA i <- 1 ATÉ 20 FAÇA INÍCIO ESCREVA vet2[i] FIM FIMPARA FIM_ALGORITMO Sobre o pseudocódigo em questão, é CORRETO afirmar que",
+   "enun_raw": "Considere um programa que preencha dois vetores,\nA e B, com vinte caracteres cada. Na sequência,\ntroque o 1º elemento de A com o 20º de B, o 2º de\nA com o 19º de B, e assim por diante, até trocar o\n20º de A com o 1º de B, exibindo os vetores antes\ne depois da troca.\nA fim de atender aos requisitos do programa em\nquestão, um Analista de Tecnologia e Informática\nda Câmara Municipal de Rondônia, propôs o\nseguinte pseudocódigo:\nALGORITMO\nDECLARE vet1[20], vet2[20] LITERAL\nDECLARE aux LITERAL\nDECLARE i, j NUMÉRICO\nPARA i <- 1 ATÉ 20 FAÇA\nINÍCIO\nLEIA vet1[i]\nFIM\nFIMPARA\nPARA i <- 1 ATÉ 20 FAÇA\nINÍCIO\nLEIA vet2[i]\nFIM\nFIMPARA\nPARA i <- 1 ATÉ 20 FAÇA\nINÍCIO\nESCREVA vet1[i]\nFIM\nFIMPARA\nPARA i <- 1 ATÉ 20 FAÇA\nINÍCIO\nESCREVA vet2[i]\nFIM\nFIMPARA\nj <- 20\nPARA i <- 1 ATÉ 20 FAÇA\nINÍCIO\naux <- vet1[i]\nvet1[i] <- vet2[j]\nvet2[j] <- aux\nj <- j – 1\nFIM\nFIMPARA\nPARA i <- 1 ATÉ 20 FAÇA\nINÍCIO\nESCREVA vet1[i]\nFIM\nFIMPARA\nPARA i <- 1 ATÉ 20 FAÇA\nINÍCIO\nESCREVA vet2[i]\nFIM\nFIMPARA\nFIM_ALGORITMO\nSobre o pseudocódigo em questão, é CORRETO\nafirmar que",
+   "alts": [
+    "o algoritmo não apresenta incongruências lógicas e/ou de sintaxe, podendo ser implementado.",
+    "o algoritmo apresenta incongruências lógicas, podendo ser implementado, quando corrigido.",
+    "o algoritmo apresenta incongruências de sintaxe, podendo ser implementado quando corrigido.",
+    "o algoritmo apresenta incongruências lógicas e de sintaxe, inviabilizando a implementação.",
+    "o algoritmo não apresenta incongruências lógicas e/ou de sintaxe, mas não resolve o problema."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 48,
+   "enunciado": "Leia o fragmento de texto a seguir. Um objeto é um indivíduo único dentro do conjunto que é a classe. Se voltarmos aos exemplos do mundo real, é possível exemplificar um objeto da classe mamífero como a VACA MIMOSA, da classe carro como o GOL AZULZINHO DO MEU PAI, e da classe funcionário como JOÃO SILVA. Um objeto é acessado por uma variável cujo tipo é a classe a qual ele pertence. Quando um programa faz uso de uma variável, ela precisa ser declarada para que espaços de memória sejam alocados e ela seja utilizada no processamento. Com os objetos, existe essa mesma exigência. Os objetos precisam ser declarados e instanciados para que existam e possam ser utilizados. Fonte: ASCENCIO, A. F. G.; DE CAMPOS, E. A. V. Fundamentos da programação de computadores: algoritmos, Pascal, C/C++ (padrão ANSI) e Java. 3. ed. São Paulo: Pearson Education do Brasil, 2012. p. 472. (adaptado). Considere um sistema que foi modelado com as seguintes características: ▪ As classes expõem seus atributos como privados. ▪ O acesso aos atributos ocorre exclusivamente por meio de métodos. ▪ Há uma classe base que define comportamentos genéricos. ▪ Classes derivadas especializam esses comportamentos. ▪ Objetos são manipulados por referências do tipo da classe base. Com base nos princípios da orientação a objetos, marque alternativa CORRETA.",
+   "enun_raw": "Leia o fragmento de texto a seguir.\nUm objeto é um indivíduo único dentro do conjunto que é a classe. Se voltarmos aos exemplos do mundo real,\né possível exemplificar um objeto da classe mamífero como a VACA MIMOSA, da classe carro como o GOL\nAZULZINHO DO MEU PAI, e da classe funcionário como JOÃO SILVA. Um objeto é acessado por uma\nvariável cujo tipo é a classe a qual ele pertence. Quando um programa faz uso de uma variável, ela precisa ser\ndeclarada para que espaços de memória sejam alocados e ela seja utilizada no processamento. Com os objetos,\nexiste essa mesma exigência. Os objetos precisam ser declarados e instanciados para que existam e possam\nser utilizados.\nFonte: ASCENCIO, A. F. G.; DE CAMPOS, E. A. V. Fundamentos da programação de computadores: algoritmos, Pascal,\nC/C++ (padrão ANSI) e Java. 3. ed. São Paulo: Pearson Education do Brasil, 2012. p. 472. (adaptado).\nConsidere um sistema que foi modelado com as seguintes características:\n▪ As classes expõem seus atributos como privados.\n▪ O acesso aos atributos ocorre exclusivamente por meio de métodos.\n▪ Há uma classe base que define comportamentos genéricos.\n▪ Classes derivadas especializam esses comportamentos.\n▪ Objetos são manipulados por referências do tipo da classe base.\nCom base nos princípios da orientação a objetos, marque alternativa CORRETA.",
+   "alts": [
+    "O encapsulamento limita apenas o acesso direto aos atributos, não se estendendo ao controle de comportamento dos objetos, que é independente da visibilidade dos métodos, demandando outras ações para manutenção da integridade do código.",
+    "A herança permite o reaproveitamento de atributos e métodos, mas inviabiliza o polimorfismo, quando objetos são acessados por referências da superclasse, como no caso de uma ContaUsuário que herda os atributos e os métodos de Conta.",
+    "O polimorfismo ocorre em tempo de compilação, pois a escolha do método a ser executado depende do tipo estático da referência utilizada para a instância do objeto, que influenciará esses e outros processos de execução do código.",
+    "O encapsulamento controla o acesso aos dados, a herança promove especialização e reuso, e o polimorfismo possibilita que objetos de subclasses sejam tratados como da superclasse, com vinculação dinâmica de métodos.",
+    "A modelagem orientada a objetos prioriza a reutilização de código, dispensando a necessidade de definir responsabilidades claras para cada classe do sistema, uma vez que a estrutura organizacional do paradigma demanda essa abordagem."
+   ],
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "num": 49,
+   "enunciado": "Observe a sintaxe SQL a seguir. Create type dados char varying; Create type var_data ( dia integer, mes char(10), ano integer ); Create type v_filme ( titulo_dados, lista_ator setof(dados), data_lanc, lista_genero setof(dados) ); Create table filme of type v_filme; Sobre a sintaxe em questão, é CORRETO afirmar que",
+   "enun_raw": "Observe a sintaxe SQL a seguir.\nCreate type dados char varying;\nCreate type var_data\n(\ndia integer,\nmes char(10),\nano integer\n);\nCreate type v_filme\n(\ntitulo_dados,\nlista_ator setof(dados),\ndata_lanc,\nlista_genero setof(dados)\n);\nCreate table filme of type v_filme;\nSobre a sintaxe em questão, é CORRETO afirmar que",
+   "alts": [
+    "está totalmente correta, sem erros de tipo de dados e/ou de sintaxe.",
+    "está parcialmente correta, com erros de tipo de dados na implementação.",
+    "está parcialmente correta, com erros de tipo de dados no relacionamento.",
+    "está totalmente incorreta, com erros de tipo de dados e/ou de sintaxe.",
+    "está totalmente correta, embora não corresponda a uma sintaxe SQL."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  },
+  {
+   "num": 50,
+   "enunciado": "São características do modelo de armazenamento de dados noSQL, EXCETO:",
+   "enun_raw": "São características do modelo de armazenamento de dados noSQL, EXCETO:",
+   "alts": [
+    "Escalonamento predominantemente vertical, realizado por meio do aumento de recursos de hardware no mesmo servidor, como CPU, memória RAM e espaço em disco.",
+    "Estrutura de dados flexível, permitindo esquemas dinâmicos ou inexistentes, o que facilita a evolução do modelo de dados sem necessidade de redefinições estruturais complexas.",
+    "Otimização para escalabilidade horizontal, com suporte nativo à distribuição de dados entre múltiplos nós, geralmente baseada em particionamento e replicação.",
+    "Prioridade ao processamento de grandes volumes de dados e altas taxas de leitura e escrita, frequentemente em detrimento da consistência forte imediata.",
+    "Adoção de diferentes modelos de dados, como chave-valor, documentos, grafos e famílias de colunas, cada um orientado a padrões específicos de acesso. PROVA DISCURSIVA INSTRUÇÃO: Leia os textos motivadores. TEXTO 01 Pesquisa revela que 9 entre 10 brasileiros se automedicam Farmacêuticos alertam que a automedicação pode mascarar doenças graves e retardar o tratamento adequado Uma pesquisa recente do Instituto de Ciência, Tecnologia e Qualidade (ICTQ) revelou um cenário alarmante: no Brasil, 86% dos entrevistados admitiram tomar medicamentos sem orientação de um prescritor. Esse hábito preocupante, que afeta, segundo a pesquisa, principalmente mulheres, pessoas economicamente ativas e com maior nível de instrução, pode acarretar sérias consequências para a saúde. O estudo destacou que a automedicação é mais comum em casos de dor de cabeça, gripes, resfriados, febre e dores musculares. Além disso, muitos brasileiros recorrem a essa prática para problemas como ansiedade, insônia, estresse e perda de peso. A facilidade de acesso à informação pela internet também influencia, com 68% dos entrevistados admitindo recorrer à rede para obter orientações sobre saúde. Farmacêuticos alertam que a automedicação pode mascarar doenças graves e retardar o tratamento adequado, o que pode levar a complicações ainda maiores. É crucial conscientizar a população sobre os riscos associados à automedicação e promover a busca por orientação profissional em questões de saúde. (CONSELHO FEDERAL DE FARMÁCIA. Disponível em: https://site.cff.org.br/noticia/Noticias-gerais/23/04/2024/pesquisa-revela-que-9entre-10-brasileiros-se-automedicam. Acesso em janeiro de 2026) TEXTO 02 Automedicação: Os riscos que essa prática causa à saúde e a importância do farmacêutico na atenção farmacêutica A automedicação no Brasil teve origem no período colonial, em plena colonização portuguesa. Na época, a saúde ficava nas mãos dos boticários, que prescreviam receitas sem embasamento científico para a população (Nunes G. M., 2015). Dois séculos depois, muitos brasileiros se dirigem diretamente às farmácias para solucionar problemas de saúde, como dores de cabeça e crises de hipertensão arterial. Porém, longe de ser apenas uma prática cultural, a automedicação é responsável pela morte de 20 mil pessoas por ano no país, segundo dados da Associação Brasileira das Indústrias Farmacêuticas (Abifarma) (CORREIO BRAZILIENSE, 2010). De acordo com a Revista de Associação Médica Brasileira (RABM, 2001), em alguns países, com sistema de saúde pouco estruturado, a ida à farmácia representa a primeira opção procurada para resolver um problema de saúde, e a maior parte dos medicamentos consumidos pela população é vendida sem receita médica. Contudo, mesmo na maioria dos países industrializados, vários medicamentos de uso mais simples e comuns estão disponíveis em farmácias, drogarias ou supermercados, e podem ser obtidos sem necessidade de receita médica (analgésicos e antitérmicos, por exemplo). A automedicação é um problema multicausal, estimulada pela facilidade de adquirir medicamentos, por propagandas de marketing que impulsionam as pessoas a comprarem medicamentos sem necessidade, por indicações de amigos e familiares, pelo fácil acesso através de compras na internet; porém, essa prática traz consequências desagradáveis, causadas pelo uso irregular de medicamentos (DHAMER et al, 2012). A dificuldade e o custo de se conseguir uma opinião médica, a limitação do poder prescritivo (restrito a poucos profissionais de saúde), o desespero e a angústia desencadeados por sintomas ou pela possibilidade de se adquirir uma doença, informações sobre medicamentos obtidos na internet ou em outros meios de comunicação, a falta de regulamentação e fiscalização daqueles que vendem e a falta de programas educativos sobre os efeitos muitas vezes irreparáveis da automedicação, são alguns dos motivos que levam as pessoas a utilizarem medicamento por conta própria ( RAMB, 2001). Vale salientar que o uso irracional de medicamentos poderá gerar efeitos adversos, desde mascaramento de doenças evolutivas, intoxicação e até a morte. Como por exemplo os anti-inflamatórios não esteroidais (AINES), que provocam problemas no trato gastrointestinais e possuem alta nefrotoxidade (ARRAIS et al, 2016). Alguns autores citam que a ingestão irregular de medicamentos são os maiores responsáveis pelas causas de intoxicação, fato este que é relacionado com o apelo das publicidades irregulares, facilidade de compra e deficiência dos programas educativos em saúde, o que leva ao uso indiscriminado de remédios (MOTA et al, 2012). A atuação do farmacêutico na atenção farmacêutica tem crescido e sido notada como fundamental para prevenir, identificar e resolver os problemas relacionados ao uso do medicamento. A Assistência Farmacêutica (AF) é o conjunto de ações voltadas à promoção, à proteção e à recuperação da saúde, tanto individual como coletiva, tendo-se o medicamento como insumo essencial, visando ao acesso e ao seu uso racional. Esse conjunto envolve a pesquisa, o desenvolvimento e a produção de medicamentos e insumos, bem como a sua seleção, programação, aquisição, distribuição, dispensação, garantia da qualidade dos produtos e serviços, acompanhamento e avaliação da sua utilização, na perspectiva da obtenção de resultados concretos e da melhoria da qualidade de vida da população. Já a Atenção Farmacêutica é a interação direta do farmacêutico com o usuário, visando a uma farmacoterapia racional e à obtenção de resultados definidos e mensuráveis, voltados para a melhoria da qualidade de vida (BRASIL, 2004). É um serviço prestado por meio de uma consulta com o paciente, para que ele tenha, a partir do uso correto de medicamentos, resultados positivos, com melhora da sua saúde e da qualidade de vida. (MOURA, Elionara Félix de. Universidade Federal do Rio Grande do Norte – Faculdade de Farmácia. Natal (TCC), 2022. Disponível em: chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://repositorio.ufrn.br/server/api/core/bitstreams/f67dd993-aa94-4adf-8d2dab27be3fc297/content. Acesso em janeiro de 2026 – Texto adaptado) PROPOSTA DE REDAÇÃO Tomando por base os dois textos lidos, e tendo em vista a afirmação presente no Texto 01 de que “Esse hábito preocupante [...] afeta [...] principalmente mulheres, pessoas economicamente ativas e com maior nível de instrução”, ESCREVA um texto dissertativo-argumentativo DISCUTINDO alguns riscos da automedicação e como uma educação em saúde pode combater esse hábito. APONTE e DISCUTA, no seu texto, no mínimo três ações educativas que podem ser operacionais. FOLHA DE RASCUNHO (REDAÇÃO) ATENÇÃO: AGUARDE AUTORIZAÇÃO PARA VIRAR O CADERNO DE PROVA."
+   ],
+   "gabarito": "A",
+   "anulada": false
+  }
+ ]
+}

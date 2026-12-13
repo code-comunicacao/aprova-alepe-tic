@@ -1,0 +1,69 @@
+# FGV · Câmara dos Deputados 2024 · Consultor Legislativo – Área XIV (Ciência e Tecnologia, Comunicação Social, Informática, Telecomunicações e Sistema Postal)
+1|lgpd|LGPD — legítimo interesse e câmeras|O legítimo interesse pode fundamentar o videomonitoramento para segurança, desde que não haja dados sensíveis (ex.: biometria facial), inclusive com crianças, observado o melhor interesse (C). O RIPD não tem envio trimestral obrigatório.
+2|lgpd|LGPD — prazo de acesso|A declaração completa de confirmação ou acesso deve ser fornecida em até 15 dias da requisição (art. 19, II) (A).
+3|lgpd|LGPD — incidente de segurança|O controlador deve comunicar a ANPD e o titular (art. 48), pelo encarregado ou representante legal, conforme regulamento (B).
+4|lgpd|LGPD — bases para dados sensíveis|O art. 11 não admite o legítimo interesse (nem a proteção do crédito) para dados sensíveis (E).
+5|lgpd|LGPD — conservação após o término|Pelo gabarito, I, II e III (E). O art. 16 permite conservar para obrigação legal, estudo por órgão de pesquisa, transferência a terceiro e uso exclusivo do controlador com anonimização. A análise administrativa e orçamentária (IV) não está prevista.
+6|lgpd|LGPD — multa|A multa simples é de até 2% do faturamento no Brasil, limitada a R$ 50 milhões por infração (art. 52, II) (C).
+7|lgpd|LGPD — RIPD|O RIPD documenta operações que possam gerar riscos às liberdades civis e aos direitos fundamentais (art. 5º, XVII) (D).
+8|lgpd|ANPD — competências|A exceção é (E): a ANPD não regula publicidade “por decreto” (decreto é ato do Presidente).
+9|lgpd|LGPD — direitos do titular|Acesso, correção (retificação) e oposição estão expressos (arts. 18). “Esquecimento”, “desindexação” e “monetização” não estão (D).
+10|lgpd|LGPD no Poder Público — consentimento|A incorreta é (C): a LGPD não manda excluir “de imediato” todos os dados sensíveis, mas tratá-los com base legal e necessidade.
+11|lgpd|Marco Civil — responsabilidade dos provedores|Regra do art. 19: responsabilidade após ordem judicial específica. Exceções: direitos autorais e nudez não consentida (art. 21, que basta notificação) (D).
+12|lgpd|Marco Civil — neutralidade|O art. 9º obriga tratamento isonômico de pacotes, sem distinção por conteúdo, origem, destino, serviço, terminal ou aplicação (A).
+13|lgpd|Marco Civil — guarda de registros de aplicação|6 meses, sob sigilo, em ambiente controlado e seguro (art. 15) (A). Registros de conexão: 1 ano.
+14|lgpd|Marco Civil — interpretação|O art. 6º manda considerar a natureza da internet, seus usos e costumes e sua importância para o desenvolvimento (C).
+15|lgpd|Marco Civil — liberdade de expressão|O MCI protege a liberdade de expressão e institui regime próprio de responsabilidade dos provedores (D).
+16|lgpd|Marco Civil — requisição judicial de registros|A parte pode requerer ao juiz, para formar prova em processo cível ou penal, o fornecimento de registros (art. 22) (B).
+17|const|Direito de resposta — Lei 13.188/2015|O prazo é decadencial de 60 dias da divulgação (D).
+18|const|Direito de resposta — exclusão|A lei não se aplica a comentários de usuários nas páginas dos veículos (A).
+19|const|Radiodifusão — CF art. 223|O Executivo outorga e renova, observada a complementaridade dos sistemas privado, público e estatal (B). A não renovação exige 2/5 do Congresso, em votação nominal.
+20|const|CF art. 222 — exceção|A exceção é (D): a responsabilidade editorial e a programação são privativas de brasileiros natos ou naturalizados há mais de 10 anos.
+21|lgpd|LGT — competências da Anatel|A Anatel não regula provedores de aplicações de internet (E).
+22|lgpd|LGT — radiofrequência|O uso de radiofrequência, exclusivo ou não, depende de prévia outorga da Anatel (C). A autorização de uso é ato vinculado.
+23|lgpd|LGT — intervenção|A Anatel pode intervir na concessionária, por exemplo, diante de recusa injustificada de interconexão (D).
+24|lgpd|LGT — deveres do Poder Público|Fortalecer o papel regulador e ampliar a conectividade e a inclusão digital, priorizando escolas públicas (E).
+25|const|Liberdade de imprensa|É o binômio liberdade com responsabilidade: sem censura prévia, mas com responsabilização posterior (ADPF 130) (C).
+26|const|Direito ao esquecimento — Tema 786|O STF (RE 1.010.606) declarou incompatível com a CF um direito ao esquecimento genérico (A).
+28|const|CT&I — CF art. 218|A incorreta é (D): a vinculação de receita a entidades de fomento é facultativa (§5º), não obrigatória.
+29|const|Comunicação social — exceção|Diversões e espetáculos públicos são regulados por lei federal, não local (art. 220, §3º, I). Por isso (A) é a exceção.
+30|const|Liberdade de crença|O art. 5º, VI, garante a inviolabilidade de consciência e crença e a proteção aos locais de culto (C).
+31|lgpd|IA e direito autoral|A Lei 9.610/98 protege obras de pessoa física; não há proteção expressa para criação exclusiva de IA (D).
+32|lgpd|IA — vieses|Sistemas de IA podem discriminar por vieses dos dados de treino (C).
+33|lgpd|Smart contracts|São autoexecutáveis, registrados em blockchain e dispensam intermediários (B). Blockchain é descentralizada.
+34|lgpd|Regulação de IA|A estratégia é o desenvolvimento de padrões internacionais, jurídicos e regulatórios (A).
+35|lgpd|IA — responsabilidade|A IA não é sujeito de direito, e a responsabilidade recai, em regra, sobre os agentes humanos (C).
+36|lgpd|IA e direitos da personalidade|As leis de personalidade (Código Civil) e de dados (LGPD) aplicam-se, no que couber, à IA (C).
+37|lgpd|IA e LGPD|Vale a lei do local de tratamento e oferta, independentemente de onde a IA foi desenvolvida (art. 3º da LGPD) (B).
+38|lgpd|IA nos tribunais|A IA é ferramenta auxiliar, com transparência sobre seu uso (Res. CNJ 332/2020) (B).
+39|lgpd|LGPD — Poder Público e bases legais|Pela banca, como não se trata de prerrogativa estatal típica, cabe o legítimo interesse, com ponderação e transparência (D).
+40|lgpd|LGPD × transparência|A banca considerou incorreta (C): manter currículos indefinidamente após o processo viola necessidade e finalidade.
+41|lgpd|Cyberbullying — Lei 14.811/2024|Intimidação sistemática virtual (art. 146-A, parágrafo único, do CP): reclusão de 2 a 4 anos e multa (B).
+42|seg|PNCiber — princípios|Todos estão no Decreto 11.856/2023 (E).
+43|seg|PNCiber — objetivos|A exceção é (C): a PNCiber não cria órgão regional de proteção de dados.
+44|lgpd|STF — proteção de dados|A exceção é (E): não há decisão do STF nesses termos sobre reconhecimento facial.
+45|lgpd|STF — ADI 6649 e ADPF 695|A exceção é (D): o STF fixou responsabilidade civil objetiva do Estado, com regresso contra o agente em caso de dolo ou culpa.
+46|seg|CNCiber — competências|A exceção é (C): o CNCiber não emite parecer sobre empresas de segurança atuarem no país.
+47|seg|CNCiber — composição|Organizações internacionais não integram o comitê (C).
+48|lgpd|Dados de crianças e adolescentes|Segundo o Enunciado CD/ANPD 1/2023, podem ser usadas as bases dos arts. 7º e 11, inclusive o legítimo interesse, prevalecendo o melhor interesse (A).
+49|lgpd|Dados de crianças — Enunciado ANPD|Arts. 7º ou 11, observado o melhor interesse (art. 14) (B).
+50|lgpd|Políticas públicas para a internet|Devem preservar espaços de produção e gestão de informação, o que envolve software, direitos autorais e patentes (D).
+51|lgpd|Governança de dados — exceção|Não há obrigação legal de anonimização automática (B).
+52|lgpd|Soberania na internet|Cada país pode impor sua legislação sobre o uso da internet em seu território (C).
+53|lgpd|Neutralidade — exceção|A neutralidade se opõe à priorização paga de tráfego (C).
+55|lgpd|Princípios internacionais da internet|Todos os itens estão corretos (E).
+56|lgpd|ICANN — incorreta|A ICANN é entidade privada sem fins lucrativos, multissetorial, não vinculada à ONU, e não legisla (C).
+57|lgpd|Big data e marketing|O consentimento é uma das bases possíveis para marketing, mas não a única (C).
+58|lgpd|IA explicável (XAI)|São técnicas que permitem aos humanos entender, confiar e gerenciar sistemas de IA (C).
+59|const|EC 36/2002|A EC 36 permitiu a participação de pessoas jurídicas brasileiras no capital de empresas jornalísticas e de radiodifusão (C).
+60|SKIP|Especialidade fora de TIC (comunicação social).
+61|SKIP|Especialidade fora de TIC (comunicação social).
+62|SKIP|Especialidade fora de TIC (comunicação social).
+63|SKIP|Especialidade fora de TIC (comunicação social).
+64|SKIP|Especialidade fora de TIC (comunicação social).
+65|SKIP|Especialidade fora de TIC (comunicação social).
+66|SKIP|Especialidade fora de TIC (comunicação social).
+67|SKIP|Especialidade fora de TIC (comunicação social).
+68|SKIP|Especialidade fora de TIC (comunicação social).
+69|const|Competência — serviço postal|O serviço postal é de competência privativa da União (art. 22, V), por isso a lei municipal é inconstitucional (D).
+70|const|CF art. 222, §3º|Os meios de comunicação eletrônica devem dar prioridade a profissionais brasileiros nas produções nacionais (B).

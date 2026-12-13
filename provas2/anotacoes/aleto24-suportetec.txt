@@ -1,0 +1,24 @@
+# FGV · ALETO 2024 · Assistente Legislativo – Suporte Técnico (gerais comuns: ver aleto24-sis)
+41|so|Microsoft Teams — feed de atividades|Os filtros predefinidos incluem não lidas, menções, respostas, reações, mensagens de voz e chamadas perdidas, entre outros. Das opções, só (C) tem apenas filtros existentes.
+42|so|Multiprogramação|O escalonamento de processos alterna a CPU entre os processos (B).
+44|redes|Pinagem 10BaseT|No RJ-45 (T568), os pinos 1 e 2 são TX+/TX− e os pinos 3 e 6 são RX+/RX−. O pino 6 é RX− (E).
+45|so|Android — ART|A partir do Android 5.0, o ART substituiu o Dalvik, com compilação AOT (B). Depois foi adotado um modelo híbrido AOT + JIT.
+46|so|x86 × ARM|x86 é CISC, e ARM é RISC (C).
+47|devops|Armazenamento em nuvem|V, V, V, F (A). Os serviços não são sempre gratuitos.
+48|so|Editor de fórmulas — chave|“left lbrace stack{...} right none” gera a chave à esquerda. “<>” é ≠ (B).
+49|seg|RFC 3227 — ordem de volatilidade|As evidências são coletadas da mais volátil (registradores, cache, RAM) para a menos volátil (disco, backups) (B).
+50|redes|RIP — versões|O RIPv2 tem autenticação (texto simples ou MD5) (D). O RIPv1 é classful, e o RIPng (IPv6) usa o IPsec.
+51|so|Windows 11 — Win+H|Win+H abre a digitação por voz (A). Win+. abre os emojis, e Win+V o histórico da área de transferência.
+52|so|PEFirmwareType|O valor indica o firmware de boot: 0x1 = BIOS e 0x2 = UEFI (C).
+53|so|BIOS/UEFI — boot order|Verifica-se a ordem de inicialização (boot order) (D). Resolução e idioma são configurados no SO.
+54|so|SDRAM — DQM|DQM é a máscara de dados de entrada e saída (E).
+56|so|Micronúcleo|Só o núcleo mínimo roda em modo privilegiado, e os serviços rodam como processos de usuário (D).
+57|so|Teams — canal compartilhado|O canal compartilhado permite colaborar com pessoas de dentro e de fora da equipe ou organização (A).
+58|so|Teams — status|O status “Disponível” passa automaticamente a “Ausente” com bloqueio ou ociosidade (A).
+59|redes|Comutação de circuitos|Estabelece-se um caminho dedicado antes da transmissão, mantido até o fim (B). (C) é comutação de pacotes.
+60|SKIP|Depende da planilha do caderno.
+61|so|Excel — SE aninhado com DIA(HOJE())|=SE(DIA(HOJE())<=5;L2*0,9;SE(DIA(HOJE())<=10;L2*0,95;L2)) (A). HOJE() retorna uma data completa, por isso é preciso DIA().
+62|so|Excel — SOMASE|=SOMASE(L2:L6;">2000") soma os valores do próprio intervalo que atendem ao critério (D).
+63|so|Excel — REDUZIR|REDUZIR aplica um LAMBDA acumulando os valores da matriz (E).
+64|redes|Internet — MIME|O MIME estende o e-mail para anexos e outros conteúdos (B). O ICMP não transfere arquivos, e a Internet usa comutação de pacotes.
+65|bd|Independência lógica de dados|Alterar o esquema conceitual sem afetar os esquemas externos é a independência lógica (D). Alterar o esquema interno é a independência física.

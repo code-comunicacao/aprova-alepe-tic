@@ -1,0 +1,58 @@
+# FGV · ALEAM 2025 · Técnico Legislativo – Técnico de Apoio ao Usuário de Computadores
+1|port|Figuras de linguagem — sinestesia|“Sensação singular de luz úmida” mistura visão (luz) e tato (úmida): é sinestesia (B). (A) tem quiasmo; (D), hipérbole.
+2|port|Interpretação|O autor aponta o risco de os textos “iludirem a freguesia”, ou seja, de ludibriar os leitores da publicidade (A).
+3|port|Abaixo assinado × abaixo-assinado|Sem hífen, “os abaixo assinados” são as pessoas que assinaram, e “abaixo” é adjunto adverbial de lugar do particípio “assinados” (B). Com hífen, “abaixo-assinado” é o documento.
+4|port|Interpretação|O autor diz que a mudança de opinião é o único sinal patente da eficácia da argumentação (C). Ele não afirma que toda argumentação a produz (D).
+5|port|Níveis de linguagem|“Não tem segredo” usa o verbo ter no lugar de haver (existencial), marca do registro coloquial (C).
+6|port|Tipos de argumento — analogia|O pai compara as formigas ao comportamento esperado dos filhos: é argumento por analogia (B).
+7|port|Coesão referencial|As duas ocorrências de “sua” (importância e demanda) remetem a “algumas carreiras” (B). “Nesses ramos” retoma análise de dados, cibersegurança e IA.
+8|port|Vírgula|Em (D) falta vírgula antes de “porém” intercalado: “outros, porém, sim” (D). As demais estão corretas, inclusive o vocativo em (E).
+9|port|Sentido figurado|Em (C), “combates com a terra árida” é a luta contra a seca, não uma batalha armada (sentido figurado). Nas demais, o combate é militar.
+10|port|Valores da preposição “de”|“De tropel” = em tropel, atropeladamente: valor de modo (B). Nas demais, os valores indicados não correspondem aos exemplos.
+11|rlm|Otimização com conjuntos|Para minimizar, multiplica-se pelo menor número e somam-se os dois seguintes: (4 + 6) × 2 = 20 (B). Compare: (2 + 4) × 6 = 36 e (2 + 6) × 4 = 32.
+12|rlm|Crescimento percentual composto|400 × 1,5³ = 400 × 3,375 = 1350 (E).
+13|rlm|Probabilidade — permutação|Das 5! = 120 ordens possíveis, só uma é alfabética: 1/120 (D).
+14|rlm|Progressão aritmética|O n-ésimo ímpar é 2n − 1. Os cantos são o 1º, o 8º, o 57º e o 64º ímpares: 1 + 15 + 113 + 127 = 256 (C).
+15|rlm|Combinatória — paridade|São 3 ímpares (17, 27, 75) e 3 pares. A soma é par com 3 pares (1 modo) ou 2 ímpares + 1 par (3 × 3 = 9 modos), total 10 (D).
+16|so|Office — Colar Especial com vínculo|Colar Especial → Objeto Planilha do Excel → Colar vínculo cria um objeto OLE vinculado, atualizado a partir do .xlsx (A).
+17|so|Excel — SOMA, filtro e proteção|I é falsa: SOMA ignora texto em intervalos. II e III estão corretas: o filtro oculta sem excluir, e proteger a planilha é diferente de proteger a estrutura da pasta (D).
+18|seg|Segurança na Internet — conceitos|I (token = fator de posse) e III (criptografia = confidencialidade) estão corretas. II é falsa: caracteres especiais não são obrigatórios, e senhas longas (passphrases) podem ser fortes (C).
+20|so|Formatos de arquivo|PDF (fidelidade e não edição), XLSX (fórmulas e coedição), PNG (transparência), MP4 (equilíbrio de qualidade e tamanho) e FLAC (áudio sem perdas) (B).
+21|legest|Amazonas — terra preta de índio|A terra preta é um solo antrópico fértil, rico em carbono e nutrientes, formado pelo manejo indígena (B).
+22|legest|Amazonas — Província (1850)|A Província do Amazonas foi desmembrada do Grão-Pará (antiga Comarca do Rio Negro), o que impulsionou a administração e depois o ciclo da borracha (C).
+23|legest|Amazonas — patrimônio tombado|O Mercado Adolpho Lisboa é tombado e é exemplar da arquitetura em ferro art nouveau (C).
+25|legest|Amazonas — mesorregiões|Para a banca as três afirmativas são verdadeiras (E): o Norte é extrativista e indígena, o Centro (com Manaus) é urbano e industrial, e o Sul tem floresta e expansão agropecuária.
+27|adm|Estatuto dos servidores do AM — proibições|(A) não é proibição: o estatuto veda a referência depreciativa, mas permite criticar atos do ponto de vista doutrinário ou da organização do serviço em trabalho assinado.
+28|leg|Regimento ALEAM — parecer|O opinativo do relator, deliberado pela comissão e concluindo pela aprovação ou rejeição, é o parecer (B).
+29|leg|Regimento ALEAM — comissões temporárias|Pelo art. 50, são comissões temporárias as especiais, as de inquérito, as de representação externa e a representativa (E).
+30|leg|Regimento ALEAM — lideranças|A 2ª afirmativa é falsa: vice-líderes não têm todas as prerrogativas do líder, e o número segue a proporção da bancada. As demais são verdadeiras (D).
+31|so|UEFI — GPT|O boot UEFI do Windows exige disco GPT (B). NTFS e FAT32 são sistemas de arquivos, não esquemas de partição.
+32|redes|Sub-rede /26|O bloco /26 de .25 vai de .0 (rede) a .63 (broadcast). Os hosts válidos são .1 a .62 (E).
+33|redes|Gateway padrão|Sem gateway, o host fala com a própria sub-rede, mas não alcança outras redes nem a Internet (D).
+34|so|chmod 750|7 = rwx (dono), 5 = r-x (grupo), 0 = --- (outros) (A).
+35|so|Impressora de rede — IP alterado|Basta atualizar o IP na porta TCP/IP da impressora configurada no computador (B). Uma boa prática é reservar o IP no DHCP.
+36|gov|Service desk — registro de chamado|Primeiro se registram sintomas, contexto e impacto; o diagnóstico vem depois (D).
+37|gov|Escalonamento para fornecedor|Uma falha no provedor de nuvem é escalada ao gestor do contrato, com logs e evidências (D). Não se transfere isso ao usuário.
+38|so|Backup local|A cópia periódica em mídia externa desconectada protege contra ransomware e falhas (C).
+39|so|Incremental × diferencial|O incremental copia o que mudou desde o último backup de qualquer tipo. O diferencial copia o que mudou desde o último completo (E). A restauração do incremental exige o completo mais todos os incrementais.
+40|seg|Acesso remoto — controles|Corrige-se com registro (gravação/log) das sessões e menor privilégio no acesso a pastas pessoais (B).
+41|gov|Gestão do conhecimento|Sem registro, não há base de conhecimento, e os incidentes recorrentes não são tratados (gestão de problemas) (A).
+42|redes|Diagnóstico com ping|Responder a 127.0.0.1 só prova que a pilha TCP/IP local está ok. Se o ping ao gateway falha, o problema está no caminho até o gateway (C).
+43|seg|Resposta a incidente — malware|A primeira ação é conter: isolar a máquina da rede e varrer com antimalware atualizado, preservando evidências (E).
+44|so|chkdsk /f /r|chkdsk /f corrige erros do sistema de arquivos, e /r localiza setores defeituosos e recupera dados (C). sfc verifica arquivos do sistema, não metadados NTFS.
+45|so|Inicialização — programas|Desabilitam-se os programas de inicialização desnecessários (msconfig ou aba Inicializar do Gerenciador de Tarefas) (A).
+46|seg|Princípios — integridade|Bloquear o acesso até verificar a integridade prioriza a integridade, mesmo sacrificando a disponibilidade (C).
+47|seg|Criptografia de disco|Com o disco criptografado (BitLocker), o furto do equipamento não expõe os dados sem a chave (B).
+48|lgpd|LGPD — consentimento|Marketing por e-mail a clientes, segundo a banca, tem como base o consentimento (art. 7º, I) (D). Legítimo interesse do controlador também seria discutível, mas não consta das opções.
+49|seg|Antivírus — heurística|Detectar comportamento suspeito sem assinatura conhecida é análise heurística/comportamental (E).
+50|seg|Spear phishing|O ataque é direcionado a um executivo, com dados reais e domínio quase idêntico (typosquatting): spear phishing com spoofing de domínio (C).
+51|seg|Fatores de autenticação|Senha = algo que você sabe; código do app autenticador = algo que você tem (A).
+52|seg|Credential stuffing|Reusar credenciais vazadas de outro site é credential stuffing (A).
+53|so|Permissões NTFS cumulativas|As permissões de grupos se somam, e prevalece a mais permissiva (salvo negação explícita): leitura e gravação (D).
+54|seg|Desligamento de colaborador|Desabilita-se a conta, transfere-se a propriedade dos dados e registra-se a auditoria antes de excluir (E).
+55|seg|Gestão de patches|Os patches são testados em homologação e aplicados em janela de mudança controlada (C).
+56|so|Linux — ACL|setfacl -m u:maria:rw dá permissões específicas a um usuário sem mudar dono nem grupo (A).
+57|so|Navegador — lentidão|Se só uma aplicação web está lenta no Chrome, verificam-se primeiro as extensões e o cache (B).
+58|so|Interoperabilidade de formatos|Salvar ou exportar em .docx antes de enviar a usuários do Word reduz desalinhamentos (E).
+59|gov|Diagnóstico estruturado|Coletam-se dados (logs, horários, navegador) para correlacionar padrões antes de agir (D).
+60|redes|POP3 × IMAP|O POP3 baixa cópias e não sincroniza estados, como “lida”, com o servidor. O IMAP sincroniza (B).

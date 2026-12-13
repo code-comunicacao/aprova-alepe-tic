@@ -1,0 +1,50 @@
+# VUNESP · Câmara Municipal de Olímpia (SP) 2022 · Analista de Sistemas
+1|SKIP|Depende do texto principal (não extraído).
+2|SKIP|Depende do texto principal (não extraído).
+3|port|Relação de sentido — consequência|“Avançou tanto que... é quase impossível diferenciar” expressa consequência (oração consecutiva) (E).
+4|port|Concordância — fazer impessoal|O verbo fazer indicando tempo decorrido é impessoal: “Já faz duzentos e cinquenta anos” (A).
+5|port|Pronome relativo e regência|“Notícia de algo” → “de que se sabe”, e “era em que” → “na qual” (C).
+6|port|Concessão|“Embora primitivo” = “apesar de rudimentar”, preservando a ideia concessiva (C).
+7|port|Travessão — ênfase|O travessão destaca a informação que introduz (“e perigoso”) (D).
+9|SKIP|Depende da tira (imagem).
+10|SKIP|Depende da tira (imagem).
+11|port|Antonímia|“Passado” e “futuro” são antônimos, assim como “frouxidão” e “coragem” (B).
+12|SKIP|Depende de trechos destacados no caderno.
+13|port|Colocação e pronomes oblíquos|“Transmitiram o ataque” → “transmitiram-no” (C). Erros: influenciar (VTD) pede “influenciá-lo”; “revelam a rotina” → “revelam-na”; “perdem-o” → “perdem-no”; “produz eles” → “os produz”.
+14|port|Crase|“Chegaram àquelas outras redes”: a preposição se funde com o demonstrativo (A). Não há crase antes de “outras”, de “todas”, de “muitas” nem de verbo.
+15|port|Concordância e colocação|“Dadas as condições” concorda com condições; “se poderiam” (o “não” atrai o pronome); “se apresentam” (relativo atrai); “o mais conciliadoras possível” (possível no singular com “o mais”) (E).
+16|rlm|Sequências|O padrão é ×4, ÷2, +3. Assim, a22 = 890, a25 = 1786 e a26 = 1789: 1789 − 890 = 899 (D).
+17|rlm|Negação de disjunção de condicionais|~[(A → ~M) ∨ (C → Ab)] = (A ∧ M) ∧ (C ∧ ~Ab) (B).
+18|rlm|Diagramas de conjuntos — otimização|Pelas restrições das regiões (pares e triplas distintos), o maior conjunto chega a 44 e o menor não fica abaixo de 21: diferença de 23 (C).
+19|rlm|Lógica — valores de verdade|III falsa: Ômega está disponível e Beta não é eficiente. Por I, Alfa é cara. Por IV, Delta não é acessível. Por II, Gama não resolve. (D) tem antecedente falso, logo é verdadeira.
+20|rlm|Contrapositiva|(C ∧ ~R) → K ≡ ~K → (~C ∨ R) (A).
+21|legest|LOM de Olímpia — processo legislativo|Pela LOM, a iniciativa popular de emenda exige assinatura de 5% dos eleitores do Município (D).
+22|adm|Apuração disciplinar|A autoridade que toma ciência de irregularidade deve promover a apuração, por sindicância ou PAD, com contraditório e ampla defesa (A).
+23|adm|Formas de provimento — reintegração|A reintegração é o retorno do servidor demitido, com ressarcimento, por decisão judicial (ou administrativa) (E).
+24|legest|LC 3/2021 de Olímpia — adicional de escolaridade|O doutorado dá 25%, sem acumular com o adicional do mestrado (C).
+25|legest|Avaliação de desempenho|A avaliação pode levar à perda da estabilidade por insuficiência de desempenho (E).
+26|so|Threads e E/S|Em aplicações com muita E/S, threads sobrepõem espera e processamento, o que acelera a execução (D). Threads são mais baratas que processos.
+27|so|Memória virtual — paginação|As páginas são mapeadas na memória física, mas nem todas precisam estar nela ao mesmo tempo (E).
+28|so|Linux — passwd, chown, cp|passwd altera senha, chown altera dono, cp copia (E). pwd mostra o diretório atual.
+29|so|ln — hard link|Sem -s, ln cria um hard link (A).
+30|devops|Virtualização × nuvem|A nuvem usa virtualização como um de seus elementos de infraestrutura (A).
+31|so|ESXi — partição scratch|A partição scratch padrão do ESXi 6.x é de 4 GB (C).
+32|so|Restauração com backups mistos|Usa-se o completo (B1), o diferencial de quinta (B4, que reúne as mudanças desde B1) e o incremental de sexta (B5) (C).
+33|so|RAID 0|Sem redundância, a falha de um disco perde os dados (B).
+34|redes|NAS|O NAS compartilha arquivos via CIFS/SMB e NFS (D). Aceita RAID e não depende de SAN.
+35|redes|IPsec — IPv4 × IPv6|Na formulação clássica, o IPsec é opcional no IPv4 e obrigatório no IPv6 (A). Desde a RFC 6434 é “recomendado” no IPv6.
+36|redes|CAT6 — separador|O CAT6 tem separador em X (cruzeta) entre os pares, o que o torna mais grosso que o CAT5e (B). O CAT6A chega a 10 Gbps em 500 MHz.
+37|redes|Wi-Fi 802.11b/g/n|802.11g usa 2,4 GHz, e 802.11n usa 2,4 e/ou 5 GHz (A). MIMO é do 802.11n; o b chega a 11 Mbps.
+38|redes|SNMP — GetNext e GetBulk|Ambas são requisições do gerente para o agente (B).
+39|redes|Goodput|Úteis: 320 MB × 0,75 = 240 MB = 1,92 Gb em 240 s = 8 000 000 bps (D).
+40|redes|Streaming UDP — perdas|Com o UDP não há retransmissão: a perda gera falhas e interrupções no áudio (B).
+41|seg|Autenticação em dois fatores|Pode usar biometria (inclusive voz) como um dos fatores (C). Não exige token físico e não “garante” a legitimidade.
+42|seg|SHA-2|SHA-384 pertence à família SHA-2 (D).
+43|seg|Spoofing de e-mail|Todas as situações são compatíveis com falsificação de remetente (spoofing) (D).
+44|seg|Rootkit|O rootkit esconde e mantém a presença do invasor (C).
+45|seg|Confidencialidade|Proteger contra acessos não autorizados é confidencialidade (E). As outras definições estão trocadas.
+46|gov|Gerenciamento de portfólio|Seleciona e prioriza programas e projetos alinhados aos objetivos estratégicos (A).
+47|gov|ITIL v3 — tipos de mudança|As mudanças são padrão, normal e emergencial (E).
+48|gov|PMBOK 5 — escopo|Planejar o Gerenciamento do Escopo gera o plano de gerenciamento do escopo e o plano de gerenciamento dos requisitos (B).
+49|SKIP|Depende da figura do modelo hierárquico.
+50|bd|Otimizador de consultas|O otimizador escolhe o plano de execução mais eficiente para a consulta (E).

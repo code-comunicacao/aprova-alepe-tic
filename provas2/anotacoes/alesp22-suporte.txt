@@ -1,0 +1,26 @@
+# VUNESP · ALESP 2022 · Analista Legislativo – Suporte Técnico (gerais comuns: ver alesp22-infra)
+36|gov|ITIL v3 — disponibilidade|O gerenciamento de disponibilidade cuida da proporção do tempo em que o componente cumpre sua função quando necessário (E).
+37|gov|ITIL v3 — fases|Mudanças pertencem à Transição, e incidentes à Operação (A). Disponibilidade e capacidade são do Desenho; problemas são da Operação.
+38|gov|COBIT 5 — domínios|APO é o domínio com mais processos (13) (B). A governança tem um domínio (EDM), e a gestão tem quatro (APO, BAI, DSS, MEA).
+39|gov|COBIT 5 — BAI|Construir, Adquirir e Implementar (BAI) é um domínio de gestão (E).
+40|gov|ERP|O ERP integra e padroniza processos de negócio entre os setores (B).
+41|SKIP|As fórmulas das alternativas se perderam na extração.
+42|engsw|ISO 9126 — eficiência|A eficiência trata do uso otimizado de recursos e do tempo de resposta (D). A precisão dos resultados está na funcionalidade.
+43|engsw|Teste de unidade|O teste de unidade verifica a interface do módulo (entrada e saída de dados), as estruturas de dados locais, os caminhos e os limites (A).
+44|engsw|Teste de recuperação|Força-se a falha do software para verificar se ele se recupera adequadamente (E).
+45|aces|WCAG — tempo ajustável|O conteúdo com atualização automática deve permitir ao usuário ajustar ou pausar a frequência (WCAG 2.2.1 e 2.2.2) (B).
+46|aces|WCAG — idioma da página|O idioma padrão deve ser determinável por programação (lang) (WCAG 3.1.1) (C).
+47|dev|Renderização entre navegadores|Motores diferentes tratam de forma distinta um HTML inconsistente ou mal formado (E).
+48|dev|DOCTYPE|O DOCTYPE informa ao navegador a versão/modo do HTML para renderizar (standards × quirks) (D).
+49|bd|Papel do DBA|O DBA coordena a administração dos bancos de dados e as operações técnicas relacionadas (A).
+50|seg|PSI e planejamento|A política de segurança é influenciada pelo planejamento estratégico de TI e precisa do apoio da direção (C).
+51|seg|SHA-256 — tamanho fixo|O SHA-256 sempre produz 256 bits = 32 bytes, qualquer que seja a entrada (B).
+52|seg|ISO 27002 — backup|As cópias devem ficar em local remoto, a distância segura do site principal (E). Proteger com criptografia quando a confidencialidade importa.
+53|seg|Criptoanálise|A criptoanálise explora o algoritmo e pares de texto claro e cifrado para deduzir o texto ou a chave (D). Testar todas as chaves é força bruta.
+54|seg|X.509 — sujeito|O campo Subject identifica o titular do certificado (A). O emissor (Issuer) é a AC.
+55|lgpd|LAI — diretrizes|Divulgação de informações de interesse público independentemente de solicitação (transparência ativa) (B). A publicidade é a regra, e o sigilo a exceção.
+56|lgpd|LAI — prazo|Não sendo possível o acesso imediato, o órgão tem até 20 dias (prorrogáveis por 10) para comunicar data e local ou informar a recusa (E).
+57|lgpd|LAI — sanções a entidades privadas|A LAI prevê advertência, multa, rescisão do vínculo, suspensão de até 2 anos e declaração de inidoneidade até a reabilitação (art. 33) (C).
+58|lgpd|LGPD — adequação|A compatibilidade do tratamento com as finalidades informadas é o princípio da adequação (D). Finalidade é o propósito legítimo e específico.
+59|lgpd|LGPD — controlador|Ao controlador competem as decisões sobre o tratamento (A).
+60|lgpd|LGPD — pseudonimização|Perde-se a associação ao titular, salvo pelo uso de informação adicional mantida separadamente: pseudonimização (art. 13, §4º) (D).
